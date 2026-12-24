@@ -14,7 +14,7 @@ You need `tools/reel.py` from this pack. It cuts, captions, levels the sound and
 2. **Look.** Pull a frame every two seconds and look at them. You can't hear what's on a clipboard.
 3. **Choose.** Keep the best take of each point. Cut false starts, repeats, long pauses and talk about filming. Open on the strongest line. Aim for 15 to 45 seconds. Never join pieces so that someone says something they didn't mean.
 4. **Protect people.** Cut any part where a customer's name, address, face, plate, home, screen or paperwork can be seen or heard, unless the owner says they agreed. If a needed part has one, ask for a new take.
-5. **Check the claims.** Compare prices, hours, services and offers with the company profile. Cut what conflicts and say what you cut.
+5. **Check the claims.** Compare prices, hours, services and offers with the company profile and the website. Cut what conflicts and say what you cut.
 6. **Get a yes on the cut** before you render: what stays, what goes and why, the title, and the length. A demo can go straight on.
 7. Correct names and trade words in the words file. Write the plan and run `reel.py cut`, then `reel.py check`. Look at the contact sheet yourself. Fix every FAIL. Two rounds at most, then show what's left.
 

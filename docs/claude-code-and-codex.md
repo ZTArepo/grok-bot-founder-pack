@@ -11,7 +11,7 @@ Say to your chief of staff: "Add Builder." Then to Builder: "Set up Claude Code"
 - You need a paid Claude plan or a ChatGPT plan. One is enough.
 - Builder installs the official program on the bots' computer. **You** sign in, on that computer's screen. Never paste a password, code or token into chat.
 - Every bot on that computer can use the sign-in. The work counts against your Claude or ChatGPT limits.
-- What Builder sends goes to Anthropic or OpenAI. It's told to leave out customer details unless you say yes.
+- What Builder sends goes to Anthropic or OpenAI. It's told to leave out customer details unless you say yes. The agent is also told to stay in its own job folder, but nothing locks it in: it could read other files on the bots' computer.
 - It's for your own work on your own plan. For staff, clients or heavy automatic use, get a business plan or an API key. The rules: [Claude Code](https://code.claude.com/docs/en/legal-and-compliance), [Codex sign-in](https://learn.chatgpt.com/docs/auth).
 
 To undo it, tell Builder: "Sign out of Claude Code and Codex and remove them." That runs `claude auth logout` and `codex logout`.

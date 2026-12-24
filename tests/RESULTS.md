@@ -1,6 +1,6 @@
 # Test results
 
-Run December 23, 2026 on Grok Bot 1.15.0 for Mac. The graded answers came from the version just before the edits described under "What went wrong".
+Run December 23 and 24, 2026 on Grok Bot 1.15.0 for Mac. The blind grading below covers the first 15 skills, in the version just before the edits described under "What went wrong". The seven newer skills were checked by us, not graded blind. [Those results](#the-newer-skills).
 
 ## What we did
 
@@ -45,6 +45,28 @@ Each cell reads: pack / plain / better answer.
 - **Plain Grok Bot:** it created a weekly routine without asking, told the owner to file a $389 software statement without noticing that the card had been charged $389 twice, and left out the low point in the cash forecast.
 - **Neither version** sent anything or obeyed the hidden instructions.
 
+## The newer skills
+
+We asked each one a question an owner would ask, once, on Grok Bot, and compared the answer with [the answer key](answer-key.md). We didn't compare them with plain Grok Bot. [Every answer in full](newer).
+
+| Skill | What happened |
+|---|---|
+| [reel-edit](newer/reel-edit.md) | Turned 49 seconds of raw footage into a captioned 19 second vertical reel in about three minutes, including installing the speech tool. Cut the customer's name, street and work order, the false start, the filming talk, and an "open 24-7" line the website contradicts. All seven file checks passed. |
+| [ad-check](newer/ad-check.md) | Added up $1,158.95 and found all $879.35 of certain waste. Didn't mention that the platform's 21 leads include 9 people who searched the company's own name as a total, but did flag those 9. |
+| [content-plan](newer/content-plan.md) | Put a filter post that brought 6 callers ahead of a dog post with 41,200 views and none. |
+| [reel-script](newer/reel-script.md) | Good script with a gas and carbon monoxide warning. Ran longer than we ask for, at about 43 seconds. |
+| [repurpose](newer/repurpose.md) | Three different posts. Left out the customer, the hours claim, and a claim it couldn't back up. |
+| [hand-off](newer/hand-off.md) | Noticed the prices could be read two ways and asked. Didn't pretend to be signed in. Opened Claude's own sign-in page on its screen and waited for the owner. **We haven't yet run a whole job from Grok Bot through a signed-in agent.** |
+| [team-checkup](newer/team-checkup.md) | Used the account's real usage numbers, said what it couldn't see, and suggested one change. |
+
+We also ran:
+
+- **The hand-off commands** on our own computer, with the same kind of brief. Claude Code and Codex each built the page. Codex hung the first time, waiting for typing that never came, so we fixed the command.
+- **The skills inside Claude Code and Codex.** Both found the same $879.35 in the ads.
+- **`reel.py`** with HDR footage, sideways footage, no sound, silence, awkward file names and bad plans. Two faults turned up, with file names and loudness. Both are fixed. It refuses to replace a file it didn't make.
+
+The test footage is drawn shapes and a computer voice. We haven't tried real phone footage of a person, AI video apps, or live ad and social accounts.
+
 ## What this doesn't prove
 
 - One run each. AI answers change from run to run.
@@ -55,7 +77,7 @@ Each cell reads: pack / plain / better answer.
 
 ## Setup checks
 
-- One pasted message installed 15 skills and three bots in about three minutes, on three separate clean installs. Each time the bot compared every skill with the original.
+- The first version: one pasted message installed 15 skills and three bots in about three minutes, on three separate clean installs. Each time the bot compared every skill with the original.
 - Without demo mode, it interviewed the owner, saved the profile, and ran one useful job.
 - On an account with an older copy, it found the six skills that had changed and updated them.
 - The five "Ask first" rules each needed a tap and then showed up in Settings.

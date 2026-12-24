@@ -70,7 +70,7 @@ def words_file(source):
 
 def ready():
     filters = subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout if shutil.which("ffmpeg") else ""
-    for name, ok in [("ffmpeg", bool(filters)), ("captions (ass filter)", bool(re.search(r" ass ", filters))),
+    for name, ok in [("ffmpeg", bool(filters)), ("captions (ass filter)", " ass " in filters), ("HDR phone video (zscale filter)", " zscale " in filters),
                      ("speech to text", os.path.exists(VENV))]:
         print(("ok      " if ok else "MISSING ") + name)
 
@@ -107,6 +107,11 @@ def load(path):
     for a, b in plan["keep"]:
         if not 0 <= a < b <= length + 0.05:
             sys.exit(f"Can't keep {a} to {b}: the footage runs from 0 to {length:.2f} seconds.")
+    order = sorted(plan["keep"])
+    for (_, b), (a, _) in zip(order, order[1:]):
+        if a < b:
+            sys.exit(f"Two parts overlap between {a} and {b} seconds, so those words would play twice.")
+    os.makedirs(os.path.dirname(plan["out"]), exist_ok=True)
     return plan, video, audio
 
 
@@ -125,7 +130,9 @@ def captions(plan):
 
 def ass(plan, path):
     said, length = captions(plan)
-    stamp = lambda s: f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
+    def stamp(s):
+        c = round(s * 100)
+        return f"{c // 360000}:{c // 6000 % 60:02d}:{c // 100 % 60:02d}.{c % 100:02d}"
     clean = lambda s: re.sub(r"[{}\\\n]", " ", s)
     lines, group = [], []
     for i, w in enumerate(said):
@@ -170,7 +177,7 @@ def cut(path):
         sys.exit("The parts you kept are silent.")
     level += f":measured_I={was['input_i']}:measured_TP={was['input_tp']}:measured_LRA={was['input_lra']}:measured_thresh={was['input_thresh']}:offset={was['target_offset']}"
     hdr = video.get("color_transfer") in ("arib-std-b67", "smpte2084")
-    tone = "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable,zscale=t=bt709:m=bt709:r=tv," if hdr else ""
+    tone = "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable,zscale=t=bt709:m=bt709:r=tv,format=yuv420p," if hdr else ""
     picture = "".join(f"[0:v:0]trim={a}:{b},setpts=PTS-STARTPTS,fps={FPS}[v{i}];" for i, (a, b) in enumerate(plan["keep"]))
     graph = (picture + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0,{tone}"
              f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{min(max(float(plan.get('crop', 0.5)), 0), 1)}:(ih-oh)/2,"
@@ -179,7 +186,7 @@ def cut(path):
         ass(plan, os.path.join(work, "captions.ass"))
         r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", plan["source"], "-filter_complex", graph, "-map", "[vo]", "-map", "[ao]",
                             "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-                            "-map_metadata", "-1", "-metadata", "comment=" + MARK, "-f", "mp4", plan["out"]], capture_output=True, text=True, cwd=work)
+                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-map_metadata", "-1", "-metadata", "comment=" + MARK, "-f", "mp4", plan["out"]], capture_output=True, text=True, cwd=work)
     if r.returncode:
         sys.exit(r.stderr[-2000:])
     print("Made", plan["out"])
@@ -189,12 +196,15 @@ def check(path):
     plan, _, _ = load(path)
     out = plan["out"]
     length, video, audio = probe(out)
+    if not audio:
+        sys.exit("FAIL the reel has no sound")
     said, planned = captions(plan)
-    heard = hear(out) if audio else []
-    log = run("ffmpeg", "-hide_banner", "-i", out, "-vf", "blackdetect=d=0.4", "-af", "ebur128=peak=true,silencedetect=n=-38dB:d=0.9", "-f", "null", "-")
+    heard = hear(out)
+    log = run("ffmpeg", "-hide_banner", "-i", out, "-vf", "blackdetect=d=0.4", "-af", "ebur128=peak=true", "-f", "null", "-")
     loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
-    quiet = [(round(float(e) - float(d), 1), float(d)) for e, d in re.findall(r"silence_end: ([\d.]+) \| silence_duration: ([\d.]+)", log)]
-    norm = lambda ws: re.findall(r"[a-z0-9']+", " ".join(w["word"] for w in ws).lower())
+    ends = [0.0] + [w["end"] for w in heard]          # gaps between words, because a noisy room is never silent
+    quiet = [(round(b - a, 1), round(a, 1)) for a, b in zip(ends, [w["t"] for w in heard] + [length]) if b - a > 0.9]
+    norm = lambda ws: re.findall(r"[\w']+", " ".join(w["word"] for w in ws).lower())
     same = difflib.SequenceMatcher(None, norm(said), norm(heard)).ratio()
     results = [
         ("vertical 1080 x 1920", (video["width"], video["height"]) == (W, H), f"{video['width']} x {video['height']}"),
@@ -202,9 +212,9 @@ def check(path):
         ("length matches the plan", abs(length - planned) < 0.3, f"{length:.1f}s, planned {planned:.1f}s"),
         ("90 seconds or less", length <= 90, f"{length:.1f}s"),
         ("loudness near -14", abs(loud + 14) <= 2, f"{loud} LUFS"),
-        ("no pause over 0.9 seconds", not quiet, ", ".join(f"{d:.1f}s at {t}s" for t, d in quiet) or "none"),
+        ("no pause over 0.9 seconds", not quiet, ", ".join(f"{d:.1f}s at {t}s" for d, t in quiet) or "none"),
         ("no black frames", "black_start" not in log, ""),
-        ("words heard match the captions", same >= 0.9, f"{same:.0%}"),
+        ("words heard match the captions", bool(said and heard) and same >= 0.9, f"{same:.0%}"),
     ]
     sheet = out + ".jpg"
     run("ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"fps=12/{length:.3f},scale=270:-1,tile=6x2:padding=6", "-frames:v", "1", "-update", "1", sheet)
