@@ -1,0 +1,8 @@
+{
+  "name": "Heron Cove Dental & Physio",
+  "colours": {"deep teal":"#13595C","melon":"#FF9169","shell":"#FAF5DE"},
+  "phone": "727-555-0160",
+  "website": "https://heroncove.example",
+  "tagline": "A little room in your day.",
+  "what_never_to_say": ["guaranteed results","painless","best in Florida","we take every plan","patient names or stories","unconfirmed times or offers"]
+}

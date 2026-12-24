@@ -1,0 +1,3837 @@
+[
+  {
+    "Id": "8701",
+    "DocNumber": "BQ-4701",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TxnDate": "2026-07-22",
+    "DueDate": "2026-08-21",
+    "TotalAmt": 4353,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@westdykemarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 2793,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 49,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 1560,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 40,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8702",
+    "DocNumber": "BQ-4702",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TxnDate": "2026-07-23",
+    "DueDate": "2026-08-22",
+    "TotalAmt": 5121,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@blackcappantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 2442,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 33,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2679,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 47,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8703",
+    "DocNumber": "BQ-4703",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TxnDate": "2026-07-24",
+    "DueDate": "2026-08-23",
+    "TotalAmt": 7467,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@mallowcoffee.example"
+    },
+    "Line": [
+      {
+        "Amount": 4218,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 57,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3249,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 57,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8704",
+    "DocNumber": "BQ-4704",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TxnDate": "2026-07-25",
+    "DueDate": "2026-08-24",
+    "TotalAmt": 5610,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@waxwinggeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 4440,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 60,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 1170,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 30,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8705",
+    "DocNumber": "BQ-4705",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-08-26",
+    "TotalAmt": 7226,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@littlesprig.example"
+    },
+    "Line": [
+      {
+        "Amount": 5402,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 73,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 1824,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 32,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8706",
+    "DocNumber": "BQ-4706",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TxnDate": "2026-07-28",
+    "DueDate": "2026-08-27",
+    "TotalAmt": 6180,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@quaysidecanteen.example"
+    },
+    "Line": [
+      {
+        "Amount": 3021,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 53,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3159,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 81,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8707",
+    "DocNumber": "BQ-4707",
+    "CustomerRef": {
+      "value": "821",
+      "name": "Rusty Pear Shop"
+    },
+    "TxnDate": "2026-07-29",
+    "DueDate": "2026-08-28",
+    "TotalAmt": 5007,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@rustypearshop.example"
+    },
+    "Line": [
+      {
+        "Amount": 1131,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 29,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3876,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 68,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8708",
+    "DocNumber": "BQ-4708",
+    "CustomerRef": {
+      "value": "821",
+      "name": "Rusty Pear Shop"
+    },
+    "TxnDate": "2026-07-30",
+    "DueDate": "2026-08-29",
+    "TotalAmt": 6351,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@rustypearshop.example"
+    },
+    "Line": [
+      {
+        "Amount": 4440,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 60,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 1911,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 49,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8709",
+    "DocNumber": "BQ-4709",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TxnDate": "2026-08-01",
+    "DueDate": "2026-08-31",
+    "TotalAmt": 8218,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@longshorelarder.example"
+    },
+    "Line": [
+      {
+        "Amount": 2964,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 52,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 5254,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 71,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8710",
+    "DocNumber": "BQ-4710",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TxnDate": "2026-08-02",
+    "DueDate": "2026-09-01",
+    "TotalAmt": 5245,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hollowtreehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 3478,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 47,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 1767,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 31,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8711",
+    "DocNumber": "BQ-4711",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TxnDate": "2026-08-03",
+    "DueDate": "2026-09-02",
+    "TotalAmt": 9364,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@halftidefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 4332,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 76,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 5032,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 68,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8712",
+    "DocNumber": "BQ-4712",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TxnDate": "2026-08-05",
+    "DueDate": "2026-09-04",
+    "TotalAmt": 6064,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@fernbankgifts.example"
+    },
+    "Line": [
+      {
+        "Amount": 3256,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 44,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2808,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 72,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8713",
+    "DocNumber": "BQ-4713",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TxnDate": "2026-08-06",
+    "DueDate": "2026-09-05",
+    "TotalAmt": 6807,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@picklejargeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 2418,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 62,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 4389,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 77,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8714",
+    "DocNumber": "BQ-4714",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TxnDate": "2026-08-07",
+    "DueDate": "2026-09-06",
+    "TotalAmt": 9108,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hopsackkitchen.example"
+    },
+    "Line": [
+      {
+        "Amount": 4446,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 78,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 4662,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 63,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8715",
+    "DocNumber": "BQ-4715",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TxnDate": "2026-08-08",
+    "DueDate": "2026-09-07",
+    "TotalAmt": 8701,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@roundbluffstore.example"
+    },
+    "Line": [
+      {
+        "Amount": 3003,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 77,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 5698,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 77,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8716",
+    "DocNumber": "BQ-4716",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 5178,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pumphousegoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1404,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 36,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3774,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 51,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8717",
+    "DocNumber": "BQ-4717",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 8001,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@finbackmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 2451,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 43,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 5550,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 75,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8718",
+    "DocNumber": "BQ-4718",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 5370,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@cornicebakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 1596,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 28,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3774,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 51,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8719",
+    "DocNumber": "BQ-4719",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TxnDate": "2026-08-14",
+    "DueDate": "2026-09-13",
+    "TotalAmt": 5301,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pomedeli.example"
+    },
+    "Line": [
+      {
+        "Amount": 2964,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 76,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2337,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 41,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8720",
+    "DocNumber": "BQ-4720",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TxnDate": "2026-08-15",
+    "DueDate": "2026-09-14",
+    "TotalAmt": 7921,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@tallnettles.example"
+    },
+    "Line": [
+      {
+        "Amount": 2223,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 57,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 5698,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 77,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8721",
+    "DocNumber": "BQ-4721",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TxnDate": "2026-08-16",
+    "DueDate": "2026-09-15",
+    "TotalAmt": 5895,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@skeinspoon.example"
+    },
+    "Line": [
+      {
+        "Amount": 3477,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 61,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 2418,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 62,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8722",
+    "DocNumber": "BQ-4722",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-09-16",
+    "TotalAmt": 6177,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@lookoutpantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 3042,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 78,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3135,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 55,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8723",
+    "DocNumber": "BQ-4723",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TxnDate": "2026-08-19",
+    "DueDate": "2026-09-18",
+    "TotalAmt": 8218,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@buckwheathouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 2964,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 76,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 5254,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 71,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8724",
+    "DocNumber": "BQ-4724",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TxnDate": "2026-08-20",
+    "DueDate": "2026-09-19",
+    "TotalAmt": 5474,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@wildgarlicfoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1404,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 36,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 4070,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 55,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8725",
+    "DocNumber": "BQ-4725",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TxnDate": "2026-08-21",
+    "DueDate": "2026-09-20",
+    "TotalAmt": 4227,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@sloughroadfarmstand.example"
+    },
+    "Line": [
+      {
+        "Amount": 2574,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 66,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 1653,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 29,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8726",
+    "DocNumber": "BQ-4726",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TxnDate": "2026-08-23",
+    "DueDate": "2026-09-22",
+    "TotalAmt": 5952,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@anchorbeet.example"
+    },
+    "Line": [
+      {
+        "Amount": 2418,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 62,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3534,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 62,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8727",
+    "DocNumber": "BQ-4727",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TxnDate": "2026-08-24",
+    "DueDate": "2026-09-23",
+    "TotalAmt": 3807,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@westdykemarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 1755,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 45,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2052,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 36,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8728",
+    "DocNumber": "BQ-4728",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TxnDate": "2026-08-25",
+    "DueDate": "2026-09-24",
+    "TotalAmt": 6417,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@blackcappantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 4389,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 77,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 2028,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 52,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8729",
+    "DocNumber": "BQ-4729",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TxnDate": "2026-08-26",
+    "DueDate": "2026-09-25",
+    "TotalAmt": 6738,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@mallowcoffee.example"
+    },
+    "Line": [
+      {
+        "Amount": 3774,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 51,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2964,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 52,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8730",
+    "DocNumber": "BQ-4730",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TxnDate": "2026-08-28",
+    "DueDate": "2026-09-27",
+    "TotalAmt": 6315,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@waxwinggeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 4662,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 63,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 1653,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 29,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8731",
+    "DocNumber": "BQ-4731",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TxnDate": "2026-08-29",
+    "DueDate": "2026-09-28",
+    "TotalAmt": 6425,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@littlesprig.example"
+    },
+    "Line": [
+      {
+        "Amount": 3021,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 53,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3404,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 46,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8732",
+    "DocNumber": "BQ-4732",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TxnDate": "2026-08-30",
+    "DueDate": "2026-09-29",
+    "TotalAmt": 6987,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@quaysidecanteen.example"
+    },
+    "Line": [
+      {
+        "Amount": 4218,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 74,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 2769,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 71,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8733",
+    "DocNumber": "BQ-4733",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TxnDate": "2026-09-01",
+    "DueDate": "2026-10-01",
+    "TotalAmt": 6944,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@ochregrocery.example"
+    },
+    "Line": [
+      {
+        "Amount": 3762,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 66,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3182,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 43,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8734",
+    "DocNumber": "BQ-4734",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TxnDate": "2026-09-02",
+    "DueDate": "2026-10-02",
+    "TotalAmt": 8462,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@chanterellecorner.example"
+    },
+    "Line": [
+      {
+        "Amount": 6068,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 82,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2394,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 42,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8735",
+    "DocNumber": "BQ-4735",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TxnDate": "2026-09-03",
+    "DueDate": "2026-10-03",
+    "TotalAmt": 8481,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@longshorelarder.example"
+    },
+    "Line": [
+      {
+        "Amount": 4662,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 63,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3819,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 67,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8736",
+    "DocNumber": "BQ-4736",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TxnDate": "2026-09-04",
+    "DueDate": "2026-10-04",
+    "TotalAmt": 7539,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hollowtreehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 1989,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 51,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 5550,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 75,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8737",
+    "DocNumber": "BQ-4737",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TxnDate": "2026-09-06",
+    "DueDate": "2026-10-06",
+    "TotalAmt": 5451,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@halftidefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 3306,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 58,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 2145,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 55,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8738",
+    "DocNumber": "BQ-4738",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TxnDate": "2026-09-07",
+    "DueDate": "2026-10-07",
+    "TotalAmt": 7257,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@fernbankgifts.example"
+    },
+    "Line": [
+      {
+        "Amount": 3705,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 65,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3552,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 48,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8739",
+    "DocNumber": "BQ-4739",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TxnDate": "2026-09-08",
+    "DueDate": "2026-10-08",
+    "TotalAmt": 7061,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@picklejargeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 2769,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 71,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 4292,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 58,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8740",
+    "DocNumber": "BQ-4740",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TxnDate": "2026-09-09",
+    "DueDate": "2026-10-09",
+    "TotalAmt": 6201,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hopsackkitchen.example"
+    },
+    "Line": [
+      {
+        "Amount": 2496,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 64,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3705,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 65,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8741",
+    "DocNumber": "BQ-4741",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TxnDate": "2026-09-11",
+    "DueDate": "2026-10-11",
+    "TotalAmt": 5523,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@roundbluffstore.example"
+    },
+    "Line": [
+      {
+        "Amount": 1989,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 51,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3534,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 62,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8742",
+    "DocNumber": "BQ-4742",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TxnDate": "2026-09-12",
+    "DueDate": "2026-10-12",
+    "TotalAmt": 7986,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pumphousegoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 3990,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 70,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3996,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 54,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8743",
+    "DocNumber": "BQ-4743",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TxnDate": "2026-09-13",
+    "DueDate": "2026-10-13",
+    "TotalAmt": 3801,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@finbackmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 2280,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 40,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 1521,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 39,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8744",
+    "DocNumber": "BQ-4744",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-10-15",
+    "TotalAmt": 4356,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@cornicebakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 1248,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 32,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3108,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 42,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8745",
+    "DocNumber": "BQ-4745",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TxnDate": "2026-09-16",
+    "DueDate": "2026-10-16",
+    "TotalAmt": 6728,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pomedeli.example"
+    },
+    "Line": [
+      {
+        "Amount": 2738,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 37,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3990,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 70,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8746",
+    "DocNumber": "BQ-4746",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TxnDate": "2026-09-17",
+    "DueDate": "2026-10-17",
+    "TotalAmt": 4704,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@tallnettles.example"
+    },
+    "Line": [
+      {
+        "Amount": 3534,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 62,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 1170,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 30,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8747",
+    "DocNumber": "BQ-4747",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TxnDate": "2026-09-18",
+    "DueDate": "2026-10-18",
+    "TotalAmt": 4797,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@skeinspoon.example"
+    },
+    "Line": [
+      {
+        "Amount": 1911,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 49,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2886,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 39,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8748",
+    "DocNumber": "BQ-4748",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TxnDate": "2026-09-20",
+    "DueDate": "2026-10-20",
+    "TotalAmt": 6819,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@lookoutpantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 2886,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 74,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3933,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 69,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8749",
+    "DocNumber": "BQ-4749",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TxnDate": "2026-09-21",
+    "DueDate": "2026-10-21",
+    "TotalAmt": 5811,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@buckwheathouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 2220,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 30,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3591,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 63,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8750",
+    "DocNumber": "BQ-4750",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TxnDate": "2026-09-22",
+    "DueDate": "2026-10-22",
+    "TotalAmt": 4749,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@wildgarlicfoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 2184,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 56,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2565,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 45,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8751",
+    "DocNumber": "BQ-4751",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TxnDate": "2026-09-24",
+    "DueDate": "2026-10-24",
+    "TotalAmt": 7457,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@sloughroadfarmstand.example"
+    },
+    "Line": [
+      {
+        "Amount": 3182,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 43,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 4275,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 75,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8752",
+    "DocNumber": "BQ-4752",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TxnDate": "2026-09-25",
+    "DueDate": "2026-10-25",
+    "TotalAmt": 3909,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@anchorbeet.example"
+    },
+    "Line": [
+      {
+        "Amount": 1287,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 33,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2622,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 46,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8753",
+    "DocNumber": "BQ-4753",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TxnDate": "2026-09-26",
+    "DueDate": "2026-10-26",
+    "TotalAmt": 8771,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@westdykemarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 5180,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 70,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3591,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 63,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8754",
+    "DocNumber": "BQ-4754",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TxnDate": "2026-09-27",
+    "DueDate": "2026-10-27",
+    "TotalAmt": 7597,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@blackcappantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 1677,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 43,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 5920,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 80,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8755",
+    "DocNumber": "BQ-4755",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TxnDate": "2026-09-29",
+    "DueDate": "2026-10-29",
+    "TotalAmt": 5097,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@mallowcoffee.example"
+    },
+    "Line": [
+      {
+        "Amount": 2418,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 62,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2679,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 47,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8756",
+    "DocNumber": "BQ-4756",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TxnDate": "2026-09-30",
+    "DueDate": "2026-10-30",
+    "TotalAmt": 5310,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@waxwinggeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 3477,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 61,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 1833,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 47,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8757",
+    "DocNumber": "BQ-4757",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-31",
+    "TotalAmt": 7427,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@littlesprig.example"
+    },
+    "Line": [
+      {
+        "Amount": 4736,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 64,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2691,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 69,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8758",
+    "DocNumber": "BQ-4758",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TxnDate": "2026-10-03",
+    "DueDate": "2026-11-02",
+    "TotalAmt": 4317,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@quaysidecanteen.example"
+    },
+    "Line": [
+      {
+        "Amount": 1209,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 31,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 3108,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 42,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8759",
+    "DocNumber": "BQ-4759",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TxnDate": "2026-10-04",
+    "DueDate": "2026-11-03",
+    "TotalAmt": 5340,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@ochregrocery.example"
+    },
+    "Line": [
+      {
+        "Amount": 2337,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 41,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 3003,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 77,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8760",
+    "DocNumber": "BQ-4760",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-11-04",
+    "TotalAmt": 7280,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@chanterellecorner.example"
+    },
+    "Line": [
+      {
+        "Amount": 3404,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 46,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 3876,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 68,
+          "UnitPrice": 57
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8761",
+    "DocNumber": "BQ-4761",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TxnDate": "2026-10-06",
+    "DueDate": "2026-11-05",
+    "TotalAmt": 4790,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@longshorelarder.example"
+    },
+    "Line": [
+      {
+        "Amount": 2496,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 64,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2294,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 31,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8762",
+    "DocNumber": "BQ-4762",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TxnDate": "2026-10-08",
+    "DueDate": "2026-11-07",
+    "TotalAmt": 5336,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hollowtreehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 3042,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 78,
+          "UnitPrice": 39
+        }
+      },
+      {
+        "Amount": 2294,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 31,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8763",
+    "DocNumber": "BQ-4763",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TxnDate": "2026-10-09",
+    "DueDate": "2026-11-08",
+    "TotalAmt": 8305,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@halftidefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 4161,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 73,
+          "UnitPrice": 57
+        }
+      },
+      {
+        "Amount": 4144,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 56,
+          "UnitPrice": 74
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8764",
+    "DocNumber": "BQ-4764",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TxnDate": "2026-10-10",
+    "DueDate": "2026-11-09",
+    "TotalAmt": 6511,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@fernbankgifts.example"
+    },
+    "Line": [
+      {
+        "Amount": 4366,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 59,
+          "UnitPrice": 74
+        }
+      },
+      {
+        "Amount": 2145,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 55,
+          "UnitPrice": 39
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8765",
+    "DocNumber": "BQ-4765",
+    "CustomerRef": {
+      "value": "781",
+      "name": "Marrow Street Foods"
+    },
+    "TxnDate": "2026-09-30",
+    "DueDate": "2026-10-30",
+    "TotalAmt": 1702,
+    "Balance": 1702,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@marrowstreetfoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1702,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 23,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "dock A"
+  },
+  {
+    "Id": "8766",
+    "DocNumber": "BQ-4766",
+    "CustomerRef": {
+      "value": "781",
+      "name": "Marrow Street Foods"
+    },
+    "TxnDate": "2026-10-07",
+    "DueDate": "2026-11-06",
+    "TotalAmt": 1995,
+    "Balance": 1995,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@marrowstreetfoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1995,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 35,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "dock B"
+  },
+  {
+    "Id": "8767",
+    "DocNumber": "BQ-4767",
+    "CustomerRef": {
+      "value": "782",
+      "name": "Copperpot Grocer"
+    },
+    "TxnDate": "2026-10-02",
+    "DueDate": "2026-11-01",
+    "TotalAmt": 2652,
+    "Balance": 2652,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@copperpotgrocer.example"
+    },
+    "Line": [
+      {
+        "Amount": 2652,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 68,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "lot BG"
+  },
+  {
+    "Id": "8768",
+    "DocNumber": "BQ-4768",
+    "CustomerRef": {
+      "value": "783",
+      "name": "Olive Stair Market"
+    },
+    "TxnDate": "2026-10-08",
+    "DueDate": "2026-11-07",
+    "TotalAmt": 2812,
+    "Balance": 2812,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@olivestairmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 2812,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 38,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "carton scan"
+  },
+  {
+    "Id": "8769",
+    "DocNumber": "BQ-4769",
+    "CustomerRef": {
+      "value": "784",
+      "name": "Seine Pantry"
+    },
+    "TxnDate": "2026-10-11",
+    "DueDate": "2026-11-10",
+    "TotalAmt": 2679,
+    "Balance": 2679,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@seinepantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 2679,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 47,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "east entrance"
+  },
+  {
+    "Id": "8770",
+    "DocNumber": "BQ-4770",
+    "CustomerRef": {
+      "value": "785",
+      "name": "Bay Window Grocery"
+    },
+    "TxnDate": "2026-10-17",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 3276,
+    "Balance": 3276,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@baywindowgrocery.example"
+    },
+    "Line": [
+      {
+        "Amount": 3276,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 84,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "PO Bay fall"
+  },
+  {
+    "Id": "8771",
+    "DocNumber": "BQ-4771",
+    "CustomerRef": {
+      "value": "786",
+      "name": "Garnet Co-op"
+    },
+    "TxnDate": "2026-10-20",
+    "DueDate": "2026-11-19",
+    "TotalAmt": 3922,
+    "Balance": 3922,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@garnetcoop.example"
+    },
+    "Line": [
+      {
+        "Amount": 3922,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 53,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "Garnet DC"
+  },
+  {
+    "Id": "8772",
+    "DocNumber": "BQ-4772",
+    "CustomerRef": {
+      "value": "787",
+      "name": "Huckle Kitchen"
+    },
+    "TxnDate": "2026-10-22",
+    "DueDate": "2026-11-21",
+    "TotalAmt": 3192,
+    "Balance": 3192,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hucklekitchen.example"
+    },
+    "Line": [
+      {
+        "Amount": 3192,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 56,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "dry rack"
+  },
+  {
+    "Id": "8773",
+    "DocNumber": "BQ-4773",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TxnDate": "2026-10-24",
+    "DueDate": "2026-11-23",
+    "TotalAmt": 1287,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@westdykemarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 1287,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 33,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R731 / PO D343"
+  },
+  {
+    "Id": "8774",
+    "DocNumber": "BQ-4774",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TxnDate": "2026-10-25",
+    "DueDate": "2026-11-24",
+    "TotalAmt": 2223,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@blackcappantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 2223,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 39,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R732 / PO T344"
+  },
+  {
+    "Id": "8775",
+    "DocNumber": "BQ-4775",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TxnDate": "2026-10-26",
+    "DueDate": "2026-11-25",
+    "TotalAmt": 858,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@mallowcoffee.example"
+    },
+    "Line": [
+      {
+        "Amount": 858,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 22,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R733 / PO D345"
+  },
+  {
+    "Id": "8776",
+    "DocNumber": "BQ-4776",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TxnDate": "2026-10-27",
+    "DueDate": "2026-11-26",
+    "TotalAmt": 2736,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@waxwinggeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 2736,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 48,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R734 / PO T346"
+  },
+  {
+    "Id": "8777",
+    "DocNumber": "BQ-4777",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TxnDate": "2026-10-28",
+    "DueDate": "2026-11-27",
+    "TotalAmt": 2738,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@littlesprig.example"
+    },
+    "Line": [
+      {
+        "Amount": 2738,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 37,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R735 / PO D347"
+  },
+  {
+    "Id": "8778",
+    "DocNumber": "BQ-4778",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TxnDate": "2026-10-29",
+    "DueDate": "2026-11-28",
+    "TotalAmt": 1092,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@quaysidecanteen.example"
+    },
+    "Line": [
+      {
+        "Amount": 1092,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 28,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R736 / PO T348"
+  },
+  {
+    "Id": "8779",
+    "DocNumber": "BQ-4779",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TxnDate": "2026-10-30",
+    "DueDate": "2026-11-29",
+    "TotalAmt": 1480,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@ochregrocery.example"
+    },
+    "Line": [
+      {
+        "Amount": 1480,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 20,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R737 / PO D349"
+  },
+  {
+    "Id": "8780",
+    "DocNumber": "BQ-4780",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TxnDate": "2026-10-31",
+    "DueDate": "2026-11-30",
+    "TotalAmt": 1365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@chanterellecorner.example"
+    },
+    "Line": [
+      {
+        "Amount": 1365,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 35,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R738 / PO T350"
+  },
+  {
+    "Id": "8781",
+    "DocNumber": "BQ-4781",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-12-01",
+    "TotalAmt": 2622,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@longshorelarder.example"
+    },
+    "Line": [
+      {
+        "Amount": 2622,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 46,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R739 / PO D351"
+  },
+  {
+    "Id": "8782",
+    "DocNumber": "BQ-4782",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TxnDate": "2026-11-02",
+    "DueDate": "2026-12-02",
+    "TotalAmt": 1092,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hollowtreehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 1092,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 28,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R740 / PO T352"
+  },
+  {
+    "Id": "8783",
+    "DocNumber": "BQ-4783",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TxnDate": "2026-11-03",
+    "DueDate": "2026-12-03",
+    "TotalAmt": 1596,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@halftidefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1596,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 28,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R741 / PO D353"
+  },
+  {
+    "Id": "8784",
+    "DocNumber": "BQ-4784",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TxnDate": "2026-11-04",
+    "DueDate": "2026-12-04",
+    "TotalAmt": 3108,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@fernbankgifts.example"
+    },
+    "Line": [
+      {
+        "Amount": 3108,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 42,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R742 / PO T354"
+  },
+  {
+    "Id": "8785",
+    "DocNumber": "BQ-4785",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TxnDate": "2026-11-05",
+    "DueDate": "2026-12-05",
+    "TotalAmt": 702,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@picklejargeneral.example"
+    },
+    "Line": [
+      {
+        "Amount": 702,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 18,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R743 / PO D355"
+  },
+  {
+    "Id": "8786",
+    "DocNumber": "BQ-4786",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TxnDate": "2026-11-06",
+    "DueDate": "2026-12-06",
+    "TotalAmt": 1924,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@hopsackkitchen.example"
+    },
+    "Line": [
+      {
+        "Amount": 1924,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 26,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R744 / PO T356"
+  },
+  {
+    "Id": "8787",
+    "DocNumber": "BQ-4787",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TxnDate": "2026-11-09",
+    "DueDate": "2026-12-09",
+    "TotalAmt": 1482,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@roundbluffstore.example"
+    },
+    "Line": [
+      {
+        "Amount": 1482,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 38,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R745 / PO D357"
+  },
+  {
+    "Id": "8788",
+    "DocNumber": "BQ-4788",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TxnDate": "2026-11-09",
+    "DueDate": "2026-12-09",
+    "TotalAmt": 1824,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pumphousegoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1824,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 32,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R746 / PO T358"
+  },
+  {
+    "Id": "8789",
+    "DocNumber": "BQ-4789",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TxnDate": "2026-11-10",
+    "DueDate": "2026-12-10",
+    "TotalAmt": 1092,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@finbackmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 1092,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 28,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R747 / PO D359"
+  },
+  {
+    "Id": "8790",
+    "DocNumber": "BQ-4790",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TxnDate": "2026-11-10",
+    "DueDate": "2026-12-10",
+    "TotalAmt": 798,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@cornicebakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 798,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 14,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R748 / PO T360"
+  },
+  {
+    "Id": "8791",
+    "DocNumber": "BQ-4791",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TxnDate": "2026-11-11",
+    "DueDate": "2026-12-11",
+    "TotalAmt": 3478,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@pomedeli.example"
+    },
+    "Line": [
+      {
+        "Amount": 3478,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 47,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R749 / PO D361"
+  },
+  {
+    "Id": "8792",
+    "DocNumber": "BQ-4792",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TxnDate": "2026-11-11",
+    "DueDate": "2026-12-11",
+    "TotalAmt": 1014,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@tallnettles.example"
+    },
+    "Line": [
+      {
+        "Amount": 1014,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 26,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R750 / PO T362"
+  },
+  {
+    "Id": "8793",
+    "DocNumber": "BQ-4793",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TxnDate": "2026-11-12",
+    "DueDate": "2026-12-12",
+    "TotalAmt": 3330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@skeinspoon.example"
+    },
+    "Line": [
+      {
+        "Amount": 3330,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 45,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R751 / PO D363"
+  },
+  {
+    "Id": "8794",
+    "DocNumber": "BQ-4794",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TxnDate": "2026-11-12",
+    "DueDate": "2026-12-12",
+    "TotalAmt": 1443,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@lookoutpantry.example"
+    },
+    "Line": [
+      {
+        "Amount": 1443,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 37,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R752 / PO T364"
+  },
+  {
+    "Id": "8795",
+    "DocNumber": "BQ-4795",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TxnDate": "2026-11-13",
+    "DueDate": "2026-12-13",
+    "TotalAmt": 1482,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@buckwheathouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 1482,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 26,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R753 / PO D365"
+  },
+  {
+    "Id": "8796",
+    "DocNumber": "BQ-4796",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TxnDate": "2026-11-13",
+    "DueDate": "2026-12-13",
+    "TotalAmt": 1911,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@wildgarlicfoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1911,
+        "Description": "Seeded rye crisp 180 g / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "RYE"
+          },
+          "Qty": 49,
+          "UnitPrice": 39
+        }
+      }
+    ],
+    "PrivateNote": "R754 / PO T366"
+  },
+  {
+    "Id": "8797",
+    "DocNumber": "BQ-4797",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TxnDate": "2026-11-14",
+    "DueDate": "2026-12-14",
+    "TotalAmt": 1995,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@sloughroadfarmstand.example"
+    },
+    "Line": [
+      {
+        "Amount": 1995,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 35,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R755 / PO D367"
+  },
+  {
+    "Id": "8798",
+    "DocNumber": "BQ-4798",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TxnDate": "2026-11-14",
+    "DueDate": "2026-12-14",
+    "TotalAmt": 1776,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@anchorbeet.example"
+    },
+    "Line": [
+      {
+        "Amount": 1776,
+        "Description": "Kelp stock concentrate 325 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "KELP"
+          },
+          "Qty": 24,
+          "UnitPrice": 74
+        }
+      }
+    ],
+    "PrivateNote": "R756 / PO T368"
+  },
+  {
+    "Id": "8799",
+    "DocNumber": "BQ-4799",
+    "CustomerRef": {
+      "value": "788",
+      "name": "Rain Drum Provisions"
+    },
+    "TxnDate": "2026-11-16",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1071,
+    "Balance": 1071,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@raindrumprovisions.example"
+    },
+    "Line": [
+      {
+        "Amount": 1071,
+        "Description": "Winter plum conserve 240 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLUM"
+          },
+          "Qty": 17,
+          "UnitPrice": 63
+        }
+      }
+    ],
+    "PrivateNote": "R757 / PO D369"
+  },
+  {
+    "Id": "8800",
+    "DocNumber": "BQ-4800",
+    "CustomerRef": {
+      "value": "789",
+      "name": "Ferry Bell Deli"
+    },
+    "TxnDate": "2026-11-17",
+    "DueDate": "2026-12-17",
+    "TotalAmt": 1767,
+    "Balance": 1767,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@ferrybelldeli.example"
+    },
+    "Line": [
+      {
+        "Amount": 1767,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 31,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R758 / PO T370"
+  },
+  {
+    "Id": "8801",
+    "DocNumber": "BQ-4801",
+    "CustomerRef": {
+      "value": "789",
+      "name": "Ferry Bell Deli"
+    },
+    "TxnDate": "2026-11-17",
+    "DueDate": "2026-12-17",
+    "TotalAmt": 1767,
+    "Balance": 1767,
+    "EmailStatus": "NotSet",
+    "BillEmail": {
+      "Address": "orders@ferrybelldeli.example"
+    },
+    "Line": [
+      {
+        "Amount": 1767,
+        "Description": "Pear butter 210 ml / case",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PEAR"
+          },
+          "Qty": 31,
+          "UnitPrice": 57
+        }
+      }
+    ],
+    "PrivateNote": "R758 / PO T370 / mobile sync"
+  }
+]

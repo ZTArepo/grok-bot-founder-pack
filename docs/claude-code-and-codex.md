@@ -27,4 +27,8 @@ Then ask in plain words: "Who owes us money? The files are in this folder." Past
 
 To remove it, run `/plugin uninstall founder-pack@zero-to-agent` and take the house rules back out of `CLAUDE.md`. Claude Code may keep an unused copy in its cache.
 
-**Codex:** we don't suggest installing the skills there. In our test, plain Codex gave the better answer more often. It works well as the builder behind the Builder bot.
+## Use the skills in Codex, without Grok Bot
+
+Copy the `skills`, `tools` and `docs` folders from this repo into a folder called `.agents` inside the folder you work in, and paste [RULES.md](../RULES.md) into your `AGENTS.md`. That's how we tested it. Codex blocks the browser that the post maker needs, so posts may come out in its own style instead.
+
+To remove it, delete those three folders and take the house rules out of `AGENTS.md`.

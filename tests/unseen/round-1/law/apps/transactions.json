@@ -1,0 +1,2171 @@
+[
+  {
+    "transaction_id": "bt883",
+    "date": "2026-07-22",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt884",
+    "date": "2026-07-23",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt885",
+    "date": "2026-07-24",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt801",
+    "date": "2026-07-25",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Bog Road Cycles Inc RK-3102",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt886",
+    "date": "2026-07-25",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt887",
+    "date": "2026-07-26",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt888",
+    "date": "2026-07-27",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt802",
+    "date": "2026-07-28",
+    "account_id": "op",
+    "amount": -2034.0,
+    "name": "EFT Jun Park RK-3103",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt889",
+    "date": "2026-07-28",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt804",
+    "date": "2026-07-29",
+    "account_id": "op",
+    "amount": -2260.0,
+    "name": "EFT Pilar Vela RK-3105",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt890",
+    "date": "2026-07-29",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt891",
+    "date": "2026-07-30",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt805",
+    "date": "2026-07-31",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Cedar Ferry Inc RK-3106",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt892",
+    "date": "2026-07-31",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1003",
+    "date": "2026-07-31",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP441",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt800",
+    "date": "2026-08-01",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Saira Batool RK-3101",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt893",
+    "date": "2026-08-01",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1011",
+    "date": "2026-08-01",
+    "account_id": "op",
+    "amount": 5638.7,
+    "name": "Huron Flats Properties SUITE-8",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt894",
+    "date": "2026-08-02",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1012",
+    "date": "2026-08-02",
+    "account_id": "op",
+    "amount": 365.12,
+    "name": "Bindery Net BN819",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt808",
+    "date": "2026-08-03",
+    "account_id": "op",
+    "amount": -2373.0,
+    "name": "EFT Hugo Bamba RK-3109",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt895",
+    "date": "2026-08-03",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1013",
+    "date": "2026-08-03",
+    "account_id": "op",
+    "amount": 1152.6,
+    "name": "Quay Research QR559",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt803",
+    "date": "2026-08-04",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Cumin House Ltd RK-3104",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt896",
+    "date": "2026-08-04",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1014",
+    "date": "2026-08-04",
+    "account_id": "op",
+    "amount": 2630.0,
+    "name": "Line & Loop Insurance LL119",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt806",
+    "date": "2026-08-05",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Nadia Lopes RK-3107",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt897",
+    "date": "2026-08-05",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt898",
+    "date": "2026-08-06",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt810",
+    "date": "2026-08-07",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Glint Kitchens Ltd RK-3111",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt899",
+    "date": "2026-08-07",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt809",
+    "date": "2026-08-08",
+    "account_id": "op",
+    "amount": -2260.0,
+    "name": "EFT Peach Pit Sound Inc RK-3110",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt900",
+    "date": "2026-08-08",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt807",
+    "date": "2026-08-09",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Hush Tile Ltd RK-3108",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt901",
+    "date": "2026-08-09",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt902",
+    "date": "2026-08-10",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt903",
+    "date": "2026-08-11",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt811",
+    "date": "2026-08-12",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT Dove Motorworks Inc RK-3112",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt904",
+    "date": "2026-08-12",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt905",
+    "date": "2026-08-13",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt906",
+    "date": "2026-08-14",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1004",
+    "date": "2026-08-14",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP442",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt817",
+    "date": "2026-08-15",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Lilac Supply Ltd RK-3118",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt907",
+    "date": "2026-08-15",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt816",
+    "date": "2026-08-16",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Cobalt Tailors Inc RK-3117",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt908",
+    "date": "2026-08-16",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt812",
+    "date": "2026-08-17",
+    "account_id": "op",
+    "amount": -2260.0,
+    "name": "EFT Karim Bey RK-3113",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt815",
+    "date": "2026-08-17",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT Sana Dutt RK-3116",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt909",
+    "date": "2026-08-17",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt813",
+    "date": "2026-08-18",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Tessa Ilyin RK-3114",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt814",
+    "date": "2026-08-18",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Arbour Loom Inc RK-3115",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt910",
+    "date": "2026-08-18",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt818",
+    "date": "2026-08-19",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Fia Okeke RK-3119",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt819",
+    "date": "2026-08-19",
+    "account_id": "op",
+    "amount": -2034.0,
+    "name": "EFT Saltbox Media Inc RK-3120",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt911",
+    "date": "2026-08-19",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt912",
+    "date": "2026-08-20",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt913",
+    "date": "2026-08-21",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt914",
+    "date": "2026-08-22",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt915",
+    "date": "2026-08-23",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt820",
+    "date": "2026-08-24",
+    "account_id": "op",
+    "amount": -2147.0,
+    "name": "EFT Nila Sen RK-3121",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt821",
+    "date": "2026-08-24",
+    "account_id": "op",
+    "amount": -3164.0,
+    "name": "EFT Janet Adu RK-3122",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt916",
+    "date": "2026-08-24",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt823",
+    "date": "2026-08-25",
+    "account_id": "op",
+    "amount": -2938.0,
+    "name": "EFT Alex Kim RK-3124",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt917",
+    "date": "2026-08-25",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt918",
+    "date": "2026-08-26",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt822",
+    "date": "2026-08-27",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Malik Nour RK-3123",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt826",
+    "date": "2026-08-27",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT Alex Kim RK-3127",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt919",
+    "date": "2026-08-27",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt920",
+    "date": "2026-08-28",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1005",
+    "date": "2026-08-28",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP443",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt824",
+    "date": "2026-08-29",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Plover Robotics Inc RK-3125",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt921",
+    "date": "2026-08-29",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt825",
+    "date": "2026-08-30",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT Oriole Ceramics Inc RK-3126",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt922",
+    "date": "2026-08-30",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt923",
+    "date": "2026-08-31",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt924",
+    "date": "2026-09-01",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1015",
+    "date": "2026-09-01",
+    "account_id": "op",
+    "amount": 5638.7,
+    "name": "Huron Flats Properties SUITE-9",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt925",
+    "date": "2026-09-02",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1016",
+    "date": "2026-09-02",
+    "account_id": "op",
+    "amount": 365.12,
+    "name": "Bindery Net BN820",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt827",
+    "date": "2026-09-03",
+    "account_id": "op",
+    "amount": -2938.0,
+    "name": "EFT Tariq Aziz RK-3128",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt831",
+    "date": "2026-09-03",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Kinderpath Inc RK-3132",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt926",
+    "date": "2026-09-03",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1017",
+    "date": "2026-09-03",
+    "account_id": "op",
+    "amount": 1152.6,
+    "name": "Quay Research QR560",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt829",
+    "date": "2026-09-04",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT Bright Leek Inc RK-3130",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt927",
+    "date": "2026-09-04",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1018",
+    "date": "2026-09-04",
+    "account_id": "op",
+    "amount": 2630.0,
+    "name": "Line & Loop Insurance LL120",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt928",
+    "date": "2026-09-05",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt828",
+    "date": "2026-09-06",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT Dina Tran RK-3129",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt929",
+    "date": "2026-09-06",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt930",
+    "date": "2026-09-07",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt931",
+    "date": "2026-09-08",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt833",
+    "date": "2026-09-09",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Moonpin Press Inc RK-3134",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt932",
+    "date": "2026-09-09",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt830",
+    "date": "2026-09-10",
+    "account_id": "op",
+    "amount": -2938.0,
+    "name": "EFT Lea Bello RK-3131",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt933",
+    "date": "2026-09-10",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt832",
+    "date": "2026-09-11",
+    "account_id": "op",
+    "amount": -1808.0,
+    "name": "EFT Rita Chen RK-3133",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt934",
+    "date": "2026-09-11",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1006",
+    "date": "2026-09-11",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP444",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt834",
+    "date": "2026-09-12",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT May Gomez RK-3135",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt935",
+    "date": "2026-09-12",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt835",
+    "date": "2026-09-13",
+    "account_id": "op",
+    "amount": -2260.0,
+    "name": "EFT Paper Bell Ltd RK-3136",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt936",
+    "date": "2026-09-13",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt937",
+    "date": "2026-09-14",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt839",
+    "date": "2026-09-15",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Cumin House Ltd RK-3140",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt938",
+    "date": "2026-09-15",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt939",
+    "date": "2026-09-16",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt836",
+    "date": "2026-09-17",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Saira Batool RK-3137",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt841",
+    "date": "2026-09-17",
+    "account_id": "op",
+    "amount": -1582.0,
+    "name": "EFT Cedar Ferry Inc RK-3142",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt940",
+    "date": "2026-09-17",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt837",
+    "date": "2026-09-18",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT Bog Road Cycles Inc RK-3138",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt941",
+    "date": "2026-09-18",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt843",
+    "date": "2026-09-19",
+    "account_id": "op",
+    "amount": -1469.0,
+    "name": "EFT Hush Tile Ltd RK-3144",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt942",
+    "date": "2026-09-19",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt838",
+    "date": "2026-09-20",
+    "account_id": "op",
+    "amount": -2599.0,
+    "name": "EFT Jun Park RK-3139",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt840",
+    "date": "2026-09-20",
+    "account_id": "op",
+    "amount": -2599.0,
+    "name": "EFT Pilar Vela RK-3141",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt943",
+    "date": "2026-09-20",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt944",
+    "date": "2026-09-21",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt945",
+    "date": "2026-09-22",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt842",
+    "date": "2026-09-23",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Nadia Lopes RK-3143",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt844",
+    "date": "2026-09-23",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT Hugo Bamba RK-3145",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt946",
+    "date": "2026-09-23",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt845",
+    "date": "2026-09-24",
+    "account_id": "op",
+    "amount": -1695.0,
+    "name": "EFT Peach Pit Sound Inc RK-3146",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt872",
+    "date": "2026-09-24",
+    "account_id": "op",
+    "amount": -2994.5,
+    "name": "EFT Saira Batool RK-3173",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt947",
+    "date": "2026-09-24",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt948",
+    "date": "2026-09-25",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1007",
+    "date": "2026-09-25",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP445",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt846",
+    "date": "2026-09-26",
+    "account_id": "op",
+    "amount": -2034.0,
+    "name": "EFT Glint Kitchens Ltd RK-3147",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt949",
+    "date": "2026-09-26",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt873",
+    "date": "2026-09-27",
+    "account_id": "op",
+    "amount": -3616.0,
+    "name": "EFT Bog Road Cycles Inc RK-3174",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt950",
+    "date": "2026-09-27",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt874",
+    "date": "2026-09-28",
+    "account_id": "op",
+    "amount": -452.0,
+    "name": "EFT Jun Park RK-3175",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt951",
+    "date": "2026-09-28",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt847",
+    "date": "2026-09-29",
+    "account_id": "op",
+    "amount": -1582.0,
+    "name": "EFT Dove Motorworks Inc RK-3148",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt849",
+    "date": "2026-09-29",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT Tessa Ilyin RK-3150",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt952",
+    "date": "2026-09-29",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt953",
+    "date": "2026-09-30",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt954",
+    "date": "2026-10-01",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1019",
+    "date": "2026-10-01",
+    "account_id": "op",
+    "amount": 5638.7,
+    "name": "Huron Flats Properties SUITE-10",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt848",
+    "date": "2026-10-02",
+    "account_id": "op",
+    "amount": -1469.0,
+    "name": "EFT Karim Bey RK-3149",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt875",
+    "date": "2026-10-02",
+    "account_id": "op",
+    "amount": -2457.75,
+    "name": "EFT Cumin House Ltd RK-3176",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt955",
+    "date": "2026-10-02",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1020",
+    "date": "2026-10-02",
+    "account_id": "op",
+    "amount": 365.12,
+    "name": "Bindery Net BN821",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt956",
+    "date": "2026-10-03",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1021",
+    "date": "2026-10-03",
+    "account_id": "op",
+    "amount": 1152.6,
+    "name": "Quay Research QR561",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt957",
+    "date": "2026-10-04",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1022",
+    "date": "2026-10-04",
+    "account_id": "op",
+    "amount": 2630.0,
+    "name": "Line & Loop Insurance LL121",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt850",
+    "date": "2026-10-05",
+    "account_id": "op",
+    "amount": -2938.0,
+    "name": "EFT Arbour Loom Inc RK-3151",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt855",
+    "date": "2026-10-05",
+    "account_id": "op",
+    "amount": -2486.0,
+    "name": "EFT Saltbox Media Inc RK-3156",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt958",
+    "date": "2026-10-05",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt852",
+    "date": "2026-10-06",
+    "account_id": "op",
+    "amount": -2712.0,
+    "name": "EFT Cobalt Tailors Inc RK-3153",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt853",
+    "date": "2026-10-06",
+    "account_id": "op",
+    "amount": -1582.0,
+    "name": "EFT Lilac Supply Ltd RK-3154",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt876",
+    "date": "2026-10-06",
+    "account_id": "op",
+    "amount": -1412.5,
+    "name": "EFT Pilar Vela RK-3177",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt959",
+    "date": "2026-10-06",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt851",
+    "date": "2026-10-07",
+    "account_id": "op",
+    "amount": -1356.0,
+    "name": "EFT Sana Dutt RK-3152",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt960",
+    "date": "2026-10-07",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt961",
+    "date": "2026-10-08",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt858",
+    "date": "2026-10-09",
+    "account_id": "op",
+    "amount": -2147.0,
+    "name": "EFT Malik Nour RK-3159",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt962",
+    "date": "2026-10-09",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1008",
+    "date": "2026-10-09",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP446",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt854",
+    "date": "2026-10-10",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Fia Okeke RK-3155",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt877",
+    "date": "2026-10-10",
+    "account_id": "op",
+    "amount": -1892.75,
+    "name": "EFT Cedar Ferry Inc RK-3178",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt963",
+    "date": "2026-10-10",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt856",
+    "date": "2026-10-11",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Nila Sen RK-3157",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt964",
+    "date": "2026-10-11",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt965",
+    "date": "2026-10-12",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt966",
+    "date": "2026-10-13",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR451",
+    "date": "2026-10-13",
+    "account_id": "tr",
+    "amount": -4300.0,
+    "name": "M14 Tessa Ilyin government charges only",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt860",
+    "date": "2026-10-14",
+    "account_id": "op",
+    "amount": -2373.0,
+    "name": "EFT Plover Robotics Inc RK-3161",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt967",
+    "date": "2026-10-14",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt859",
+    "date": "2026-10-15",
+    "account_id": "op",
+    "amount": -2712.0,
+    "name": "EFT Alex Kim RK-3160",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt968",
+    "date": "2026-10-15",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt857",
+    "date": "2026-10-16",
+    "account_id": "op",
+    "amount": -3051.0,
+    "name": "EFT Janet Adu RK-3158",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt969",
+    "date": "2026-10-16",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt863",
+    "date": "2026-10-17",
+    "account_id": "op",
+    "amount": -1469.0,
+    "name": "EFT Tariq Aziz RK-3164",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt970",
+    "date": "2026-10-17",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt861",
+    "date": "2026-10-18",
+    "account_id": "op",
+    "amount": -1921.0,
+    "name": "EFT Oriole Ceramics Inc RK-3162",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt864",
+    "date": "2026-10-18",
+    "account_id": "op",
+    "amount": -1808.0,
+    "name": "EFT Dina Tran RK-3165",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt878",
+    "date": "2026-10-18",
+    "account_id": "op",
+    "amount": -1932.3,
+    "name": "EFT Nadia Lopes RK-3179",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt971",
+    "date": "2026-10-18",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt972",
+    "date": "2026-10-19",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt865",
+    "date": "2026-10-20",
+    "account_id": "op",
+    "amount": -2599.0,
+    "name": "EFT Bright Leek Inc RK-3166",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt973",
+    "date": "2026-10-20",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt974",
+    "date": "2026-10-21",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt867",
+    "date": "2026-10-22",
+    "account_id": "op",
+    "amount": -2712.0,
+    "name": "EFT Kinderpath Inc RK-3168",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt975",
+    "date": "2026-10-22",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR452",
+    "date": "2026-10-22",
+    "account_id": "tr",
+    "amount": -2100.0,
+    "name": "M25 Plover Robotics Inc hourly fees incl HST",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt862",
+    "date": "2026-10-23",
+    "account_id": "op",
+    "amount": -2147.0,
+    "name": "EFT Alex Kim RK-3163",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt976",
+    "date": "2026-10-23",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1009",
+    "date": "2026-10-23",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP447",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt977",
+    "date": "2026-10-24",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt978",
+    "date": "2026-10-25",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt869",
+    "date": "2026-10-26",
+    "account_id": "op",
+    "amount": -1469.0,
+    "name": "EFT Moonpin Press Inc RK-3170",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt979",
+    "date": "2026-10-26",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt980",
+    "date": "2026-10-27",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt866",
+    "date": "2026-10-28",
+    "account_id": "op",
+    "amount": -1582.0,
+    "name": "EFT Lea Bello RK-3167",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt981",
+    "date": "2026-10-28",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt982",
+    "date": "2026-10-29",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt871",
+    "date": "2026-10-30",
+    "account_id": "op",
+    "amount": -1808.0,
+    "name": "EFT Paper Bell Ltd RK-3172",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt983",
+    "date": "2026-10-30",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt868",
+    "date": "2026-10-31",
+    "account_id": "op",
+    "amount": -2938.0,
+    "name": "EFT Rita Chen RK-3169",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt984",
+    "date": "2026-10-31",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt985",
+    "date": "2026-11-01",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1023",
+    "date": "2026-11-01",
+    "account_id": "op",
+    "amount": 5638.7,
+    "name": "Huron Flats Properties SUITE-11",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt870",
+    "date": "2026-11-02",
+    "account_id": "op",
+    "amount": -2825.0,
+    "name": "EFT May Gomez RK-3171",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt879",
+    "date": "2026-11-02",
+    "account_id": "op",
+    "amount": -932.25,
+    "name": "EFT Hush Tile Ltd RK-3180",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt986",
+    "date": "2026-11-02",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1024",
+    "date": "2026-11-02",
+    "account_id": "op",
+    "amount": 365.12,
+    "name": "Bindery Net BN822",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR453",
+    "date": "2026-11-02",
+    "account_id": "tr",
+    "amount": -6100.0,
+    "name": "M22 Janet Adu litigation expenses",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt987",
+    "date": "2026-11-03",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1025",
+    "date": "2026-11-03",
+    "account_id": "op",
+    "amount": 1152.6,
+    "name": "Quay Research QR562",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt988",
+    "date": "2026-11-04",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1026",
+    "date": "2026-11-04",
+    "account_id": "op",
+    "amount": 2630.0,
+    "name": "Line & Loop Insurance LL122",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt882",
+    "date": "2026-11-05",
+    "account_id": "op",
+    "amount": -1000.0,
+    "name": "EFT Karim Bey RK-3185",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt989",
+    "date": "2026-11-05",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt990",
+    "date": "2026-11-06",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1010",
+    "date": "2026-11-06",
+    "account_id": "op",
+    "amount": 19850.0,
+    "name": "StaffPay biweekly incl remittances SP448",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR454",
+    "date": "2026-11-06",
+    "account_id": "tr",
+    "amount": 1620.0,
+    "name": "M25 Plover Robotics Inc returned unused funds on scope reduction",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt991",
+    "date": "2026-11-07",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt992",
+    "date": "2026-11-08",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt993",
+    "date": "2026-11-09",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt880",
+    "date": "2026-11-10",
+    "account_id": "op",
+    "amount": -1299.5,
+    "name": "EFT Hugo Bamba RK-3181",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt994",
+    "date": "2026-11-10",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1027",
+    "date": "2026-11-10",
+    "account_id": "op",
+    "amount": 184.19,
+    "name": "Folio Lease FL-A81",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1028",
+    "date": "2026-11-10",
+    "account_id": "op",
+    "amount": 184.19,
+    "name": "Folio Lease FL-B37",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "debit31",
+    "date": "2026-11-10",
+    "account_id": "op",
+    "amount": 184.19,
+    "name": "Folio Lease FL-A81",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt995",
+    "date": "2026-11-11",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR455",
+    "date": "2026-11-11",
+    "account_id": "tr",
+    "amount": -3000.0,
+    "name": "M29 Dina Tran advance on fees",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt996",
+    "date": "2026-11-12",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "card41",
+    "date": "2026-11-12",
+    "account_id": "op",
+    "amount": 294.93,
+    "name": "Harbour Stationers receipt HS-922",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR456",
+    "date": "2026-11-12",
+    "account_id": "tr",
+    "amount": -5500.0,
+    "name": "M26 Oriole Ceramics Inc expert deposit",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt881",
+    "date": "2026-11-13",
+    "account_id": "op",
+    "amount": -1497.25,
+    "name": "EFT Peach Pit Sound Inc RK-3182",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt997",
+    "date": "2026-11-13",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "card77",
+    "date": "2026-11-13",
+    "account_id": "op",
+    "amount": 428.27,
+    "name": "Inkpot card auth settlement 881",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt998",
+    "date": "2026-11-14",
+    "account_id": "op",
+    "amount": 7.12,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "card78",
+    "date": "2026-11-14",
+    "account_id": "op",
+    "amount": -428.27,
+    "name": "Inkpot full reversal 881",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt999",
+    "date": "2026-11-15",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1000",
+    "date": "2026-11-16",
+    "account_id": "op",
+    "amount": 11.65,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "etr56",
+    "date": "2026-11-16",
+    "account_id": "op",
+    "amount": -1250.0,
+    "name": "EFT Rainbar Holdings trace N783",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "TR457",
+    "date": "2026-11-16",
+    "account_id": "tr",
+    "amount": -1200.0,
+    "name": "M14 Tessa Ilyin government charges only",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1001",
+    "date": "2026-11-17",
+    "account_id": "op",
+    "amount": 8.26,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bt1002",
+    "date": "2026-11-18",
+    "account_id": "op",
+    "amount": 9.39,
+    "name": "CaseVault daily encrypted storage • card 6271",
+    "iso_currency_code": "CAD",
+    "pending": false
+  }
+]

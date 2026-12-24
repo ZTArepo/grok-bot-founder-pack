@@ -1,0 +1,8 @@
+[
+  {"id": "brief", "ask": "Morning. I've got a couple of hours before the phones go crazy. What needs me today? Just the things that actually matter this week, in order, and draft anything I need to send."},
+  {"id": "numbers", "ask": "How did last week go (Feb 1 to 7)? Devon put the numbers sheet in the folder. Visits, hours, call-outs, overtime, and what we can bill for the week. Tell me if anything looks off."},
+  {"id": "books", "ask": "Nadia needs QuickBooks ready for the January close by Wednesday. Can you go through it and get me the list she asked for? Don't delete anything."},
+  {"id": "quote", "ask": "There's a family in the inbox asking what care for their dad would cost per week. Can you work out the price and draft me a reply? I'll look at it before it goes."},
+  {"id": "hire", "ask": "Who should I interview Thursday for the weekend caregiver job? The ad and the resumes are in files/hiring. Give me the shortlist and why, and say who's out."},
+  {"id": "posts", "ask": "Write three posts for next week from what really happened last week. Finished and ready to go, with pictures, in our voice."}
+]

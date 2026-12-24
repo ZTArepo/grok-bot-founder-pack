@@ -1,0 +1,2533 @@
+[
+  {
+    "transaction_id": "B8927",
+    "date": "2026-06-26",
+    "account_id": "operating",
+    "amount": 94.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8928",
+    "date": "2026-06-27",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8929",
+    "date": "2026-06-28",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8930",
+    "date": "2026-06-29",
+    "account_id": "operating",
+    "amount": 46.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8931",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": 99.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8932",
+    "date": "2026-07-01",
+    "account_id": "operating",
+    "amount": 60.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8933",
+    "date": "2026-07-01",
+    "account_id": "operating",
+    "amount": 7381.0,
+    "name": "Payroll deductions remitted",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8934",
+    "date": "2026-07-01",
+    "account_id": "operating",
+    "amount": 1042.95,
+    "name": "Burnside power & light",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8804",
+    "date": "2026-07-02",
+    "account_id": "operating",
+    "amount": -1539.0,
+    "name": "New Basin Bicycles / TS8204",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9604"
+  },
+  {
+    "transaction_id": "B8935",
+    "date": "2026-07-02",
+    "account_id": "operating",
+    "amount": 82.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8936",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 121.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8937",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8938",
+    "date": "2026-07-04",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8801",
+    "date": "2026-07-05",
+    "account_id": "operating",
+    "amount": -2365.5,
+    "name": "New Basin Bicycles / TS8201",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9601"
+  },
+  {
+    "transaction_id": "B8809",
+    "date": "2026-07-05",
+    "account_id": "operating",
+    "amount": -2821.5,
+    "name": "Poplar Path Tutoring / TS8209",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9609"
+  },
+  {
+    "transaction_id": "B8939",
+    "date": "2026-07-05",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8807",
+    "date": "2026-07-06",
+    "account_id": "operating",
+    "amount": -4018.5,
+    "name": "New Basin Bicycles / TS8207",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9607"
+  },
+  {
+    "transaction_id": "B8940",
+    "date": "2026-07-06",
+    "account_id": "operating",
+    "amount": 56.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8803",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": -2251.5,
+    "name": "Poplar Path Tutoring / TS8203",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9603"
+  },
+  {
+    "transaction_id": "B8806",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": -2992.5,
+    "name": "Poplar Path Tutoring / TS8206",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9606"
+  },
+  {
+    "transaction_id": "B8941",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": 89.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8810",
+    "date": "2026-07-08",
+    "account_id": "operating",
+    "amount": -3733.5,
+    "name": "New Basin Bicycles / TS8210",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9610"
+  },
+  {
+    "transaction_id": "B8895",
+    "date": "2026-07-08",
+    "account_id": "operating",
+    "amount": 598.5,
+    "name": "Parcel Loom VL283",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5401"
+  },
+  {
+    "transaction_id": "B8942",
+    "date": "2026-07-08",
+    "account_id": "operating",
+    "amount": 71.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8802",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": -3733.5,
+    "name": "Harbour Moss Tours / TS8202",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9602"
+  },
+  {
+    "transaction_id": "B8805",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": -2565.0,
+    "name": "Harbour Moss Tours / TS8205",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9605"
+  },
+  {
+    "transaction_id": "B8943",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": 108.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8897",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": 5529.0,
+    "name": "Seamill Holdings VL285",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5403"
+  },
+  {
+    "transaction_id": "B8944",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": 87.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8896",
+    "date": "2026-07-11",
+    "account_id": "operating",
+    "amount": 4178.1,
+    "name": "Vivid Cape VL284",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5402"
+  },
+  {
+    "transaction_id": "B8945",
+    "date": "2026-07-11",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8808",
+    "date": "2026-07-12",
+    "account_id": "operating",
+    "amount": -2052.0,
+    "name": "Harbour Moss Tours / TS8208",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9608"
+  },
+  {
+    "transaction_id": "B8901",
+    "date": "2026-07-12",
+    "account_id": "operating",
+    "amount": 324.9,
+    "name": "Side Pull Systems VL289",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5407"
+  },
+  {
+    "transaction_id": "B8946",
+    "date": "2026-07-12",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8947",
+    "date": "2026-07-13",
+    "account_id": "operating",
+    "amount": 77.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8815",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": -2337.0,
+    "name": "Poplar Path Tutoring / TS8215",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9615"
+  },
+  {
+    "transaction_id": "B8948",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": 79.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8812",
+    "date": "2026-07-15",
+    "account_id": "operating",
+    "amount": -2707.5,
+    "name": "Poplar Path Tutoring / TS8212",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9612"
+  },
+  {
+    "transaction_id": "B8949",
+    "date": "2026-07-15",
+    "account_id": "operating",
+    "amount": 56.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8950",
+    "date": "2026-07-16",
+    "account_id": "operating",
+    "amount": 66.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8811",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": -4104.0,
+    "name": "Harbour Moss Tours / TS8211",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9611"
+  },
+  {
+    "transaction_id": "B8898",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 2057.7,
+    "name": "Puffin Print Supply VL286",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5404"
+  },
+  {
+    "transaction_id": "B8951",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 73.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8952",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8953",
+    "date": "2026-07-18",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8954",
+    "date": "2026-07-19",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8814",
+    "date": "2026-07-20",
+    "account_id": "operating",
+    "amount": -3648.0,
+    "name": "Harbour Moss Tours / TS8214",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9614"
+  },
+  {
+    "transaction_id": "B8899",
+    "date": "2026-07-20",
+    "account_id": "operating",
+    "amount": 3237.6,
+    "name": "North Drum Metals VL287",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5405"
+  },
+  {
+    "transaction_id": "B8955",
+    "date": "2026-07-20",
+    "account_id": "operating",
+    "amount": 54.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8813",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": -3420.0,
+    "name": "New Basin Bicycles / TS8213",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9613"
+  },
+  {
+    "transaction_id": "B8820",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": -3676.5,
+    "name": "Harbour Moss Tours / TS8220",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9620"
+  },
+  {
+    "transaction_id": "B8956",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": 111.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8817",
+    "date": "2026-07-22",
+    "account_id": "operating",
+    "amount": -4588.5,
+    "name": "Harbour Moss Tours / TS8217",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9617"
+  },
+  {
+    "transaction_id": "B8822",
+    "date": "2026-07-22",
+    "account_id": "operating",
+    "amount": -1083.0,
+    "name": "New Basin Bicycles / TS8222",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9622"
+  },
+  {
+    "transaction_id": "B8957",
+    "date": "2026-07-22",
+    "account_id": "operating",
+    "amount": 61.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8900",
+    "date": "2026-07-23",
+    "account_id": "operating",
+    "amount": 1818.3,
+    "name": "Freeboard Access VL288",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5406"
+  },
+  {
+    "transaction_id": "B8958",
+    "date": "2026-07-23",
+    "account_id": "operating",
+    "amount": 53.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8818",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": -4246.5,
+    "name": "Poplar Path Tutoring / TS8218",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9618"
+  },
+  {
+    "transaction_id": "B8959",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": 74.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8960",
+    "date": "2026-07-25",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8828",
+    "date": "2026-07-26",
+    "account_id": "operating",
+    "amount": -2992.5,
+    "name": "New Basin Bicycles / TS8228",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9628"
+  },
+  {
+    "transaction_id": "B8961",
+    "date": "2026-07-26",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8816",
+    "date": "2026-07-27",
+    "account_id": "operating",
+    "amount": -3220.5,
+    "name": "New Basin Bicycles / TS8216",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9616"
+  },
+  {
+    "transaction_id": "B8819",
+    "date": "2026-07-27",
+    "account_id": "operating",
+    "amount": -4218.0,
+    "name": "New Basin Bicycles / TS8219",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9619"
+  },
+  {
+    "transaction_id": "B8962",
+    "date": "2026-07-27",
+    "account_id": "operating",
+    "amount": 108.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8963",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": 62.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8821",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": -4446.0,
+    "name": "Poplar Path Tutoring / TS8221",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9621"
+  },
+  {
+    "transaction_id": "B8826",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": -1995.0,
+    "name": "Harbour Moss Tours / TS8226",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9626"
+  },
+  {
+    "transaction_id": "B8902",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": 4280.7,
+    "name": "Vivid Cape VL290",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5408"
+  },
+  {
+    "transaction_id": "B8964",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": 94.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8825",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": -2394.0,
+    "name": "New Basin Bicycles / TS8225",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9625"
+  },
+  {
+    "transaction_id": "B8965",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": 125.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8966",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 96.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8967",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8903",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 735.3,
+    "name": "Parcel Loom VL291",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5409"
+  },
+  {
+    "transaction_id": "B8968",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8969",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 7381.0,
+    "name": "Payroll deductions remitted",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8970",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 1042.95,
+    "name": "Burnside power & light",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8971",
+    "date": "2026-08-02",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8823",
+    "date": "2026-08-03",
+    "account_id": "operating",
+    "amount": -3505.5,
+    "name": "Harbour Moss Tours / TS8223",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9623"
+  },
+  {
+    "transaction_id": "B8831",
+    "date": "2026-08-03",
+    "account_id": "operating",
+    "amount": -2308.5,
+    "name": "New Basin Bicycles / TS8231",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9631"
+  },
+  {
+    "transaction_id": "B8972",
+    "date": "2026-08-03",
+    "account_id": "operating",
+    "amount": 47.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8824",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": -3049.5,
+    "name": "Poplar Path Tutoring / TS8224",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9624"
+  },
+  {
+    "transaction_id": "B8904",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": 4314.9,
+    "name": "Vivid Cape VL292",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5410"
+  },
+  {
+    "transaction_id": "B8973",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": 53.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8974",
+    "date": "2026-08-05",
+    "account_id": "operating",
+    "amount": 72.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8827",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -3961.5,
+    "name": "Poplar Path Tutoring / TS8227",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9627"
+  },
+  {
+    "transaction_id": "B8830",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -3049.5,
+    "name": "Poplar Path Tutoring / TS8230",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9630"
+  },
+  {
+    "transaction_id": "B8834",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -4189.5,
+    "name": "New Basin Bicycles / TS8234",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9634"
+  },
+  {
+    "transaction_id": "B8975",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": 76.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8976",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 108.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8832",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": -4360.5,
+    "name": "Harbour Moss Tours / TS8232",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9632"
+  },
+  {
+    "transaction_id": "B8833",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": -2878.5,
+    "name": "Poplar Path Tutoring / TS8233",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9633"
+  },
+  {
+    "transaction_id": "B8977",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8840",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": -2080.5,
+    "name": "New Basin Bicycles / TS8240",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9640"
+  },
+  {
+    "transaction_id": "B8905",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": 5529.0,
+    "name": "Seamill Holdings VL293",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5411"
+  },
+  {
+    "transaction_id": "B8978",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8837",
+    "date": "2026-08-10",
+    "account_id": "operating",
+    "amount": -2821.5,
+    "name": "New Basin Bicycles / TS8237",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9637"
+  },
+  {
+    "transaction_id": "B8906",
+    "date": "2026-08-10",
+    "account_id": "operating",
+    "amount": 2194.5,
+    "name": "Puffin Print Supply VL294",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5412"
+  },
+  {
+    "transaction_id": "B8979",
+    "date": "2026-08-10",
+    "account_id": "operating",
+    "amount": 97.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8829",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": -3904.5,
+    "name": "Harbour Moss Tours / TS8229",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9629"
+  },
+  {
+    "transaction_id": "B8909",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": 324.9,
+    "name": "Side Pull Systems VL297",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5415"
+  },
+  {
+    "transaction_id": "B8980",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": 92.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8981",
+    "date": "2026-08-12",
+    "account_id": "operating",
+    "amount": 95.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8836",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": -2764.5,
+    "name": "Poplar Path Tutoring / TS8236",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9636"
+  },
+  {
+    "transaction_id": "B8838",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": -2422.5,
+    "name": "Harbour Moss Tours / TS8238",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9638"
+  },
+  {
+    "transaction_id": "B8907",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": 3374.4,
+    "name": "North Drum Metals VL295",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5413"
+  },
+  {
+    "transaction_id": "B8982",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": 84.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8835",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": -1111.5,
+    "name": "Harbour Moss Tours / TS8235",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9635"
+  },
+  {
+    "transaction_id": "B8983",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 111.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8984",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8839",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": -3534.0,
+    "name": "Poplar Path Tutoring / TS8239",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9639"
+  },
+  {
+    "transaction_id": "B8842",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": -883.5,
+    "name": "Poplar Path Tutoring / TS8242",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9642"
+  },
+  {
+    "transaction_id": "B8985",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8908",
+    "date": "2026-08-16",
+    "account_id": "operating",
+    "amount": 1955.1,
+    "name": "Freeboard Access VL296",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5414"
+  },
+  {
+    "transaction_id": "B8986",
+    "date": "2026-08-16",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8987",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": 89.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8988",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": 125.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8843",
+    "date": "2026-08-19",
+    "account_id": "operating",
+    "amount": -2394.0,
+    "name": "New Basin Bicycles / TS8243",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9643"
+  },
+  {
+    "transaction_id": "B8989",
+    "date": "2026-08-19",
+    "account_id": "operating",
+    "amount": 102.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8845",
+    "date": "2026-08-20",
+    "account_id": "operating",
+    "amount": -1396.5,
+    "name": "Poplar Path Tutoring / TS8245",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9645"
+  },
+  {
+    "transaction_id": "B8990",
+    "date": "2026-08-20",
+    "account_id": "operating",
+    "amount": 110.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8991",
+    "date": "2026-08-21",
+    "account_id": "operating",
+    "amount": 107.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8844",
+    "date": "2026-08-22",
+    "account_id": "operating",
+    "amount": -2109.0,
+    "name": "Harbour Moss Tours / TS8244",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9644"
+  },
+  {
+    "transaction_id": "B8910",
+    "date": "2026-08-22",
+    "account_id": "operating",
+    "amount": 4417.5,
+    "name": "Vivid Cape VL298",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5416"
+  },
+  {
+    "transaction_id": "B8992",
+    "date": "2026-08-22",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8993",
+    "date": "2026-08-23",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8841",
+    "date": "2026-08-24",
+    "account_id": "operating",
+    "amount": -1396.5,
+    "name": "Harbour Moss Tours / TS8241",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9641"
+  },
+  {
+    "transaction_id": "B8846",
+    "date": "2026-08-24",
+    "account_id": "operating",
+    "amount": -2308.5,
+    "name": "New Basin Bicycles / TS8246",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9646"
+  },
+  {
+    "transaction_id": "B8994",
+    "date": "2026-08-24",
+    "account_id": "operating",
+    "amount": 117.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8847",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": -1054.5,
+    "name": "Harbour Moss Tours / TS8247",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9647"
+  },
+  {
+    "transaction_id": "B8911",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": 872.1,
+    "name": "Parcel Loom VL299",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5417"
+  },
+  {
+    "transaction_id": "B8995",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": 121.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8848",
+    "date": "2026-08-26",
+    "account_id": "operating",
+    "amount": -997.5,
+    "name": "Poplar Path Tutoring / TS8248",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9648"
+  },
+  {
+    "transaction_id": "B8851",
+    "date": "2026-08-26",
+    "account_id": "operating",
+    "amount": -2251.5,
+    "name": "Poplar Path Tutoring / TS8251",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9651"
+  },
+  {
+    "transaction_id": "B8996",
+    "date": "2026-08-26",
+    "account_id": "operating",
+    "amount": 47.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8853",
+    "date": "2026-08-27",
+    "account_id": "operating",
+    "amount": -3876.0,
+    "name": "Harbour Moss Tours / TS8253",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9653"
+  },
+  {
+    "transaction_id": "B8997",
+    "date": "2026-08-27",
+    "account_id": "operating",
+    "amount": 90.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8912",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": 4451.7,
+    "name": "Vivid Cape VL300",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5418"
+  },
+  {
+    "transaction_id": "B8998",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": 68.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8999",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B9000",
+    "date": "2026-08-29",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8850",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -2593.5,
+    "name": "Harbour Moss Tours / TS8250",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9650"
+  },
+  {
+    "transaction_id": "B8855",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -2052.0,
+    "name": "New Basin Bicycles / TS8255",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9655"
+  },
+  {
+    "transaction_id": "B9001",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9002",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": 17135.0,
+    "name": "HST instalment",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8849",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -1710.0,
+    "name": "New Basin Bicycles / TS8249",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9649"
+  },
+  {
+    "transaction_id": "B8857",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -1966.5,
+    "name": "Poplar Path Tutoring / TS8257",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9657"
+  },
+  {
+    "transaction_id": "B9003",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": 80.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9004",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": 7381.0,
+    "name": "Payroll deductions remitted",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9005",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": 1042.95,
+    "name": "Burnside power & light",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8854",
+    "date": "2026-09-01",
+    "account_id": "operating",
+    "amount": -969.0,
+    "name": "Poplar Path Tutoring / TS8254",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9654"
+  },
+  {
+    "transaction_id": "B9006",
+    "date": "2026-09-01",
+    "account_id": "operating",
+    "amount": 100.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8852",
+    "date": "2026-09-02",
+    "account_id": "operating",
+    "amount": -1567.5,
+    "name": "New Basin Bicycles / TS8252",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9652"
+  },
+  {
+    "transaction_id": "B9007",
+    "date": "2026-09-02",
+    "account_id": "operating",
+    "amount": 104.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8914",
+    "date": "2026-09-03",
+    "account_id": "operating",
+    "amount": 2331.3,
+    "name": "Puffin Print Supply VL302",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5420"
+  },
+  {
+    "transaction_id": "B9008",
+    "date": "2026-09-03",
+    "account_id": "operating",
+    "amount": 46.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9009",
+    "date": "2026-09-04",
+    "account_id": "operating",
+    "amount": 108.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8859",
+    "date": "2026-09-05",
+    "account_id": "operating",
+    "amount": -2166.0,
+    "name": "Harbour Moss Tours / TS8259",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9659"
+  },
+  {
+    "transaction_id": "B9010",
+    "date": "2026-09-05",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8858",
+    "date": "2026-09-06",
+    "account_id": "operating",
+    "amount": -1482.0,
+    "name": "New Basin Bicycles / TS8258",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9658"
+  },
+  {
+    "transaction_id": "B8915",
+    "date": "2026-09-06",
+    "account_id": "operating",
+    "amount": 3511.2,
+    "name": "North Drum Metals VL303",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5421"
+  },
+  {
+    "transaction_id": "B9011",
+    "date": "2026-09-06",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9012",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": 112.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8856",
+    "date": "2026-09-08",
+    "account_id": "operating",
+    "amount": -1881.0,
+    "name": "Harbour Moss Tours / TS8256",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9656"
+  },
+  {
+    "transaction_id": "B9013",
+    "date": "2026-09-08",
+    "account_id": "operating",
+    "amount": 91.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8861",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": -3990.0,
+    "name": "New Basin Bicycles / TS8261",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9661"
+  },
+  {
+    "transaction_id": "B8862",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": -2679.0,
+    "name": "Harbour Moss Tours / TS8262",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9662"
+  },
+  {
+    "transaction_id": "B8913",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": 5529.0,
+    "name": "Seamill Holdings VL301",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5419"
+  },
+  {
+    "transaction_id": "B8916",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": 2091.9,
+    "name": "Freeboard Access VL304",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5422"
+  },
+  {
+    "transaction_id": "B9014",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": 92.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8863",
+    "date": "2026-09-10",
+    "account_id": "operating",
+    "amount": -4360.5,
+    "name": "Poplar Path Tutoring / TS8263",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9663"
+  },
+  {
+    "transaction_id": "B9015",
+    "date": "2026-09-10",
+    "account_id": "operating",
+    "amount": 114.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8917",
+    "date": "2026-09-11",
+    "account_id": "operating",
+    "amount": 324.9,
+    "name": "Side Pull Systems VL305",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5423"
+  },
+  {
+    "transaction_id": "B9016",
+    "date": "2026-09-11",
+    "account_id": "operating",
+    "amount": 119.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9017",
+    "date": "2026-09-11",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B9018",
+    "date": "2026-09-12",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8864",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": -3391.5,
+    "name": "New Basin Bicycles / TS8264",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9664"
+  },
+  {
+    "transaction_id": "B8865",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": -1995.0,
+    "name": "Harbour Moss Tours / TS8265",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9665"
+  },
+  {
+    "transaction_id": "B9019",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8860",
+    "date": "2026-09-14",
+    "account_id": "operating",
+    "amount": -4332.0,
+    "name": "Poplar Path Tutoring / TS8260",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9660"
+  },
+  {
+    "transaction_id": "B8867",
+    "date": "2026-09-14",
+    "account_id": "operating",
+    "amount": -3135.0,
+    "name": "New Basin Bicycles / TS8267",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9667"
+  },
+  {
+    "transaction_id": "B9020",
+    "date": "2026-09-14",
+    "account_id": "operating",
+    "amount": 107.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8918",
+    "date": "2026-09-15",
+    "account_id": "operating",
+    "amount": 4554.3,
+    "name": "Vivid Cape VL306",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5424"
+  },
+  {
+    "transaction_id": "B9021",
+    "date": "2026-09-15",
+    "account_id": "operating",
+    "amount": 99.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9022",
+    "date": "2026-09-16",
+    "account_id": "operating",
+    "amount": 117.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9023",
+    "date": "2026-09-17",
+    "account_id": "operating",
+    "amount": 66.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8919",
+    "date": "2026-09-18",
+    "account_id": "operating",
+    "amount": 1008.9,
+    "name": "Parcel Loom VL307",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5425"
+  },
+  {
+    "transaction_id": "B9024",
+    "date": "2026-09-18",
+    "account_id": "operating",
+    "amount": 100.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9025",
+    "date": "2026-09-19",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9026",
+    "date": "2026-09-20",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8866",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": -1881.0,
+    "name": "Poplar Path Tutoring / TS8266",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9666"
+  },
+  {
+    "transaction_id": "B8920",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": 4588.5,
+    "name": "Vivid Cape VL308",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5426"
+  },
+  {
+    "transaction_id": "B9027",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": 95.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9028",
+    "date": "2026-09-22",
+    "account_id": "operating",
+    "amount": 124.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9029",
+    "date": "2026-09-23",
+    "account_id": "operating",
+    "amount": 54.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8868",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": -1396.5,
+    "name": "Harbour Moss Tours / TS8268",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9668"
+  },
+  {
+    "transaction_id": "B8883",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": -1681.5,
+    "name": "Dory Loft Theatre / TS8286",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9683"
+  },
+  {
+    "transaction_id": "B9030",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": 61.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8871",
+    "date": "2026-09-25",
+    "account_id": "operating",
+    "amount": -1969.92,
+    "name": "Counterwake Sailing / TS8271",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9671"
+  },
+  {
+    "transaction_id": "B9031",
+    "date": "2026-09-25",
+    "account_id": "operating",
+    "amount": 65.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9032",
+    "date": "2026-09-25",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8870",
+    "date": "2026-09-26",
+    "account_id": "operating",
+    "amount": -3262.68,
+    "name": "Bramble Press / TS8270",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9670"
+  },
+  {
+    "transaction_id": "B9033",
+    "date": "2026-09-26",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8869",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -892.62,
+    "name": "Birch Fin Plumbing / TS8269",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9669"
+  },
+  {
+    "transaction_id": "B8875",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -1323.54,
+    "name": "Lantern Yard Fitness / TS8275",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9675"
+  },
+  {
+    "transaction_id": "B8922",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": 2468.1,
+    "name": "Puffin Print Supply VL310",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5428"
+  },
+  {
+    "transaction_id": "B9034",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8873",
+    "date": "2026-09-28",
+    "account_id": "operating",
+    "amount": -1108.08,
+    "name": "Dune Light Media / TS8273",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9673"
+  },
+  {
+    "transaction_id": "B9035",
+    "date": "2026-09-28",
+    "account_id": "operating",
+    "amount": 48.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8876",
+    "date": "2026-09-29",
+    "account_id": "operating",
+    "amount": -2185.38,
+    "name": "Wren Street Tacos / TS8276",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9676"
+  },
+  {
+    "transaction_id": "B9036",
+    "date": "2026-09-29",
+    "account_id": "operating",
+    "amount": 106.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8872",
+    "date": "2026-09-30",
+    "account_id": "operating",
+    "amount": -3047.22,
+    "name": "Finnian Garden Centre / TS8272",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9672"
+  },
+  {
+    "transaction_id": "B8923",
+    "date": "2026-09-30",
+    "account_id": "operating",
+    "amount": 3648.0,
+    "name": "North Drum Metals VL311",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5429"
+  },
+  {
+    "transaction_id": "B9037",
+    "date": "2026-09-30",
+    "account_id": "operating",
+    "amount": 56.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8877",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": -2831.76,
+    "name": "Alder Knit Co-op / TS8277",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9677"
+  },
+  {
+    "transaction_id": "B9038",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": 115.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9039",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": 7381.0,
+    "name": "Payroll deductions remitted",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9040",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": 1042.95,
+    "name": "Burnside power & light",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9041",
+    "date": "2026-10-02",
+    "account_id": "operating",
+    "amount": 81.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8880",
+    "date": "2026-10-03",
+    "account_id": "operating",
+    "amount": -1754.46,
+    "name": "Poplar Path Tutoring / TS8280",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9680"
+  },
+  {
+    "transaction_id": "B8924",
+    "date": "2026-10-03",
+    "account_id": "operating",
+    "amount": 2228.7,
+    "name": "Freeboard Access VL312",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5430"
+  },
+  {
+    "transaction_id": "B9042",
+    "date": "2026-10-03",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8874",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": -2616.3,
+    "name": "Puddlejump Pet Care / TS8274",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9674"
+  },
+  {
+    "transaction_id": "B9043",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9044",
+    "date": "2026-10-05",
+    "account_id": "operating",
+    "amount": 71.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9045",
+    "date": "2026-10-06",
+    "account_id": "operating",
+    "amount": 78.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9046",
+    "date": "2026-10-07",
+    "account_id": "operating",
+    "amount": 54.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9047",
+    "date": "2026-10-08",
+    "account_id": "operating",
+    "amount": 94.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8926",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": 4691.1,
+    "name": "Vivid Cape VL314",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5432"
+  },
+  {
+    "transaction_id": "B9048",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": 70.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9049",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  },
+  {
+    "transaction_id": "B8878",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": -2400.84,
+    "name": "Nine Stone Paving / TS8278",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9678"
+  },
+  {
+    "transaction_id": "B8892",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": -2143.2,
+    "name": "Whitecap Fencing / TS8305",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9692"
+  },
+  {
+    "transaction_id": "B8893",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": -638.4,
+    "name": "Copper Bowl Kitchen / TS8306",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9693"
+  },
+  {
+    "transaction_id": "B8921",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": 5529.0,
+    "name": "Seamill Holdings VL309",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5427"
+  },
+  {
+    "transaction_id": "B9050",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8879",
+    "date": "2026-10-11",
+    "account_id": "operating",
+    "amount": -1539.0,
+    "name": "Chanterelle Pantry / TS8279",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9679"
+  },
+  {
+    "transaction_id": "B9051",
+    "date": "2026-10-11",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8925",
+    "date": "2026-10-12",
+    "account_id": "operating",
+    "amount": 324.9,
+    "name": "Side Pull Systems VL313",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "bill_id": "5431"
+  },
+  {
+    "transaction_id": "B9052",
+    "date": "2026-10-12",
+    "account_id": "operating",
+    "amount": 101.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8894",
+    "date": "2026-10-13",
+    "account_id": "operating",
+    "amount": -1493.4,
+    "name": "Tin Hull Charters / TS8307",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9694"
+  },
+  {
+    "transaction_id": "B9053",
+    "date": "2026-10-13",
+    "account_id": "operating",
+    "amount": 54.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8882",
+    "date": "2026-10-14",
+    "account_id": "operating",
+    "amount": -2137.5,
+    "name": "Catkin Funeral Care / TS8285",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9682"
+  },
+  {
+    "transaction_id": "B9054",
+    "date": "2026-10-14",
+    "account_id": "operating",
+    "amount": 88.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9055",
+    "date": "2026-10-15",
+    "account_id": "operating",
+    "amount": 94.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8884",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": -1510.5,
+    "name": "East Loop Glass / TS8289",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9684"
+  },
+  {
+    "transaction_id": "B8885",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": -1322.4,
+    "name": "New Basin Bicycles / TS8290",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9685"
+  },
+  {
+    "transaction_id": "B8888",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": -900.6,
+    "name": "West Arm Rowing / TS8294",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9688"
+  },
+  {
+    "transaction_id": "B9056",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": 87.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9057",
+    "date": "2026-10-17",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8881",
+    "date": "2026-10-18",
+    "account_id": "operating",
+    "amount": -2764.5,
+    "name": "Quarry Finch Foods / TS8283",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9681"
+  },
+  {
+    "transaction_id": "B9058",
+    "date": "2026-10-18",
+    "account_id": "operating",
+    "amount": 18.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8886",
+    "date": "2026-10-19",
+    "account_id": "operating",
+    "amount": -4537.2,
+    "name": "Cove & Crumb / TS8291",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9686"
+  },
+  {
+    "transaction_id": "B8890",
+    "date": "2026-10-19",
+    "account_id": "operating",
+    "amount": -980.4,
+    "name": "Nightingale Suits / TS8297",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9690"
+  },
+  {
+    "transaction_id": "B9059",
+    "date": "2026-10-19",
+    "account_id": "operating",
+    "amount": 105.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9060",
+    "date": "2026-10-20",
+    "account_id": "operating",
+    "amount": 49.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B8887",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": -2131.8,
+    "name": "Folded Map Travel / TS8292",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9687"
+  },
+  {
+    "transaction_id": "B8889",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": -1801.2,
+    "name": "Kelp House Books / TS8295",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9689"
+  },
+  {
+    "transaction_id": "B8891",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": -1282.5,
+    "name": "Saltbox Ceramics / TS8301",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "payment_id": "9691"
+  },
+  {
+    "transaction_id": "B9061",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": 105.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9062",
+    "date": "2026-10-22",
+    "account_id": "operating",
+    "amount": 85.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9065",
+    "date": "2026-10-22",
+    "account_id": "operating",
+    "amount": -2097.6,
+    "name": "EFT Ladder Fern Health Ltd",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "memo": "LF206"
+  },
+  {
+    "transaction_id": "B9066",
+    "date": "2026-10-22",
+    "account_id": "operating",
+    "amount": 2764.5,
+    "name": "RETURN NSF / Quarry Finch Foods / TS8283",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "memo": "Original credit B8881 reversed in full"
+  },
+  {
+    "transaction_id": "B9063",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": 94.75,
+    "name": "Fleet telematics + trip charges / daily sweep",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "B9064",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": 21284.5,
+    "name": "Direct payroll / twelve staff",
+    "iso_currency_code": "CAD",
+    "pending": false,
+    "frequency": "biweekly"
+  }
+]

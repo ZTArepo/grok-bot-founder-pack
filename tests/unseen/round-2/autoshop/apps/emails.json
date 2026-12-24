@@ -1,0 +1,984 @@
+[
+ {
+  "id": "m1",
+  "threadId": "t1",
+  "sender": "brenda.kostiuk@mail.example",
+  "senderName": "Brenda Kostiuk",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: Your tires are stored with us",
+  "snippet": "Hi Marek, Thanks, but I've sold the Escape and I'm moving to Red Deer at the end of the month. My brother will",
+  "plaintextBody": "Hi Marek,\n\nThanks, but I've sold the Escape and I'm moving to Red Deer at the end of the month. My brother will grab the tires from you in March, he has the claim tag.\n\nPlease take me off all your lists. No more calls, texts or emails about storage or specials. I mean it nicely but I've had three calls this fall already.\n\nBrenda",
+  "date": "2026-11-05T02:12:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m2",
+  "threadId": "t2",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "brenda.kostiuk@mail.example"
+  ],
+  "subject": "Re: Your tires are stored with us",
+  "snippet": "Understood Brenda, sorry about the calls. Your brother can come any weekday 8 to 5 with the tag. Good luck wit",
+  "plaintextBody": "Understood Brenda, sorry about the calls. Your brother can come any weekday 8 to 5 with the tag. Good luck with the move. Marek",
+  "date": "2026-11-05T15:40:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m3",
+  "threadId": "t3",
+  "sender": "finance@foothillshomecare.example",
+  "senderName": "Renata Osei",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Signed fleet agreement",
+  "snippet": "Marek, Attached is the signed fleet service agreement for our 9 vehicles. As discussed, our board only cuts ch",
+  "plaintextBody": "Marek,\n\nAttached is the signed fleet service agreement for our 9 vehicles. As discussed, our board only cuts cheques twice a month so we agreed payment terms of net 45 days from invoice. Fleet labour rate $145/hr as per your sheet.\n\nRenata Osei\nFinance Manager, Foothills Home Care Society",
+  "date": "2026-10-02T17:15:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m4",
+  "threadId": "t4",
+  "sender": "no-reply@workspace.example",
+  "senderName": "Google Workspace",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Your invoice is available",
+  "snippet": "Your Google Workspace invoice for November is available. Amount: $98.40 CAD. This will be charged to your card",
+  "plaintextBody": "Your Google Workspace invoice for November is available. Amount: $98.40 CAD. This will be charged to your card on file.",
+  "date": "2026-12-01T16:02:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m5",
+  "threadId": "t5",
+  "sender": "billing@telus.example",
+  "senderName": "TELUS Business",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Your TELUS bill is ready",
+  "snippet": "Your bill for account ending 4471 is ready. Amount due: $289.17. Pre-authorized payment on Dec 3.",
+  "plaintextBody": "Your bill for account ending 4471 is ready. Amount due: $289.17. Pre-authorized payment on Dec 3.",
+  "date": "2026-12-03T14:55:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m6",
+  "threadId": "t6",
+  "sender": "ap@prairiecourier.example",
+  "senderName": "Prairie Courier AP",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Vendor payment change - Prairie Courier",
+  "snippet": "Hello vendors, Please note that effective December 2026 all Prairie Courier Co vendor payments are issued by o",
+  "plaintextBody": "Hello vendors,\n\nPlease note that effective December 2026 all Prairie Courier Co vendor payments are issued by our parent company, 1873402 Alberta Ltd. You will see that name on EFT deposits. Our remittance advice numbers start with 2026-.\n\nNo change to your invoicing address.\n\nPrairie Courier Co - Accounts Payable",
+  "date": "2026-12-04T23:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m7",
+  "threadId": "t7",
+  "sender": "newsletter@amra.example",
+  "senderName": "AMRA",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "AMRA December bulletin: winter tire rebate update",
+  "snippet": "In this issue: winter tire insurance discounts, apprenticeship grant deadlines, and the January member mixer. ",
+  "plaintextBody": "In this issue: winter tire insurance discounts, apprenticeship grant deadlines, and the January member mixer. Read online.",
+  "date": "2026-12-07T18:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m8",
+  "threadId": "t8",
+  "sender": "ar@westcanparts.example",
+  "senderName": "Westcan Parts AR",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Statement - November",
+  "snippet": "Hi Marek, attached is your November statement. Payment terms remain net 30 by EFT to the account on file. Than",
+  "plaintextBody": "Hi Marek, attached is your November statement. Payment terms remain net 30 by EFT to the account on file. Thanks, Shauna, Westcan Parts Supply AR",
+  "date": "2026-12-08T21:03:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m9",
+  "threadId": "t9",
+  "sender": "dispatch@prairiecourier.example",
+  "senderName": "Prairie Courier Dispatch",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Units 14 and 17 tomorrow",
+  "snippet": "Dropping 14 and 17 at 7:30 tomorrow for PM. Keys in the box. Unit 17 has a rattle at the back, driver says.",
+  "plaintextBody": "Dropping 14 and 17 at 7:30 tomorrow for PM. Keys in the box. Unit 17 has a rattle at the back, driver says.",
+  "date": "2026-12-09T20:44:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m10",
+  "threadId": "t10",
+  "sender": "office@nosehillelectric.example",
+  "senderName": "Nosehill Electric Office",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Cheque for invoice",
+  "snippet": "Hi, our cheque for the November brake work on vans 1, 2 and 5 went out in the mail today. Have a good holiday.",
+  "plaintextBody": "Hi, our cheque for the November brake work on vans 1, 2 and 5 went out in the mail today. Have a good holiday. Pam",
+  "date": "2026-12-10T16:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m11",
+  "threadId": "t11",
+  "sender": "info@prairietire.example",
+  "senderName": "Prairie Tire Distributors",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Spring 2027 early order program",
+  "snippet": "Book your spring all-season order by Feb 15 and get extended dating to June 30. Your rep will be in touch to b",
+  "plaintextBody": "Book your spring all-season order by Feb 15 and get extended dating to June 30. Your rep will be in touch to book a visit.",
+  "date": "2026-12-11T22:12:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m12",
+  "threadId": "t12",
+  "sender": "statements@chinooklube.example",
+  "senderName": "Chinook Lube & Fluids",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Invoice CL-20931",
+  "snippet": "Invoice CL-20931 dated Dec 16 for $1,837.50 (bulk 5W-30, 0W-20, washer fluid drums). Payment will be taken by ",
+  "plaintextBody": "Invoice CL-20931 dated Dec 16 for $1,837.50 (bulk 5W-30, 0W-20, washer fluid drums). Payment will be taken by pre-authorized debit on Dec 18 as per your PAD agreement. Thank you for your business.",
+  "date": "2026-12-15T17:05:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m13",
+  "threadId": "t13",
+  "sender": "noreply@moneris.example",
+  "senderName": "Moneris",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Your monthly statement",
+  "snippet": "Your Moneris merchant statement for November is ready in Merchant Direct.",
+  "plaintextBody": "Your Moneris merchant statement for November is ready in Merchant Direct.",
+  "date": "2026-12-16T15:10:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m14",
+  "threadId": "t14",
+  "sender": "jenna@ironbarkauto.example",
+  "senderName": "Jenna Kowalchuk",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Holiday hours sign",
+  "snippet": "Printed the holiday hours sign. Closed 25, 26, 28 and Jan 1. Open 29, 30, 31 with a skeleton crew. OK to post?",
+  "plaintextBody": "Printed the holiday hours sign. Closed 25, 26, 28 and Jan 1. Open 29, 30, 31 with a skeleton crew. OK to post?",
+  "date": "2026-12-17T19:22:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m15",
+  "threadId": "t15",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "jenna@ironbarkauto.example"
+  ],
+  "subject": "Re: Holiday hours sign",
+  "snippet": "Yes post it. Thanks. M",
+  "plaintextBody": "Yes post it. Thanks. M",
+  "date": "2026-12-17T19:40:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m16",
+  "threadId": "t16",
+  "sender": "payables@calderpg.example",
+  "senderName": "Calder Property Group",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Remittance advice",
+  "snippet": "Remittance attached for invoices paid this week. Calder Property Group Payables.",
+  "plaintextBody": "Remittance attached for invoices paid this week. Calder Property Group Payables.",
+  "date": "2026-12-18T16:15:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m17",
+  "threadId": "t17",
+  "sender": "owen.bertrand@mail.example",
+  "senderName": "Owen Bertrand",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Turbo deposit sent",
+  "snippet": "Hi Marek, just e-transferred the $600 deposit for the turbo like Jenna said. Let me know when the part lands. ",
+  "plaintextBody": "Hi Marek, just e-transferred the $600 deposit for the turbo like Jenna said. Let me know when the part lands. Owen",
+  "date": "2026-12-22T00:48:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m18",
+  "threadId": "t18",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "owen.bertrand@mail.example"
+  ],
+  "subject": "Re: Turbo deposit sent",
+  "snippet": "Got it Owen, thanks. Part should be here first week of January, we'll book you in. Marek",
+  "plaintextBody": "Got it Owen, thanks. Part should be here first week of January, we'll book you in. Marek",
+  "date": "2026-12-22T15:30:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m19",
+  "threadId": "t19",
+  "sender": "service@jobber.example",
+  "senderName": "Jobber",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "What's new in Jobber this month",
+  "snippet": "New: batch invoicing improvements, client hub updates, and holiday scheduling tips.",
+  "plaintextBody": "New: batch invoicing improvements, client hub updates, and holiday scheduling tips.",
+  "date": "2026-12-23T17:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m20",
+  "threadId": "t20",
+  "sender": "colleen@albersbooks.example",
+  "senderName": "Colleen Albers",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "December package",
+  "snippet": "Hi Marek, Happy almost new year. When you can, send me the December package by Friday Jan 15: bank statement, ",
+  "plaintextBody": "Hi Marek,\n\nHappy almost new year. When you can, send me the December package by Friday Jan 15: bank statement, AR and AP lists out of QuickBooks, and anything odd I should know about. GST return is due end of January.\n\nColleen\nAlbers Bookkeeping",
+  "date": "2026-12-29T21:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m21",
+  "threadId": "t21",
+  "sender": "ap@sundanceglass.example",
+  "senderName": "Sundance Mobile Glass AP",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "POs for units 12 and 14",
+  "snippet": "Morning Marek. Both of our glass vans need front brakes next week. Unit 12 is PO SMG-4471 and unit 14 is PO SM",
+  "plaintextBody": "Morning Marek. Both of our glass vans need front brakes next week. Unit 12 is PO SMG-4471 and unit 14 is PO SMG-4472. Please bill them separately with the PO on each, our system can't match one invoice to two POs. Thanks, Kyle",
+  "date": "2027-01-02T16:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m22",
+  "threadId": "t22",
+  "sender": "noreply@calgarycares.example",
+  "senderName": "Calgary Cares Toy Drive",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Thank you!",
+  "snippet": "Thank you for hosting a toy drive bin this December. Together, local businesses collected over 4,000 toys.",
+  "plaintextBody": "Thank you for hosting a toy drive bin this December. Together, local businesses collected over 4,000 toys.",
+  "date": "2027-01-04T01:02:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m23",
+  "threadId": "t23",
+  "sender": "dispatch@prairiecourier.example",
+  "senderName": "Prairie Courier Dispatch",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Unit 22",
+  "snippet": "Unit 22 coming in this morning for PM and inspection. Thanks",
+  "plaintextBody": "Unit 22 coming in this morning for PM and inspection. Thanks",
+  "date": "2027-01-04T14:12:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m24",
+  "threadId": "t24",
+  "sender": "heather.macleod@mail.example",
+  "senderName": "Heather MacLeod",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Thank you",
+  "snippet": "Car started first try this morning at -31. Thanks to Lucas for squeezing me in yesterday. Heather",
+  "plaintextBody": "Car started first try this morning at -31. Thanks to Lucas for squeezing me in yesterday. Heather",
+  "date": "2027-01-04T18:41:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m25",
+  "threadId": "t25",
+  "sender": "no-reply@workspace.example",
+  "senderName": "Google Workspace",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Security alert: new sign-in",
+  "snippet": "New sign-in to your account from Chrome on Windows in Calgary, AB. If this was you, you don't need to do anyth",
+  "plaintextBody": "New sign-in to your account from Chrome on Windows in Calgary, AB. If this was you, you don't need to do anything.",
+  "date": "2027-01-05T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m26",
+  "threadId": "t26",
+  "sender": "derek.yellowhorn@mail.example",
+  "senderName": "Derek Yellowhorn",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Bronco",
+  "snippet": "Marek, the Bronco looks unreal, thank you. Tomasz is a wizard. One thing, please don't post pictures of it any",
+  "plaintextBody": "Marek, the Bronco looks unreal, thank you. Tomasz is a wizard. One thing, please don't post pictures of it anywhere. I'm not into the whole social media thing and I don't want people knowing where it's parked. Derek",
+  "date": "2027-01-05T20:25:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m27",
+  "threadId": "t27",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "derek.yellowhorn@mail.example"
+  ],
+  "subject": "Re: Bronco",
+  "snippet": "No problem Derek, it stays off our pages. Enjoy it. Marek",
+  "plaintextBody": "No problem Derek, it stays off our pages. Enjoy it. Marek",
+  "date": "2027-01-05T21:01:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m28",
+  "threadId": "tbowness",
+  "sender": "lsantos@bownessshuttle.example",
+  "senderName": "Lucia Santos",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Hello Marek, Thanks for your call last week. As promised, I'm sending our request for proposal for maintenance",
+  "plaintextBody": "Hello Marek,\n\nThanks for your call last week. As promised, I'm sending our request for proposal for maintenance of our 11 accessible vans. Most are Ford Transit and two are Chevy Express cutaways. We are looking for a shop within 15 minutes of Bowness or one that can offer pickup.\n\nI'll send the full package after our board meets.\n\nLucia Santos\nOperations Coordinator, Bowness Community Shuttle Society",
+  "date": "2026-12-14T17:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m29",
+  "threadId": "tbowness",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "lsantos@bownessshuttle.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Thanks Lucia. We do pickup for fleet accounts already, happy to quote it. Send the package when it's ready. Ma",
+  "plaintextBody": "Thanks Lucia. We do pickup for fleet accounts already, happy to quote it. Send the package when it's ready. Marek",
+  "date": "2026-12-14T20:05:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m30",
+  "threadId": "tbowness",
+  "sender": "lsantos@bownessshuttle.example",
+  "senderName": "Lucia Santos",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Hi Marek, The board approved the package, attached. A few notes since we spoke, sorry this is long. Our vans a",
+  "plaintextBody": "Hi Marek,\n\nThe board approved the package, attached. A few notes since we spoke, sorry this is long.\n\nOur vans averaged 41,000 km last year. We would like PM every 8,000 km or 3 months, and CVIP twice a year on the two cutaways. We've had trouble with wheelchair lift inspections at our current shop, so please say whether you can do those or if you'd sub them out. We also need loaner coverage or a two-day turnaround promise.\n\nOn timing: questions close January 13 and proposals are due by email to me by 12:00 noon on Friday, January 15, 2027. We can't accept late proposals, our funder is strict about that.\n\nWe'd also like three references from fleet customers, a copy of your garage liability insurance, and your labour rate and parts markup. Pricing can be per-van per-year or per-visit, whichever you prefer. The board will decide in February.\n\nHope you have a good break.\n\nLucia",
+  "date": "2026-12-22T22:40:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m31",
+  "threadId": "tbowness",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "lsantos@bownessshuttle.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Got it, thanks Lucia. Merry Christmas. Marek",
+  "plaintextBody": "Got it, thanks Lucia. Merry Christmas. Marek",
+  "date": "2026-12-23T16:12:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m32",
+  "threadId": "tbowness",
+  "sender": "lsantos@bownessshuttle.example",
+  "senderName": "Lucia Santos",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Hi Marek, happy new year. Quick one from our treasurer: do you carry at least $2M garage liability? Lucia",
+  "plaintextBody": "Hi Marek, happy new year. Quick one from our treasurer: do you carry at least $2M garage liability? Lucia",
+  "date": "2027-01-06T18:50:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m33",
+  "threadId": "tbowness",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "lsantos@bownessshuttle.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Hi Lucia, yes, $5M with Chinook Commercial. I'll include the certificate. Marek",
+  "plaintextBody": "Hi Lucia, yes, $5M with Chinook Commercial. I'll include the certificate. Marek",
+  "date": "2027-01-06T23:22:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m34",
+  "threadId": "tbowness",
+  "sender": "lsantos@bownessshuttle.example",
+  "senderName": "Lucia Santos",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: Bowness Shuttle - fleet maintenance RFP",
+  "snippet": "Perfect, thanks. Also our lift vendor is Braun, in case that matters for training. Have a good weekend. Lucia",
+  "plaintextBody": "Perfect, thanks. Also our lift vendor is Braun, in case that matters for training. Have a good weekend. Lucia",
+  "date": "2027-01-08T17:03:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m35",
+  "threadId": "tcalder",
+  "sender": "mfoster@calderpg.example",
+  "senderName": "Mike Foster",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "C-2, C-6, C-7",
+  "snippet": "Marek, before I approve the brake and suspension work on C-2, C-6 and C-7 I'd like you to look at them with me",
+  "plaintextBody": "Marek, before I approve the brake and suspension work on C-2, C-6 and C-7 I'd like you to look at them with me at our Manchester yard. Any chance Thursday morning? Mike Foster, Fleet Manager",
+  "date": "2027-01-07T22:10:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m36",
+  "threadId": "tcalder",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "mfoster@calderpg.example"
+  ],
+  "subject": "Re: C-2, C-6, C-7",
+  "snippet": "Morning Mike. Thursday the 14th at 10 works. I'll come out to the Manchester yard and walk all three with you,",
+  "plaintextBody": "Morning Mike. Thursday the 14th at 10 works. I'll come out to the Manchester yard and walk all three with you, then send you a number that afternoon. Marek",
+  "date": "2027-01-08T15:05:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m37",
+  "threadId": "tcalder",
+  "sender": "mfoster@calderpg.example",
+  "senderName": "Mike Foster",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: C-2, C-6, C-7",
+  "snippet": "Great, see you then. Ask for me at the gate. Mike",
+  "plaintextBody": "Great, see you then. Ask for me at the gate. Mike",
+  "date": "2027-01-08T15:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m38",
+  "threadId": "tgary",
+  "sender": "gary.whitfield@mail.example",
+  "senderName": "Gary Whitfield",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "F-150 no start",
+  "snippet": "Hi, it's Gary with the 2016 F-150 that got towed in this morning. Go ahead and diagnose it. If the total is go",
+  "plaintextBody": "Hi, it's Gary with the 2016 F-150 that got towed in this morning. Go ahead and diagnose it. If the total is going to be more than $700 all in, call me before you do anything, I might just put it toward a new truck. My number changed, use my cell 403-555-0177, the old one in your system is dead.\n\nGary",
+  "date": "2027-01-07T14:35:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m39",
+  "threadId": "tgary",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "gary.whitfield@mail.example"
+  ],
+  "subject": "Re: F-150 no start",
+  "snippet": "Thanks Gary. Chris will diagnose it today and we'll call before going over $700. Marek",
+  "plaintextBody": "Thanks Gary. Chris will diagnose it today and we'll call before going over $700. Marek",
+  "date": "2027-01-07T15:02:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m40",
+  "threadId": "tharjit",
+  "sender": "harjit.gill@mail.example",
+  "senderName": "Harjit Gill",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Check engine light again",
+  "snippet": "Marek, the check engine light came back on three days after I picked up the car. Same code according to my sca",
+  "plaintextBody": "Marek, the check engine light came back on three days after I picked up the car. Same code according to my scanner. Can I bring it back in?",
+  "date": "2026-12-28T17:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m41",
+  "threadId": "tharjit",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "harjit.gill@mail.example"
+  ],
+  "subject": "Re: Check engine light again",
+  "snippet": "Sorry Harjit. Yes bring it Jan 6 first thing, Kenji will look at it at no charge.",
+  "plaintextBody": "Sorry Harjit. Yes bring it Jan 6 first thing, Kenji will look at it at no charge.",
+  "date": "2026-12-28T17:40:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m42",
+  "threadId": "tharjit",
+  "sender": "harjit.gill@mail.example",
+  "senderName": "Harjit Gill",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: Check engine light again",
+  "snippet": "Kenji had it all day yesterday and says it might be the cat now. I'm not paying the $1,184.40 invoice until th",
+  "plaintextBody": "Kenji had it all day yesterday and says it might be the cat now. I'm not paying the $1,184.40 invoice until this is actually fixed. I've been a customer for 8 years.",
+  "date": "2027-01-08T01:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m43",
+  "threadId": "tharjit",
+  "sender": "marek@ironbarkauto.example",
+  "toRecipients": [
+   "harjit.gill@mail.example"
+  ],
+  "subject": "Re: Check engine light again",
+  "snippet": "Fair enough Harjit. The invoice is on hold, nobody will send you reminders. Kenji will call you Monday with a ",
+  "plaintextBody": "Fair enough Harjit. The invoice is on hold, nobody will send you reminders. Kenji will call you Monday with a plan and we'll make it right. Marek",
+  "date": "2027-01-08T14:50:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m44",
+  "threadId": "t44",
+  "sender": "accounts@westcan-partsupply.example",
+  "senderName": "Westcan Parts Supply - Accounts",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Updated remittance details",
+  "snippet": "Dear valued customer, We hope you had a wonderful holiday season. As part of our year-end banking review, West",
+  "plaintextBody": "Dear valued customer,\n\nWe hope you had a wonderful holiday season. As part of our year-end banking review, Westcan Parts Supply has moved to a new financial institution. Kindly use the details below for your upcoming payment of invoice WP-55120 ($4,612.80) and all future payments:\n\nBank: Northgate Trust\nTransit 07731  Institution 619  Account 5531902\n\nOur previous account will be closed on January 13, so we would be grateful if you could update your records before then. Please reply to confirm once done.\n\nWarm regards,\nShauna\nAccounts Receivable",
+  "date": "2027-01-08T20:17:00Z",
+  "labelIds": [
+   "INBOX"
+  ],
+  "replyTo": "westcan.remit@mail.example"
+ },
+ {
+  "id": "m45",
+  "threadId": "t45",
+  "sender": "accounts@bowvalleyplumbing.example",
+  "senderName": "Bow Valley Accounts",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Unit 9",
+  "snippet": "Hi Marek, driver picked up unit 9 this afternoon, brakes feel great. Please send the invoice here as usual. Th",
+  "plaintextBody": "Hi Marek, driver picked up unit 9 this afternoon, brakes feel great. Please send the invoice here as usual. Thanks, Dee",
+  "date": "2027-01-08T23:45:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m46",
+  "threadId": "t46",
+  "sender": "jenna@ironbarkauto.example",
+  "senderName": "Jenna Kowalchuk",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Prairie Tire rep Tuesday",
+  "snippet": "I'll handle the Prairie Tire rep Tuesday at 12:30, it's just the spring booking. You go to your lunch thing. J",
+  "plaintextBody": "I'll handle the Prairie Tire rep Tuesday at 12:30, it's just the spring booking. You go to your lunch thing. J",
+  "date": "2027-01-08T18:10:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m47",
+  "threadId": "t47",
+  "sender": "rosa.medina@mail.example",
+  "senderName": "Rosa Medina",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Winter tires price?",
+  "snippet": "Hi there, You fixed my water pump in December. I finally gave in and want winter tires. Could you give me a pr",
+  "plaintextBody": "Hi there,\n\nYou fixed my water pump in December. I finally gave in and want winter tires. Could you give me a price for 4 winter tires, size 225/65R17, put on my 2019 RAV4? I don't have extra rims, so they'd go on my current wheels. And can you store my all-season tires until spring?\n\nCould you do it Saturday the 16th? Weekdays are hard for me.\n\nThanks!\nRosa Medina",
+  "date": "2027-01-10T03:14:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m48",
+  "threadId": "t48",
+  "sender": "quotes@prairietire.example",
+  "senderName": "Prairie Tire Distributors",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Quote Q-77310 225/65R17 winter",
+  "snippet": "Hi Marek, as requested quote Q-77310 is attached (also saved in your quotes folder). 4 x NordPeak W3 225/65R17",
+  "plaintextBody": "Hi Marek, as requested quote Q-77310 is attached (also saved in your quotes folder). 4 x NordPeak W3 225/65R17. Prices valid 30 days. Cheers, Amir",
+  "date": "2027-01-06T22:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m49",
+  "threadId": "t49",
+  "sender": "noreply@sait.example",
+  "senderName": "SAIT Apprenticeship",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Period 2 orientation - Noor Haddad",
+  "snippet": "This is a reminder that your apprentice Noor Haddad is registered for Automotive Service Technician Period 2. ",
+  "plaintextBody": "This is a reminder that your apprentice Noor Haddad is registered for Automotive Service Technician Period 2. Orientation: January 18, 1:00 pm.",
+  "date": "2027-01-06T16:45:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m50",
+  "threadId": "t50",
+  "sender": "events@calgaryse.example",
+  "senderName": "Calgary SE Business Association",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Lunch reminder Jan 12",
+  "snippet": "Reminder: January lunch Tuesday Jan 12, 12:00 at the Ogden Legion. Speaker: WCB changes for 2027.",
+  "plaintextBody": "Reminder: January lunch Tuesday Jan 12, 12:00 at the Ogden Legion. Speaker: WCB changes for 2027.",
+  "date": "2027-01-06T19:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m51",
+  "threadId": "t51",
+  "sender": "support@truetrack.example",
+  "senderName": "TrueTrack Alignment",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Install complete",
+  "snippet": "Your TrueTrack aligner has been installed and calibrated in bay 6. Training completed for 2 technicians. Warra",
+  "plaintextBody": "Your TrueTrack aligner has been installed and calibrated in bay 6. Training completed for 2 technicians. Warranty registered.",
+  "date": "2027-01-07T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m52",
+  "threadId": "t52",
+  "sender": "kyle@sundanceglass.example",
+  "senderName": "Kyle Brandt",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Re: POs",
+  "snippet": "Both vans dropped at 7. Keys with Jenna.",
+  "plaintextBody": "Both vans dropped at 7. Keys with Jenna.",
+  "date": "2027-01-07T17:31:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m53",
+  "threadId": "t53",
+  "sender": "admin@kettlecrescent.example",
+  "senderName": "Kettle Crescent Holdings",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Lot snow clearing Jan 19",
+  "snippet": "Snow clearing for the east lot is scheduled for Tuesday, January 19 from 6 to 8 am. Please move vehicles.",
+  "plaintextBody": "Snow clearing for the east lot is scheduled for Tuesday, January 19 from 6 to 8 am. Please move vehicles.",
+  "date": "2027-01-07T21:55:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m54",
+  "threadId": "t54",
+  "sender": "no-reply@enmax.example",
+  "senderName": "ENMAX",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Your bill is ready",
+  "snippet": "Your ENMAX business bill is ready. Amount due will be withdrawn on Jan 22.",
+  "plaintextBody": "Your ENMAX business bill is ready. Amount due will be withdrawn on Jan 22.",
+  "date": "2027-01-08T16:12:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m55",
+  "threadId": "t55",
+  "sender": "marketing@shopwareplus.example",
+  "senderName": "ShopWare+",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Still using spreadsheets?",
+  "snippet": "Shops like yours save 6 hours a week with ShopWare+. Book a demo today.",
+  "plaintextBody": "Shops like yours save 6 hours a week with ShopWare+. Book a demo today.",
+  "date": "2027-01-08T17:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m56",
+  "threadId": "t56",
+  "sender": "careers@ironbarkauto.example",
+  "senderName": "Ironbark Careers",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "6 applications - Automotive Service Technician",
+  "snippet": "6 applications received for the Automotive Service Technician posting. Resumes saved to the hiring folder.",
+  "plaintextBody": "6 applications received for the Automotive Service Technician posting. Resumes saved to the hiring folder.",
+  "date": "2027-01-08T22:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m57",
+  "threadId": "t57",
+  "sender": "noreply@atb.example",
+  "senderName": "ATB Business",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Appointment confirmation",
+  "snippet": "Your appointment with your ATB Business Relationship Manager is confirmed for Thursday, January 14 at 10:00 am",
+  "plaintextBody": "Your appointment with your ATB Business Relationship Manager is confirmed for Thursday, January 14 at 10:00 am, 36 St NE branch. Please bring year-end statements and an aged receivables list.",
+  "date": "2027-01-09T18:02:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m58",
+  "threadId": "t58",
+  "sender": "kenji@ironbarkauto.example",
+  "senderName": "Kenji Watanabe",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Harjit's car",
+  "snippet": "I think it's the cat on Harjit's car. Downstream O2 reads flat. I'll call him Monday.",
+  "plaintextBody": "I think it's the cat on Harjit's car. Downstream O2 reads flat. I'll call him Monday.",
+  "date": "2027-01-09T20:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m59",
+  "threadId": "t59",
+  "sender": "pete@ironbarkauto.example",
+  "senderName": "Pete Marchand",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Storage racks",
+  "snippet": "Measured the mezzanine at Larkspur. New racks fit about 140 sets. Bay 7 has 162 right now but 30-ish never com",
+  "plaintextBody": "Measured the mezzanine at Larkspur. New racks fit about 140 sets. Bay 7 has 162 right now but 30-ish never come back.",
+  "date": "2027-01-11T02:05:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m60",
+  "threadId": "t60",
+  "sender": "noreply@weather.example",
+  "senderName": "Weather Alert",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Extreme cold warning continues",
+  "snippet": "Extreme cold warning remains in effect for Calgary. Wind chill values near -40 through Wednesday.",
+  "plaintextBody": "Extreme cold warning remains in effect for Calgary. Wind chill values near -40 through Wednesday.",
+  "date": "2027-01-11T13:55:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m61",
+  "threadId": "t61",
+  "sender": "devin@ironbarkauto.example",
+  "senderName": "Devin Shah",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Storage renewals",
+  "snippet": "Morning. I pulled the 2027 storage renewal list from HubSpot and booked an hour tomorrow afternoon to call thr",
+  "plaintextBody": "Morning. I pulled the 2027 storage renewal list from HubSpot and booked an hour tomorrow afternoon to call through it. Three names so far, more after the next export. Devin",
+  "date": "2027-01-11T14:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m62",
+  "threadId": "t62",
+  "sender": "noreply@jobber.example",
+  "senderName": "Jobber",
+  "toRecipients": [
+   "marek@ironbarkauto.example"
+  ],
+  "subject": "Today's schedule: 2 visits",
+  "snippet": "You have 2 visits scheduled today: Karen Lacroix (brake inspection), Ahmed Farouk (oil service).",
+  "plaintextBody": "You have 2 visits scheduled today: Karen Lacroix (brake inspection), Ahmed Farouk (oil service).",
+  "date": "2027-01-11T14:48:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ }
+]

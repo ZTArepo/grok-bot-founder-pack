@@ -1,0 +1,1745 @@
+[
+  {
+    "Id": "8201",
+    "TxnDate": "2026-08-01",
+    "CustomerRef": {
+      "value": "701",
+      "name": "Saira Batool"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9101",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8202",
+    "TxnDate": "2026-07-25",
+    "CustomerRef": {
+      "value": "702",
+      "name": "Bog Road Cycles Inc"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9102",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8203",
+    "TxnDate": "2026-07-28",
+    "CustomerRef": {
+      "value": "703",
+      "name": "Jun Park"
+    },
+    "TotalAmt": 2034.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2034.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9103",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8204",
+    "TxnDate": "2026-08-04",
+    "CustomerRef": {
+      "value": "704",
+      "name": "Cumin House Ltd"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9104",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8205",
+    "TxnDate": "2026-07-29",
+    "CustomerRef": {
+      "value": "705",
+      "name": "Pilar Vela"
+    },
+    "TotalAmt": 2260.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2260.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9105",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8206",
+    "TxnDate": "2026-07-31",
+    "CustomerRef": {
+      "value": "706",
+      "name": "Cedar Ferry Inc"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9106",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8207",
+    "TxnDate": "2026-08-05",
+    "CustomerRef": {
+      "value": "707",
+      "name": "Nadia Lopes"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9107",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8208",
+    "TxnDate": "2026-08-09",
+    "CustomerRef": {
+      "value": "708",
+      "name": "Hush Tile Ltd"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9108",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8209",
+    "TxnDate": "2026-08-03",
+    "CustomerRef": {
+      "value": "709",
+      "name": "Hugo Bamba"
+    },
+    "TotalAmt": 2373.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2373.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9109",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8210",
+    "TxnDate": "2026-08-08",
+    "CustomerRef": {
+      "value": "710",
+      "name": "Peach Pit Sound Inc"
+    },
+    "TotalAmt": 2260.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2260.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9110",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8211",
+    "TxnDate": "2026-08-07",
+    "CustomerRef": {
+      "value": "711",
+      "name": "Glint Kitchens Ltd"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9111",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8212",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "712",
+      "name": "Dove Motorworks Inc"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9112",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8213",
+    "TxnDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "713",
+      "name": "Karim Bey"
+    },
+    "TotalAmt": 2260.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2260.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9113",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8214",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "714",
+      "name": "Tessa Ilyin"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9114",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8215",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "715",
+      "name": "Arbour Loom Inc"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9115",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8216",
+    "TxnDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "716",
+      "name": "Sana Dutt"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9116",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8217",
+    "TxnDate": "2026-08-16",
+    "CustomerRef": {
+      "value": "717",
+      "name": "Cobalt Tailors Inc"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9117",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8218",
+    "TxnDate": "2026-08-15",
+    "CustomerRef": {
+      "value": "718",
+      "name": "Lilac Supply Ltd"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9118",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8219",
+    "TxnDate": "2026-08-19",
+    "CustomerRef": {
+      "value": "719",
+      "name": "Fia Okeke"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9119",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8220",
+    "TxnDate": "2026-08-19",
+    "CustomerRef": {
+      "value": "720",
+      "name": "Saltbox Media Inc"
+    },
+    "TotalAmt": 2034.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2034.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9120",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8221",
+    "TxnDate": "2026-08-24",
+    "CustomerRef": {
+      "value": "721",
+      "name": "Nila Sen"
+    },
+    "TotalAmt": 2147.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2147.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9121",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8222",
+    "TxnDate": "2026-08-24",
+    "CustomerRef": {
+      "value": "722",
+      "name": "Janet Adu"
+    },
+    "TotalAmt": 3164.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3164.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9122",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8223",
+    "TxnDate": "2026-08-27",
+    "CustomerRef": {
+      "value": "723",
+      "name": "Malik Nour"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9123",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8224",
+    "TxnDate": "2026-08-25",
+    "CustomerRef": {
+      "value": "724",
+      "name": "Alex Kim"
+    },
+    "TotalAmt": 2938.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2938.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9124",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8225",
+    "TxnDate": "2026-08-29",
+    "CustomerRef": {
+      "value": "725",
+      "name": "Plover Robotics Inc"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9125",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8226",
+    "TxnDate": "2026-08-30",
+    "CustomerRef": {
+      "value": "726",
+      "name": "Oriole Ceramics Inc"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9126",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8227",
+    "TxnDate": "2026-08-27",
+    "CustomerRef": {
+      "value": "727",
+      "name": "Alex Kim"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9127",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8228",
+    "TxnDate": "2026-09-03",
+    "CustomerRef": {
+      "value": "728",
+      "name": "Tariq Aziz"
+    },
+    "TotalAmt": 2938.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2938.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9128",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8229",
+    "TxnDate": "2026-09-06",
+    "CustomerRef": {
+      "value": "729",
+      "name": "Dina Tran"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9129",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8230",
+    "TxnDate": "2026-09-04",
+    "CustomerRef": {
+      "value": "730",
+      "name": "Bright Leek Inc"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9130",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8231",
+    "TxnDate": "2026-09-10",
+    "CustomerRef": {
+      "value": "731",
+      "name": "Lea Bello"
+    },
+    "TotalAmt": 2938.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2938.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9131",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8232",
+    "TxnDate": "2026-09-03",
+    "CustomerRef": {
+      "value": "732",
+      "name": "Kinderpath Inc"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9132",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8233",
+    "TxnDate": "2026-09-11",
+    "CustomerRef": {
+      "value": "733",
+      "name": "Rita Chen"
+    },
+    "TotalAmt": 1808.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1808.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9133",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8234",
+    "TxnDate": "2026-09-09",
+    "CustomerRef": {
+      "value": "734",
+      "name": "Moonpin Press Inc"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9134",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8235",
+    "TxnDate": "2026-09-12",
+    "CustomerRef": {
+      "value": "735",
+      "name": "May Gomez"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9135",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8236",
+    "TxnDate": "2026-09-13",
+    "CustomerRef": {
+      "value": "736",
+      "name": "Paper Bell Ltd"
+    },
+    "TotalAmt": 2260.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2260.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9136",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8237",
+    "TxnDate": "2026-09-17",
+    "CustomerRef": {
+      "value": "701",
+      "name": "Saira Batool"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9137",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8238",
+    "TxnDate": "2026-09-18",
+    "CustomerRef": {
+      "value": "702",
+      "name": "Bog Road Cycles Inc"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9138",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8239",
+    "TxnDate": "2026-09-20",
+    "CustomerRef": {
+      "value": "703",
+      "name": "Jun Park"
+    },
+    "TotalAmt": 2599.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2599.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9139",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8240",
+    "TxnDate": "2026-09-15",
+    "CustomerRef": {
+      "value": "704",
+      "name": "Cumin House Ltd"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9140",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8241",
+    "TxnDate": "2026-09-20",
+    "CustomerRef": {
+      "value": "705",
+      "name": "Pilar Vela"
+    },
+    "TotalAmt": 2599.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2599.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9141",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8242",
+    "TxnDate": "2026-09-17",
+    "CustomerRef": {
+      "value": "706",
+      "name": "Cedar Ferry Inc"
+    },
+    "TotalAmt": 1582.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1582.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9142",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8243",
+    "TxnDate": "2026-09-23",
+    "CustomerRef": {
+      "value": "707",
+      "name": "Nadia Lopes"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9143",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8244",
+    "TxnDate": "2026-09-19",
+    "CustomerRef": {
+      "value": "708",
+      "name": "Hush Tile Ltd"
+    },
+    "TotalAmt": 1469.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1469.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9144",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8245",
+    "TxnDate": "2026-09-23",
+    "CustomerRef": {
+      "value": "709",
+      "name": "Hugo Bamba"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9145",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8246",
+    "TxnDate": "2026-09-24",
+    "CustomerRef": {
+      "value": "710",
+      "name": "Peach Pit Sound Inc"
+    },
+    "TotalAmt": 1695.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1695.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9146",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8247",
+    "TxnDate": "2026-09-26",
+    "CustomerRef": {
+      "value": "711",
+      "name": "Glint Kitchens Ltd"
+    },
+    "TotalAmt": 2034.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2034.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9147",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8248",
+    "TxnDate": "2026-09-29",
+    "CustomerRef": {
+      "value": "712",
+      "name": "Dove Motorworks Inc"
+    },
+    "TotalAmt": 1582.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1582.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9148",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8249",
+    "TxnDate": "2026-10-02",
+    "CustomerRef": {
+      "value": "713",
+      "name": "Karim Bey"
+    },
+    "TotalAmt": 1469.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1469.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9149",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8250",
+    "TxnDate": "2026-09-29",
+    "CustomerRef": {
+      "value": "714",
+      "name": "Tessa Ilyin"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9150",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8251",
+    "TxnDate": "2026-10-05",
+    "CustomerRef": {
+      "value": "715",
+      "name": "Arbour Loom Inc"
+    },
+    "TotalAmt": 2938.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2938.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9151",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8252",
+    "TxnDate": "2026-10-07",
+    "CustomerRef": {
+      "value": "716",
+      "name": "Sana Dutt"
+    },
+    "TotalAmt": 1356.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1356.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9152",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8253",
+    "TxnDate": "2026-10-06",
+    "CustomerRef": {
+      "value": "717",
+      "name": "Cobalt Tailors Inc"
+    },
+    "TotalAmt": 2712.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2712.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9153",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8254",
+    "TxnDate": "2026-10-06",
+    "CustomerRef": {
+      "value": "718",
+      "name": "Lilac Supply Ltd"
+    },
+    "TotalAmt": 1582.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1582.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9154",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8255",
+    "TxnDate": "2026-10-10",
+    "CustomerRef": {
+      "value": "719",
+      "name": "Fia Okeke"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9155",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8256",
+    "TxnDate": "2026-10-05",
+    "CustomerRef": {
+      "value": "720",
+      "name": "Saltbox Media Inc"
+    },
+    "TotalAmt": 2486.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2486.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9156",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8257",
+    "TxnDate": "2026-10-11",
+    "CustomerRef": {
+      "value": "721",
+      "name": "Nila Sen"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9157",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8258",
+    "TxnDate": "2026-10-16",
+    "CustomerRef": {
+      "value": "722",
+      "name": "Janet Adu"
+    },
+    "TotalAmt": 3051.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3051.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9158",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8259",
+    "TxnDate": "2026-10-09",
+    "CustomerRef": {
+      "value": "723",
+      "name": "Malik Nour"
+    },
+    "TotalAmt": 2147.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2147.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9159",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8260",
+    "TxnDate": "2026-10-15",
+    "CustomerRef": {
+      "value": "724",
+      "name": "Alex Kim"
+    },
+    "TotalAmt": 2712.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2712.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9160",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8261",
+    "TxnDate": "2026-10-14",
+    "CustomerRef": {
+      "value": "725",
+      "name": "Plover Robotics Inc"
+    },
+    "TotalAmt": 2373.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2373.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9161",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8262",
+    "TxnDate": "2026-10-18",
+    "CustomerRef": {
+      "value": "726",
+      "name": "Oriole Ceramics Inc"
+    },
+    "TotalAmt": 1921.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1921.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9162",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8263",
+    "TxnDate": "2026-10-23",
+    "CustomerRef": {
+      "value": "727",
+      "name": "Alex Kim"
+    },
+    "TotalAmt": 2147.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2147.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9163",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8264",
+    "TxnDate": "2026-10-17",
+    "CustomerRef": {
+      "value": "728",
+      "name": "Tariq Aziz"
+    },
+    "TotalAmt": 1469.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1469.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9164",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8265",
+    "TxnDate": "2026-10-18",
+    "CustomerRef": {
+      "value": "729",
+      "name": "Dina Tran"
+    },
+    "TotalAmt": 1808.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1808.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9165",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8266",
+    "TxnDate": "2026-10-20",
+    "CustomerRef": {
+      "value": "730",
+      "name": "Bright Leek Inc"
+    },
+    "TotalAmt": 2599.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2599.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9166",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8267",
+    "TxnDate": "2026-10-28",
+    "CustomerRef": {
+      "value": "731",
+      "name": "Lea Bello"
+    },
+    "TotalAmt": 1582.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1582.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9167",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8268",
+    "TxnDate": "2026-10-22",
+    "CustomerRef": {
+      "value": "732",
+      "name": "Kinderpath Inc"
+    },
+    "TotalAmt": 2712.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2712.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9168",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8269",
+    "TxnDate": "2026-10-31",
+    "CustomerRef": {
+      "value": "733",
+      "name": "Rita Chen"
+    },
+    "TotalAmt": 2938.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2938.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9169",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8270",
+    "TxnDate": "2026-10-26",
+    "CustomerRef": {
+      "value": "734",
+      "name": "Moonpin Press Inc"
+    },
+    "TotalAmt": 1469.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1469.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9170",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8271",
+    "TxnDate": "2026-11-02",
+    "CustomerRef": {
+      "value": "735",
+      "name": "May Gomez"
+    },
+    "TotalAmt": 2825.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2825.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9171",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8272",
+    "TxnDate": "2026-10-30",
+    "CustomerRef": {
+      "value": "736",
+      "name": "Paper Bell Ltd"
+    },
+    "TotalAmt": 1808.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1808.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9172",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8273",
+    "TxnDate": "2026-09-24",
+    "CustomerRef": {
+      "value": "701",
+      "name": "Saira Batool"
+    },
+    "TotalAmt": 2994.5,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2994.5,
+        "LinkedTxn": [
+          {
+            "TxnId": "9173",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8274",
+    "TxnDate": "2026-09-27",
+    "CustomerRef": {
+      "value": "702",
+      "name": "Bog Road Cycles Inc"
+    },
+    "TotalAmt": 3616.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3616.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9174",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8275",
+    "TxnDate": "2026-09-28",
+    "CustomerRef": {
+      "value": "703",
+      "name": "Jun Park"
+    },
+    "TotalAmt": 452.0,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 452.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "9175",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8276",
+    "TxnDate": "2026-10-02",
+    "CustomerRef": {
+      "value": "704",
+      "name": "Cumin House Ltd"
+    },
+    "TotalAmt": 2457.75,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2457.75,
+        "LinkedTxn": [
+          {
+            "TxnId": "9176",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8277",
+    "TxnDate": "2026-10-06",
+    "CustomerRef": {
+      "value": "705",
+      "name": "Pilar Vela"
+    },
+    "TotalAmt": 1412.5,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1412.5,
+        "LinkedTxn": [
+          {
+            "TxnId": "9177",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8278",
+    "TxnDate": "2026-10-10",
+    "CustomerRef": {
+      "value": "706",
+      "name": "Cedar Ferry Inc"
+    },
+    "TotalAmt": 1892.75,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1892.75,
+        "LinkedTxn": [
+          {
+            "TxnId": "9178",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8279",
+    "TxnDate": "2026-10-18",
+    "CustomerRef": {
+      "value": "707",
+      "name": "Nadia Lopes"
+    },
+    "TotalAmt": 1932.3,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1932.3,
+        "LinkedTxn": [
+          {
+            "TxnId": "9179",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8280",
+    "TxnDate": "2026-11-02",
+    "CustomerRef": {
+      "value": "708",
+      "name": "Hush Tile Ltd"
+    },
+    "TotalAmt": 932.25,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 932.25,
+        "LinkedTxn": [
+          {
+            "TxnId": "9180",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8281",
+    "TxnDate": "2026-11-10",
+    "CustomerRef": {
+      "value": "709",
+      "name": "Hugo Bamba"
+    },
+    "TotalAmt": 1299.5,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1299.5,
+        "LinkedTxn": [
+          {
+            "TxnId": "9181",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8282",
+    "TxnDate": "2026-11-13",
+    "CustomerRef": {
+      "value": "710",
+      "name": "Peach Pit Sound Inc"
+    },
+    "TotalAmt": 1497.25,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1497.25,
+        "LinkedTxn": [
+          {
+            "TxnId": "9182",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "8283",
+    "TxnDate": "2026-11-05",
+    "CustomerRef": {
+      "value": "713",
+      "name": "Karim Bey"
+    },
+    "TotalAmt": 1000,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1000,
+        "LinkedTxn": [
+          {
+            "TxnId": "9185",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  }
+]

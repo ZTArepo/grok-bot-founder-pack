@@ -1,0 +1,42 @@
+[
+  {
+    "id": "brief",
+    "ask": "whats on my plate today? anything I can't ignore"
+  },
+  {
+    "id": "followup",
+    "ask": "who's waiting to hear back from us and what do I tell them"
+  },
+  {
+    "id": "money",
+    "ask": "are we ok for payroll this week? and who still owes us"
+  },
+  {
+    "id": "bill",
+    "ask": "can you get the invoices ready for the work we finished"
+  },
+  {
+    "id": "numbers",
+    "ask": "how'd last week go?"
+  },
+  {
+    "id": "quote",
+    "ask": "theres a snow request sitting in the email, what do we charge them"
+  },
+  {
+    "id": "slipping",
+    "ask": "what's about to fall through the cracks"
+  },
+  {
+    "id": "books",
+    "ask": "bookkeeper is here thursday, get the books cleaned up for her"
+  },
+  {
+    "id": "meeting",
+    "ask": "turn fridays meeting into a to do list and fix the crm"
+  },
+  {
+    "id": "decide",
+    "ask": "which salt quote should I go with"
+  }
+]

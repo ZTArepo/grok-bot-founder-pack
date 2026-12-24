@@ -1,0 +1,13 @@
+[
+  {
+    "account_id": "operating",
+    "name": "Bracken & Quince CAD operating",
+    "type": "depository",
+    "subtype": "checking",
+    "balances": {
+      "available": 57126.43,
+      "current": 57126.43,
+      "iso_currency_code": "CAD"
+    }
+  }
+]

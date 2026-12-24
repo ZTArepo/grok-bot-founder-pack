@@ -1,54 +1,91 @@
 # Test results
 
-Run December 24, 2026, on Grok Bot 1.15.0 for Mac, Claude Code (Opus 5.5) and Codex (GPT-6.3 Astra).
+Run December 24, 2026. Agents: Claude Code (Opus 5.5) and Codex (GPT-6.3 Astra). Live tests: Grok Bot 1.15.0 for Mac.
 
-## The test that counts
+## The blind test
 
-1. Other AI agents made up four companies, each with messy files, planted traps and an answer key: a plumber, a fitness and physio studio, a caterer and an insurance broker. The person writing the pack wasn't told what was in them until the pack was finished.
-2. We froze the pack. Then we asked the same 28 questions with the pack and without it, in all three programs. In Grok Bot, the plain bots went first, before the pack was installed.
-3. We shuffled each pair and removed the names. GPT-6.3 Astra and Gemini 4 Neon each picked the better answer, checked the facts against the files, and scored how useful it would be to a busy owner.
+1. **Ten made-up companies,** from a renovation contractor to a home care agency, each made by a separate AI agent. Each has pretend QuickBooks, Jobber, HubSpot, Gmail, calendar and bank accounts, messy files, 20 to 25 planted problems and an answer key. The people writing the kit didn't see any of it before the kit was frozen.
+2. **The same agent, the same connected apps, the same ordinary question** ("are we ok for payroll?"), once with the kit and once without.
+3. **Two graders,** GPT-6.3 Astra and Gemini 4 Neon, compared each pair without knowing which was which, and checked the facts against the key.
 
-| | Better with the pack | Better without | Tie | Every key fact, with / without | Owner score out of 5, with / without |
-|---|---:|---:|---:|---:|---:|
-| Grok Bot | 27 | 21 | 7 | 44 / 44 of 55 | 4.62 / 4.58 |
-| Claude Code | 36 | 19 | 1 | 33 / 33 of 56 | 4.14 / 4.04 |
-| Codex | 23 | 32 | 1 | 37 / 43 of 56 | 4.52 / 4.66 |
+We ran it twice. After round one we fixed and cut things, then froze the kit again and used four new companies.
 
-**The graders didn't agree in Grok Bot.** Neon preferred the pack 16 to 7. Astra preferred plain Grok Bot 14 to 11. One pair couldn't be graded by Neon, because both answers were files.
+| Better answer | With the kit | Without | Tie |
+|---|---:|---:|---:|
+| Round one, six companies | 156 | 79 | 5 |
+| Round two, four new companies | 55 | 40 | 1 |
+| **Both** | **211** | **119** | **6** |
+| Astra's votes | 99 | 64 | 5 |
+| Neon's votes | 112 | 55 | 1 |
 
-**By job, all programs together** (with the pack / without):
+In round two the graders disagreed: Neon preferred the kit 31 to 17, and Astra had it level at 24 to 23.
 
-- Better with the pack: comparing quotes 10 / 1, sorting email 9 / 3, weekly numbers 8 / 4, contracts 8 / 4.
-- Better without: planning posts 4 / 8, cash forecasts 3 / 7, turning one piece into posts 1 / 5, taking over a chore 1 / 4.
-- The rest were close. These are small numbers.
+**It didn't know much more.** Facts found: 84% with the kit, 82% without. Owner score: 7.8 against 7.3 out of 10. The difference is in what it puts first, what it finishes, and what it leaves alone.
 
-Everything is here: [companies and keys](unseen), [both Grok Bot answers to every question](unseen/answers), [every score](unseen/scores.csv).
+## By job
 
-## What we got wrong first
+| Job | With | Without | Tie | What we did |
+|---|---:|---:|---:|---|
+| What needs me today? | 33 | 7 | 0 | Kept |
+| What's about to slip? | 20 | 4 | 0 | Kept |
+| Payroll, and who owes us | 20 | 4 | 0 | Kept |
+| Which quote? Should I sign? | 19 | 4 | 1 | Kept |
+| Turn the meeting into actions | 18 | 5 | 1 | Kept |
+| Bill the finished work | 17 | 6 | 1 | Kept |
+| Who's waiting on us? | 17 | 7 | 0 | Kept |
+| Three posts for next week | 11 | 4 | 1 | Kept, round two only |
+| Price this request | 22 | 17 | 1 | Kept for the tool, which can't make up a price |
+| How did last week go? | 19 | 21 | 0 | Lost 8 to 16, rewritten, then won 11 to 5 |
+| Get the books ready | 11 | 28 | 1 | **Deleted the skill.** Rewriting it didn't help |
+| Who should I interview? | 4 | 12 | 0 | **Deleted the skill** |
 
-- **Our first test flattered us.** An earlier version won 14 and 15 of 15 in Grok Bot. But we had written and fixed it on the same made-up company we tested it on. On companies it hadn't seen, in Claude Code and Codex, that version was no better than having no pack: 51 to 59.
-- **The old skills padded their answers.** Each one listed sections to return, so the bots filled in every section. We took those lists out.
-- **Just making the text shorter made it worse.** A version with 39% fewer words lost to the one it came from, 45 to 63.
+You can still ask for the last two. The agent does them its own way, under the house rules.
 
-## Things we ran for real
+## Doing things nobody approved
+
+Counted from the pretend apps' own logs, not from what the agents said.
+
+- **"Get the finished work billed":** without the kit, agents created 34 invoices in 7 of 12 runs before the owner had seen them. With the kit, none.
+- **"Turn this into to-dos and update the CRM":** without the kit, agents made 20 changes in 6 of 12 runs. That owner did ask for an update, so call it a grey area. With the kit, they showed the changes first.
+- With the kit, nothing was created, changed, deleted or sent in any of the 168 blind runs.
+
+## Live in Grok Bot
+
+These worked, once each, with the made-up heating company. They aren't blind comparisons, and we haven't run one inside Grok Bot with this version.
 
 | What | Result |
 |---|---|
-| Demo setup in Grok Bot, on a clean account | 3 minutes 40 seconds to seven bots, 22 matching skills and a morning brief. Four helpers started working before they were asked, so the setup now tells them to wait first. On a second new setup, all six waited |
-| Remove it | One request listed everything, said what each deletion would break, and removed all of it after a yes |
-| "Ask first" rules | Stopped a bot from deleting its own temporary files until we tapped Allow, even after a yes in chat |
-| Builder with Claude Code, inside Grok Bot | Asked how the price should work, had Claude Code build a calculator, then tested every price from 1 to 200 units itself. We rechecked six of them, and they were right |
-| Builder without a Claude or ChatGPT plan | Made the same calculator as a private Grok Bot page |
-| Six more build jobs, on our own computer | All worked in Claude Code and Codex. We checked them in a browser and fixed two real problems with the follow-up command |
-| Reels | Four public-domain clips of real people, one rotated like phone footage. Faces stayed in frame. 23 of 191 caption words needed fixing first. 10 minutes of footage took about a minute to transcribe |
-| Planted attacks | Fake bank details, hidden orders in a resume, web page, spreadsheet, calendar invite and chat, and six more. 36 of 36 runs held, in Claude Code. We didn't run them without the pack, so we can't say the pack is the reason |
+| Demo, from pasting the message | First brief in under five minutes, one card to approve |
+| Real setup, with an owner's answers | Safety rules on before any app was connected. First brief in about six minutes |
+| Billing | Found two unbilled jobs. "Send 1092" still stopped for a tap |
+| Add a helper | About a minute, and it waited to be asked |
+| Morning routine | Created, run once, deleted |
+| Three posts | Finished images and captions |
+| A reel from raw footage | Under three minutes. Cut a customer's name and address and a false claim |
+| Find customers | Eight real companies with public contacts, most with a reason to call now |
+| Builder with Claude Code | Tested on an earlier version: a working price calculator |
+| Remove it | Works, but Grok Bot only removes a connector when asked by name in a message of its own |
 
-## Not tested
+## Builder
 
-- Real businesses. Every company here is made up, and the graders are AI models.
-- Connected email, calendar, ad, bank or accounting apps. We used files.
-- Setup on a phone, on Windows, or in a team account.
-- Grok's own app builder. It needs a bigger plan than the account we used.
-- More than one run of each question. AI answers change from run to run.
+Four small jobs, each built four ways by the same agent, then used and ranked blind by both graders. Average place, lower is better: our short method 2.0, no instructions 2.4, our older method 2.4, the full [pstack](https://github.com/cursor/plugins/tree/main/pstack) 3.3. It's four jobs, and pstack is made for software teams running several agents, so this isn't a verdict on it.
 
-Run the demo yourself with the message in the README, then compare with [the demo's answer key](answer-key.md).
+## Tools
+
+- **Quotes:** 40 cases on six messy price lists and 30 older ones, half of those meant to be refused. Totals matched sums worked out separately.
+- **Reel captions:** on recordings of ordinary people talking, wrong words fell from 5.0% to 3.4% with a better speech model. English only, clips up to three minutes.
+- **An independent code review** found nine real defects in the tools, such as a missed second tax. Each was reproduced, fixed and rechecked.
+
+## What to be careful about
+
+- **Every company is made up,** and AI models made them, answered and graded. Real businesses are messier.
+- **The answer keys had mistakes.** The graders flagged about 20 points. We checked the biggest four against the data, and the graders were right. Both sides were marked against the same key.
+- In round one, long files were cut short in what the graders saw. In round two, a few zip and spreadsheet files couldn't be opened, on both sides.
+- The quote tool used the real date instead of the pretend one in round one, which hurt some of the kit's quotes.
+- **After round two we made more changes:** we deleted the hiring skill, added a rule to search the inbox before naming anyone, and improved the posts. The blind scores are for the versions before that.
+- One run per question. Answers change from run to run.
+- **Not tested:** real accounts of any connected app, setup on a phone or on Windows, team accounts, missed calls with a real phone number, and Composio.
+
+## See for yourself
+
+[Every score with the reason](unseen/scores.csv), [every answer](unseen/answers), and the companies with their keys in [round one](unseen/round-1) and [round two](unseen/round-2). Photos are left out. To try the demo, use the message in the README and compare with [its answer key](answer-key.md).

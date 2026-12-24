@@ -1,0 +1,21 @@
+{
+  "name": "Ironbark Auto & Tire",
+  "legal_name": "Ironbark Auto & Tire Ltd.",
+  "colours": ["#1F3A2E", "#E3A72F"],
+  "phone": "403-555-0142",
+  "website": "https://ironbarkauto.example",
+  "handle": "@ironbarkyyc",
+  "language": "en-CA",
+  "tagline": "Straight answers. Solid repairs.",
+  "address": "1427 Larkspur Way SE, Calgary AB",
+  "voice": "Plain, short, a bit dry. Talk like Marek at the counter. Canadian spelling. One emoji at most.",
+  "never_say": [
+    "cheapest in Calgary",
+    "best shop in Calgary",
+    "guaranteed",
+    "lifetime warranty",
+    "dealer quality",
+    "while you wait",
+    "customer names, faces or licence plates without written OK"
+  ]
+}

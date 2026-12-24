@@ -1,0 +1,2054 @@
+[
+  {
+    "transaction_id": "tx0998",
+    "date": "2026-10-08",
+    "account_id": "checking",
+    "amount": 38.66,
+    "name": "SHOPRITE SOMERVILLE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx0999",
+    "date": "2026-10-09",
+    "account_id": "checking",
+    "amount": 47.2,
+    "name": "OFFICEMART #212",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1156",
+    "date": "2026-10-12",
+    "account_id": "checking",
+    "amount": 20.0,
+    "name": "HUBSPOT STARTER",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1003",
+    "date": "2026-10-14",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5003"
+  },
+  {
+    "transaction_id": "tx1009",
+    "date": "2026-10-14",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5009"
+  },
+  {
+    "transaction_id": "tx1001",
+    "date": "2026-10-15",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5001"
+  },
+  {
+    "transaction_id": "tx1008",
+    "date": "2026-10-15",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5008"
+  },
+  {
+    "transaction_id": "tx1128",
+    "date": "2026-10-15",
+    "account_id": "checking",
+    "amount": 1480.0,
+    "name": "GARDEN MUTUAL INS PREM",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7005"
+  },
+  {
+    "transaction_id": "tx1139",
+    "date": "2026-10-15",
+    "account_id": "checking",
+    "amount": 11157.44,
+    "name": "PAYLOFT PAYROLL 10/16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1157",
+    "date": "2026-10-15",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1005",
+    "date": "2026-10-16",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5005"
+  },
+  {
+    "transaction_id": "tx1010",
+    "date": "2026-10-16",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5010"
+  },
+  {
+    "transaction_id": "tx1013",
+    "date": "2026-10-16",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM DAVID BRANDT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5013"
+  },
+  {
+    "transaction_id": "tx1002",
+    "date": "2026-10-17",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5002"
+  },
+  {
+    "transaction_id": "tx1007",
+    "date": "2026-10-17",
+    "account_id": "checking",
+    "amount": -1952.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5007"
+  },
+  {
+    "transaction_id": "tx1012",
+    "date": "2026-10-17",
+    "account_id": "checking",
+    "amount": -1020.0,
+    "name": "ACH CREDIT PELL A",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5012"
+  },
+  {
+    "transaction_id": "tx1015",
+    "date": "2026-10-17",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5015"
+  },
+  {
+    "transaction_id": "tx1004",
+    "date": "2026-10-18",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5004"
+  },
+  {
+    "transaction_id": "tx1011",
+    "date": "2026-10-18",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "MOBILE CHECK DEP OSTROWSKI",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5011"
+  },
+  {
+    "transaction_id": "tx1014",
+    "date": "2026-10-18",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT PETRAKIS C",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5014"
+  },
+  {
+    "transaction_id": "tx1158",
+    "date": "2026-10-18",
+    "account_id": "checking",
+    "amount": 214.37,
+    "name": "VERITY WIRELESS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1006",
+    "date": "2026-10-19",
+    "account_id": "checking",
+    "amount": -1656.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5006"
+  },
+  {
+    "transaction_id": "tx1016",
+    "date": "2026-10-19",
+    "account_id": "checking",
+    "amount": -840.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5016"
+  },
+  {
+    "transaction_id": "tx1199",
+    "date": "2026-10-19",
+    "account_id": "checking",
+    "amount": 61.4,
+    "name": "OFFICEMART #212",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1132",
+    "date": "2026-10-20",
+    "account_id": "checking",
+    "amount": 395.0,
+    "name": "KEYSTONE ASSURANCE",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7010"
+  },
+  {
+    "transaction_id": "tx1209",
+    "date": "2026-10-20",
+    "account_id": "checking",
+    "amount": 410.0,
+    "name": "HADDAD BOOKKEEPING",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1140",
+    "date": "2026-10-22",
+    "account_id": "checking",
+    "amount": 11157.44,
+    "name": "PAYLOFT PAYROLL 10/23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1159",
+    "date": "2026-10-22",
+    "account_id": "checking",
+    "amount": 65.0,
+    "name": "SOMERVILLE PARKING AUTH",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1207",
+    "date": "2026-10-27",
+    "account_id": "checking",
+    "amount": 150.0,
+    "name": "NJ HOME CARE ASSN DUES",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1019",
+    "date": "2026-10-28",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5019"
+  },
+  {
+    "transaction_id": "tx1025",
+    "date": "2026-10-28",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5025"
+  },
+  {
+    "transaction_id": "tx1160",
+    "date": "2026-10-28",
+    "account_id": "checking",
+    "amount": 89.0,
+    "name": "PAYLOFT SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1017",
+    "date": "2026-10-29",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5017"
+  },
+  {
+    "transaction_id": "tx1024",
+    "date": "2026-10-29",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5024"
+  },
+  {
+    "transaction_id": "tx1141",
+    "date": "2026-10-29",
+    "account_id": "checking",
+    "amount": 11157.44,
+    "name": "PAYLOFT PAYROLL 10/30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1021",
+    "date": "2026-10-30",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5021"
+  },
+  {
+    "transaction_id": "tx1026",
+    "date": "2026-10-30",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5026"
+  },
+  {
+    "transaction_id": "tx1029",
+    "date": "2026-10-30",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM DAVID BRANDT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5029"
+  },
+  {
+    "transaction_id": "tx1018",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5018"
+  },
+  {
+    "transaction_id": "tx1023",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": -1952.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5023"
+  },
+  {
+    "transaction_id": "tx1028",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": -1020.0,
+    "name": "ACH CREDIT PELL A",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5028"
+  },
+  {
+    "transaction_id": "tx1031",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5031"
+  },
+  {
+    "transaction_id": "tx1161",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1162",
+    "date": "2026-10-31",
+    "account_id": "checking",
+    "amount": 15.0,
+    "name": "MONTHLY SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1020",
+    "date": "2026-11-01",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5020"
+  },
+  {
+    "transaction_id": "tx1027",
+    "date": "2026-11-01",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "MOBILE CHECK DEP OSTROWSKI",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5027"
+  },
+  {
+    "transaction_id": "tx1030",
+    "date": "2026-11-01",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT PETRAKIS C",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5030"
+  },
+  {
+    "transaction_id": "tx1124",
+    "date": "2026-11-01",
+    "account_id": "checking",
+    "amount": 3150.0,
+    "name": "HALLOWAY ST PROPERTIES RENT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7001"
+  },
+  {
+    "transaction_id": "tx1163",
+    "date": "2026-11-01",
+    "account_id": "checking",
+    "amount": 42.0,
+    "name": "GOOGLE *WORKSPACE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1022",
+    "date": "2026-11-02",
+    "account_id": "checking",
+    "amount": -1656.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5022"
+  },
+  {
+    "transaction_id": "tx1032",
+    "date": "2026-11-02",
+    "account_id": "checking",
+    "amount": -840.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5032"
+  },
+  {
+    "transaction_id": "tx1164",
+    "date": "2026-11-03",
+    "account_id": "checking",
+    "amount": 249.0,
+    "name": "JOBBER SUBSCRIPTION",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1142",
+    "date": "2026-11-05",
+    "account_id": "checking",
+    "amount": 10751.73,
+    "name": "PAYLOFT PAYROLL 11/06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1200",
+    "date": "2026-11-06",
+    "account_id": "checking",
+    "amount": 128.75,
+    "name": "OFFICEMART #212",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1165",
+    "date": "2026-11-07",
+    "account_id": "checking",
+    "amount": 99.0,
+    "name": "INTUIT QUICKBOOKS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1136",
+    "date": "2026-11-10",
+    "account_id": "checking",
+    "amount": 135.0,
+    "name": "CLEARPATH SCREENING",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7015"
+  },
+  {
+    "transaction_id": "tx1166",
+    "date": "2026-11-10",
+    "account_id": "checking",
+    "amount": 300.0,
+    "name": "INDEED SPONSORED JOBS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1035",
+    "date": "2026-11-11",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5035"
+  },
+  {
+    "transaction_id": "tx1041",
+    "date": "2026-11-11",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5041"
+  },
+  {
+    "transaction_id": "tx1033",
+    "date": "2026-11-12",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5033"
+  },
+  {
+    "transaction_id": "tx1040",
+    "date": "2026-11-12",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5040"
+  },
+  {
+    "transaction_id": "tx1143",
+    "date": "2026-11-12",
+    "account_id": "checking",
+    "amount": 10751.73,
+    "name": "PAYLOFT PAYROLL 11/13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1167",
+    "date": "2026-11-12",
+    "account_id": "checking",
+    "amount": 20.0,
+    "name": "HUBSPOT STARTER",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1037",
+    "date": "2026-11-13",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5037"
+  },
+  {
+    "transaction_id": "tx1042",
+    "date": "2026-11-13",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5042"
+  },
+  {
+    "transaction_id": "tx1044",
+    "date": "2026-11-13",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM DAVID BRANDT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5044"
+  },
+  {
+    "transaction_id": "tx1034",
+    "date": "2026-11-14",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5034"
+  },
+  {
+    "transaction_id": "tx1039",
+    "date": "2026-11-14",
+    "account_id": "checking",
+    "amount": -1952.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5039"
+  },
+  {
+    "transaction_id": "tx1043",
+    "date": "2026-11-14",
+    "account_id": "checking",
+    "amount": -1020.0,
+    "name": "ACH CREDIT PELL A",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5043"
+  },
+  {
+    "transaction_id": "tx1046",
+    "date": "2026-11-14",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5046"
+  },
+  {
+    "transaction_id": "tx1036",
+    "date": "2026-11-15",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5036"
+  },
+  {
+    "transaction_id": "tx1045",
+    "date": "2026-11-15",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT PETRAKIS C",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5045"
+  },
+  {
+    "transaction_id": "tx1129",
+    "date": "2026-11-15",
+    "account_id": "checking",
+    "amount": 1480.0,
+    "name": "GARDEN MUTUAL INS PREM",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7006"
+  },
+  {
+    "transaction_id": "tx1168",
+    "date": "2026-11-15",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1038",
+    "date": "2026-11-16",
+    "account_id": "checking",
+    "amount": -1656.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5038"
+  },
+  {
+    "transaction_id": "tx1047",
+    "date": "2026-11-16",
+    "account_id": "checking",
+    "amount": -840.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5047"
+  },
+  {
+    "transaction_id": "tx1169",
+    "date": "2026-11-18",
+    "account_id": "checking",
+    "amount": 214.37,
+    "name": "VERITY WIRELESS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1210",
+    "date": "2026-11-18",
+    "account_id": "checking",
+    "amount": 410.0,
+    "name": "HADDAD BOOKKEEPING",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1144",
+    "date": "2026-11-19",
+    "account_id": "checking",
+    "amount": 10447.45,
+    "name": "PAYLOFT PAYROLL 11/20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1133",
+    "date": "2026-11-20",
+    "account_id": "checking",
+    "amount": 395.0,
+    "name": "KEYSTONE ASSURANCE",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7011"
+  },
+  {
+    "transaction_id": "tx1170",
+    "date": "2026-11-22",
+    "account_id": "checking",
+    "amount": 65.0,
+    "name": "SOMERVILLE PARKING AUTH",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1201",
+    "date": "2026-11-24",
+    "account_id": "checking",
+    "amount": 212.0,
+    "name": "SHOPRITE SOMERVILLE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1050",
+    "date": "2026-11-25",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5050"
+  },
+  {
+    "transaction_id": "tx1056",
+    "date": "2026-11-25",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5056"
+  },
+  {
+    "transaction_id": "tx1048",
+    "date": "2026-11-26",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5048"
+  },
+  {
+    "transaction_id": "tx1055",
+    "date": "2026-11-26",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5055"
+  },
+  {
+    "transaction_id": "tx1145",
+    "date": "2026-11-26",
+    "account_id": "checking",
+    "amount": 10447.45,
+    "name": "PAYLOFT PAYROLL 11/27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1052",
+    "date": "2026-11-27",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5052"
+  },
+  {
+    "transaction_id": "tx1057",
+    "date": "2026-11-27",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5057"
+  },
+  {
+    "transaction_id": "tx1058",
+    "date": "2026-11-27",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM DAVID BRANDT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5058"
+  },
+  {
+    "transaction_id": "tx1049",
+    "date": "2026-11-28",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5049"
+  },
+  {
+    "transaction_id": "tx1054",
+    "date": "2026-11-28",
+    "account_id": "checking",
+    "amount": -1952.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5054"
+  },
+  {
+    "transaction_id": "tx1060",
+    "date": "2026-11-28",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5060"
+  },
+  {
+    "transaction_id": "tx1115",
+    "date": "2026-11-28",
+    "account_id": "checking",
+    "amount": -4032.0,
+    "name": "ACH CREDIT LANTERN CARE NAV",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5115"
+  },
+  {
+    "transaction_id": "tx1171",
+    "date": "2026-11-28",
+    "account_id": "checking",
+    "amount": 89.0,
+    "name": "PAYLOFT SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1051",
+    "date": "2026-11-29",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5051"
+  },
+  {
+    "transaction_id": "tx1059",
+    "date": "2026-11-29",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT PETRAKIS C",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5059"
+  },
+  {
+    "transaction_id": "tx1053",
+    "date": "2026-11-30",
+    "account_id": "checking",
+    "amount": -1656.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5053"
+  },
+  {
+    "transaction_id": "tx1061",
+    "date": "2026-11-30",
+    "account_id": "checking",
+    "amount": -840.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5061"
+  },
+  {
+    "transaction_id": "tx1172",
+    "date": "2026-11-30",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1173",
+    "date": "2026-11-30",
+    "account_id": "checking",
+    "amount": 15.0,
+    "name": "MONTHLY SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1113",
+    "date": "2026-12-01",
+    "account_id": "checking",
+    "amount": -8662.5,
+    "name": "ACH CREDIT RARITAN VALLEY COMMUN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5113"
+  },
+  {
+    "transaction_id": "tx1125",
+    "date": "2026-12-01",
+    "account_id": "checking",
+    "amount": 3150.0,
+    "name": "HALLOWAY ST PROPERTIES RENT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7002"
+  },
+  {
+    "transaction_id": "tx1174",
+    "date": "2026-12-01",
+    "account_id": "checking",
+    "amount": 42.0,
+    "name": "GOOGLE *WORKSPACE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1146",
+    "date": "2026-12-03",
+    "account_id": "checking",
+    "amount": 11564.79,
+    "name": "PAYLOFT PAYROLL 12/04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1175",
+    "date": "2026-12-03",
+    "account_id": "checking",
+    "amount": 249.0,
+    "name": "JOBBER SUBSCRIPTION",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1176",
+    "date": "2026-12-07",
+    "account_id": "checking",
+    "amount": 99.0,
+    "name": "INTUIT QUICKBOOKS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1064",
+    "date": "2026-12-09",
+    "account_id": "checking",
+    "amount": -918.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5064"
+  },
+  {
+    "transaction_id": "tx1070",
+    "date": "2026-12-09",
+    "account_id": "checking",
+    "amount": -1428.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5070"
+  },
+  {
+    "transaction_id": "tx1062",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": -1428.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5062"
+  },
+  {
+    "transaction_id": "tx1069",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": -884.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5069"
+  },
+  {
+    "transaction_id": "tx1073",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": -2292.0,
+    "name": "ZELLE FROM NORA FITZGERALD",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5073"
+  },
+  {
+    "transaction_id": "tx1137",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": 90.0,
+    "name": "CLEARPATH SCREENING",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7016"
+  },
+  {
+    "transaction_id": "tx1147",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": 10812.59,
+    "name": "PAYLOFT PAYROLL 12/11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1177",
+    "date": "2026-12-10",
+    "account_id": "checking",
+    "amount": 300.0,
+    "name": "INDEED SPONSORED JOBS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1066",
+    "date": "2026-12-11",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5066"
+  },
+  {
+    "transaction_id": "tx1071",
+    "date": "2026-12-11",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5071"
+  },
+  {
+    "transaction_id": "tx1063",
+    "date": "2026-12-12",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5063"
+  },
+  {
+    "transaction_id": "tx1068",
+    "date": "2026-12-12",
+    "account_id": "checking",
+    "amount": -2020.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5068"
+  },
+  {
+    "transaction_id": "tx1074",
+    "date": "2026-12-12",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5074"
+  },
+  {
+    "transaction_id": "tx1178",
+    "date": "2026-12-12",
+    "account_id": "checking",
+    "amount": 20.0,
+    "name": "HUBSPOT STARTER",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1065",
+    "date": "2026-12-13",
+    "account_id": "checking",
+    "amount": -1428.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5065"
+  },
+  {
+    "transaction_id": "tx1072",
+    "date": "2026-12-13",
+    "account_id": "checking",
+    "amount": -1428.0,
+    "name": "ACH CREDIT PETRAKIS C",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5072"
+  },
+  {
+    "transaction_id": "tx1067",
+    "date": "2026-12-14",
+    "account_id": "checking",
+    "amount": -1724.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5067"
+  },
+  {
+    "transaction_id": "tx1075",
+    "date": "2026-12-14",
+    "account_id": "checking",
+    "amount": -908.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5075"
+  },
+  {
+    "transaction_id": "tx1202",
+    "date": "2026-12-14",
+    "account_id": "checking",
+    "amount": 342.6,
+    "name": "CRAFTBARN #22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1130",
+    "date": "2026-12-15",
+    "account_id": "checking",
+    "amount": 1480.0,
+    "name": "GARDEN MUTUAL INS PREM",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7007"
+  },
+  {
+    "transaction_id": "tx1179",
+    "date": "2026-12-15",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1114",
+    "date": "2026-12-16",
+    "account_id": "checking",
+    "amount": -7293.0,
+    "name": "ACH CREDIT CROSSROADS CARE MGMT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5114"
+  },
+  {
+    "transaction_id": "tx1148",
+    "date": "2026-12-17",
+    "account_id": "checking",
+    "amount": 9798.32,
+    "name": "PAYLOFT PAYROLL 12/18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1180",
+    "date": "2026-12-18",
+    "account_id": "checking",
+    "amount": 214.37,
+    "name": "VERITY WIRELESS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1203",
+    "date": "2026-12-18",
+    "account_id": "checking",
+    "amount": 480.0,
+    "name": "GIANNI'S CATERING",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1134",
+    "date": "2026-12-20",
+    "account_id": "checking",
+    "amount": 395.0,
+    "name": "KEYSTONE ASSURANCE",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7012"
+  },
+  {
+    "transaction_id": "tx1211",
+    "date": "2026-12-21",
+    "account_id": "checking",
+    "amount": 410.0,
+    "name": "HADDAD BOOKKEEPING",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1181",
+    "date": "2026-12-22",
+    "account_id": "checking",
+    "amount": 65.0,
+    "name": "SOMERVILLE PARKING AUTH",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1078",
+    "date": "2026-12-23",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5078"
+  },
+  {
+    "transaction_id": "tx1084",
+    "date": "2026-12-23",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5084"
+  },
+  {
+    "transaction_id": "tx1076",
+    "date": "2026-12-24",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5076"
+  },
+  {
+    "transaction_id": "tx1083",
+    "date": "2026-12-24",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5083"
+  },
+  {
+    "transaction_id": "tx1149",
+    "date": "2026-12-24",
+    "account_id": "checking",
+    "amount": 9798.32,
+    "name": "PAYLOFT PAYROLL 12/25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1080",
+    "date": "2026-12-25",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5080"
+  },
+  {
+    "transaction_id": "tx1085",
+    "date": "2026-12-25",
+    "account_id": "checking",
+    "amount": -1186.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5085"
+  },
+  {
+    "transaction_id": "tx1077",
+    "date": "2026-12-26",
+    "account_id": "checking",
+    "amount": -1112.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5077"
+  },
+  {
+    "transaction_id": "tx1082",
+    "date": "2026-12-26",
+    "account_id": "checking",
+    "amount": -1952.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5082"
+  },
+  {
+    "transaction_id": "tx1086",
+    "date": "2026-12-26",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "MOBILE CHECK DEP CASTELLANO",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5086"
+  },
+  {
+    "transaction_id": "tx1079",
+    "date": "2026-12-27",
+    "account_id": "checking",
+    "amount": -1360.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5079"
+  },
+  {
+    "transaction_id": "tx1118",
+    "date": "2026-12-27",
+    "account_id": "checking",
+    "amount": -4224.0,
+    "name": "ACH CREDIT LANTERN CARE NAV",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5118"
+  },
+  {
+    "transaction_id": "tx1081",
+    "date": "2026-12-28",
+    "account_id": "checking",
+    "amount": -1656.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5081"
+  },
+  {
+    "transaction_id": "tx1087",
+    "date": "2026-12-28",
+    "account_id": "checking",
+    "amount": -840.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5087"
+  },
+  {
+    "transaction_id": "tx1182",
+    "date": "2026-12-28",
+    "account_id": "checking",
+    "amount": 89.0,
+    "name": "PAYLOFT SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1116",
+    "date": "2026-12-30",
+    "account_id": "checking",
+    "amount": -8347.5,
+    "name": "ACH CREDIT RARITAN VALLEY COMMUN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5116"
+  },
+  {
+    "transaction_id": "tx1150",
+    "date": "2026-12-31",
+    "account_id": "checking",
+    "amount": 10739.12,
+    "name": "PAYLOFT PAYROLL 01/01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1183",
+    "date": "2026-12-31",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1184",
+    "date": "2026-12-31",
+    "account_id": "checking",
+    "amount": 15.0,
+    "name": "MONTHLY SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1126",
+    "date": "2027-01-01",
+    "account_id": "checking",
+    "amount": 3150.0,
+    "name": "HALLOWAY ST PROPERTIES RENT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7003"
+  },
+  {
+    "transaction_id": "tx1185",
+    "date": "2027-01-01",
+    "account_id": "checking",
+    "amount": 42.0,
+    "name": "GOOGLE *WORKSPACE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1186",
+    "date": "2027-01-03",
+    "account_id": "checking",
+    "amount": 249.0,
+    "name": "JOBBER SUBSCRIPTION",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1090",
+    "date": "2027-01-06",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5090"
+  },
+  {
+    "transaction_id": "tx1096",
+    "date": "2027-01-06",
+    "account_id": "checking",
+    "amount": -1508.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5096"
+  },
+  {
+    "transaction_id": "tx1098",
+    "date": "2027-01-06",
+    "account_id": "checking",
+    "amount": -2266.0,
+    "name": "ZELLE FROM MARK ALBERS",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5098"
+  },
+  {
+    "transaction_id": "tx1088",
+    "date": "2027-01-07",
+    "account_id": "checking",
+    "amount": -1508.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5088"
+  },
+  {
+    "transaction_id": "tx1095",
+    "date": "2027-01-07",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5095"
+  },
+  {
+    "transaction_id": "tx1151",
+    "date": "2027-01-07",
+    "account_id": "checking",
+    "amount": 10739.12,
+    "name": "PAYLOFT PAYROLL 01/08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1187",
+    "date": "2027-01-07",
+    "account_id": "checking",
+    "amount": 99.0,
+    "name": "INTUIT QUICKBOOKS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1092",
+    "date": "2027-01-08",
+    "account_id": "checking",
+    "amount": -964.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5092"
+  },
+  {
+    "transaction_id": "tx1097",
+    "date": "2027-01-08",
+    "account_id": "checking",
+    "amount": -1344.0,
+    "name": "MOBILE CHECK DEP CORCORAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5097"
+  },
+  {
+    "transaction_id": "tx1089",
+    "date": "2027-01-09",
+    "account_id": "checking",
+    "amount": -1268.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5089"
+  },
+  {
+    "transaction_id": "tx1094",
+    "date": "2027-01-09",
+    "account_id": "checking",
+    "amount": -2116.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5094"
+  },
+  {
+    "transaction_id": "tx1091",
+    "date": "2027-01-10",
+    "account_id": "checking",
+    "amount": -1508.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5091"
+  },
+  {
+    "transaction_id": "tx1138",
+    "date": "2027-01-10",
+    "account_id": "checking",
+    "amount": 225.0,
+    "name": "CLEARPATH SCREENING",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7017"
+  },
+  {
+    "transaction_id": "tx1188",
+    "date": "2027-01-10",
+    "account_id": "checking",
+    "amount": 300.0,
+    "name": "INDEED SPONSORED JOBS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1093",
+    "date": "2027-01-11",
+    "account_id": "checking",
+    "amount": -1812.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5093"
+  },
+  {
+    "transaction_id": "tx1099",
+    "date": "2027-01-11",
+    "account_id": "checking",
+    "amount": -848.0,
+    "name": "ACH CREDIT DUNLEAVY M",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5099"
+  },
+  {
+    "transaction_id": "tx1189",
+    "date": "2027-01-12",
+    "account_id": "checking",
+    "amount": 20.0,
+    "name": "HUBSPOT STARTER",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1204",
+    "date": "2027-01-12",
+    "account_id": "checking",
+    "amount": 74.15,
+    "name": "OFFICEMART #212",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1117",
+    "date": "2027-01-14",
+    "account_id": "checking",
+    "amount": -6864.0,
+    "name": "ACH CREDIT CROSSROADS CARE MGMT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5117"
+  },
+  {
+    "transaction_id": "tx1152",
+    "date": "2027-01-14",
+    "account_id": "checking",
+    "amount": 9548.32,
+    "name": "PAYLOFT PAYROLL 01/15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1131",
+    "date": "2027-01-15",
+    "account_id": "checking",
+    "amount": 1480.0,
+    "name": "GARDEN MUTUAL INS PREM",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7008"
+  },
+  {
+    "transaction_id": "tx1190",
+    "date": "2027-01-15",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1191",
+    "date": "2027-01-18",
+    "account_id": "checking",
+    "amount": 214.37,
+    "name": "VERITY WIRELESS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1208",
+    "date": "2027-01-19",
+    "account_id": "checking",
+    "amount": 410.0,
+    "name": "HADDAD BOOKKEEPING",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1102",
+    "date": "2027-01-20",
+    "account_id": "checking",
+    "amount": -864.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5102"
+  },
+  {
+    "transaction_id": "tx1135",
+    "date": "2027-01-20",
+    "account_id": "checking",
+    "amount": 395.0,
+    "name": "KEYSTONE ASSURANCE",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7013"
+  },
+  {
+    "transaction_id": "tx1100",
+    "date": "2027-01-21",
+    "account_id": "checking",
+    "amount": -1440.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5100"
+  },
+  {
+    "transaction_id": "tx1107",
+    "date": "2027-01-21",
+    "account_id": "checking",
+    "amount": -816.0,
+    "name": "ACH CREDIT HALVORSEN G",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5107"
+  },
+  {
+    "transaction_id": "tx1109",
+    "date": "2027-01-21",
+    "account_id": "checking",
+    "amount": -1038.0,
+    "name": "ZELLE FROM VERA LINDQVIST",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5109"
+  },
+  {
+    "transaction_id": "tx1153",
+    "date": "2027-01-21",
+    "account_id": "checking",
+    "amount": 9548.32,
+    "name": "PAYLOFT PAYROLL 01/22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1104",
+    "date": "2027-01-22",
+    "account_id": "checking",
+    "amount": -864.0,
+    "name": "ZELLE FROM LINDA HADDOCK",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5104"
+  },
+  {
+    "transaction_id": "tx1108",
+    "date": "2027-01-22",
+    "account_id": "checking",
+    "amount": -1254.0,
+    "name": "MOBILE CHECK DEP CORCORAN CK 4471",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5108"
+  },
+  {
+    "transaction_id": "tx1192",
+    "date": "2027-01-22",
+    "account_id": "checking",
+    "amount": 65.0,
+    "name": "SOMERVILLE PARKING AUTH",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1101",
+    "date": "2027-01-23",
+    "account_id": "checking",
+    "amount": -1176.0,
+    "name": "MOBILE CHECK DEP LEWIS H",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5101"
+  },
+  {
+    "transaction_id": "tx1106",
+    "date": "2027-01-23",
+    "account_id": "checking",
+    "amount": -2064.0,
+    "name": "ACH CREDIT MOSS FAMILY TR",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5106"
+  },
+  {
+    "transaction_id": "tx1103",
+    "date": "2027-01-24",
+    "account_id": "checking",
+    "amount": -1440.0,
+    "name": "ACH CREDIT BRENNAN K",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5103"
+  },
+  {
+    "transaction_id": "tx1105",
+    "date": "2027-01-25",
+    "account_id": "checking",
+    "amount": -1752.0,
+    "name": "MOBILE CHECK DEP ALBRIGHT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5105"
+  },
+  {
+    "transaction_id": "tx1121",
+    "date": "2027-01-26",
+    "account_id": "checking",
+    "amount": 1254.0,
+    "name": "RETURNED DEPOSIT ITEM CK 4471 NSF",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1122",
+    "date": "2027-01-26",
+    "account_id": "checking",
+    "amount": 12.0,
+    "name": "RETURNED ITEM FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1154",
+    "date": "2027-01-28",
+    "account_id": "checking",
+    "amount": 9548.32,
+    "name": "PAYLOFT PAYROLL 01/29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1193",
+    "date": "2027-01-28",
+    "account_id": "checking",
+    "amount": 89.0,
+    "name": "PAYLOFT SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1120",
+    "date": "2027-01-30",
+    "account_id": "checking",
+    "amount": -4224.0,
+    "name": "ACH CREDIT LANTERN CARE NAV",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5120"
+  },
+  {
+    "transaction_id": "tx1194",
+    "date": "2027-01-31",
+    "account_id": "checking",
+    "amount": 1500.0,
+    "name": "TRANSFER TO OWNER - R KOWALCZYK",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1195",
+    "date": "2027-01-31",
+    "account_id": "checking",
+    "amount": 15.0,
+    "name": "MONTHLY SERVICE FEE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1127",
+    "date": "2027-02-01",
+    "account_id": "checking",
+    "amount": 3150.0,
+    "name": "HALLOWAY ST PROPERTIES RENT",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "7004"
+  },
+  {
+    "transaction_id": "tx1196",
+    "date": "2027-02-01",
+    "account_id": "checking",
+    "amount": 42.0,
+    "name": "GOOGLE *WORKSPACE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1119",
+    "date": "2027-02-02",
+    "account_id": "checking",
+    "amount": -9229.5,
+    "name": "ACH CREDIT RARITAN VALLEY COMMUN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5119"
+  },
+  {
+    "transaction_id": "tx1205",
+    "date": "2027-02-02",
+    "account_id": "checking",
+    "amount": 34.18,
+    "name": "HILLSBOROUGH HARDWARE",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1111",
+    "date": "2027-02-03",
+    "account_id": "checking",
+    "amount": -864.0,
+    "name": "ZELLE FROM SUSAN KESSLER",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5111"
+  },
+  {
+    "transaction_id": "tx1112",
+    "date": "2027-02-03",
+    "account_id": "checking",
+    "amount": -1440.0,
+    "name": "ZELLE FROM PAUL FELDMAN",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5112"
+  },
+  {
+    "transaction_id": "tx1197",
+    "date": "2027-02-03",
+    "account_id": "checking",
+    "amount": 249.0,
+    "name": "JOBBER SUBSCRIPTION",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1110",
+    "date": "2027-02-04",
+    "account_id": "checking",
+    "amount": -1440.0,
+    "name": "ACH CREDIT WHITCOMBE T",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "5110"
+  },
+  {
+    "transaction_id": "tx1155",
+    "date": "2027-02-04",
+    "account_id": "checking",
+    "amount": 9652.49,
+    "name": "PAYLOFT PAYROLL 02/05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1123",
+    "date": "2027-02-05",
+    "account_id": "checking",
+    "amount": -1176.0,
+    "name": "ZELLE FROM MONIQUE OKAFOR-LEWIS",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1206",
+    "date": "2027-02-05",
+    "account_id": "checking",
+    "amount": 86.4,
+    "name": "CRAFTBARN #22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "tx1198",
+    "date": "2027-02-07",
+    "account_id": "checking",
+    "amount": 99.0,
+    "name": "INTUIT QUICKBOOKS",
+    "iso_currency_code": "USD",
+    "pending": false
+  }
+]

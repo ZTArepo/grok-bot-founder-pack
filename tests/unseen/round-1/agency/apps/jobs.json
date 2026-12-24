@@ -1,0 +1,1102 @@
+[
+ {
+  "id": "J1",
+  "jobNumber": 2401,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "1",
+   "name": "Hill Country Credit Union"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 10500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "1",
+     "invoiceNumber": "1101"
+    },
+    {
+     "id": "16",
+     "invoiceNumber": "1116"
+    },
+    {
+     "id": "34",
+     "invoiceNumber": "1134"
+    },
+    {
+     "id": "58",
+     "invoiceNumber": "1158"
+    },
+    {
+     "id": "78",
+     "invoiceNumber": "1178"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 50 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 38.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J2",
+  "jobNumber": 2402,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "2",
+   "name": "Comal River Outfitters"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 6000,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "2",
+     "invoiceNumber": "1102"
+    },
+    {
+     "id": "17",
+     "invoiceNumber": "1117"
+    },
+    {
+     "id": "35",
+     "invoiceNumber": "1135"
+    },
+    {
+     "id": "59",
+     "invoiceNumber": "1159"
+    },
+    {
+     "id": "79",
+     "invoiceNumber": "1179"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 40 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 31.5 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J3",
+  "jobNumber": 2403,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "3",
+   "name": "Larkspur Dental Studio"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 4200,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "3",
+     "invoiceNumber": "1103"
+    },
+    {
+     "id": "18",
+     "invoiceNumber": "1118"
+    },
+    {
+     "id": "36",
+     "invoiceNumber": "1136"
+    },
+    {
+     "id": "60",
+     "invoiceNumber": "1160"
+    },
+    {
+     "id": "80",
+     "invoiceNumber": "1180"
+    },
+    {
+     "id": "90",
+     "invoiceNumber": "1190"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 28 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 22.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J4",
+  "jobNumber": 2404,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "4",
+   "name": "Medina Valley Coffee Roasters"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 2500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "4",
+     "invoiceNumber": "1104"
+    },
+    {
+     "id": "19",
+     "invoiceNumber": "1119"
+    },
+    {
+     "id": "37",
+     "invoiceNumber": "1137"
+    },
+    {
+     "id": "61",
+     "invoiceNumber": "1161"
+    },
+    {
+     "id": "81",
+     "invoiceNumber": "1181"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 17 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 15.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J5",
+  "jobNumber": 2405,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "5",
+   "name": "Alamo Heights Orthodontics"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 3600,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "5",
+     "invoiceNumber": "1105"
+    },
+    {
+     "id": "20",
+     "invoiceNumber": "1120"
+    },
+    {
+     "id": "38",
+     "invoiceNumber": "1138"
+    },
+    {
+     "id": "62",
+     "invoiceNumber": "1162"
+    },
+    {
+     "id": "82",
+     "invoiceNumber": "1182"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 24 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 24.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J6",
+  "jobNumber": 2406,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "6",
+   "name": "Bandera Ranch Supply"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 7500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "6",
+     "invoiceNumber": "1106"
+    },
+    {
+     "id": "21",
+     "invoiceNumber": "1121"
+    },
+    {
+     "id": "39",
+     "invoiceNumber": "1139"
+    },
+    {
+     "id": "63",
+     "invoiceNumber": "1163"
+    },
+    {
+     "id": "83",
+     "invoiceNumber": "1183"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 34 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 33.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J7",
+  "jobNumber": 2407,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "7",
+   "name": "Guadalupe Health Partners"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 9000,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "7",
+     "invoiceNumber": "1107"
+    },
+    {
+     "id": "22",
+     "invoiceNumber": "1122"
+    },
+    {
+     "id": "40",
+     "invoiceNumber": "1140"
+    },
+    {
+     "id": "46",
+     "invoiceNumber": "1146"
+    },
+    {
+     "id": "64",
+     "invoiceNumber": "1164"
+    },
+    {
+     "id": "84",
+     "invoiceNumber": "1184"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 40 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 52.5 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J8",
+  "jobNumber": 2408,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "8",
+   "name": "Cibolo Creek Brewing"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 4500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "8",
+     "invoiceNumber": "1108"
+    },
+    {
+     "id": "23",
+     "invoiceNumber": "1123"
+    },
+    {
+     "id": "41",
+     "invoiceNumber": "1141"
+    },
+    {
+     "id": "65",
+     "invoiceNumber": "1165"
+    },
+    {
+     "id": "85",
+     "invoiceNumber": "1185"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 30 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 29.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J9",
+  "jobNumber": 2409,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "9",
+   "name": "Mission Reach Realty"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 3200,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "9",
+     "invoiceNumber": "1109"
+    },
+    {
+     "id": "24",
+     "invoiceNumber": "1124"
+    },
+    {
+     "id": "42",
+     "invoiceNumber": "1142"
+    },
+    {
+     "id": "66",
+     "invoiceNumber": "1166"
+    },
+    {
+     "id": "86",
+     "invoiceNumber": "1186"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 21 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 20.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J10",
+  "jobNumber": 2410,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "10",
+   "name": "Leon Springs Veterinary"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 2800,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "10",
+     "invoiceNumber": "1110"
+    },
+    {
+     "id": "25",
+     "invoiceNumber": "1125"
+    },
+    {
+     "id": "43",
+     "invoiceNumber": "1143"
+    },
+    {
+     "id": "67",
+     "invoiceNumber": "1167"
+    },
+    {
+     "id": "87",
+     "invoiceNumber": "1187"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 19 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 17.0 hrs (Toggl export 10/1, WP). Adoption-day flyer (Oct) done inside retainer hours."
+ },
+ {
+  "id": "J11",
+  "jobNumber": 2411,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "11",
+   "name": "Stonebridge Senior Living"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 9500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "11",
+     "invoiceNumber": "1111"
+    },
+    {
+     "id": "26",
+     "invoiceNumber": "1126"
+    },
+    {
+     "id": "44",
+     "invoiceNumber": "1144"
+    },
+    {
+     "id": "68",
+     "invoiceNumber": "1168"
+    },
+    {
+     "id": "88",
+     "invoiceNumber": "1188"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 44 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 41.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J12",
+  "jobNumber": 2412,
+  "title": "Monthly retainer",
+  "client": {
+   "id": "12",
+   "name": "Kerrville Arts Council"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-06-01T14:00:00Z",
+  "completedAt": null,
+  "total": 2000,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "12",
+     "invoiceNumber": "1112"
+    },
+    {
+     "id": "27",
+     "invoiceNumber": "1127"
+    },
+    {
+     "id": "45",
+     "invoiceNumber": "1145"
+    },
+    {
+     "id": "69",
+     "invoiceNumber": "1169"
+    },
+    {
+     "id": "89",
+     "invoiceNumber": "1189"
+    }
+   ]
+  },
+  "instructions": "Recurring monthly retainer, 14 hrs/mo cap. Overage at $150/hr goes on next month's invoice. Sept logged 13.0 hrs (Toggl export 10/1, WP)."
+ },
+ {
+  "id": "J13",
+  "jobNumber": 2413,
+  "title": "Website refresh (5 pages)",
+  "client": {
+   "id": "17",
+   "name": "Boerne Family Chiropractic"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-06-08T14:00:00Z",
+  "completedAt": "2026-07-24T22:00:00Z",
+  "total": 12000,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "13",
+     "invoiceNumber": "1113"
+    },
+    {
+     "id": "32",
+     "invoiceNumber": "1132"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J14",
+  "jobNumber": 2414,
+  "title": "Holiday gift box packaging (3 SKUs)",
+  "client": {
+   "id": "18",
+   "name": "Castroville Pecan Co."
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-07-06T14:00:00Z",
+  "completedAt": "2026-08-21T22:00:00Z",
+  "total": 7200,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "28",
+     "invoiceNumber": "1128"
+    },
+    {
+     "id": "54",
+     "invoiceNumber": "1154"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J15",
+  "jobNumber": 2415,
+  "title": "Brand identity - Starter",
+  "client": {
+   "id": "19",
+   "name": "Helotes Hardware & Feed"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-06-15T14:00:00Z",
+  "completedAt": "2026-08-07T22:00:00Z",
+  "total": 6500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "14",
+     "invoiceNumber": "1114"
+    },
+    {
+     "id": "48",
+     "invoiceNumber": "1148"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J16",
+  "jobNumber": 2416,
+  "title": "Print collateral (4 pieces)",
+  "client": {
+   "id": "20",
+   "name": "Seguin Auto Glass"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-07-13T14:00:00Z",
+  "completedAt": "2026-07-31T22:00:00Z",
+  "total": 3800,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "47",
+     "invoiceNumber": "1147"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J17",
+  "jobNumber": 2417,
+  "title": "Lodge photography + web gallery",
+  "client": {
+   "id": "21",
+   "name": "Blanco River Lodge"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-03T14:00:00Z",
+  "completedAt": "2026-08-14T22:00:00Z",
+  "total": 3400,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "49",
+     "invoiceNumber": "1149"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J18",
+  "jobNumber": 2418,
+  "title": "Social launch kit",
+  "client": {
+   "id": "22",
+   "name": "Southtown Yoga Collective"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-10T14:00:00Z",
+  "completedAt": "2026-08-28T22:00:00Z",
+  "total": 2950,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "57",
+     "invoiceNumber": "1157"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J19",
+  "jobNumber": 2419,
+  "title": "Product catalog (48 pp)",
+  "client": {
+   "id": "23",
+   "name": "Lockhart Pit Supply Co."
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-07-20T14:00:00Z",
+  "completedAt": "2026-09-18T22:00:00Z",
+  "total": 9800,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "29",
+     "invoiceNumber": "1129"
+    },
+    {
+     "id": "74",
+     "invoiceNumber": "1174"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J20",
+  "jobNumber": 2420,
+  "title": "Website (5 pages)",
+  "client": {
+   "id": "24",
+   "name": "Schertz Pediatric Therapy"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-03T14:00:00Z",
+  "completedAt": "2026-10-02T22:00:00Z",
+  "total": 12000,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "33",
+     "invoiceNumber": "1133"
+    },
+    {
+     "id": "93",
+     "invoiceNumber": "1193"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J21",
+  "jobNumber": 2421,
+  "title": "Vehicle wrap design",
+  "client": {
+   "id": "25",
+   "name": "Windcrest Fleet Service"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-09-01T14:00:00Z",
+  "completedAt": "2026-09-11T22:00:00Z",
+  "total": 2400,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "73",
+     "invoiceNumber": "1173"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J22",
+  "jobNumber": 2422,
+  "title": "Brand identity - Full",
+  "client": {
+   "id": "26",
+   "name": "Tobin Hill Bike Works"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-06-22T14:00:00Z",
+  "completedAt": "2026-09-04T22:00:00Z",
+  "total": 14500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "15",
+     "invoiceNumber": "1115"
+    },
+    {
+     "id": "72",
+     "invoiceNumber": "1172"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J23",
+  "jobNumber": 2423,
+  "title": "Bilingual clinic flyers (6 pieces)",
+  "client": {
+   "id": "28",
+   "name": "Converse Community Clinic"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-24T14:00:00Z",
+  "completedAt": "2026-09-25T22:00:00Z",
+  "total": 5700,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "53",
+     "invoiceNumber": "1153"
+    },
+    {
+     "id": "77",
+     "invoiceNumber": "1177"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J24",
+  "jobNumber": 2424,
+  "title": "2025 annual report design",
+  "client": {
+   "id": "29",
+   "name": "Frio County Ag Lending"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-07-27T14:00:00Z",
+  "completedAt": "2026-09-30T22:00:00Z",
+  "total": 13800,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "31",
+     "invoiceNumber": "1131"
+    },
+    {
+     "id": "91",
+     "invoiceNumber": "1191"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J25",
+  "jobNumber": 2425,
+  "title": "Showroom photography - half day",
+  "client": {
+   "id": "30",
+   "name": "Navarro Tile & Stone"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-18T14:00:00Z",
+  "completedAt": "2026-08-18T22:00:00Z",
+  "total": 1150,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "50",
+     "invoiceNumber": "1150"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J26",
+  "jobNumber": 2426,
+  "title": "Event menu set design",
+  "client": {
+   "id": "14",
+   "name": "Mission Bake House Catering"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-09-14T14:00:00Z",
+  "completedAt": "2026-09-25T22:00:00Z",
+  "total": 2850,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "76",
+     "invoiceNumber": "1176"
+    }
+   ]
+  },
+  "instructions": ""
+ },
+ {
+  "id": "J27",
+  "jobNumber": 2427,
+  "title": "Listing video + drone add-on",
+  "client": {
+   "id": "9",
+   "name": "Mission Reach Realty"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-08-11T14:00:00Z",
+  "completedAt": "2026-08-21T22:00:00Z",
+  "total": 3150,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "52",
+     "invoiceNumber": "1152"
+    }
+   ]
+  },
+  "instructions": "60-sec listing video + drone add-on ($350)."
+ },
+ {
+  "id": "J28",
+  "jobNumber": 2428,
+  "title": "Recruitment video (90 sec)",
+  "client": {
+   "id": "11",
+   "name": "Stonebridge Senior Living"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-07-27T14:00:00Z",
+  "completedAt": "2026-08-26T22:00:00Z",
+  "total": 8400,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "30",
+     "invoiceNumber": "1130"
+    },
+    {
+     "id": "55",
+     "invoiceNumber": "1155"
+    }
+   ]
+  },
+  "instructions": "Delivered 8/26. Client flagged consent issue on two residents 9/24, recut scheduled (see recut job)."
+ },
+ {
+  "id": "J29",
+  "jobNumber": 2429,
+  "title": "Taproom menu + signage system",
+  "client": {
+   "id": "8",
+   "name": "Cibolo Creek Brewing"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-09-21T14:00:00Z",
+  "completedAt": "2026-10-06T22:00:00Z",
+  "total": 4200,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "94",
+     "invoiceNumber": "1194"
+    }
+   ]
+  },
+  "instructions": "Menu (3 panels), 6 signs, chalkboard templates. Quote accepted 9/18 at $4,200."
+ },
+ {
+  "id": "J30",
+  "jobNumber": 2430,
+  "title": "Fall awareness campaign",
+  "client": {
+   "id": "16",
+   "name": "Sunset Ridge Home Health"
+  },
+  "jobStatus": "archived",
+  "startAt": "2026-09-01T14:00:00Z",
+  "completedAt": "2026-10-12T22:00:00Z",
+  "total": 11500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "56",
+     "invoiceNumber": "1156"
+    },
+    {
+     "id": "95",
+     "invoiceNumber": "1195"
+    }
+   ]
+  },
+  "instructions": "Fixed fee $11,500: 12 static + 6 animated social ads, landing page copy, 1 email. Wrapped 10/12."
+ },
+ {
+  "id": "J31",
+  "jobNumber": 2431,
+  "title": "Holiday direct mailer",
+  "client": {
+   "id": "1",
+   "name": "Hill Country Credit Union"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-10-01T14:00:00Z",
+  "completedAt": null,
+  "total": 6800,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "75",
+     "invoiceNumber": "1175"
+    }
+   ]
+  },
+  "instructions": "18,000 households via Lone Star Mailing. Concept B approved 10/7. Proofs to Dana Whitfield."
+ },
+ {
+  "id": "J32",
+  "jobNumber": 2432,
+  "title": "Website redesign (8 pages)",
+  "client": {
+   "id": "5",
+   "name": "Alamo Heights Orthodontics"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-09-08T14:00:00Z",
+  "completedAt": null,
+  "total": 14550,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "70",
+     "invoiceNumber": "1170"
+    }
+   ]
+  },
+  "instructions": "Launch Oct 30 per SOW. Homepage + interior designs sent 9/25, waiting on client approval. Dev (Holloway) on hold for sign-off."
+ },
+ {
+  "id": "J33",
+  "jobNumber": 2433,
+  "title": "Fall catalog design (32 pp)",
+  "client": {
+   "id": "6",
+   "name": "Bandera Ranch Supply"
+  },
+  "jobStatus": "requires_invoicing",
+  "startAt": "2026-08-24T14:00:00Z",
+  "completedAt": "2026-10-09T21:00:00Z",
+  "total": 7600,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "51",
+     "invoiceNumber": "1151"
+    }
+   ]
+  },
+  "instructions": "Final files delivered 10/9."
+ },
+ {
+  "id": "J34",
+  "jobNumber": 2434,
+  "title": "Holiday packaging (4 SKUs)",
+  "client": {
+   "id": "13",
+   "name": "Mission Bakehouse"
+  },
+  "jobStatus": "requires_invoicing",
+  "startAt": "2026-09-08T14:00:00Z",
+  "completedAt": "2026-10-13T20:00:00Z",
+  "total": 9600,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "71",
+     "invoiceNumber": "1171"
+    }
+   ]
+  },
+  "instructions": "4 SKUs at $2,400. Client approved 10/13. Release print files once final invoice is out."
+ },
+ {
+  "id": "J35",
+  "jobNumber": 2435,
+  "title": "Adoption-day flyer",
+  "client": {
+   "id": "10",
+   "name": "Leon Springs Veterinary"
+  },
+  "jobStatus": "requires_invoicing",
+  "startAt": "2026-10-05T14:00:00Z",
+  "completedAt": "2026-10-08T21:00:00Z",
+  "total": 950,
+  "invoices": {
+   "nodes": []
+  },
+  "instructions": "Covered under monthly retainer hours - do not invoice separately (JO 9/30)."
+ },
+ {
+  "id": "J36",
+  "jobNumber": 2436,
+  "title": "Brand identity - Full",
+  "client": {
+   "id": "15",
+   "name": "Hondo Creek Winery"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-10-07T14:00:00Z",
+  "completedAt": null,
+  "total": 14500,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "92",
+     "invoiceNumber": "1192"
+    }
+   ]
+  },
+  "instructions": "Kickoff 10/7 done. Moodboards in progress, presentation 10/28."
+ },
+ {
+  "id": "J37",
+  "jobNumber": 2437,
+  "title": "Recruitment video recut (no charge)",
+  "client": {
+   "id": "11",
+   "name": "Stonebridge Senior Living"
+  },
+  "jobStatus": "upcoming",
+  "startAt": "2026-10-26T14:00:00Z",
+  "completedAt": null,
+  "total": 0,
+  "invoices": {
+   "nodes": []
+  },
+  "instructions": "Recut with consented footage only. Tom, edit bay Oct 26-29. Deliver for client approval by Oct 30."
+ },
+ {
+  "id": "J38",
+  "jobNumber": 2438,
+  "title": "Gala opener animation",
+  "client": {
+   "id": "12",
+   "name": "Kerrville Arts Council"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-09-28T14:00:00Z",
+  "completedAt": null,
+  "total": 4600,
+  "invoices": {
+   "nodes": []
+  },
+  "instructions": "45-sec opener for the Feb gala. Dario Fuentes animating. Bill on delivery (under $5k). Due Nov 5."
+ },
+ {
+  "id": "J39",
+  "jobNumber": 2439,
+  "title": "Listing brochure template",
+  "client": {
+   "id": "9",
+   "name": "Mission Reach Realty"
+  },
+  "jobStatus": "active",
+  "startAt": "2026-10-01T14:00:00Z",
+  "completedAt": null,
+  "total": 1900,
+  "invoices": {
+   "nodes": []
+  },
+  "instructions": "InDesign template + 2 sample listings. Due date per client."
+ },
+ {
+  "id": "J40",
+  "jobNumber": 2440,
+  "title": "Spring release campaign",
+  "client": {
+   "id": "8",
+   "name": "Cibolo Creek Brewing"
+  },
+  "jobStatus": "upcoming",
+  "startAt": "2026-11-02T14:00:00Z",
+  "completedAt": null,
+  "total": 12400,
+  "invoices": {
+   "nodes": [
+    {
+     "id": "96",
+     "invoiceNumber": "1196"
+    }
+   ]
+  },
+  "instructions": "SOW signed 10/14. Start once deposit clears."
+ }
+]

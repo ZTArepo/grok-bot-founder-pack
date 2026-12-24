@@ -1,0 +1,422 @@
+[
+  {
+    "id": "cal411",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-10T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-10T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal412",
+    "summary": "Shop sell-through",
+    "start": {
+      "dateTime": "2026-08-10T13:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-10T13:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal413",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-11T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-11T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal414",
+    "summary": "Fit samples / Rae",
+    "start": {
+      "dateTime": "2026-08-11T10:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-11T10:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal415",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-12T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-12T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal416",
+    "summary": "Postage run review",
+    "start": {
+      "dateTime": "2026-08-12T16:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-12T16:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal417",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-13T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-13T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal418",
+    "summary": "Returns with Dex",
+    "start": {
+      "dateTime": "2026-08-13T14:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-13T14:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal419",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-14T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-14T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal420",
+    "summary": "Books to Paz",
+    "start": {
+      "dateTime": "2026-08-14T11:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-14T11:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal421",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-17T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-17T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal422",
+    "summary": "Shop sell-through",
+    "start": {
+      "dateTime": "2026-08-17T13:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-17T13:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal423",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-18T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-18T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal424",
+    "summary": "Fit samples / Rae",
+    "start": {
+      "dateTime": "2026-08-18T10:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-18T10:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal425",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-19T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-19T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal426",
+    "summary": "Postage run review",
+    "start": {
+      "dateTime": "2026-08-19T16:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-19T16:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal427",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-20T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-20T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal428",
+    "summary": "Returns with Dex",
+    "start": {
+      "dateTime": "2026-08-20T14:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-20T14:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal429",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-21T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-21T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal430",
+    "summary": "Books to Paz",
+    "start": {
+      "dateTime": "2026-08-21T11:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-21T11:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal431",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-24T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-24T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal432",
+    "summary": "Shop sell-through",
+    "start": {
+      "dateTime": "2026-08-24T13:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-24T13:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal433",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-25T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-25T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal434",
+    "summary": "Fit samples / Rae",
+    "start": {
+      "dateTime": "2026-08-25T10:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-25T10:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal435",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-26T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-26T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal436",
+    "summary": "Postage run review",
+    "start": {
+      "dateTime": "2026-08-26T16:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-26T16:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal437",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-27T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-27T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal438",
+    "summary": "Returns with Dex",
+    "start": {
+      "dateTime": "2026-08-27T14:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-27T14:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal439",
+    "summary": "Standup by the cutting table",
+    "start": {
+      "dateTime": "2026-08-28T08:35:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-28T08:50:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal440",
+    "summary": "Books to Paz",
+    "start": {
+      "dateTime": "2026-08-28T11:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-28T11:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal441",
+    "summary": "Rib knit signoff / Rae + Nell",
+    "start": {
+      "dateTime": "2026-08-19T10:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-19T11:00:00-07:00"
+    },
+    "status": "confirmed",
+    "description": "Sample room. Nell to approve cuff."
+  },
+  {
+    "id": "cal442",
+    "summary": "HOLD / photo light test",
+    "start": {
+      "dateTime": "2026-08-19T13:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-19T13:45:00-07:00"
+    },
+    "status": "confirmed",
+    "description": "Optional studio slot"
+  },
+  {
+    "id": "cal443",
+    "summary": "Rill stitch count / Nell",
+    "start": {
+      "dateTime": "2026-08-19T13:10:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-19T13:35:00-07:00"
+    },
+    "status": "confirmed",
+    "description": "Phone"
+  },
+  {
+    "id": "cal444",
+    "summary": "Walk with Mum",
+    "start": {
+      "dateTime": "2026-08-23T09:00:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-23T10:30:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  },
+  {
+    "id": "cal445",
+    "summary": "Garden shift",
+    "start": {
+      "dateTime": "2026-08-30T10:15:00-07:00"
+    },
+    "end": {
+      "dateTime": "2026-08-30T11:00:00-07:00"
+    },
+    "status": "confirmed",
+    "description": ""
+  }
+]

@@ -1,7 +1,0 @@
-Cedar Latch | Monday 17 May 2027 | 09:14 ADT
-Balances after morning clearings
-                              Ledger        Available
-Operating                     35,900.00     32,740.00
-Premium trust                 68,320.00     68,320.00
-
-Operating memo: card authorization $3,160.00 reserved for computer order. Available already reflects this authorization. Merchant expects to settle for the reserved amount on Wednesday. No other holds.

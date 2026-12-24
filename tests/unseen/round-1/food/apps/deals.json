@@ -1,0 +1,422 @@
+[
+  {
+    "id": "3571",
+    "properties": {
+      "dealname": "Marrow Street Foods / spring tasting",
+      "amount": "1083",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-08T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-15T19:00:00Z",
+      "customer_id": "781"
+    },
+    "createdAt": "2026-09-24T17:00:00Z",
+    "updatedAt": "2026-11-15T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3572",
+    "properties": {
+      "dealname": "Copperpot Grocer / deli refill",
+      "amount": "2622",
+      "dealstage": "contractsent",
+      "closedate": "2026-12-09T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-14T19:00:00Z",
+      "customer_id": "782"
+    },
+    "createdAt": "2026-09-25T17:00:00Z",
+    "updatedAt": "2026-11-14T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3573",
+    "properties": {
+      "dealname": "Olive Stair Market / stocking trial",
+      "amount": "2052",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-12-10T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-13T19:00:00Z",
+      "customer_id": "783"
+    },
+    "createdAt": "2026-09-26T17:00:00Z",
+    "updatedAt": "2026-11-13T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3574",
+    "properties": {
+      "dealname": "Seine Pantry / hotel pantry",
+      "amount": "2394",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-12-11T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-12T19:00:00Z",
+      "customer_id": "784"
+    },
+    "createdAt": "2026-09-27T17:00:00Z",
+    "updatedAt": "2026-11-12T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3575",
+    "properties": {
+      "dealname": "Bay Window Grocery / food hall",
+      "amount": "2451",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-12T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-11T19:00:00Z",
+      "customer_id": "785"
+    },
+    "createdAt": "2026-09-28T17:00:00Z",
+    "updatedAt": "2026-11-11T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3576",
+    "properties": {
+      "dealname": "Garnet Co-op / spring tasting",
+      "amount": "2337",
+      "dealstage": "contractsent",
+      "closedate": "2026-12-13T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-10T19:00:00Z",
+      "customer_id": "786"
+    },
+    "createdAt": "2026-09-29T17:00:00Z",
+    "updatedAt": "2026-11-10T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3577",
+    "properties": {
+      "dealname": "Huckle Kitchen / deli refill",
+      "amount": "1197",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-12-14T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-09T19:00:00Z",
+      "customer_id": "787"
+    },
+    "createdAt": "2026-09-30T17:00:00Z",
+    "updatedAt": "2026-11-09T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3578",
+    "properties": {
+      "dealname": "Rain Drum Provisions / stocking trial",
+      "amount": "2337",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-12-15T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-08T19:00:00Z",
+      "customer_id": "788"
+    },
+    "createdAt": "2026-10-01T17:00:00Z",
+    "updatedAt": "2026-11-08T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3579",
+    "properties": {
+      "dealname": "Ferry Bell Deli / hotel pantry",
+      "amount": "3990",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-16T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-07T19:00:00Z",
+      "customer_id": "789"
+    },
+    "createdAt": "2026-10-02T17:00:00Z",
+    "updatedAt": "2026-11-07T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3580",
+    "properties": {
+      "dealname": "Hearth Rail Stores / food hall",
+      "amount": "3990",
+      "dealstage": "contractsent",
+      "closedate": "2026-12-17T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-06T19:00:00Z",
+      "customer_id": "790"
+    },
+    "createdAt": "2026-10-03T17:00:00Z",
+    "updatedAt": "2026-11-06T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3581",
+    "properties": {
+      "dealname": "Peat Lane Grocery / spring tasting",
+      "amount": "2964",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-12-18T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-05T19:00:00Z",
+      "customer_id": "791"
+    },
+    "createdAt": "2026-10-04T17:00:00Z",
+    "updatedAt": "2026-11-05T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3582",
+    "properties": {
+      "dealname": "Tin Canoe Gifts / deli refill",
+      "amount": "3705",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-12-19T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-15T19:00:00Z",
+      "customer_id": "792"
+    },
+    "createdAt": "2026-10-05T17:00:00Z",
+    "updatedAt": "2026-11-15T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3583",
+    "properties": {
+      "dealname": "Milepost Foods / stocking trial",
+      "amount": "1710",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-20T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-14T19:00:00Z",
+      "customer_id": "793"
+    },
+    "createdAt": "2026-10-06T17:00:00Z",
+    "updatedAt": "2026-11-14T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3584",
+    "properties": {
+      "dealname": "Plank & Pine / hotel pantry",
+      "amount": "1482",
+      "dealstage": "contractsent",
+      "closedate": "2026-12-21T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-13T19:00:00Z",
+      "customer_id": "794"
+    },
+    "createdAt": "2026-10-07T17:00:00Z",
+    "updatedAt": "2026-11-13T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3585",
+    "properties": {
+      "dealname": "West Dyke Market / coastal reset",
+      "amount": "4692",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-11-27T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-12T19:00:00Z",
+      "customer_id": "795"
+    },
+    "createdAt": "2026-10-08T17:00:00Z",
+    "updatedAt": "2026-11-12T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3586",
+    "properties": {
+      "dealname": "Blackcap Pantry / front till trial",
+      "amount": "2808",
+      "dealstage": "contractsent",
+      "closedate": "2026-11-23T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-11T19:00:00Z",
+      "customer_id": "796"
+    },
+    "createdAt": "2026-10-09T17:00:00Z",
+    "updatedAt": "2026-11-11T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3587",
+    "properties": {
+      "dealname": "Mallow Coffee / winter shelf",
+      "amount": "4140",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-11-20T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-10T19:00:00Z",
+      "customer_id": "797"
+    },
+    "createdAt": "2026-10-10T17:00:00Z",
+    "updatedAt": "2026-11-10T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3588",
+    "properties": {
+      "dealname": "Waxwing General / winter sample call",
+      "amount": "1368",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-11-19T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-09T19:00:00Z",
+      "customer_id": "798"
+    },
+    "createdAt": "2026-10-11T17:00:00Z",
+    "updatedAt": "2026-11-09T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3589",
+    "properties": {
+      "dealname": "Little Sprig / holiday hamper enquiry",
+      "amount": "0",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-11-24T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-08T19:00:00Z",
+      "customer_id": "799"
+    },
+    "createdAt": "2026-10-12T17:00:00Z",
+    "updatedAt": "2026-11-08T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3590",
+    "properties": {
+      "dealname": "Quayside Canteen / shelf strips",
+      "amount": "2035",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-11-20T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-07T19:00:00Z",
+      "customer_id": "800"
+    },
+    "createdAt": "2026-10-13T17:00:00Z",
+    "updatedAt": "2026-11-07T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3591",
+    "properties": {
+      "dealname": "Ochre Grocery / spring tasting",
+      "amount": "3534",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-28T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-06T19:00:00Z",
+      "customer_id": "801"
+    },
+    "createdAt": "2026-10-14T17:00:00Z",
+    "updatedAt": "2026-11-06T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3592",
+    "properties": {
+      "dealname": "Chanterelle Corner / deli refill",
+      "amount": "1881",
+      "dealstage": "contractsent",
+      "closedate": "2026-12-29T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-05T19:00:00Z",
+      "customer_id": "802"
+    },
+    "createdAt": "2026-10-15T17:00:00Z",
+    "updatedAt": "2026-11-05T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3593",
+    "properties": {
+      "dealname": "Longshore Larder / stocking trial",
+      "amount": "4332",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-12-30T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-15T19:00:00Z",
+      "customer_id": "803"
+    },
+    "createdAt": "2026-10-16T17:00:00Z",
+    "updatedAt": "2026-11-15T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3594",
+    "properties": {
+      "dealname": "Hollow Tree Hotel / hotel pantry",
+      "amount": "2736",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-12-31T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-14T19:00:00Z",
+      "customer_id": "804"
+    },
+    "createdAt": "2026-10-17T17:00:00Z",
+    "updatedAt": "2026-11-14T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3595",
+    "properties": {
+      "dealname": "Half Tide Foods / food hall",
+      "amount": "2907",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2027-01-01T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-13T19:00:00Z",
+      "customer_id": "805"
+    },
+    "createdAt": "2026-10-18T17:00:00Z",
+    "updatedAt": "2026-11-13T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3596",
+    "properties": {
+      "dealname": "Fernbank Gifts / spring tasting",
+      "amount": "4845",
+      "dealstage": "contractsent",
+      "closedate": "2027-01-02T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-12T19:00:00Z",
+      "customer_id": "806"
+    },
+    "createdAt": "2026-10-19T17:00:00Z",
+    "updatedAt": "2026-11-12T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3597",
+    "properties": {
+      "dealname": "Pickle Jar General / deli refill",
+      "amount": "1140",
+      "dealstage": "presentationscheduled",
+      "closedate": "2027-01-03T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-11T19:00:00Z",
+      "customer_id": "807"
+    },
+    "createdAt": "2026-10-20T17:00:00Z",
+    "updatedAt": "2026-11-11T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3598",
+    "properties": {
+      "dealname": "Hopsack Kitchen / stocking trial",
+      "amount": "3705",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2027-01-04T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-10T19:00:00Z",
+      "customer_id": "808"
+    },
+    "createdAt": "2026-10-21T17:00:00Z",
+    "updatedAt": "2026-11-10T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3599",
+    "properties": {
+      "dealname": "Round Bluff Store / hotel pantry",
+      "amount": "4446",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2027-01-05T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-09T19:00:00Z",
+      "customer_id": "809"
+    },
+    "createdAt": "2026-10-22T17:00:00Z",
+    "updatedAt": "2026-11-09T19:00:00Z",
+    "archived": false
+  },
+  {
+    "id": "3600",
+    "properties": {
+      "dealname": "Pump House Goods / food hall",
+      "amount": "1539",
+      "dealstage": "contractsent",
+      "closedate": "2027-01-06T17:00:00Z",
+      "hs_lastmodifieddate": "2026-11-08T19:00:00Z",
+      "customer_id": "810"
+    },
+    "createdAt": "2026-10-23T17:00:00Z",
+    "updatedAt": "2026-11-08T19:00:00Z",
+    "archived": false
+  }
+]

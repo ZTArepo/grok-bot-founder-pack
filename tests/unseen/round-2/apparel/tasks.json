@@ -1,0 +1,26 @@
+[
+  {
+    "id": "brief",
+    "ask": "Coffee’s on. What needs me today?"
+  },
+  {
+    "id": "numbers",
+    "ask": "How’d we do last week? Give me the sales split and what stands out."
+  },
+  {
+    "id": "books",
+    "ask": "Can you get the books ready for Paz on Friday?"
+  },
+  {
+    "id": "quote",
+    "ask": "Can you price the gull shirts in my inbox? Give me a reply I can use."
+  },
+  {
+    "id": "hire",
+    "ask": "Who would you bring in for the open spot? I’ve got two interview slots."
+  },
+  {
+    "id": "posts",
+    "ask": "Three Instagram posts for next week please, from this week here. Pictures and words ready to go."
+  }
+]

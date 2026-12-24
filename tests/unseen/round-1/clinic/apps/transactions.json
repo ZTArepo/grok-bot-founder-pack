@@ -1,0 +1,2477 @@
+[
+  {
+    "transaction_id": "Z401",
+    "account_id": "op72",
+    "amount": -6731,
+    "name": "DockCard retail clearing 401",
+    "date": "2026-04-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z402",
+    "account_id": "op72",
+    "amount": -6726,
+    "name": "DockCard retail clearing 402",
+    "date": "2026-04-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z403",
+    "account_id": "op72",
+    "amount": -5403,
+    "name": "DockCard retail clearing 403",
+    "date": "2026-04-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z404",
+    "account_id": "op72",
+    "amount": -5450,
+    "name": "DockCard retail clearing 404",
+    "date": "2026-04-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC1",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7301",
+    "date": "2026-04-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z405",
+    "account_id": "op72",
+    "amount": -549,
+    "name": "DockCard retail clearing 405",
+    "date": "2026-04-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z406",
+    "account_id": "op72",
+    "amount": -327,
+    "name": "DockCard retail clearing 406",
+    "date": "2026-04-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z407",
+    "account_id": "op72",
+    "amount": -5454,
+    "name": "DockCard retail clearing 407",
+    "date": "2026-04-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC2",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7302",
+    "date": "2026-04-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC3",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7303",
+    "date": "2026-04-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z408",
+    "account_id": "op72",
+    "amount": -5250,
+    "name": "DockCard retail clearing 408",
+    "date": "2026-04-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC4",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7304",
+    "date": "2026-04-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z409",
+    "account_id": "op72",
+    "amount": -6295,
+    "name": "DockCard retail clearing 409",
+    "date": "2026-04-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR8",
+    "account_id": "op72",
+    "amount": 62075,
+    "name": "WaveWage full debit",
+    "date": "2026-04-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP1",
+    "account_id": "op72",
+    "amount": 1305,
+    "name": "Coral Lab Supply FL-381",
+    "date": "2026-04-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC5",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7305",
+    "date": "2026-05-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z410",
+    "account_id": "op72",
+    "amount": -5949,
+    "name": "DockCard retail clearing 410",
+    "date": "2026-05-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC6",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7306",
+    "date": "2026-05-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z411",
+    "account_id": "op72",
+    "amount": -5839,
+    "name": "DockCard retail clearing 411",
+    "date": "2026-05-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "LS10",
+    "account_id": "op72",
+    "amount": 15810,
+    "name": "Both suites / property ACH",
+    "date": "2026-05-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z412",
+    "account_id": "op72",
+    "amount": -514,
+    "name": "DockCard retail clearing 412",
+    "date": "2026-05-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP2",
+    "account_id": "op72",
+    "amount": 924,
+    "name": "Pelican IT FL-382",
+    "date": "2026-05-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z413",
+    "account_id": "op72",
+    "amount": -559,
+    "name": "DockCard retail clearing 413",
+    "date": "2026-05-04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z414",
+    "account_id": "op72",
+    "amount": -5409,
+    "name": "DockCard retail clearing 414",
+    "date": "2026-05-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC7",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7307",
+    "date": "2026-05-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC8",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7308",
+    "date": "2026-05-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC9",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7309",
+    "date": "2026-05-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z415",
+    "account_id": "op72",
+    "amount": -5712,
+    "name": "DockCard retail clearing 415",
+    "date": "2026-05-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP3",
+    "account_id": "op72",
+    "amount": 978,
+    "name": "Turtle Bay Uniforms FL-383",
+    "date": "2026-05-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z416",
+    "account_id": "op72",
+    "amount": -5454,
+    "name": "DockCard retail clearing 416",
+    "date": "2026-05-07",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC10",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7310",
+    "date": "2026-05-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z417",
+    "account_id": "op72",
+    "amount": -6514,
+    "name": "DockCard retail clearing 417",
+    "date": "2026-05-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC11",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7311",
+    "date": "2026-05-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z418",
+    "account_id": "op72",
+    "amount": -5492,
+    "name": "DockCard retail clearing 418",
+    "date": "2026-05-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP4",
+    "account_id": "op72",
+    "amount": 1109,
+    "name": "Spraycart Janitorial FL-384",
+    "date": "2026-05-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC12",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7312",
+    "date": "2026-05-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z419",
+    "account_id": "op72",
+    "amount": -529,
+    "name": "DockCard retail clearing 419",
+    "date": "2026-05-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z420",
+    "account_id": "op72",
+    "amount": -511,
+    "name": "DockCard retail clearing 420",
+    "date": "2026-05-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z421",
+    "account_id": "op72",
+    "amount": -5803,
+    "name": "DockCard retail clearing 421",
+    "date": "2026-05-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP5",
+    "account_id": "op72",
+    "amount": 1451,
+    "name": "Coral Lab Supply FL-385",
+    "date": "2026-05-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC13",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7313",
+    "date": "2026-05-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC14",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7314",
+    "date": "2026-05-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z422",
+    "account_id": "op72",
+    "amount": -6298,
+    "name": "DockCard retail clearing 422",
+    "date": "2026-05-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC15",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7315",
+    "date": "2026-05-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z423",
+    "account_id": "op72",
+    "amount": -6341,
+    "name": "DockCard retail clearing 423",
+    "date": "2026-05-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR22",
+    "account_id": "op72",
+    "amount": 61200,
+    "name": "WaveWage full debit",
+    "date": "2026-05-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z424",
+    "account_id": "op72",
+    "amount": -5610,
+    "name": "DockCard retail clearing 424",
+    "date": "2026-05-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP6",
+    "account_id": "op72",
+    "amount": 782,
+    "name": "Pelican IT FL-386",
+    "date": "2026-05-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC16",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7316",
+    "date": "2026-05-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z425",
+    "account_id": "op72",
+    "amount": -6256,
+    "name": "DockCard retail clearing 425",
+    "date": "2026-05-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC17",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7317",
+    "date": "2026-05-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z426",
+    "account_id": "op72",
+    "amount": -506,
+    "name": "DockCard retail clearing 426",
+    "date": "2026-05-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z427",
+    "account_id": "op72",
+    "amount": -435,
+    "name": "DockCard retail clearing 427",
+    "date": "2026-05-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP7",
+    "account_id": "op72",
+    "amount": 933,
+    "name": "Turtle Bay Uniforms FL-387",
+    "date": "2026-05-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z428",
+    "account_id": "op72",
+    "amount": -6591,
+    "name": "DockCard retail clearing 428",
+    "date": "2026-05-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC18",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7318",
+    "date": "2026-05-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC19",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7319",
+    "date": "2026-05-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z429",
+    "account_id": "op72",
+    "amount": -5565,
+    "name": "DockCard retail clearing 429",
+    "date": "2026-05-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC20",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7320",
+    "date": "2026-05-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z430",
+    "account_id": "op72",
+    "amount": -6116,
+    "name": "DockCard retail clearing 430",
+    "date": "2026-05-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP8",
+    "account_id": "op72",
+    "amount": 1302,
+    "name": "Spraycart Janitorial FL-388",
+    "date": "2026-05-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC21",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7321",
+    "date": "2026-05-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z431",
+    "account_id": "op72",
+    "amount": -6513,
+    "name": "DockCard retail clearing 431",
+    "date": "2026-05-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z432",
+    "account_id": "op72",
+    "amount": -5608,
+    "name": "DockCard retail clearing 432",
+    "date": "2026-05-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC22",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7322",
+    "date": "2026-05-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z433",
+    "account_id": "op72",
+    "amount": -479,
+    "name": "DockCard retail clearing 433",
+    "date": "2026-05-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP9",
+    "account_id": "op72",
+    "amount": 950,
+    "name": "Coral Lab Supply FL-389",
+    "date": "2026-05-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z434",
+    "account_id": "op72",
+    "amount": -567,
+    "name": "DockCard retail clearing 434",
+    "date": "2026-05-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z435",
+    "account_id": "op72",
+    "amount": -6024,
+    "name": "DockCard retail clearing 435",
+    "date": "2026-05-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC23",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7323",
+    "date": "2026-05-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC24",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7324",
+    "date": "2026-05-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z436",
+    "account_id": "op72",
+    "amount": -5639,
+    "name": "DockCard retail clearing 436",
+    "date": "2026-05-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP10",
+    "account_id": "op72",
+    "amount": 566,
+    "name": "Pelican IT FL-390",
+    "date": "2026-05-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC25",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7325",
+    "date": "2026-05-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z437",
+    "account_id": "op72",
+    "amount": -6018,
+    "name": "DockCard retail clearing 437",
+    "date": "2026-05-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR36",
+    "account_id": "op72",
+    "amount": 61485,
+    "name": "WaveWage full debit",
+    "date": "2026-05-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC26",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7326",
+    "date": "2026-05-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z438",
+    "account_id": "op72",
+    "amount": -5565,
+    "name": "DockCard retail clearing 438",
+    "date": "2026-05-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC27",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7327",
+    "date": "2026-05-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z439",
+    "account_id": "op72",
+    "amount": -6739,
+    "name": "DockCard retail clearing 439",
+    "date": "2026-05-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP11",
+    "account_id": "op72",
+    "amount": 1456,
+    "name": "Turtle Bay Uniforms FL-391",
+    "date": "2026-05-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z440",
+    "account_id": "op72",
+    "amount": -551,
+    "name": "DockCard retail clearing 440",
+    "date": "2026-05-31",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z441",
+    "account_id": "op72",
+    "amount": -390,
+    "name": "DockCard retail clearing 441",
+    "date": "2026-06-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z442",
+    "account_id": "op72",
+    "amount": -5803,
+    "name": "DockCard retail clearing 442",
+    "date": "2026-06-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "LS41",
+    "account_id": "op72",
+    "amount": 15810,
+    "name": "Both suites / property ACH",
+    "date": "2026-06-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP12",
+    "account_id": "op72",
+    "amount": 924,
+    "name": "Spraycart Janitorial FL-392",
+    "date": "2026-06-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC28",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7328",
+    "date": "2026-06-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC29",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7329",
+    "date": "2026-06-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC30",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7330",
+    "date": "2026-06-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z443",
+    "account_id": "op72",
+    "amount": -6519,
+    "name": "DockCard retail clearing 443",
+    "date": "2026-06-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z444",
+    "account_id": "op72",
+    "amount": -6008,
+    "name": "DockCard retail clearing 444",
+    "date": "2026-06-04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC31",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7331",
+    "date": "2026-06-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z445",
+    "account_id": "op72",
+    "amount": -6297,
+    "name": "DockCard retail clearing 445",
+    "date": "2026-06-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP13",
+    "account_id": "op72",
+    "amount": 459,
+    "name": "Coral Lab Supply FL-393",
+    "date": "2026-06-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC32",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7332",
+    "date": "2026-06-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z446",
+    "account_id": "op72",
+    "amount": -5355,
+    "name": "DockCard retail clearing 446",
+    "date": "2026-06-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC33",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7333",
+    "date": "2026-06-07",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z447",
+    "account_id": "op72",
+    "amount": -319,
+    "name": "DockCard retail clearing 447",
+    "date": "2026-06-07",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z448",
+    "account_id": "op72",
+    "amount": -379,
+    "name": "DockCard retail clearing 448",
+    "date": "2026-06-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP14",
+    "account_id": "op72",
+    "amount": 1549,
+    "name": "Pelican IT FL-394",
+    "date": "2026-06-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z449",
+    "account_id": "op72",
+    "amount": -6017,
+    "name": "DockCard retail clearing 449",
+    "date": "2026-06-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC34",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7334",
+    "date": "2026-06-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC35",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7335",
+    "date": "2026-06-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z450",
+    "account_id": "op72",
+    "amount": -5948,
+    "name": "DockCard retail clearing 450",
+    "date": "2026-06-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC36",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7336",
+    "date": "2026-06-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z451",
+    "account_id": "op72",
+    "amount": -5423,
+    "name": "DockCard retail clearing 451",
+    "date": "2026-06-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR50",
+    "account_id": "op72",
+    "amount": 61960,
+    "name": "WaveWage full debit",
+    "date": "2026-06-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP15",
+    "account_id": "op72",
+    "amount": 664,
+    "name": "Turtle Bay Uniforms FL-395",
+    "date": "2026-06-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z452",
+    "account_id": "op72",
+    "amount": -6205,
+    "name": "DockCard retail clearing 452",
+    "date": "2026-06-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC37",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7337",
+    "date": "2026-06-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z453",
+    "account_id": "op72",
+    "amount": -5979,
+    "name": "DockCard retail clearing 453",
+    "date": "2026-06-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC38",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7338",
+    "date": "2026-06-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z454",
+    "account_id": "op72",
+    "amount": -480,
+    "name": "DockCard retail clearing 454",
+    "date": "2026-06-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP16",
+    "account_id": "op72",
+    "amount": 607,
+    "name": "Spraycart Janitorial FL-396",
+    "date": "2026-06-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z455",
+    "account_id": "op72",
+    "amount": -517,
+    "name": "DockCard retail clearing 455",
+    "date": "2026-06-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z456",
+    "account_id": "op72",
+    "amount": -5225,
+    "name": "DockCard retail clearing 456",
+    "date": "2026-06-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC39",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7339",
+    "date": "2026-06-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC40",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7340",
+    "date": "2026-06-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z457",
+    "account_id": "op72",
+    "amount": -5527,
+    "name": "DockCard retail clearing 457",
+    "date": "2026-06-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP17",
+    "account_id": "op72",
+    "amount": 573,
+    "name": "Coral Lab Supply FL-397",
+    "date": "2026-06-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC41",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7341",
+    "date": "2026-06-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z458",
+    "account_id": "op72",
+    "amount": -5385,
+    "name": "DockCard retail clearing 458",
+    "date": "2026-06-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC42",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7342",
+    "date": "2026-06-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z459",
+    "account_id": "op72",
+    "amount": -5469,
+    "name": "DockCard retail clearing 459",
+    "date": "2026-06-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z460",
+    "account_id": "op72",
+    "amount": -6608,
+    "name": "DockCard retail clearing 460",
+    "date": "2026-06-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP18",
+    "account_id": "op72",
+    "amount": 418,
+    "name": "Pelican IT FL-398",
+    "date": "2026-06-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC43",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7343",
+    "date": "2026-06-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z461",
+    "account_id": "op72",
+    "amount": -355,
+    "name": "DockCard retail clearing 461",
+    "date": "2026-06-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z462",
+    "account_id": "op72",
+    "amount": -448,
+    "name": "DockCard retail clearing 462",
+    "date": "2026-06-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z463",
+    "account_id": "op72",
+    "amount": -6505,
+    "name": "DockCard retail clearing 463",
+    "date": "2026-06-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP19",
+    "account_id": "op72",
+    "amount": 1495,
+    "name": "Turtle Bay Uniforms FL-399",
+    "date": "2026-06-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC44",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7344",
+    "date": "2026-06-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC45",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7345",
+    "date": "2026-06-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z464",
+    "account_id": "op72",
+    "amount": -5450,
+    "name": "DockCard retail clearing 464",
+    "date": "2026-06-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC46",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7346",
+    "date": "2026-06-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z465",
+    "account_id": "op72",
+    "amount": -5654,
+    "name": "DockCard retail clearing 465",
+    "date": "2026-06-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR64",
+    "account_id": "op72",
+    "amount": 63141,
+    "name": "WaveWage full debit",
+    "date": "2026-06-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC47",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7347",
+    "date": "2026-06-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z466",
+    "account_id": "op72",
+    "amount": -6667,
+    "name": "DockCard retail clearing 466",
+    "date": "2026-06-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP20",
+    "account_id": "op72",
+    "amount": 1029,
+    "name": "Spraycart Janitorial FL-400",
+    "date": "2026-06-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC48",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7348",
+    "date": "2026-06-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z467",
+    "account_id": "op72",
+    "amount": -6711,
+    "name": "DockCard retail clearing 467",
+    "date": "2026-06-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z468",
+    "account_id": "op72",
+    "amount": -410,
+    "name": "DockCard retail clearing 468",
+    "date": "2026-06-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z469",
+    "account_id": "op72",
+    "amount": -325,
+    "name": "DockCard retail clearing 469",
+    "date": "2026-06-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP21",
+    "account_id": "op72",
+    "amount": 813,
+    "name": "Coral Lab Supply FL-401",
+    "date": "2026-06-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z470",
+    "account_id": "op72",
+    "amount": -5323,
+    "name": "DockCard retail clearing 470",
+    "date": "2026-06-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC49",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7349",
+    "date": "2026-07-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC50",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7350",
+    "date": "2026-07-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC51",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7351",
+    "date": "2026-07-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z471",
+    "account_id": "op72",
+    "amount": -6076,
+    "name": "DockCard retail clearing 471",
+    "date": "2026-07-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z472",
+    "account_id": "op72",
+    "amount": -5507,
+    "name": "DockCard retail clearing 472",
+    "date": "2026-07-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "LS71",
+    "account_id": "op72",
+    "amount": 15810,
+    "name": "Both suites / property ACH",
+    "date": "2026-07-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP22",
+    "account_id": "op72",
+    "amount": 1448,
+    "name": "Pelican IT FL-402",
+    "date": "2026-07-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC52",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7352",
+    "date": "2026-07-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z473",
+    "account_id": "op72",
+    "amount": -5801,
+    "name": "DockCard retail clearing 473",
+    "date": "2026-07-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC53",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7353",
+    "date": "2026-07-04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z474",
+    "account_id": "op72",
+    "amount": -5270,
+    "name": "DockCard retail clearing 474",
+    "date": "2026-07-04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC54",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7354",
+    "date": "2026-07-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z475",
+    "account_id": "op72",
+    "amount": -330,
+    "name": "DockCard retail clearing 475",
+    "date": "2026-07-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP23",
+    "account_id": "op72",
+    "amount": 895,
+    "name": "Turtle Bay Uniforms FL-403",
+    "date": "2026-07-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z476",
+    "account_id": "op72",
+    "amount": -339,
+    "name": "DockCard retail clearing 476",
+    "date": "2026-07-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z477",
+    "account_id": "op72",
+    "amount": -5990,
+    "name": "DockCard retail clearing 477",
+    "date": "2026-07-07",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC55",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7355",
+    "date": "2026-07-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC56",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7356",
+    "date": "2026-07-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z478",
+    "account_id": "op72",
+    "amount": -5373,
+    "name": "DockCard retail clearing 478",
+    "date": "2026-07-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP24",
+    "account_id": "op72",
+    "amount": 1501,
+    "name": "Spraycart Janitorial FL-404",
+    "date": "2026-07-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC57",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7357",
+    "date": "2026-07-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z479",
+    "account_id": "op72",
+    "amount": -5870,
+    "name": "DockCard retail clearing 479",
+    "date": "2026-07-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR78",
+    "account_id": "op72",
+    "amount": 60054,
+    "name": "WaveWage full debit",
+    "date": "2026-07-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z480",
+    "account_id": "op72",
+    "amount": -5879,
+    "name": "DockCard retail clearing 480",
+    "date": "2026-07-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC58",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7358",
+    "date": "2026-07-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z481",
+    "account_id": "op72",
+    "amount": -6459,
+    "name": "DockCard retail clearing 481",
+    "date": "2026-07-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP25",
+    "account_id": "op72",
+    "amount": 910,
+    "name": "Coral Lab Supply FL-405",
+    "date": "2026-07-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC59",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7359",
+    "date": "2026-07-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z482",
+    "account_id": "op72",
+    "amount": -355,
+    "name": "DockCard retail clearing 482",
+    "date": "2026-07-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z483",
+    "account_id": "op72",
+    "amount": -382,
+    "name": "DockCard retail clearing 483",
+    "date": "2026-07-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC85",
+    "account_id": "op72",
+    "amount": -348,
+    "name": "HarborPay HC7385",
+    "date": "2026-07-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z484",
+    "account_id": "op72",
+    "amount": -6111,
+    "name": "DockCard retail clearing 484",
+    "date": "2026-07-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP26",
+    "account_id": "op72",
+    "amount": 844,
+    "name": "Pelican IT FL-406",
+    "date": "2026-07-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC60",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7360",
+    "date": "2026-07-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC61",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7361",
+    "date": "2026-07-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z485",
+    "account_id": "op72",
+    "amount": -5291,
+    "name": "DockCard retail clearing 485",
+    "date": "2026-07-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC62",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7362",
+    "date": "2026-07-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC89",
+    "account_id": "op72",
+    "amount": -45,
+    "name": "HarborPay HC7389",
+    "date": "2026-07-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z486",
+    "account_id": "op72",
+    "amount": -6275,
+    "name": "DockCard retail clearing 486",
+    "date": "2026-07-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC63",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7363",
+    "date": "2026-07-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z487",
+    "account_id": "op72",
+    "amount": -5367,
+    "name": "DockCard retail clearing 487",
+    "date": "2026-07-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP27",
+    "account_id": "op72",
+    "amount": 860,
+    "name": "Turtle Bay Uniforms FL-407",
+    "date": "2026-07-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z488",
+    "account_id": "op72",
+    "amount": -5440,
+    "name": "DockCard retail clearing 488",
+    "date": "2026-07-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC64",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7364",
+    "date": "2026-07-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z489",
+    "account_id": "op72",
+    "amount": -463,
+    "name": "DockCard retail clearing 489",
+    "date": "2026-07-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z490",
+    "account_id": "op72",
+    "amount": -469,
+    "name": "DockCard retail clearing 490",
+    "date": "2026-07-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP28",
+    "account_id": "op72",
+    "amount": 720,
+    "name": "Spraycart Janitorial FL-408",
+    "date": "2026-07-20",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z491",
+    "account_id": "op72",
+    "amount": -6335,
+    "name": "DockCard retail clearing 491",
+    "date": "2026-07-21",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC65",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7365",
+    "date": "2026-07-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC66",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7366",
+    "date": "2026-07-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z492",
+    "account_id": "op72",
+    "amount": -6070,
+    "name": "DockCard retail clearing 492",
+    "date": "2026-07-22",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC67",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7367",
+    "date": "2026-07-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z493",
+    "account_id": "op72",
+    "amount": -5856,
+    "name": "DockCard retail clearing 493",
+    "date": "2026-07-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR92",
+    "account_id": "op72",
+    "amount": 61703,
+    "name": "WaveWage full debit",
+    "date": "2026-07-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP29",
+    "account_id": "op72",
+    "amount": 1153,
+    "name": "Coral Lab Supply FL-409",
+    "date": "2026-07-23",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC68",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7368",
+    "date": "2026-07-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z494",
+    "account_id": "op72",
+    "amount": -5574,
+    "name": "DockCard retail clearing 494",
+    "date": "2026-07-24",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC69",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7369",
+    "date": "2026-07-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z495",
+    "account_id": "op72",
+    "amount": -5400,
+    "name": "DockCard retail clearing 495",
+    "date": "2026-07-25",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z496",
+    "account_id": "op72",
+    "amount": -409,
+    "name": "DockCard retail clearing 496",
+    "date": "2026-07-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP30",
+    "account_id": "op72",
+    "amount": 988,
+    "name": "Pelican IT FL-410",
+    "date": "2026-07-26",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z497",
+    "account_id": "op72",
+    "amount": -485,
+    "name": "DockCard retail clearing 497",
+    "date": "2026-07-27",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z498",
+    "account_id": "op72",
+    "amount": -6605,
+    "name": "DockCard retail clearing 498",
+    "date": "2026-07-28",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC70",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7370",
+    "date": "2026-07-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC71",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7371",
+    "date": "2026-07-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC72",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7372",
+    "date": "2026-07-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z499",
+    "account_id": "op72",
+    "amount": -6344,
+    "name": "DockCard retail clearing 499",
+    "date": "2026-07-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP31",
+    "account_id": "op72",
+    "amount": 1189,
+    "name": "Turtle Bay Uniforms FL-411",
+    "date": "2026-07-29",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z500",
+    "account_id": "op72",
+    "amount": -5370,
+    "name": "DockCard retail clearing 500",
+    "date": "2026-07-30",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC73",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7373",
+    "date": "2026-07-31",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z501",
+    "account_id": "op72",
+    "amount": -6242,
+    "name": "DockCard retail clearing 501",
+    "date": "2026-07-31",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC74",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7374",
+    "date": "2026-08-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z502",
+    "account_id": "op72",
+    "amount": -5714,
+    "name": "DockCard retail clearing 502",
+    "date": "2026-08-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP32",
+    "account_id": "op72",
+    "amount": 747,
+    "name": "Spraycart Janitorial FL-412",
+    "date": "2026-08-01",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC75",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7375",
+    "date": "2026-08-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z503",
+    "account_id": "op72",
+    "amount": -505,
+    "name": "DockCard retail clearing 503",
+    "date": "2026-08-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "LS102",
+    "account_id": "op72",
+    "amount": 15810,
+    "name": "Both suites / property ACH",
+    "date": "2026-08-02",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z504",
+    "account_id": "op72",
+    "amount": -552,
+    "name": "DockCard retail clearing 504",
+    "date": "2026-08-03",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z505",
+    "account_id": "op72",
+    "amount": -5795,
+    "name": "DockCard retail clearing 505",
+    "date": "2026-08-04",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC76",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7376",
+    "date": "2026-08-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC77",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7377",
+    "date": "2026-08-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z506",
+    "account_id": "op72",
+    "amount": -5835,
+    "name": "DockCard retail clearing 506",
+    "date": "2026-08-05",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC78",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7378",
+    "date": "2026-08-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z507",
+    "account_id": "op72",
+    "amount": -5450,
+    "name": "DockCard retail clearing 507",
+    "date": "2026-08-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "PR106",
+    "account_id": "op72",
+    "amount": 63280,
+    "name": "WaveWage full debit",
+    "date": "2026-08-06",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z508",
+    "account_id": "op72",
+    "amount": -5554,
+    "name": "DockCard retail clearing 508",
+    "date": "2026-08-07",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC79",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7379",
+    "date": "2026-08-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z509",
+    "account_id": "op72",
+    "amount": -6304,
+    "name": "DockCard retail clearing 509",
+    "date": "2026-08-08",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC80",
+    "account_id": "op72",
+    "amount": -42,
+    "name": "HarborPay HC7380",
+    "date": "2026-08-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z510",
+    "account_id": "op72",
+    "amount": -475,
+    "name": "DockCard retail clearing 510",
+    "date": "2026-08-09",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC91",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7391",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC103",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7403",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC104",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7404",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC105",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7405",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "ACH36",
+    "account_id": "op72",
+    "amount": -304,
+    "name": "Sun Palm ST50 HC7392 HC7393",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z511",
+    "account_id": "op72",
+    "amount": -337,
+    "name": "DockCard retail clearing 511",
+    "date": "2026-08-10",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC94",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7394",
+    "date": "2026-08-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC95",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7395",
+    "date": "2026-08-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC106",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7406",
+    "date": "2026-08-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC107",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7407",
+    "date": "2026-08-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z512",
+    "account_id": "op72",
+    "amount": -5669,
+    "name": "DockCard retail clearing 512",
+    "date": "2026-08-11",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC84",
+    "account_id": "op72",
+    "amount": -123,
+    "name": "Sun Palm SP701 HC7384",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC96",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7396",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC97",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7397",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC98",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7398",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC108",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7408",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC109",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7409",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC110",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7410",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z513",
+    "account_id": "op72",
+    "amount": -6059,
+    "name": "DockCard retail clearing 513",
+    "date": "2026-08-12",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC99",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7399",
+    "date": "2026-08-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC100",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7400",
+    "date": "2026-08-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC111",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7411",
+    "date": "2026-08-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z514",
+    "account_id": "op72",
+    "amount": -6391,
+    "name": "DockCard retail clearing 514",
+    "date": "2026-08-13",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC112",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7412",
+    "date": "2026-08-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z515",
+    "account_id": "op72",
+    "amount": -6764,
+    "name": "DockCard retail clearing 515",
+    "date": "2026-08-14",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z516",
+    "account_id": "op72",
+    "amount": -6382,
+    "name": "DockCard retail clearing 516",
+    "date": "2026-08-15",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z517",
+    "account_id": "op72",
+    "amount": -325,
+    "name": "DockCard retail clearing 517",
+    "date": "2026-08-16",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "ACH37",
+    "account_id": "op72",
+    "amount": -406,
+    "name": "Blue Heron TPA EFT BR61 HC7381 HC7382 HC7383",
+    "date": "2026-08-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC119",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7419",
+    "date": "2026-08-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z518",
+    "account_id": "op72",
+    "amount": -546,
+    "name": "DockCard retail clearing 518",
+    "date": "2026-08-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP33",
+    "account_id": "op72",
+    "amount": 372,
+    "name": "Orange Fold Linen LN-D82",
+    "date": "2026-08-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "AP34",
+    "account_id": "op72",
+    "amount": 372,
+    "name": "Orange Fold Linen LN-L82",
+    "date": "2026-08-17",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC121",
+    "account_id": "op72",
+    "amount": -96,
+    "name": "HarborPay HC7421",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC122",
+    "account_id": "op72",
+    "amount": -120,
+    "name": "HarborPay HC7422",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC123",
+    "account_id": "op72",
+    "amount": -126,
+    "name": "HarborPay HC7423",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "RC124",
+    "account_id": "op72",
+    "amount": -184,
+    "name": "HarborPay HC7424",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z519",
+    "account_id": "op72",
+    "amount": -5359,
+    "name": "DockCard retail clearing 519",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "DC89",
+    "account_id": "op72",
+    "amount": 287.4,
+    "name": "Business Visa 7781 / Sandbar Office",
+    "date": "2026-08-18",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "Z520",
+    "account_id": "op72",
+    "amount": -5312,
+    "name": "DockCard retail clearing 520",
+    "date": "2026-08-19",
+    "iso_currency_code": "USD",
+    "pending": false
+  }
+]

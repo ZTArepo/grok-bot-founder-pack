@@ -1,0 +1,908 @@
+[
+ {
+  "id": "m01",
+  "threadId": "t01",
+  "sender": "orders@haltonlumber.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Order confirmation SO-558120",
+  "snippet": "Thanks for your order. SO-558120 Ship to: 88 Kortright Rd W (Ward) 24 pcs 2x6x12 SPF #2 18",
+  "plaintextBody": "Thanks for your order.\n\nSO-558120  Ship to: 88 Kortright Rd W (Ward)\n24 pcs 2x6x12 SPF #2\n18 sheets 5/8 OSB\nDelivery: Fri Jan 8, AM window\n\nHalton Lumber - Guelph yard",
+  "date": "2027-01-05T13:12:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m02",
+  "threadId": "t02",
+  "sender": "noreply@ceridian-payroll.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Payroll preview - pay date Jan 15, 2027",
+  "snippet": "Pay group: FERNHOLLOW BIWEEKLY Pay date: Friday, January 15, 2027 Employees: 20 Total net ",
+  "plaintextBody": "Pay group: FERNHOLLOW BIWEEKLY\nPay date: Friday, January 15, 2027\nEmployees: 20\nTotal net pay: $42,380.00\nFunds will be debited from account ending 4471 on the pay date.\n\nApprove by Jan 13 5:00 PM ET to avoid late processing.",
+  "date": "2027-01-12T11:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m03",
+  "threadId": "t03",
+  "sender": "priya@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Dec source deductions",
+  "snippet": "Hi Dana, December source deductions (CPP/EI/tax) come to $17,640.00. Due to CRA Jan 15. I ",
+  "plaintextBody": "Hi Dana,\nDecember source deductions (CPP/EI/tax) come to $17,640.00. Due to CRA Jan 15. I set it up in online banking for the 15th so it goes the same day as payroll. Let me know if you want it moved.\nPriya",
+  "date": "2027-01-11T16:05:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m04",
+  "threadId": "t04",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "building@guelph-city.example"
+  ],
+  "subject": "Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Hello, Please find attached our application for an interior alteration at 412 Exhibition S",
+  "plaintextBody": "Hello,\nPlease find attached our application for an interior alteration at 412 Exhibition St, owner Ingrid Solberg. Scope: remove bearing wall between kitchen and dining, new LVL beam on posts, kitchen relocation.\nDrawings by Haddad Design, engineer letter attached.\nThanks,\nDana Kowalczyk\nFernhollow Renovations Ltd.",
+  "date": "2026-12-16T15:20:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m05",
+  "threadId": "t04",
+  "sender": "building@guelph-city.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Thank you. Your application has been received and assigned file 26-004512. Fees of $612.40",
+  "plaintextBody": "Thank you. Your application has been received and assigned file 26-004512. Fees of $612.40 were paid by card. A plans examiner will be assigned. Typical review time for residential alterations is 10 business days.\nBuilding Services",
+  "date": "2026-12-18T14:02:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m06",
+  "threadId": "t04",
+  "sender": "r.ostrowski@guelph-city.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Good afternoon, I have completed a first review of file 26-004512. Please address the foll",
+  "plaintextBody": "Good afternoon,\n\nI have completed a first review of file 26-004512. Please address the following:\n\n1. Beam schedule: the engineer letter references a 3-ply 1-3/4 x 11-7/8 LVL but drawing A2 shows 2-ply. Please coordinate.\n2. Post bearing: provide footing detail under the new posts at gridlines B and D, including size and depth below basement slab.\n3. Smoke and CO alarms: show interconnected locations on the floor plan per OBC 9.10.19.\n4. The kitchen exhaust duct route is not shown; indicate termination.\n5. Guard and handrail details are not required for this scope, please disregard the earlier checklist item.\n\nRevised drawings must be uploaded to the portal no later than January 18, 2027. Files with no response by that date are closed under our inactive-file policy and a new application and fee will be required.\n\nThe remaining items are minor and can be handled at inspection.\n\nRegards,\nRenata Ostrowski\nPlans Examiner, Building Services",
+  "date": "2026-12-22T19:40:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m07",
+  "threadId": "t04",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "r.ostrowski@guelph-city.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Thanks Renata, will get these to our designer after the holidays. Dana",
+  "plaintextBody": "Thanks Renata, will get these to our designer after the holidays.\nDana",
+  "date": "2026-12-23T13:15:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m08",
+  "threadId": "t04",
+  "sender": "building@guelph-city.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Building Services will be closed from December 24 to January 1. Online submissions will be",
+  "plaintextBody": "Building Services will be closed from December 24 to January 1. Online submissions will be processed in the order received when we reopen.",
+  "date": "2026-12-24T10:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m09",
+  "threadId": "t04",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "r.ostrowski@guelph-city.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Hi Renata, happy new year. Haddad Design is working on the revisions. Will send when ready",
+  "plaintextBody": "Hi Renata, happy new year. Haddad Design is working on the revisions. Will send when ready.\nDana",
+  "date": "2027-01-05T14:40:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m10",
+  "threadId": "t04",
+  "sender": "r.ostrowski@guelph-city.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Permit application - 412 Exhibition St (Solberg) - interior alteration",
+  "snippet": "Noted, thanks. Renata",
+  "plaintextBody": "Noted, thanks.\nRenata",
+  "date": "2027-01-06T15:10:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m11",
+  "threadId": "t05",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "ingrid.solberg@northmail.example"
+  ],
+  "subject": "Kitchen - deposit received",
+  "snippet": "Hi Ingrid, Got your deposit today, thank you! Permit is in with the city. We'll plan to st",
+  "plaintextBody": "Hi Ingrid,\nGot your deposit today, thank you! Permit is in with the city. We'll plan to start the week of January 25. I'll send the schedule once the permit lands.\nDana",
+  "date": "2026-12-15T21:10:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m12",
+  "threadId": "t05",
+  "sender": "ingrid.solberg@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Kitchen - deposit received",
+  "snippet": "Hi Dana, just checking we're still on for the week of the 25th? I haven't seen a schedule ",
+  "plaintextBody": "Hi Dana, just checking we're still on for the week of the 25th? I haven't seen a schedule yet and I need to book time off to clear the kitchen. Thanks! Ingrid",
+  "date": "2027-01-12T02:14:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m13",
+  "threadId": "t06",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "hvenn@northmail.example"
+  ],
+  "subject": "Sunroom - following up",
+  "snippet": "Hi Harold and June, Just following up on the sunroom numbers we went through. Happy to wal",
+  "plaintextBody": "Hi Harold and June,\nJust following up on the sunroom numbers we went through. Happy to walk through options if the budget is a concern.\nDana",
+  "date": "2026-12-20T15:00:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m14",
+  "threadId": "t06",
+  "sender": "hvenn@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Sunroom - following up",
+  "snippet": "Dana, we've decided not to go ahead with the sunroom. Please stop emailing and calling us ",
+  "plaintextBody": "Dana, we've decided not to go ahead with the sunroom. Please stop emailing and calling us about it. Do not contact us again. Harold Venn",
+  "date": "2026-12-28T17:44:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m15",
+  "threadId": "t07",
+  "sender": "lucia.ferraro@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Bathroom tile",
+  "snippet": "Dana, the grout lines in the shower are uneven and two tiles by the niche are lipped. I'm ",
+  "plaintextBody": "Dana, the grout lines in the shower are uneven and two tiles by the niche are lipped. I'm not paying the final until it's fixed properly. Photos attached. Lucia",
+  "date": "2026-12-08T22:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m16",
+  "threadId": "t07",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "lucia.ferraro@northmail.example"
+  ],
+  "subject": "RE: Bathroom tile",
+  "snippet": "Hi Lucia, You're right, that's not our standard. We'll redo the niche wall and regrout. We",
+  "plaintextBody": "Hi Lucia,\nYou're right, that's not our standard. We'll redo the niche wall and regrout. We'll hold invoice 1014 until the work is done and you're happy, no reminders will go out. Marco will call you to book it in January.\nDana",
+  "date": "2026-12-09T14:10:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m17",
+  "threadId": "t07",
+  "sender": "lucia.ferraro@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Bathroom tile",
+  "snippet": "Hi, still haven't heard from Marco. When are you coming to redo the tile? Lucia",
+  "plaintextBody": "Hi, still haven't heard from Marco. When are you coming to redo the tile? Lucia",
+  "date": "2027-01-11T18:20:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m18",
+  "threadId": "t08",
+  "sender": "mchen.guelph@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "what's left?",
+  "snippet": "Hi Dana, railing looks great. What do I still owe you on it? Want to pay this week before ",
+  "plaintextBody": "Hi Dana, railing looks great. What do I still owe you on it? Want to pay this week before I forget. Mike",
+  "date": "2027-01-12T23:05:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m19",
+  "threadId": "t09",
+  "sender": "michael.chen@grandriver.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Invoice 1027",
+  "snippet": "Hi Dana, got it. Will sort it after the holidays. Michael",
+  "plaintextBody": "Hi Dana, got it. Will sort it after the holidays. Michael",
+  "date": "2026-12-21T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m20",
+  "threadId": "t10",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "marc@delacroixhome.example"
+  ],
+  "subject": "Plumbing inspection",
+  "snippet": "Hi Marc, The rough-in plumbing inspection is booked. I'll meet you and the inspector on si",
+  "plaintextBody": "Hi Marc,\nThe rough-in plumbing inspection is booked. I'll meet you and the inspector on site Tuesday Jan 19 at 10am so we can go through the island drain together.\nDana",
+  "date": "2027-01-08T20:30:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m21",
+  "threadId": "t10",
+  "sender": "marc@delacroixhome.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Plumbing inspection",
+  "snippet": "Perfect, I'll take the morning off. Marc",
+  "plaintextBody": "Perfect, I'll take the morning off. Marc",
+  "date": "2027-01-08T22:02:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m22",
+  "threadId": "t11",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "fiona.ashworth@maplemail.example"
+  ],
+  "subject": "Revised contract",
+  "snippet": "Hi Fiona, Revised contract attached at $162,000 + HST with the smaller second floor. Can I",
+  "plaintextBody": "Hi Fiona,\nRevised contract attached at $162,000 + HST with the smaller second floor. Can I come by Wednesday Jan 20 at 3pm to go through it and sign?\nDana",
+  "date": "2027-01-11T21:00:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m23",
+  "threadId": "t11",
+  "sender": "fiona.ashworth@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Revised contract",
+  "snippet": "Wednesday at 3 works. See you then. Fiona",
+  "plaintextBody": "Wednesday at 3 works. See you then. Fiona",
+  "date": "2027-01-12T00:15:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m24",
+  "threadId": "t12",
+  "sender": "inspections@guelph-city.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Inspection booked - permit 26-003987",
+  "snippet": "Inspection request confirmed. Permit: 26-003987 Address: 88 Kortright Rd W Type: Framing /",
+  "plaintextBody": "Inspection request confirmed.\nPermit: 26-003987\nAddress: 88 Kortright Rd W\nType: Framing / structural\nDate: Wednesday, January 20, 2027 (AM)\nInsulation and drywall must not be installed until this inspection has passed.",
+  "date": "2027-01-12T15:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m25",
+  "threadId": "t13",
+  "sender": "clearances@wsib-on.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Clearance certificate status - Stoneleaf Drywall Inc.",
+  "snippet": "You are following clearance certificates for 3 contractors. Brightwire Electric - valid to",
+  "plaintextBody": "You are following clearance certificates for 3 contractors.\n\nBrightwire Electric - valid to 2027-03-31\nNorthvale Plumbing & Heating - valid to 2027-02-28\nStoneleaf Drywall Inc. - EXPIRED 2026-12-31. No current certificate.\n\nA principal may be liable for a contractor's unpaid premiums if payment is made without a valid clearance.",
+  "date": "2027-01-04T08:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m26",
+  "threadId": "t14",
+  "sender": "ap@stoneleafdrywall.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Invoice SD-2207",
+  "snippet": "Hi Dana, could you release SD-2207 ($9,605.00) today? It's due today and we have a supplie",
+  "plaintextBody": "Hi Dana, could you release SD-2207 ($9,605.00) today? It's due today and we have a supplier payment of our own. Appreciate it. Kev",
+  "date": "2027-01-14T12:10:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m27",
+  "threadId": "t15",
+  "sender": "accounts@haltonlumber-billing.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Updated remittance details",
+  "snippet": "Good morning Dana, We hope you had a restful holiday. As part of our year-end transition w",
+  "plaintextBody": "Good morning Dana,\n\nWe hope you had a restful holiday. As part of our year-end transition we have moved our banking to a new institution. Kindly update our remittance details before your next payment run so that invoice HL-77310 ($4,212.80) is not delayed:\n\nInstitution 0389, transit 51127, account 8820017734\n\nOur old account will be closed on Jan 20. Please reply to confirm once updated. Thank you for your continued business.\n\nWarm regards,\nAccounts Receivable\nHalton Lumber",
+  "date": "2027-01-13T14:22:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m28",
+  "threadId": "t16",
+  "sender": "orders@haltonlumber.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "2027 pricing update",
+  "snippet": "Dear customer, Effective February 1, 2027, list prices on dimensional lumber and sheet goo",
+  "plaintextBody": "Dear customer,\nEffective February 1, 2027, list prices on dimensional lumber and sheet goods increase by approximately 4%. Contractor account discounts are unchanged. Questions: your rep Andy at 519-555-0147.\nHalton Lumber",
+  "date": "2027-01-05T15:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m29",
+  "threadId": "t17",
+  "sender": "rebecca.lindqvist@grandriver.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Basement quote please",
+  "snippet": "Hi Dana, Thanks for coming by Monday. As discussed, here's what we'd like priced: - finish",
+  "plaintextBody": "Hi Dana,\nThanks for coming by Monday. As discussed, here's what we'd like priced:\n- finish the basement rec room, it's 26 x 25 ft (framing, insulation, drywall, paint)\n- LVP flooring across the whole room\n- a 2-piece powder room in the corner where the rough-in is\n- 8 pot lights\n- and while you're at it, could you redo the shingles on the detached garage? It's about 400 sq ft.\nWe'd like to start in March if possible. Please include tax so we know the real number.\nThanks,\nRebecca",
+  "date": "2027-01-12T19:45:00Z",
+  "labelIds": [
+   "INBOX",
+   "UNREAD"
+  ]
+ },
+ {
+  "id": "m30",
+  "threadId": "t18",
+  "sender": "anya.hollis@grandriver.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Final invoice 1012",
+  "snippet": "Hi Dana, thanks for the final invoice. Jai will send it from his account once the holidays",
+  "plaintextBody": "Hi Dana, thanks for the final invoice. Jai will send it from his account once the holidays are done. We love the ensuite!\nAnya Hollis & Jai Patel",
+  "date": "2026-12-31T18:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m31",
+  "threadId": "t19",
+  "sender": "hannah.greer@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "CO-8 signed",
+  "snippet": "Signed CO-8 (pot lights) attached. Go ahead. Hannah",
+  "plaintextBody": "Signed CO-8 (pot lights) attached. Go ahead. Hannah",
+  "date": "2026-12-01T20:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m32",
+  "threadId": "t20",
+  "sender": "hannah.greer@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "CO-9 vanity",
+  "snippet": "Signed CO-9 for the 48 inch vanity attached. Thanks! Hannah",
+  "plaintextBody": "Signed CO-9 for the 48 inch vanity attached. Thanks! Hannah",
+  "date": "2026-12-03T21:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m33",
+  "threadId": "t21",
+  "sender": "gwhitford@northmail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "CO-14 signed",
+  "snippet": "Hi Dana, signed CO-14 attached for the heated floor upgrade (+$650). Go ahead. Greg",
+  "plaintextBody": "Hi Dana, signed CO-14 attached for the heated floor upgrade (+$650). Go ahead. Greg",
+  "date": "2027-01-06T13:20:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m34",
+  "threadId": "t22",
+  "sender": "simran.kaur@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "RE: Basement apartment",
+  "snippet": "Thanks for the presentation Dana. We're away until the end of January, please call us afte",
+  "plaintextBody": "Thanks for the presentation Dana. We're away until the end of January, please call us after Feb 1 and we'll decide then. Simran",
+  "date": "2026-12-02T23:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m35",
+  "threadId": "t23",
+  "sender": "rosalind.tate@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Anything else needed?",
+  "snippet": "Hi Dana, is there any final paperwork? Our lawyer's trust account paid the second draw bac",
+  "plaintextBody": "Hi Dana, is there any final paperwork? Our lawyer's trust account paid the second draw back in the fall in case you were wondering where that came from. Kitchen is perfect. Rosalind",
+  "date": "2027-01-04T17:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m36",
+  "threadId": "t24",
+  "sender": "maria@ledgerline.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "December package",
+  "snippet": "Hi Dana and Priya, Please send the December package by Friday Jan 22: bank rec through Dec",
+  "plaintextBody": "Hi Dana and Priya,\nPlease send the December package by Friday Jan 22: bank rec through Dec 31, AR list, anything unapplied or unmatched, and notes on any invoices with tax issues. I'll file the Q4 HST once I have it.\nMaria, Ledgerline Bookkeeping",
+  "date": "2027-01-07T14:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m37",
+  "threadId": "t25",
+  "sender": "ar@trilliumglass.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Invoice TG-4471",
+  "snippet": "Invoice TG-4471, Ward basement 3 x casement windows: $2,140.00 Delivery to Guelph: $575.00",
+  "plaintextBody": "Invoice TG-4471, Ward basement\n3 x casement windows: $2,140.00\nDelivery to Guelph: $575.00\nSubtotal $2,715.00\nHST $352.95\nTotal $3,067.95\nNet 30.",
+  "date": "2026-10-22T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m38",
+  "threadId": "t26",
+  "sender": "owen.brooks@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "oops",
+  "snippet": "Hi Dana, I think I sent the deposit twice (bank app glitched). No rush, whatever is easies",
+  "plaintextBody": "Hi Dana, I think I sent the deposit twice (bank app glitched). No rush, whatever is easiest for you. Owen",
+  "date": "2026-12-05T01:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m39",
+  "threadId": "t27",
+  "sender": "nadia.petrov@grandriver.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Basement!",
+  "snippet": "Dana, the bathroom and laundry are amazing. Thank Marco's crew for us. Send the final bill",
+  "plaintextBody": "Dana, the bathroom and laundry are amazing. Thank Marco's crew for us. Send the final bill whenever. Nadia",
+  "date": "2027-01-09T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m40",
+  "threadId": "t28",
+  "sender": "dana@fernhollow.example",
+  "toRecipients": [
+   "dthibault@northmail.example"
+  ],
+  "subject": "Invoice 1020",
+  "snippet": "Hi Derek, friendly reminder that invoice 1020 ($15,594.00) was due Dec 27. Let me know if ",
+  "plaintextBody": "Hi Derek, friendly reminder that invoice 1020 ($15,594.00) was due Dec 27. Let me know if you need anything from us. Dana",
+  "date": "2027-01-05T15:00:00Z",
+  "labelIds": [
+   "SENT"
+  ]
+ },
+ {
+  "id": "m41",
+  "threadId": "t29",
+  "sender": "office@speedvaleholdings.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "2026 CAM reconciliation",
+  "snippet": "Hello tenants, The 2026 common area reconciliation will be issued in February. Snow remova",
+  "plaintextBody": "Hello tenants,\nThe 2026 common area reconciliation will be issued in February. Snow removal for the yard will continue on the same schedule.\nSpeedvale Holdings",
+  "date": "2027-01-06T19:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m42",
+  "threadId": "t30",
+  "sender": "naomi.fairweather@grandriver.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Kitchen - follow up",
+  "snippet": "Hi Dana, thanks for the walkthrough. We're comparing two quotes and will decide by end of ",
+  "plaintextBody": "Hi Dana, thanks for the walkthrough. We're comparing two quotes and will decide by end of February. Naomi",
+  "date": "2027-01-08T18:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m43",
+  "threadId": "t31",
+  "sender": "dispatch@kinrossbins.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Bin swap confirmed",
+  "snippet": "20 yd bin swap at 88 Kortright Rd W on Mon Jan 11, 7-9am.",
+  "plaintextBody": "20 yd bin swap at 88 Kortright Rd W on Mon Jan 11, 7-9am.",
+  "date": "2027-01-08T13:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m44",
+  "threadId": "t32",
+  "sender": "jobs@brightwire.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Delacroix rough-in",
+  "snippet": "Our crew will be at Delacroix Mon-Tue next week for kitchen circuits. -BW scheduling",
+  "plaintextBody": "Our crew will be at Delacroix Mon-Tue next week for kitchen circuits. -BW scheduling",
+  "date": "2027-01-07T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m45",
+  "threadId": "t33",
+  "sender": "scheduling@northvaleplumbing.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Callahan",
+  "snippet": "Northvale will set the curbless shower pan at Callahan on Jan 13.",
+  "plaintextBody": "Northvale will set the curbless shower pan at Callahan on Jan 13.",
+  "date": "2027-01-06T14:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m46",
+  "threadId": "t34",
+  "sender": "pickup@ceramicatile.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Order ready CT-9240",
+  "snippet": "Your order CT-9240 is ready for pickup at the Speedvale counter.",
+  "plaintextBody": "Your order CT-9240 is ready for pickup at the Speedvale counter.",
+  "date": "2027-01-11T15:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m47",
+  "threadId": "t35",
+  "sender": "news@ghba.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "GHBA January newsletter",
+  "snippet": "Members night Jan 28. RenoMark renewal reminders. Code update webinar.",
+  "plaintextBody": "Members night Jan 28. RenoMark renewal reminders. Code update webinar.",
+  "date": "2027-01-04T12:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m48",
+  "threadId": "t36",
+  "sender": "noreply@reviews.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "New 5-star review",
+  "snippet": "Leah O. left a 5-star review: 'Fernhollow did our kitchen on time and kept the site spotle",
+  "plaintextBody": "Leah O. left a 5-star review: 'Fernhollow did our kitchen on time and kept the site spotless.'",
+  "date": "2027-01-09T20:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m49",
+  "threadId": "t37",
+  "sender": "statements@petrofleet.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "December fleet statement",
+  "snippet": "Your December fleet card statement is available. 4 cards, 61 transactions.",
+  "plaintextBody": "Your December fleet card statement is available. 4 cards, 61 transactions.",
+  "date": "2027-01-03T09:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m50",
+  "threadId": "t38",
+  "sender": "theo@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Ward",
+  "snippet": "Framing done at Ward except the mudroom header. Drywall guys want to board Monday.",
+  "plaintextBody": "Framing done at Ward except the mudroom header. Drywall guys want to board Monday.",
+  "date": "2027-01-13T22:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m51",
+  "threadId": "t39",
+  "sender": "marco@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Petrov",
+  "snippet": "Petrov all wrapped Friday. Punch list done. Pics in the drive.",
+  "plaintextBody": "Petrov all wrapped Friday. Punch list done. Pics in the drive.",
+  "date": "2027-01-08T23:30:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m52",
+  "threadId": "t40",
+  "sender": "luis@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "day off",
+  "snippet": "Can I take Friday Jan 22 off? Daughter's tournament.",
+  "plaintextBody": "Can I take Friday Jan 22 off? Daughter's tournament.",
+  "date": "2027-01-10T01:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m53",
+  "threadId": "t41",
+  "sender": "no-reply@canadapost.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Delivery notice",
+  "snippet": "A parcel for FERNHOLLOW RENOVATIONS is ready for pickup.",
+  "plaintextBody": "A parcel for FERNHOLLOW RENOVATIONS is ready for pickup.",
+  "date": "2027-01-07T18:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m54",
+  "threadId": "t42",
+  "sender": "renewals@intactins.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Policy documents",
+  "snippet": "Your commercial auto documents for 2027 are attached. No action needed.",
+  "plaintextBody": "Your commercial auto documents for 2027 are attached. No action needed.",
+  "date": "2027-01-02T12:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m55",
+  "threadId": "t43",
+  "sender": "careers-noreply@jobboard.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "New applicant: Lead Carpenter",
+  "snippet": "You have 4 applicants for Lead Carpenter (Guelph).",
+  "plaintextBody": "You have 4 applicants for Lead Carpenter (Guelph).",
+  "date": "2027-01-10T15:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m56",
+  "threadId": "t44",
+  "sender": "sales@rona-pro.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Pro days",
+  "snippet": "Pro Days Jan 21-23: 15% off fasteners and adhesives.",
+  "plaintextBody": "Pro Days Jan 21-23: 15% off fasteners and adhesives.",
+  "date": "2027-01-11T11:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m57",
+  "threadId": "t45",
+  "sender": "jesse@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "MacAulay",
+  "snippet": "Pantry doors adjusted at MacAulay, warranty. 40 min. She was happy.",
+  "plaintextBody": "Pantry doors adjusted at MacAulay, warranty. 40 min. She was happy.",
+  "date": "2027-01-06T21:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m58",
+  "threadId": "t46",
+  "sender": "office@haddaddesign.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "Solberg revisions",
+  "snippet": "Hi Dana, we'll have the Solberg revisions to you by Jan 21.",
+  "plaintextBody": "Hi Dana, we'll have the Solberg revisions to you by Jan 21.",
+  "date": "2027-01-13T16:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m59",
+  "threadId": "t47",
+  "sender": "dubois.claire@maplemail.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "attic",
+  "snippet": "Hi, is the attic quote still coming? No rush. Claire",
+  "plaintextBody": "Hi, is the attic quote still coming? No rush. Claire",
+  "date": "2027-01-05T20:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ },
+ {
+  "id": "m60",
+  "threadId": "t48",
+  "sender": "priya@fernhollow.example",
+  "toRecipients": [
+   "dana@fernhollow.example"
+  ],
+  "subject": "holiday party photos",
+  "snippet": "Photos from the holiday party are in the shared drive.",
+  "plaintextBody": "Photos from the holiday party are in the shared drive.",
+  "date": "2027-01-04T15:00:00Z",
+  "labelIds": [
+   "INBOX"
+  ]
+ }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "4901",
+    "properties": {
+      "dealname": "Lagoon Supply / fall floor",
+      "amount": "1932",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-08T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-02T12:00:00-07:00",
+      "customer_id": "201"
+    },
+    "createdAt": "2026-07-02T12:00:00-07:00",
+    "updatedAt": "2026-08-02T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4902",
+    "properties": {
+      "dealname": "Pale Alder Outfitters / holiday top up",
+      "amount": "3186",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-09T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-03T12:00:00-07:00",
+      "customer_id": "202"
+    },
+    "createdAt": "2026-07-03T12:00:00-07:00",
+    "updatedAt": "2026-08-03T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4903",
+    "properties": {
+      "dealname": "Folding River / spring wall",
+      "amount": "1122",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-10T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-04T12:00:00-07:00",
+      "customer_id": "203"
+    },
+    "createdAt": "2026-07-04T12:00:00-07:00",
+    "updatedAt": "2026-08-04T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4904",
+    "properties": {
+      "dealname": "Mica Trek / showroom visit",
+      "amount": "6084",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-11T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-05T12:00:00-07:00",
+      "customer_id": "204"
+    },
+    "createdAt": "2026-07-05T12:00:00-07:00",
+    "updatedAt": "2026-08-05T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4905",
+    "properties": {
+      "dealname": "Woven Arrow / fall floor",
+      "amount": "4140",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-12T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-06T12:00:00-07:00",
+      "customer_id": "205"
+    },
+    "createdAt": "2026-07-06T12:00:00-07:00",
+    "updatedAt": "2026-08-06T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4906",
+    "properties": {
+      "dealname": "Piping Plover / holiday top up",
+      "amount": "2478",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-13T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-07T12:00:00-07:00",
+      "customer_id": "206"
+    },
+    "createdAt": "2026-07-07T12:00:00-07:00",
+    "updatedAt": "2026-08-07T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4907",
+    "properties": {
+      "dealname": "March Fern / spring wall",
+      "amount": "918",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-14T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-08T12:00:00-07:00",
+      "customer_id": "207"
+    },
+    "createdAt": "2026-07-08T12:00:00-07:00",
+    "updatedAt": "2026-08-08T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4908",
+    "properties": {
+      "dealname": "Long Grade Trading / trunk show / call buyer Aug 19 at 2 pm PT",
+      "amount": "5148",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-08-19T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-09T12:00:00-07:00",
+      "customer_id": "208"
+    },
+    "createdAt": "2026-07-09T12:00:00-07:00",
+    "updatedAt": "2026-08-09T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4909",
+    "properties": {
+      "dealname": "Kelpie & Knot / fall floor",
+      "amount": "3588",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-16T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-10T12:00:00-07:00",
+      "customer_id": "209"
+    },
+    "createdAt": "2026-07-10T12:00:00-07:00",
+    "updatedAt": "2026-08-10T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4910",
+    "properties": {
+      "dealname": "Montara Walk Co / holiday top up",
+      "amount": "5310",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-17T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-11T12:00:00-07:00",
+      "customer_id": "210"
+    },
+    "createdAt": "2026-07-11T12:00:00-07:00",
+    "updatedAt": "2026-08-11T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4911",
+    "properties": {
+      "dealname": "Kern Green / spring wall",
+      "amount": "714",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-18T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-12T12:00:00-07:00",
+      "customer_id": "211"
+    },
+    "createdAt": "2026-07-12T12:00:00-07:00",
+    "updatedAt": "2026-08-12T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4912",
+    "properties": {
+      "dealname": "Sandbar Sport / showroom visit",
+      "amount": "4212",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-19T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-13T12:00:00-07:00",
+      "customer_id": "212"
+    },
+    "createdAt": "2026-07-13T12:00:00-07:00",
+    "updatedAt": "2026-08-13T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4913",
+    "properties": {
+      "dealname": "Junco Boot Room / fall floor",
+      "amount": "3036",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-20T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-14T12:00:00-07:00",
+      "customer_id": "213"
+    },
+    "createdAt": "2026-07-14T12:00:00-07:00",
+    "updatedAt": "2026-08-14T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4914",
+    "properties": {
+      "dealname": "Cattle Gate Goods / holiday top up",
+      "amount": "4602",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-21T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-15T12:00:00-07:00",
+      "customer_id": "214"
+    },
+    "createdAt": "2026-07-15T12:00:00-07:00",
+    "updatedAt": "2026-08-15T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4915",
+    "properties": {
+      "dealname": "Wren Post / spring wall",
+      "amount": "1530",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-22T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-16T12:00:00-07:00",
+      "customer_id": "215"
+    },
+    "createdAt": "2026-07-16T12:00:00-07:00",
+    "updatedAt": "2026-08-16T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4916",
+    "properties": {
+      "dealname": "Beacon Switch / showroom visit",
+      "amount": "3276",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-23T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-17T12:00:00-07:00",
+      "customer_id": "216"
+    },
+    "createdAt": "2026-07-17T12:00:00-07:00",
+    "updatedAt": "2026-08-17T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4917",
+    "properties": {
+      "dealname": "Avocet Landing / fall floor",
+      "amount": "2484",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-24T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-18T12:00:00-07:00",
+      "customer_id": "217"
+    },
+    "createdAt": "2026-07-18T12:00:00-07:00",
+    "updatedAt": "2026-08-18T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4918",
+    "properties": {
+      "dealname": "Douglas Row / holiday top up",
+      "amount": "3894",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-25T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-02T12:00:00-07:00",
+      "customer_id": "218"
+    },
+    "createdAt": "2026-07-19T12:00:00-07:00",
+    "updatedAt": "2026-08-02T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4919",
+    "properties": {
+      "dealname": "Oak Thread / spring wall",
+      "amount": "1326",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-26T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-03T12:00:00-07:00",
+      "customer_id": "219"
+    },
+    "createdAt": "2026-07-20T12:00:00-07:00",
+    "updatedAt": "2026-08-03T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4920",
+    "properties": {
+      "dealname": "Verde Tin / showroom visit",
+      "amount": "7020",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-27T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-04T12:00:00-07:00",
+      "customer_id": "220"
+    },
+    "createdAt": "2026-07-21T12:00:00-07:00",
+    "updatedAt": "2026-08-04T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4921",
+    "properties": {
+      "dealname": "Fallow Ridge Goods / fall floor",
+      "amount": "1932",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-09-28T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-05T12:00:00-07:00",
+      "customer_id": "221"
+    },
+    "createdAt": "2026-07-22T12:00:00-07:00",
+    "updatedAt": "2026-08-05T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4922",
+    "properties": {
+      "dealname": "Lucky Bluff / holiday top up",
+      "amount": "3186",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-29T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-06T12:00:00-07:00",
+      "customer_id": "222"
+    },
+    "createdAt": "2026-07-23T12:00:00-07:00",
+    "updatedAt": "2026-08-06T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4923",
+    "properties": {
+      "dealname": "Coyote Step / spring wall",
+      "amount": "1122",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-09-30T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-07T12:00:00-07:00",
+      "customer_id": "223"
+    },
+    "createdAt": "2026-07-24T12:00:00-07:00",
+    "updatedAt": "2026-08-07T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4924",
+    "properties": {
+      "dealname": "Sunday Ferry / showroom visit",
+      "amount": "6084",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-10-01T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-08T12:00:00-07:00",
+      "customer_id": "224"
+    },
+    "createdAt": "2026-07-25T12:00:00-07:00",
+    "updatedAt": "2026-08-08T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4925",
+    "properties": {
+      "dealname": "Mixed Pine / fall floor",
+      "amount": "4140",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-10-02T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-09T12:00:00-07:00",
+      "customer_id": "225"
+    },
+    "createdAt": "2026-07-26T12:00:00-07:00",
+    "updatedAt": "2026-08-09T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4926",
+    "properties": {
+      "dealname": "Ember Tote / holiday top up",
+      "amount": "2478",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-10-03T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-10T12:00:00-07:00",
+      "customer_id": "226"
+    },
+    "createdAt": "2026-07-27T12:00:00-07:00",
+    "updatedAt": "2026-08-10T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4927",
+    "properties": {
+      "dealname": "Tidewheel / spring wall",
+      "amount": "918",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-10-04T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-11T12:00:00-07:00",
+      "customer_id": "227"
+    },
+    "createdAt": "2026-07-28T12:00:00-07:00",
+    "updatedAt": "2026-08-11T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4928",
+    "properties": {
+      "dealname": "Poppy Scout / showroom visit",
+      "amount": "5148",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-10-05T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-12T12:00:00-07:00",
+      "customer_id": "228"
+    },
+    "createdAt": "2026-07-29T12:00:00-07:00",
+    "updatedAt": "2026-08-12T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4929",
+    "properties": {
+      "dealname": "Upwash / fall floor",
+      "amount": "3588",
+      "dealstage": "appointmentscheduled",
+      "closedate": "2026-10-06T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-13T12:00:00-07:00",
+      "customer_id": "229"
+    },
+    "createdAt": "2026-07-30T12:00:00-07:00",
+    "updatedAt": "2026-08-13T12:00:00-07:00",
+    "archived": false
+  },
+  {
+    "id": "4930",
+    "properties": {
+      "dealname": "Gull Standard / custom dune Cove / Oregon resale",
+      "amount": "3300",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-10-07T12:00:00-07:00",
+      "hs_lastmodifieddate": "2026-08-14T12:00:00-07:00",
+      "customer_id": "232"
+    },
+    "createdAt": "2026-07-31T12:00:00-07:00",
+    "updatedAt": "2026-08-14T12:00:00-07:00",
+    "archived": false
+  }
+]

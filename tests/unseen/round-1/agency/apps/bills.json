@@ -1,0 +1,327 @@
+[
+ {
+  "Id": "5001",
+  "DocNumber": "BC-1006",
+  "VendorRef": {
+   "value": "BC",
+   "name": "Bexar Cleaning Co."
+  },
+  "TxnDate": "2026-07-01",
+  "DueDate": "2026-07-26",
+  "TotalAmt": 420,
+  "Balance": 0,
+  "PrivateNote": "Office cleaning - July"
+ },
+ {
+  "Id": "5002",
+  "DocNumber": "BC-1007",
+  "VendorRef": {
+   "value": "BC",
+   "name": "Bexar Cleaning Co."
+  },
+  "TxnDate": "2026-08-01",
+  "DueDate": "2026-08-26",
+  "TotalAmt": 420,
+  "Balance": 0,
+  "PrivateNote": "Office cleaning - August"
+ },
+ {
+  "Id": "5003",
+  "DocNumber": "BC-1008",
+  "VendorRef": {
+   "value": "BC",
+   "name": "Bexar Cleaning Co."
+  },
+  "TxnDate": "2026-09-01",
+  "DueDate": "2026-09-26",
+  "TotalAmt": 420,
+  "Balance": 0,
+  "PrivateNote": "Office cleaning - September"
+ },
+ {
+  "Id": "5004",
+  "DocNumber": "BC-1009",
+  "VendorRef": {
+   "value": "BC",
+   "name": "Bexar Cleaning Co."
+  },
+  "TxnDate": "2026-10-01",
+  "DueDate": "2026-10-26",
+  "TotalAmt": 420,
+  "Balance": 420,
+  "PrivateNote": "Office cleaning - October"
+ },
+ {
+  "Id": "5005",
+  "DocNumber": "CI-Q3-26",
+  "VendorRef": {
+   "value": "CI",
+   "name": "Copperleaf Insurance Agency"
+  },
+  "TxnDate": "2026-07-01",
+  "DueDate": "2026-07-31",
+  "TotalAmt": 1140,
+  "Balance": 0,
+  "PrivateNote": "General liability + E&O, Q3 installment"
+ },
+ {
+  "Id": "5006",
+  "DocNumber": "CI-Q4-26",
+  "VendorRef": {
+   "value": "CI",
+   "name": "Copperleaf Insurance Agency"
+  },
+  "TxnDate": "2026-10-15",
+  "DueDate": "2026-11-15",
+  "TotalAmt": 1140,
+  "Balance": 1140,
+  "PrivateNote": "General liability + E&O, Q4 installment"
+ },
+ {
+  "Id": "5007",
+  "DocNumber": "DF-112",
+  "VendorRef": {
+   "value": "DF",
+   "name": "Dario Fuentes Animation"
+  },
+  "TxnDate": "2026-07-10",
+  "DueDate": "2026-07-24",
+  "TotalAmt": 2040,
+  "Balance": 0,
+  "PrivateNote": "Tobin Hill logo animation - 24 hrs @ $85"
+ },
+ {
+  "Id": "5008",
+  "DocNumber": "DF-114",
+  "VendorRef": {
+   "value": "DF",
+   "name": "Dario Fuentes Animation"
+  },
+  "TxnDate": "2026-08-07",
+  "DueDate": "2026-08-21",
+  "TotalAmt": 3400,
+  "Balance": 0,
+  "PrivateNote": "Stonebridge video motion graphics - 40 hrs @ $85"
+ },
+ {
+  "Id": "5009",
+  "DocNumber": "DF-116",
+  "VendorRef": {
+   "value": "DF",
+   "name": "Dario Fuentes Animation"
+  },
+  "TxnDate": "2026-09-09",
+  "DueDate": "2026-09-23",
+  "TotalAmt": 1530,
+  "Balance": 0,
+  "PrivateNote": "Sunset Ridge animated social ads - 18 hrs @ $85"
+ },
+ {
+  "Id": "5010",
+  "DocNumber": "DF-118",
+  "VendorRef": {
+   "value": "DF",
+   "name": "Dario Fuentes Animation"
+  },
+  "TxnDate": "2026-10-09",
+  "DueDate": "2026-10-23",
+  "TotalAmt": 2720,
+  "Balance": 2720,
+  "PrivateNote": "Kerrville gala opener animation - 32 hrs @ $85"
+ },
+ {
+  "Id": "5011",
+  "DocNumber": "LF-0918",
+  "VendorRef": {
+   "value": "LF",
+   "name": "Lucia Ferraro Illustration"
+  },
+  "TxnDate": "2026-07-22",
+  "DueDate": "2026-08-06",
+  "TotalAmt": 1600,
+  "Balance": 0,
+  "PrivateNote": "Castroville packaging illustrations"
+ },
+ {
+  "Id": "5012",
+  "DocNumber": "LF-0924",
+  "VendorRef": {
+   "value": "LF",
+   "name": "Lucia Ferraro Illustration"
+  },
+  "TxnDate": "2026-08-26",
+  "DueDate": "2026-09-10",
+  "TotalAmt": 2250,
+  "Balance": 0,
+  "PrivateNote": "Lockhart catalog spot illustrations"
+ },
+ {
+  "Id": "5013",
+  "DocNumber": "LF-0931",
+  "VendorRef": {
+   "value": "LF",
+   "name": "Lucia Ferraro Illustration"
+  },
+  "TxnDate": "2026-10-12",
+  "DueDate": "2026-10-27",
+  "TotalAmt": 1850,
+  "Balance": 1850,
+  "PrivateNote": "Bandera catalog cover + spot illustrations"
+ },
+ {
+  "Id": "5014",
+  "DocNumber": "MB-2588",
+  "VendorRef": {
+   "value": "MB",
+   "name": "Marcus Bell Photography"
+  },
+  "TxnDate": "2026-06-26",
+  "DueDate": "2026-07-11",
+  "TotalAmt": 2100,
+  "Balance": 0,
+  "PrivateNote": "Boerne Chiro photo shoot - full day"
+ },
+ {
+  "Id": "5015",
+  "DocNumber": "MB-2597",
+  "VendorRef": {
+   "value": "MB",
+   "name": "Marcus Bell Photography"
+  },
+  "TxnDate": "2026-08-05",
+  "DueDate": "2026-08-20",
+  "TotalAmt": 2100,
+  "Balance": 0,
+  "PrivateNote": "Blanco River Lodge shoot - full day"
+ },
+ {
+  "Id": "5016",
+  "DocNumber": "MB-2603",
+  "VendorRef": {
+   "value": "MB",
+   "name": "Marcus Bell Photography"
+  },
+  "TxnDate": "2026-08-19",
+  "DueDate": "2026-09-03",
+  "TotalAmt": 1150,
+  "Balance": 0,
+  "PrivateNote": "Navarro Tile showroom - half day"
+ },
+ {
+  "Id": "5017",
+  "DocNumber": "MB-2610",
+  "VendorRef": {
+   "value": "MB",
+   "name": "Marcus Bell Photography"
+  },
+  "TxnDate": "2026-10-06",
+  "DueDate": "2026-10-21",
+  "TotalAmt": 1150,
+  "Balance": 1150,
+  "PrivateNote": "Cibolo taproom menu photography - half day"
+ },
+ {
+  "Id": "5018",
+  "DocNumber": "SM-071",
+  "VendorRef": {
+   "value": "SM",
+   "name": "Sofia Medina Translations"
+  },
+  "TxnDate": "2026-07-30",
+  "DueDate": "2026-08-13",
+  "TotalAmt": 540,
+  "Balance": 0,
+  "PrivateNote": "Spanish adaptation - Seguin collateral (3 assets)"
+ },
+ {
+  "Id": "5019",
+  "DocNumber": "SM-074",
+  "VendorRef": {
+   "value": "SM",
+   "name": "Sofia Medina Translations"
+  },
+  "TxnDate": "2026-09-03",
+  "DueDate": "2026-09-17",
+  "TotalAmt": 900,
+  "Balance": 0,
+  "PrivateNote": "Spanish adaptation - Converse flyers (6 assets)"
+ },
+ {
+  "Id": "5020",
+  "DocNumber": "HD-2019",
+  "VendorRef": {
+   "value": "HD",
+   "name": "Holloway Dev LLC"
+  },
+  "TxnDate": "2026-07-15",
+  "DueDate": "2026-08-14",
+  "TotalAmt": 4480,
+  "Balance": 0,
+  "PrivateNote": "Boerne Chiro Webflow build - 56 hrs @ $80"
+ },
+ {
+  "Id": "5021",
+  "DocNumber": "HD-2025",
+  "VendorRef": {
+   "value": "HD",
+   "name": "Holloway Dev LLC"
+  },
+  "TxnDate": "2026-08-20",
+  "DueDate": "2026-09-19",
+  "TotalAmt": 5120,
+  "Balance": 0,
+  "PrivateNote": "Schertz PT Webflow build - 64 hrs @ $80"
+ },
+ {
+  "Id": "5022",
+  "DocNumber": "HD-2031",
+  "VendorRef": {
+   "value": "HD",
+   "name": "Holloway Dev LLC"
+  },
+  "TxnDate": "2026-09-20",
+  "DueDate": "2026-10-20",
+  "TotalAmt": 3840,
+  "Balance": 3840,
+  "PrivateNote": "Alamo Heights Ortho dev sprint 1 - 48 hrs @ $80"
+ },
+ {
+  "Id": "5023",
+  "DocNumber": "HD-2044",
+  "VendorRef": {
+   "value": "HD",
+   "name": "Holloway Dev LLC"
+  },
+  "TxnDate": "2026-10-13",
+  "DueDate": "2026-11-12",
+  "TotalAmt": 2560,
+  "Balance": 2560,
+  "PrivateNote": "Alamo Heights Ortho dev sprint 2 - 32 hrs @ $80"
+ },
+ {
+  "Id": "5024",
+  "DocNumber": "HCP-7731",
+  "VendorRef": {
+   "value": "HCP",
+   "name": "Hill Country Press"
+  },
+  "TxnDate": "2026-07-08",
+  "DueDate": "2026-08-07",
+  "TotalAmt": 480,
+  "Balance": 0,
+  "PrivateNote": "Business cards - 6 staff x 500"
+ },
+ {
+  "Id": "5025",
+  "DocNumber": "TXC-88412",
+  "VendorRef": {
+   "value": "TXC",
+   "name": "TX Business Compliance Center"
+  },
+  "TxnDate": "2026-10-06",
+  "DueDate": "2026-10-23",
+  "TotalAmt": 347,
+  "Balance": 347,
+  "PrivateNote": "Annual certificate of status filing"
+ }
+]

@@ -1,0 +1,446 @@
+[
+  {
+    "id": "cal401",
+    "summary": "Fire panel acceptance",
+    "start": {
+      "dateTime": "2026-11-18T18:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-18T19:00:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida and building engineer on site, owner signature in person. Fixed inspection window."
+  },
+  {
+    "id": "cal402",
+    "summary": "Jo / driver induction",
+    "start": {
+      "dateTime": "2026-11-18T19:15:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-18T19:45:00Z"
+    },
+    "status": "confirmed",
+    "description": "Jo covers in yard. FYI only, Ida free."
+  },
+  {
+    "id": "cal403",
+    "summary": "Ida / phone slot",
+    "start": {
+      "dateTime": "2026-11-18T19:15:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-18T19:45:00Z"
+    },
+    "status": "confirmed",
+    "description": "Free for outgoing calls. No guests."
+  },
+  {
+    "id": "cal404",
+    "summary": "WageMap release",
+    "start": {
+      "dateTime": "2026-11-19T16:45:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-19T17:00:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operating debit at 09:00 PT. Confirm file funded with Lou."
+  },
+  {
+    "id": "cal405",
+    "summary": "Trellis PAD",
+    "start": {
+      "dateTime": "2026-11-18T22:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-18T22:30:00Z"
+    },
+    "status": "confirmed",
+    "description": "TRO-591 auto, Lou checks after posting"
+  },
+  {
+    "id": "cal406",
+    "summary": "Sales round the sink",
+    "start": {
+      "dateTime": "2026-11-17T23:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-17T23:25:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida, Kit, Jo, Lou. Bring web figures."
+  },
+  {
+    "id": "cal407",
+    "summary": "Weekend duty handoff",
+    "start": {
+      "dateTime": "2026-11-09T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-09T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal408",
+    "summary": "Web orders",
+    "start": {
+      "dateTime": "2026-11-10T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-10T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal409",
+    "summary": "Roll up door / radio check",
+    "start": {
+      "dateTime": "2026-11-11T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-11T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal410",
+    "summary": "Check cooler chart",
+    "start": {
+      "dateTime": "2026-11-12T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-12T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal411",
+    "summary": "AM routes",
+    "start": {
+      "dateTime": "2026-11-13T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-13T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal412",
+    "summary": "Rack count",
+    "start": {
+      "dateTime": "2026-11-14T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-14T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal413",
+    "summary": "Payout file",
+    "start": {
+      "dateTime": "2026-11-15T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-15T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal414",
+    "summary": "Weekend duty handoff",
+    "start": {
+      "dateTime": "2026-11-16T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-16T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal415",
+    "summary": "Web orders",
+    "start": {
+      "dateTime": "2026-11-17T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-17T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal416",
+    "summary": "Roll up door / radio check",
+    "start": {
+      "dateTime": "2026-11-18T15:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-18T15:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal417",
+    "summary": "Check cooler chart",
+    "start": {
+      "dateTime": "2026-11-19T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-19T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal418",
+    "summary": "AM routes",
+    "start": {
+      "dateTime": "2026-11-20T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-20T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal419",
+    "summary": "Rack count",
+    "start": {
+      "dateTime": "2026-11-21T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-21T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal420",
+    "summary": "Payout file",
+    "start": {
+      "dateTime": "2026-11-22T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-22T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal421",
+    "summary": "Weekend duty handoff",
+    "start": {
+      "dateTime": "2026-11-23T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-23T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal422",
+    "summary": "Web orders",
+    "start": {
+      "dateTime": "2026-11-24T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-24T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal423",
+    "summary": "Roll up door / radio check",
+    "start": {
+      "dateTime": "2026-11-25T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-25T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal424",
+    "summary": "Check cooler chart",
+    "start": {
+      "dateTime": "2026-11-26T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-26T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal425",
+    "summary": "AM routes",
+    "start": {
+      "dateTime": "2026-11-27T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-27T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal426",
+    "summary": "Rack count",
+    "start": {
+      "dateTime": "2026-11-28T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-28T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal427",
+    "summary": "Payout file",
+    "start": {
+      "dateTime": "2026-11-29T16:20:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-29T16:35:00Z"
+    },
+    "status": "confirmed",
+    "description": "Operations rota, keyholder on duty. Pacific time."
+  },
+  {
+    "id": "cal428",
+    "summary": "Kitchen label photos",
+    "start": {
+      "dateTime": "2026-11-09T20:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-09T20:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal429",
+    "summary": "Closed / skeleton dispatch review",
+    "start": {
+      "dateTime": "2026-11-11T22:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-11T22:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal430",
+    "summary": "First aid drill",
+    "start": {
+      "dateTime": "2026-11-12T19:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-12T19:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal431",
+    "summary": "Deli tasting",
+    "start": {
+      "dateTime": "2026-11-14T17:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-14T17:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal432",
+    "summary": "Driver lunch",
+    "start": {
+      "dateTime": "2026-11-16T20:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-16T20:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal433",
+    "summary": "Supplier coffee",
+    "start": {
+      "dateTime": "2026-11-20T21:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-20T21:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal434",
+    "summary": "Food safe refresher",
+    "start": {
+      "dateTime": "2026-11-23T22:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-23T22:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal435",
+    "summary": "Budget review",
+    "start": {
+      "dateTime": "2026-11-24T18:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-24T18:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal436",
+    "summary": "New starter tour",
+    "start": {
+      "dateTime": "2026-11-26T21:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-26T21:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  },
+  {
+    "id": "cal437",
+    "summary": "Dock paint walkthrough",
+    "start": {
+      "dateTime": "2026-11-27T18:00:00Z"
+    },
+    "end": {
+      "dateTime": "2026-11-27T18:40:00Z"
+    },
+    "status": "confirmed",
+    "description": "Ida / floor"
+  }
+]

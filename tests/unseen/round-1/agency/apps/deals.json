@@ -1,0 +1,422 @@
+[
+ {
+  "id": "7101",
+  "properties": {
+   "dealname": "HCCU - 2026 annual report",
+   "amount": "14500",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-10-30T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-02T16:00:00Z",
+   "customer_id": "1"
+  },
+  "createdAt": "2026-08-20T16:00:00Z",
+  "updatedAt": "2026-10-02T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7102",
+  "properties": {
+   "dealname": "HCCU - holiday direct mailer",
+   "amount": "6800",
+   "dealstage": "closedwon",
+   "closedate": "2026-09-25T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-25T16:00:00Z",
+   "customer_id": "1"
+  },
+  "createdAt": "2026-09-02T16:00:00Z",
+  "updatedAt": "2026-09-25T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7103",
+  "properties": {
+   "dealname": "Comal River - spring 2027 campaign",
+   "amount": "22000",
+   "dealstage": "decisionmakerboughtin",
+   "closedate": "2026-11-13T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-08T16:00:00Z",
+   "customer_id": "2"
+  },
+  "createdAt": "2026-09-10T16:00:00Z",
+  "updatedAt": "2026-10-08T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7104",
+  "properties": {
+   "dealname": "Navarro Tile & Stone - showroom launch campaign",
+   "amount": "9800",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-10-31T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-29T16:00:00Z",
+   "customer_id": "30"
+  },
+  "createdAt": "2026-08-25T16:00:00Z",
+  "updatedAt": "2026-09-29T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7105",
+  "properties": {
+   "dealname": "Lone Star Pediatric Dental - website + SEO",
+   "amount": "16000",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2026-11-20T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-06T16:00:00Z",
+   "customer_id": "31"
+  },
+  "createdAt": "2026-08-12T16:00:00Z",
+  "updatedAt": "2026-10-06T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7106",
+  "properties": {
+   "dealname": "Canyon Lake Marina - brand + website",
+   "amount": "28000",
+   "dealstage": "contractsent",
+   "closedate": "2026-10-15T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-13T16:00:00Z",
+   "customer_id": "32"
+  },
+  "createdAt": "2026-08-04T16:00:00Z",
+  "updatedAt": "2026-10-13T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7107",
+  "properties": {
+   "dealname": "Medina Valley ISD Foundation - capital campaign",
+   "amount": "18000",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-11-06T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-13T16:00:00Z",
+   "customer_id": "34"
+  },
+  "createdAt": "2026-09-21T16:00:00Z",
+  "updatedAt": "2026-10-13T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7108",
+  "properties": {
+   "dealname": "Riverbend Animal Hospital - website",
+   "amount": "11000",
+   "dealstage": "closedlost",
+   "closedate": "2026-09-18T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-18T16:00:00Z",
+   "customer_id": "35"
+  },
+  "createdAt": "2026-07-14T16:00:00Z",
+  "updatedAt": "2026-09-18T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7109",
+  "properties": {
+   "dealname": "Hondo Creek Winery - brand identity",
+   "amount": "14500",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-02T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-02T16:00:00Z",
+   "customer_id": "15"
+  },
+  "createdAt": "2026-08-31T16:00:00Z",
+  "updatedAt": "2026-10-02T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7110",
+  "properties": {
+   "dealname": "Cibolo Creek - spring release campaign",
+   "amount": "12400",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-14T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-14T16:00:00Z",
+   "customer_id": "8"
+  },
+  "createdAt": "2026-09-16T16:00:00Z",
+  "updatedAt": "2026-10-14T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7111",
+  "properties": {
+   "dealname": "Sunset Ridge - fall awareness campaign",
+   "amount": "11500",
+   "dealstage": "closedwon",
+   "closedate": "2026-08-26T17:00:00Z",
+   "hs_lastmodifieddate": "2026-08-26T16:00:00Z",
+   "customer_id": "16"
+  },
+  "createdAt": "2026-07-29T16:00:00Z",
+  "updatedAt": "2026-08-26T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7112",
+  "properties": {
+   "dealname": "Alamo Heights Ortho - website redesign",
+   "amount": "14550",
+   "dealstage": "closedwon",
+   "closedate": "2026-09-02T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-02T16:00:00Z",
+   "customer_id": "5"
+  },
+  "createdAt": "2026-07-20T16:00:00Z",
+  "updatedAt": "2026-09-02T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7113",
+  "properties": {
+   "dealname": "Mission Bakehouse - holiday packaging",
+   "amount": "9600",
+   "dealstage": "closedwon",
+   "closedate": "2026-09-02T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-02T16:00:00Z",
+   "customer_id": "13"
+  },
+  "createdAt": "2026-08-05T16:00:00Z",
+  "updatedAt": "2026-09-02T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7114",
+  "properties": {
+   "dealname": "Bandera Ranch - fall catalog",
+   "amount": "7600",
+   "dealstage": "closedwon",
+   "closedate": "2026-08-19T17:00:00Z",
+   "hs_lastmodifieddate": "2026-08-19T16:00:00Z",
+   "customer_id": "6"
+  },
+  "createdAt": "2026-07-22T16:00:00Z",
+  "updatedAt": "2026-08-19T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7115",
+  "properties": {
+   "dealname": "Schertz Pediatric Therapy - website",
+   "amount": "12000",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-28T17:00:00Z",
+   "hs_lastmodifieddate": "2026-07-28T16:00:00Z",
+   "customer_id": "24"
+  },
+  "createdAt": "2026-06-24T16:00:00Z",
+  "updatedAt": "2026-07-28T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7116",
+  "properties": {
+   "dealname": "Frio County Ag - annual report",
+   "amount": "13800",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-22T17:00:00Z",
+   "hs_lastmodifieddate": "2026-07-22T16:00:00Z",
+   "customer_id": "29"
+  },
+  "createdAt": "2026-06-20T16:00:00Z",
+  "updatedAt": "2026-07-22T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7117",
+  "properties": {
+   "dealname": "Pleasanton Peanut Festival - 2027 festival branding",
+   "amount": "8500",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2026-12-15T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-07T16:00:00Z",
+   "customer_id": "36"
+  },
+  "createdAt": "2026-09-28T16:00:00Z",
+  "updatedAt": "2026-10-07T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7118",
+  "properties": {
+   "dealname": "Bulverde Family Dentistry - social starter (3 mo)",
+   "amount": "7500",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2026-11-30T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-09T16:00:00Z",
+   "customer_id": "37"
+  },
+  "createdAt": "2026-09-30T16:00:00Z",
+  "updatedAt": "2026-10-09T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7119",
+  "properties": {
+   "dealname": "Floresville Feed Co. - packaging refresh",
+   "amount": "7200",
+   "dealstage": "appointmentscheduled",
+   "closedate": "2026-12-18T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-12T16:00:00Z",
+   "customer_id": "38"
+  },
+  "createdAt": "2026-10-12T16:00:00Z",
+  "updatedAt": "2026-10-12T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7120",
+  "properties": {
+   "dealname": "Somerset Solar - lead-gen website",
+   "amount": "15000",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-11-20T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-05T16:00:00Z",
+   "customer_id": "39"
+  },
+  "createdAt": "2026-09-08T16:00:00Z",
+  "updatedAt": "2026-10-05T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7121",
+  "properties": {
+   "dealname": "Spring Branch Pediatrics - brand refresh",
+   "amount": "6500",
+   "dealstage": "decisionmakerboughtin",
+   "closedate": "2026-10-30T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-15T16:00:00Z",
+   "customer_id": "40"
+  },
+  "createdAt": "2026-09-01T16:00:00Z",
+  "updatedAt": "2026-10-15T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7122",
+  "properties": {
+   "dealname": "Poteet Strawberry - festival booth graphics",
+   "amount": "3200",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2027-02-15T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-30T16:00:00Z",
+   "customer_id": "41"
+  },
+  "createdAt": "2026-09-30T16:00:00Z",
+  "updatedAt": "2026-09-30T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7123",
+  "properties": {
+   "dealname": "Devine Dental Lab - website",
+   "amount": "12000",
+   "dealstage": "closedlost",
+   "closedate": "2026-08-28T17:00:00Z",
+   "hs_lastmodifieddate": "2026-08-28T16:00:00Z",
+   "customer_id": "42"
+  },
+  "createdAt": "2026-06-30T16:00:00Z",
+  "updatedAt": "2026-08-28T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7124",
+  "properties": {
+   "dealname": "King William Inn - brochure refresh",
+   "amount": "1900",
+   "dealstage": "appointmentscheduled",
+   "closedate": "2026-11-13T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-14T16:00:00Z",
+   "customer_id": "27"
+  },
+  "createdAt": "2026-10-14T16:00:00Z",
+  "updatedAt": "2026-10-14T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7125",
+  "properties": {
+   "dealname": "Cotulla Ranch Realty - listing video package",
+   "amount": "8400",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-11-27T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-01T16:00:00Z",
+   "customer_id": "43"
+  },
+  "createdAt": "2026-09-17T16:00:00Z",
+  "updatedAt": "2026-10-01T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7126",
+  "properties": {
+   "dealname": "La Vernia Builders - brand identity starter",
+   "amount": "6500",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2026-12-04T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-02T16:00:00Z",
+   "customer_id": "44"
+  },
+  "createdAt": "2026-09-24T16:00:00Z",
+  "updatedAt": "2026-10-02T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7127",
+  "properties": {
+   "dealname": "Windcrest Fleet - vehicle wrap phase 2",
+   "amount": "4800",
+   "dealstage": "decisionmakerboughtin",
+   "closedate": "2026-11-06T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-08T16:00:00Z",
+   "customer_id": "25"
+  },
+  "createdAt": "2026-09-22T16:00:00Z",
+  "updatedAt": "2026-10-08T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7128",
+  "properties": {
+   "dealname": "Guadalupe Health - retainer expansion to 60 hrs",
+   "amount": "36000",
+   "dealstage": "presentationscheduled",
+   "closedate": "2026-12-01T17:00:00Z",
+   "hs_lastmodifieddate": "2026-10-06T16:00:00Z",
+   "customer_id": "7"
+  },
+  "createdAt": "2026-09-15T16:00:00Z",
+  "updatedAt": "2026-10-06T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7129",
+  "properties": {
+   "dealname": "Stonebridge - 2027 retainer renewal",
+   "amount": "78000",
+   "dealstage": "decisionmakerboughtin",
+   "closedate": "2026-12-15T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-30T16:00:00Z",
+   "customer_id": "11"
+  },
+  "createdAt": "2026-09-01T16:00:00Z",
+  "updatedAt": "2026-09-30T16:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "7130",
+  "properties": {
+   "dealname": "Kerrville Arts Council - gala opener animation",
+   "amount": "4600",
+   "dealstage": "closedwon",
+   "closedate": "2026-09-24T17:00:00Z",
+   "hs_lastmodifieddate": "2026-09-24T16:00:00Z",
+   "customer_id": "12"
+  },
+  "createdAt": "2026-09-03T16:00:00Z",
+  "updatedAt": "2026-09-24T16:00:00Z",
+  "archived": false
+ }
+]

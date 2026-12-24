@@ -1,0 +1,2968 @@
+[
+  {
+    "transaction_id": "BK8248",
+    "date": "2026-04-22",
+    "account_id": "operating",
+    "amount": 79.59,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8124",
+    "date": "2026-04-23",
+    "account_id": "operating",
+    "amount": -9984,
+    "name": "Web Store Clearing HH-7235",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9324",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8249",
+    "date": "2026-04-23",
+    "account_id": "operating",
+    "amount": 117.41,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8250",
+    "date": "2026-04-24",
+    "account_id": "operating",
+    "amount": 46.04,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8251",
+    "date": "2026-04-24",
+    "account_id": "operating",
+    "amount": 32110,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8252",
+    "date": "2026-04-24",
+    "account_id": "operating",
+    "amount": 352,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8125",
+    "date": "2026-04-25",
+    "account_id": "operating",
+    "amount": -2652,
+    "name": "Web Store Clearing HH-7236",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9325",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8253",
+    "date": "2026-04-25",
+    "account_id": "operating",
+    "amount": 74.48,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8254",
+    "date": "2026-04-26",
+    "account_id": "operating",
+    "amount": 68.4,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8255",
+    "date": "2026-04-27",
+    "account_id": "operating",
+    "amount": 78.48,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8126",
+    "date": "2026-04-28",
+    "account_id": "operating",
+    "amount": -5152,
+    "name": "WanderCart HH-7237",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9326",
+    "memo": "Gross 5888 less platform fee 736 and returns 0"
+  },
+  {
+    "transaction_id": "BK8127",
+    "date": "2026-04-28",
+    "account_id": "operating",
+    "amount": -12324,
+    "name": "Web Store Clearing HH-7238",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9327",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8256",
+    "date": "2026-04-28",
+    "account_id": "operating",
+    "amount": 122.83,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8257",
+    "date": "2026-04-28",
+    "account_id": "operating",
+    "amount": 6645,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8191",
+    "date": "2026-04-29",
+    "account_id": "operating",
+    "amount": -92,
+    "name": "Jay Whitt HH-7302",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9391",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8258",
+    "date": "2026-04-29",
+    "account_id": "operating",
+    "amount": 146.25,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8128",
+    "date": "2026-04-30",
+    "account_id": "operating",
+    "amount": -2244,
+    "name": "Web Store Clearing HH-7239",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9328",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8259",
+    "date": "2026-04-30",
+    "account_id": "operating",
+    "amount": 99.79,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8241",
+    "date": "2026-05-01",
+    "account_id": "operating",
+    "amount": 5140,
+    "name": "Pelican Realty PR83",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5832"
+  },
+  {
+    "transaction_id": "BK8260",
+    "date": "2026-05-01",
+    "account_id": "operating",
+    "amount": 49.98,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8261",
+    "date": "2026-05-01",
+    "account_id": "operating",
+    "amount": 496,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8129",
+    "date": "2026-05-02",
+    "account_id": "operating",
+    "amount": -8260,
+    "name": "Web Store Clearing HH-7240",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9329",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8262",
+    "date": "2026-05-02",
+    "account_id": "operating",
+    "amount": 76.51,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8263",
+    "date": "2026-05-03",
+    "account_id": "operating",
+    "amount": 102.67,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8240",
+    "date": "2026-05-04",
+    "account_id": "operating",
+    "amount": 1820,
+    "name": "Fence Line Storage FL71",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5831"
+  },
+  {
+    "transaction_id": "BK8264",
+    "date": "2026-05-04",
+    "account_id": "operating",
+    "amount": 147.19,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8130",
+    "date": "2026-05-05",
+    "account_id": "operating",
+    "amount": -4347,
+    "name": "WanderCart HH-7241",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9330",
+    "memo": "Gross 4968 less platform fee 621 and returns 0"
+  },
+  {
+    "transaction_id": "BK8131",
+    "date": "2026-05-05",
+    "account_id": "operating",
+    "amount": -2482,
+    "name": "Web Store Clearing HH-7242",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9331",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8210",
+    "date": "2026-05-05",
+    "account_id": "operating",
+    "amount": 4934,
+    "name": "Seam Camp SC302",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5801"
+  },
+  {
+    "transaction_id": "BK8265",
+    "date": "2026-05-05",
+    "account_id": "operating",
+    "amount": 158.4,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8266",
+    "date": "2026-05-06",
+    "account_id": "operating",
+    "amount": 52.51,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8132",
+    "date": "2026-05-07",
+    "account_id": "operating",
+    "amount": -5664,
+    "name": "Web Store Clearing HH-7243",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9332",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8267",
+    "date": "2026-05-07",
+    "account_id": "operating",
+    "amount": 99.31,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8192",
+    "date": "2026-05-08",
+    "account_id": "operating",
+    "amount": -312,
+    "name": "Esther Kraus HH-7303",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9392",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8211",
+    "date": "2026-05-08",
+    "account_id": "operating",
+    "amount": 805,
+    "name": "Petal Paper PP841",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5802"
+  },
+  {
+    "transaction_id": "BK8268",
+    "date": "2026-05-08",
+    "account_id": "operating",
+    "amount": 137.91,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8269",
+    "date": "2026-05-08",
+    "account_id": "operating",
+    "amount": 32138,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8270",
+    "date": "2026-05-08",
+    "account_id": "operating",
+    "amount": 470,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8133",
+    "date": "2026-05-09",
+    "account_id": "operating",
+    "amount": -5612,
+    "name": "Web Store Clearing HH-7244",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9333",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8271",
+    "date": "2026-05-09",
+    "account_id": "operating",
+    "amount": 36.43,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8272",
+    "date": "2026-05-10",
+    "account_id": "operating",
+    "amount": 44.71,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8273",
+    "date": "2026-05-11",
+    "account_id": "operating",
+    "amount": 151.78,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8134",
+    "date": "2026-05-12",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7245",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9334",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8135",
+    "date": "2026-05-12",
+    "account_id": "operating",
+    "amount": -8378,
+    "name": "Web Store Clearing HH-7246",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9335",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8212",
+    "date": "2026-05-12",
+    "account_id": "operating",
+    "amount": 6264,
+    "name": "Seam Camp SC303",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5803"
+  },
+  {
+    "transaction_id": "BK8274",
+    "date": "2026-05-12",
+    "account_id": "operating",
+    "amount": 151.89,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8275",
+    "date": "2026-05-12",
+    "account_id": "operating",
+    "amount": 7628,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8276",
+    "date": "2026-05-13",
+    "account_id": "operating",
+    "amount": 93.09,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8136",
+    "date": "2026-05-14",
+    "account_id": "operating",
+    "amount": -7360,
+    "name": "Web Store Clearing HH-7247",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9336",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8277",
+    "date": "2026-05-14",
+    "account_id": "operating",
+    "amount": 85.24,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8213",
+    "date": "2026-05-15",
+    "account_id": "operating",
+    "amount": 750,
+    "name": "Petal Paper PP842",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5804"
+  },
+  {
+    "transaction_id": "BK8278",
+    "date": "2026-05-15",
+    "account_id": "operating",
+    "amount": 96.54,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8279",
+    "date": "2026-05-15",
+    "account_id": "operating",
+    "amount": 360,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8137",
+    "date": "2026-05-16",
+    "account_id": "operating",
+    "amount": -11076,
+    "name": "Web Store Clearing HH-7248",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9337",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8280",
+    "date": "2026-05-16",
+    "account_id": "operating",
+    "amount": 45.03,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8193",
+    "date": "2026-05-17",
+    "account_id": "operating",
+    "amount": -34,
+    "name": "Evan Neves HH-7304",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9393",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8281",
+    "date": "2026-05-17",
+    "account_id": "operating",
+    "amount": 73.57,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8282",
+    "date": "2026-05-18",
+    "account_id": "operating",
+    "amount": 68.95,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8138",
+    "date": "2026-05-19",
+    "account_id": "operating",
+    "amount": -5152,
+    "name": "WanderCart HH-7249",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9338",
+    "memo": "Gross 5888 less platform fee 736 and returns 0"
+  },
+  {
+    "transaction_id": "BK8139",
+    "date": "2026-05-19",
+    "account_id": "operating",
+    "amount": -7452,
+    "name": "Web Store Clearing HH-7250",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9339",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8214",
+    "date": "2026-05-19",
+    "account_id": "operating",
+    "amount": 5334,
+    "name": "Seam Camp SC304",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5805"
+  },
+  {
+    "transaction_id": "BK8283",
+    "date": "2026-05-19",
+    "account_id": "operating",
+    "amount": 157.8,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8284",
+    "date": "2026-05-20",
+    "account_id": "operating",
+    "amount": 67.43,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8140",
+    "date": "2026-05-21",
+    "account_id": "operating",
+    "amount": -8268,
+    "name": "Web Store Clearing HH-7251",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9340",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8285",
+    "date": "2026-05-21",
+    "account_id": "operating",
+    "amount": 61.38,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8101",
+    "date": "2026-05-22",
+    "account_id": "operating",
+    "amount": -2808,
+    "name": "Lagoon Supply HH-7201",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9301",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8215",
+    "date": "2026-05-22",
+    "account_id": "operating",
+    "amount": 831,
+    "name": "Petal Paper PP843",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5806"
+  },
+  {
+    "transaction_id": "BK8286",
+    "date": "2026-05-22",
+    "account_id": "operating",
+    "amount": 52.4,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8287",
+    "date": "2026-05-22",
+    "account_id": "operating",
+    "amount": 32166,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8288",
+    "date": "2026-05-22",
+    "account_id": "operating",
+    "amount": 409,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8141",
+    "date": "2026-05-23",
+    "account_id": "operating",
+    "amount": -1666,
+    "name": "Web Store Clearing HH-7252",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9341",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8289",
+    "date": "2026-05-23",
+    "account_id": "operating",
+    "amount": 55.84,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8290",
+    "date": "2026-05-24",
+    "account_id": "operating",
+    "amount": 46.74,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8291",
+    "date": "2026-05-25",
+    "account_id": "operating",
+    "amount": 110.86,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8142",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7253",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9342",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8143",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": -10296,
+    "name": "Web Store Clearing HH-7254",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9343",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8194",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": -118,
+    "name": "Siobhan Cass HH-7305",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9394",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8216",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": 5867,
+    "name": "Seam Camp SC305",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5807"
+  },
+  {
+    "transaction_id": "BK8292",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": 146.23,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8293",
+    "date": "2026-05-26",
+    "account_id": "operating",
+    "amount": 8718,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8102",
+    "date": "2026-05-27",
+    "account_id": "operating",
+    "amount": -612,
+    "name": "Pale Alder Outfitters HH-7202",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9302",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8294",
+    "date": "2026-05-27",
+    "account_id": "operating",
+    "amount": 118.9,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8144",
+    "date": "2026-05-28",
+    "account_id": "operating",
+    "amount": -2720,
+    "name": "Web Store Clearing HH-7255",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9344",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8295",
+    "date": "2026-05-28",
+    "account_id": "operating",
+    "amount": 135.0,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8103",
+    "date": "2026-05-29",
+    "account_id": "operating",
+    "amount": -7080,
+    "name": "Folding River HH-7203",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9303",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8217",
+    "date": "2026-05-29",
+    "account_id": "operating",
+    "amount": 616,
+    "name": "Petal Paper PP844",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5808"
+  },
+  {
+    "transaction_id": "BK8296",
+    "date": "2026-05-29",
+    "account_id": "operating",
+    "amount": 142.18,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8297",
+    "date": "2026-05-29",
+    "account_id": "operating",
+    "amount": 496,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8145",
+    "date": "2026-05-30",
+    "account_id": "operating",
+    "amount": -5900,
+    "name": "Web Store Clearing HH-7256",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9345",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8298",
+    "date": "2026-05-30",
+    "account_id": "operating",
+    "amount": 145.72,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8243",
+    "date": "2026-05-31",
+    "account_id": "operating",
+    "amount": 5140,
+    "name": "Pelican Realty PR84",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5834"
+  },
+  {
+    "transaction_id": "BK8299",
+    "date": "2026-05-31",
+    "account_id": "operating",
+    "amount": 72.99,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8300",
+    "date": "2026-06-01",
+    "account_id": "operating",
+    "amount": 32.31,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8146",
+    "date": "2026-06-02",
+    "account_id": "operating",
+    "amount": -6601,
+    "name": "WanderCart HH-7257",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9346",
+    "memo": "Gross 7544 less platform fee 943 and returns 0"
+  },
+  {
+    "transaction_id": "BK8147",
+    "date": "2026-06-02",
+    "account_id": "operating",
+    "amount": -2516,
+    "name": "Web Store Clearing HH-7258",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9347",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8218",
+    "date": "2026-06-02",
+    "account_id": "operating",
+    "amount": 5233,
+    "name": "Seam Camp SC306",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5809"
+  },
+  {
+    "transaction_id": "BK8301",
+    "date": "2026-06-02",
+    "account_id": "operating",
+    "amount": 136.62,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8104",
+    "date": "2026-06-03",
+    "account_id": "operating",
+    "amount": -3496,
+    "name": "Mica Trek HH-7204",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9304",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8242",
+    "date": "2026-06-03",
+    "account_id": "operating",
+    "amount": 1820,
+    "name": "Fence Line Storage FL72",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5833"
+  },
+  {
+    "transaction_id": "BK8302",
+    "date": "2026-06-03",
+    "account_id": "operating",
+    "amount": 50.79,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8148",
+    "date": "2026-06-04",
+    "account_id": "operating",
+    "amount": -7670,
+    "name": "Web Store Clearing HH-7259",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9348",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8195",
+    "date": "2026-06-04",
+    "account_id": "operating",
+    "amount": -184,
+    "name": "Kali Dey HH-7306",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9395",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8303",
+    "date": "2026-06-04",
+    "account_id": "operating",
+    "amount": 154.0,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8219",
+    "date": "2026-06-05",
+    "account_id": "operating",
+    "amount": 948,
+    "name": "Petal Paper PP845",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5810"
+  },
+  {
+    "transaction_id": "BK8304",
+    "date": "2026-06-05",
+    "account_id": "operating",
+    "amount": 73.26,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8305",
+    "date": "2026-06-05",
+    "account_id": "operating",
+    "amount": 32194,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8306",
+    "date": "2026-06-05",
+    "account_id": "operating",
+    "amount": 492,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8149",
+    "date": "2026-06-06",
+    "account_id": "operating",
+    "amount": -4232,
+    "name": "Web Store Clearing HH-7260",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9349",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8307",
+    "date": "2026-06-06",
+    "account_id": "operating",
+    "amount": 125.0,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8308",
+    "date": "2026-06-07",
+    "account_id": "operating",
+    "amount": 116.06,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8105",
+    "date": "2026-06-08",
+    "account_id": "operating",
+    "amount": -6552,
+    "name": "Woven Arrow HH-7205",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9305",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8309",
+    "date": "2026-06-08",
+    "account_id": "operating",
+    "amount": 137.1,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8150",
+    "date": "2026-06-09",
+    "account_id": "operating",
+    "amount": -6601,
+    "name": "WanderCart HH-7261",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9350",
+    "memo": "Gross 7544 less platform fee 943 and returns 0"
+  },
+  {
+    "transaction_id": "BK8151",
+    "date": "2026-06-09",
+    "account_id": "operating",
+    "amount": -7080,
+    "name": "Web Store Clearing HH-7262",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9351",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8220",
+    "date": "2026-06-09",
+    "account_id": "operating",
+    "amount": 6685,
+    "name": "Seam Camp SC307",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5811"
+  },
+  {
+    "transaction_id": "BK8310",
+    "date": "2026-06-09",
+    "account_id": "operating",
+    "amount": 140.06,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8311",
+    "date": "2026-06-09",
+    "account_id": "operating",
+    "amount": 7076,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8106",
+    "date": "2026-06-10",
+    "account_id": "operating",
+    "amount": -714,
+    "name": "Piping Plover HH-7206",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9306",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8312",
+    "date": "2026-06-10",
+    "account_id": "operating",
+    "amount": 94.64,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8152",
+    "date": "2026-06-11",
+    "account_id": "operating",
+    "amount": -7820,
+    "name": "Web Store Clearing HH-7263",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9352",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8313",
+    "date": "2026-06-11",
+    "account_id": "operating",
+    "amount": 129.07,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8221",
+    "date": "2026-06-12",
+    "account_id": "operating",
+    "amount": 607,
+    "name": "Petal Paper PP846",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5812"
+  },
+  {
+    "transaction_id": "BK8314",
+    "date": "2026-06-12",
+    "account_id": "operating",
+    "amount": 113.41,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8315",
+    "date": "2026-06-12",
+    "account_id": "operating",
+    "amount": 361,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8153",
+    "date": "2026-06-13",
+    "account_id": "operating",
+    "amount": -10764,
+    "name": "Web Store Clearing HH-7264",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9353",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8196",
+    "date": "2026-06-13",
+    "account_id": "operating",
+    "amount": -156,
+    "name": "Connie Burns HH-7307",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9396",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8316",
+    "date": "2026-06-13",
+    "account_id": "operating",
+    "amount": 49.91,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8317",
+    "date": "2026-06-14",
+    "account_id": "operating",
+    "amount": 40.24,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8107",
+    "date": "2026-06-15",
+    "account_id": "operating",
+    "amount": -2124,
+    "name": "March Fern HH-7207",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9307",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8318",
+    "date": "2026-06-15",
+    "account_id": "operating",
+    "amount": 98.36,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8154",
+    "date": "2026-06-16",
+    "account_id": "operating",
+    "amount": -5152,
+    "name": "WanderCart HH-7265",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9354",
+    "memo": "Gross 5888 less platform fee 736 and returns 0"
+  },
+  {
+    "transaction_id": "BK8155",
+    "date": "2026-06-16",
+    "account_id": "operating",
+    "amount": -7544,
+    "name": "Web Store Clearing HH-7266",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9355",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8222",
+    "date": "2026-06-16",
+    "account_id": "operating",
+    "amount": 5691,
+    "name": "Seam Camp SC308",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5813"
+  },
+  {
+    "transaction_id": "BK8319",
+    "date": "2026-06-16",
+    "account_id": "operating",
+    "amount": 101.97,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8320",
+    "date": "2026-06-17",
+    "account_id": "operating",
+    "amount": 38.43,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8156",
+    "date": "2026-06-18",
+    "account_id": "operating",
+    "amount": -9672,
+    "name": "Web Store Clearing HH-7267",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9356",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8321",
+    "date": "2026-06-18",
+    "account_id": "operating",
+    "amount": 126.77,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8223",
+    "date": "2026-06-19",
+    "account_id": "operating",
+    "amount": 842,
+    "name": "Petal Paper PP847",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5814"
+  },
+  {
+    "transaction_id": "BK8322",
+    "date": "2026-06-19",
+    "account_id": "operating",
+    "amount": 33.45,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8323",
+    "date": "2026-06-19",
+    "account_id": "operating",
+    "amount": 32222,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8324",
+    "date": "2026-06-19",
+    "account_id": "operating",
+    "amount": 437,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8108",
+    "date": "2026-06-20",
+    "account_id": "operating",
+    "amount": -5520,
+    "name": "Long Grade Trading HH-7208",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9308",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8157",
+    "date": "2026-06-20",
+    "account_id": "operating",
+    "amount": -1530,
+    "name": "Web Store Clearing HH-7268",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9357",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8325",
+    "date": "2026-06-20",
+    "account_id": "operating",
+    "amount": 108.75,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8326",
+    "date": "2026-06-21",
+    "account_id": "operating",
+    "amount": 92.34,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8109",
+    "date": "2026-06-22",
+    "account_id": "operating",
+    "amount": -6552,
+    "name": "Kelpie & Knot HH-7209",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9309",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8197",
+    "date": "2026-06-22",
+    "account_id": "operating",
+    "amount": -34,
+    "name": "Maks Penner HH-7308",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9397",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8327",
+    "date": "2026-06-22",
+    "account_id": "operating",
+    "amount": 145.34,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8158",
+    "date": "2026-06-23",
+    "account_id": "operating",
+    "amount": -4347,
+    "name": "WanderCart HH-7269",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9358",
+    "memo": "Gross 4968 less platform fee 621 and returns 0"
+  },
+  {
+    "transaction_id": "BK8159",
+    "date": "2026-06-23",
+    "account_id": "operating",
+    "amount": -8268,
+    "name": "Web Store Clearing HH-7270",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9359",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8224",
+    "date": "2026-06-23",
+    "account_id": "operating",
+    "amount": 4985,
+    "name": "Seam Camp SC309",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5815"
+  },
+  {
+    "transaction_id": "BK8328",
+    "date": "2026-06-23",
+    "account_id": "operating",
+    "amount": 157.85,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8329",
+    "date": "2026-06-23",
+    "account_id": "operating",
+    "amount": 7063,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8330",
+    "date": "2026-06-24",
+    "account_id": "operating",
+    "amount": 148.42,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8160",
+    "date": "2026-06-25",
+    "account_id": "operating",
+    "amount": -1496,
+    "name": "Web Store Clearing HH-7271",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9360",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8331",
+    "date": "2026-06-25",
+    "account_id": "operating",
+    "amount": 110.0,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8225",
+    "date": "2026-06-26",
+    "account_id": "operating",
+    "amount": 690,
+    "name": "Petal Paper PP848",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5816"
+  },
+  {
+    "transaction_id": "BK8332",
+    "date": "2026-06-26",
+    "account_id": "operating",
+    "amount": 101.5,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8333",
+    "date": "2026-06-26",
+    "account_id": "operating",
+    "amount": 425,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8110",
+    "date": "2026-06-27",
+    "account_id": "operating",
+    "amount": -2040,
+    "name": "Montara Walk Co HH-7210",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9310",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8161",
+    "date": "2026-06-27",
+    "account_id": "operating",
+    "amount": -9676,
+    "name": "Web Store Clearing HH-7272",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9361",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8334",
+    "date": "2026-06-27",
+    "account_id": "operating",
+    "amount": 136.49,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8335",
+    "date": "2026-06-28",
+    "account_id": "operating",
+    "amount": 124.07,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8336",
+    "date": "2026-06-29",
+    "account_id": "operating",
+    "amount": 145.25,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8162",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": -4347,
+    "name": "WanderCart HH-7273",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9362",
+    "memo": "Gross 4968 less platform fee 621 and returns 0"
+  },
+  {
+    "transaction_id": "BK8163",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": -1598,
+    "name": "Web Store Clearing HH-7274",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9363",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8226",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": 4985,
+    "name": "Seam Camp SC310",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5817"
+  },
+  {
+    "transaction_id": "BK8245",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": 5140,
+    "name": "Pelican Realty PR85",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5836"
+  },
+  {
+    "transaction_id": "BK8337",
+    "date": "2026-06-30",
+    "account_id": "operating",
+    "amount": 155.99,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8198",
+    "date": "2026-07-01",
+    "account_id": "operating",
+    "amount": -236,
+    "name": "Andres Paz HH-7309",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9398",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8338",
+    "date": "2026-07-01",
+    "account_id": "operating",
+    "amount": 74.06,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8111",
+    "date": "2026-07-02",
+    "account_id": "operating",
+    "amount": -3186,
+    "name": "Kern Green HH-7211",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9311",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8164",
+    "date": "2026-07-02",
+    "account_id": "operating",
+    "amount": -10030,
+    "name": "Web Store Clearing HH-7275",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9364",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8339",
+    "date": "2026-07-02",
+    "account_id": "operating",
+    "amount": 59.21,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8227",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 716,
+    "name": "Petal Paper PP849",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5818"
+  },
+  {
+    "transaction_id": "BK8244",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 1820,
+    "name": "Fence Line Storage FL73",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5835"
+  },
+  {
+    "transaction_id": "BK8340",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 60.54,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8341",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 32250,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8342",
+    "date": "2026-07-03",
+    "account_id": "operating",
+    "amount": 486,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8112",
+    "date": "2026-07-04",
+    "account_id": "operating",
+    "amount": -3864,
+    "name": "Sandbar Sport HH-7212",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9312",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8165",
+    "date": "2026-07-04",
+    "account_id": "operating",
+    "amount": -4324,
+    "name": "Web Store Clearing HH-7276",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9365",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8343",
+    "date": "2026-07-04",
+    "account_id": "operating",
+    "amount": 85.25,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8344",
+    "date": "2026-07-05",
+    "account_id": "operating",
+    "amount": 48.21,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8345",
+    "date": "2026-07-06",
+    "account_id": "operating",
+    "amount": 120.96,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8166",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7277",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9366",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8167",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": -7906,
+    "name": "Web Store Clearing HH-7278",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9367",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8228",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": 5622,
+    "name": "Seam Camp SC311",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5819"
+  },
+  {
+    "transaction_id": "BK8346",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": 40.54,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8347",
+    "date": "2026-07-07",
+    "account_id": "operating",
+    "amount": 9371,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8348",
+    "date": "2026-07-08",
+    "account_id": "operating",
+    "amount": 90.79,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8113",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": -3276,
+    "name": "Junco Boot Room HH-7213",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9313",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8168",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": -5060,
+    "name": "Web Store Clearing HH-7279",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9368",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8349",
+    "date": "2026-07-09",
+    "account_id": "operating",
+    "amount": 75.58,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8199",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": -92,
+    "name": "Maryam Hussein HH-7310",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9399",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8229",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": 880,
+    "name": "Petal Paper PP850",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5820"
+  },
+  {
+    "transaction_id": "BK8350",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": 55.96,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8351",
+    "date": "2026-07-10",
+    "account_id": "operating",
+    "amount": 417,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8169",
+    "date": "2026-07-11",
+    "account_id": "operating",
+    "amount": -9048,
+    "name": "Web Store Clearing HH-7280",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9369",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8352",
+    "date": "2026-07-11",
+    "account_id": "operating",
+    "amount": 106.33,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8353",
+    "date": "2026-07-12",
+    "account_id": "operating",
+    "amount": 121.44,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8354",
+    "date": "2026-07-13",
+    "account_id": "operating",
+    "amount": 125.38,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8114",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": -1496,
+    "name": "Cattle Gate Goods HH-7214",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9314",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8170",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": -5152,
+    "name": "WanderCart HH-7281",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9370",
+    "memo": "Gross 5888 less platform fee 736 and returns 0"
+  },
+  {
+    "transaction_id": "BK8171",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": -5520,
+    "name": "Web Store Clearing HH-7282",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9371",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8230",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": 5135,
+    "name": "Seam Camp SC312",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5821"
+  },
+  {
+    "transaction_id": "BK8355",
+    "date": "2026-07-14",
+    "account_id": "operating",
+    "amount": 80.03,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8356",
+    "date": "2026-07-15",
+    "account_id": "operating",
+    "amount": 55.04,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8115",
+    "date": "2026-07-16",
+    "account_id": "operating",
+    "amount": -2124,
+    "name": "Wren Post HH-7215",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9315",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8172",
+    "date": "2026-07-16",
+    "account_id": "operating",
+    "amount": -11388,
+    "name": "Web Store Clearing HH-7283",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9372",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8357",
+    "date": "2026-07-16",
+    "account_id": "operating",
+    "amount": 127.95,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8231",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 948,
+    "name": "Petal Paper PP851",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5822"
+  },
+  {
+    "transaction_id": "BK8358",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 106.12,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8359",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 32278,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8360",
+    "date": "2026-07-17",
+    "account_id": "operating",
+    "amount": 423,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8173",
+    "date": "2026-07-18",
+    "account_id": "operating",
+    "amount": -2516,
+    "name": "Web Store Clearing HH-7284",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9373",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8361",
+    "date": "2026-07-18",
+    "account_id": "operating",
+    "amount": 65.17,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8200",
+    "date": "2026-07-19",
+    "account_id": "operating",
+    "amount": -156,
+    "name": "Kai Walsh HH-7311",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9400",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8362",
+    "date": "2026-07-19",
+    "account_id": "operating",
+    "amount": 132.67,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8363",
+    "date": "2026-07-20",
+    "account_id": "operating",
+    "amount": 58.97,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8116",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": -5520,
+    "name": "Beacon Switch HH-7216",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9316",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8174",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7285",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9374",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8175",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": -6864,
+    "name": "Web Store Clearing HH-7286",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9375",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8232",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": 4826,
+    "name": "Seam Camp SC313",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5823"
+  },
+  {
+    "transaction_id": "BK8364",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": 106.26,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8365",
+    "date": "2026-07-21",
+    "account_id": "operating",
+    "amount": 9215,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8366",
+    "date": "2026-07-22",
+    "account_id": "operating",
+    "amount": 32.94,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8176",
+    "date": "2026-07-23",
+    "account_id": "operating",
+    "amount": -1802,
+    "name": "Web Store Clearing HH-7287",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9376",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8367",
+    "date": "2026-07-23",
+    "account_id": "operating",
+    "amount": 94.33,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8233",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": 890,
+    "name": "Petal Paper PP852",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5824"
+  },
+  {
+    "transaction_id": "BK8368",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": 60.89,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8369",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": 420,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8177",
+    "date": "2026-07-25",
+    "account_id": "operating",
+    "amount": -8024,
+    "name": "Web Store Clearing HH-7288",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9377",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8370",
+    "date": "2026-07-25",
+    "account_id": "operating",
+    "amount": 114.55,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8117",
+    "date": "2026-07-26",
+    "account_id": "operating",
+    "amount": -3276,
+    "name": "Avocet Landing HH-7217",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9317",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8371",
+    "date": "2026-07-26",
+    "account_id": "operating",
+    "amount": 81.54,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8372",
+    "date": "2026-07-27",
+    "account_id": "operating",
+    "amount": 75.57,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8118",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": -918,
+    "name": "Douglas Row HH-7218",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9318",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8178",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7289",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9378",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8179",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": -2448,
+    "name": "Web Store Clearing HH-7290",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9379",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8201",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": -68,
+    "name": "Perry Li HH-7312",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9401",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8234",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": 5685,
+    "name": "Seam Camp SC314",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5825"
+  },
+  {
+    "transaction_id": "BK8373",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": 110.5,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8374",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": 137.64,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8180",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": -8850,
+    "name": "Web Store Clearing HH-7291",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9380",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8247",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": 5140,
+    "name": "Pelican Realty PR86",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5838"
+  },
+  {
+    "transaction_id": "BK8375",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": 114.82,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8235",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 662,
+    "name": "Petal Paper PP853",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5826"
+  },
+  {
+    "transaction_id": "BK8376",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 41.54,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8377",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 32306,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8378",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 443,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8181",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": -4048,
+    "name": "Web Store Clearing HH-7292",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9381",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8379",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 113.93,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8246",
+    "date": "2026-08-02",
+    "account_id": "operating",
+    "amount": 1820,
+    "name": "Fence Line Storage FL74",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5837"
+  },
+  {
+    "transaction_id": "BK8380",
+    "date": "2026-08-02",
+    "account_id": "operating",
+    "amount": 101.73,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8381",
+    "date": "2026-08-03",
+    "account_id": "operating",
+    "amount": 149.3,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8119",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": -1428,
+    "name": "Oak Thread HH-7219",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9319",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8182",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": -5152,
+    "name": "WanderCart HH-7293",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9382",
+    "memo": "Gross 5888 less platform fee 736 and returns 0"
+  },
+  {
+    "transaction_id": "BK8183",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": -5900,
+    "name": "Web Store Clearing HH-7294",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9383",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8236",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": 5305,
+    "name": "Seam Camp SC315",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5827"
+  },
+  {
+    "transaction_id": "BK8382",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": 150.58,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8383",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": 6096,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8384",
+    "date": "2026-08-05",
+    "account_id": "operating",
+    "amount": 105.82,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8184",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -5888,
+    "name": "Web Store Clearing HH-7295",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9384",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8202",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -118,
+    "name": "Lara King HH-7313",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9402",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8385",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": 48.21,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8205",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 1428,
+    "name": "ACH RETURN R01 OAK THREAD HH-7219",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "memo": "Insufficient funds"
+  },
+  {
+    "transaction_id": "BK8237",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 798,
+    "name": "Petal Paper PP854",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5828"
+  },
+  {
+    "transaction_id": "BK8386",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 76.34,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8387",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 414,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8185",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": -10140,
+    "name": "Web Store Clearing HH-7296",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9385",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8388",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": 77.97,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8120",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": -6864,
+    "name": "Fallow Ridge Goods HH-7221",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9320",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8389",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": 116.89,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8390",
+    "date": "2026-08-10",
+    "account_id": "operating",
+    "amount": 95.89,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8186",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": -3381,
+    "name": "WanderCart HH-7297",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9386",
+    "memo": "Gross 3864 less platform fee 483 and returns 0"
+  },
+  {
+    "transaction_id": "BK8187",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": -8260,
+    "name": "Web Store Clearing HH-7298",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9387",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8206",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": -2964,
+    "name": "BAY WINDOW MERCANTILE LLC",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "memo": "ACH VT-West 669"
+  },
+  {
+    "transaction_id": "BK8238",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": 4995,
+    "name": "Seam Camp SC316",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5829"
+  },
+  {
+    "transaction_id": "BK8391",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": 60.47,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8392",
+    "date": "2026-08-12",
+    "account_id": "operating",
+    "amount": 32.63,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8188",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": -9984,
+    "name": "Web Store Clearing HH-7299",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9388",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8393",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": 115.0,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8121",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": -714,
+    "name": "Lucky Bluff HH-7222",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9321",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8207",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 354,
+    "name": "Web refund RF67 / HH-7298",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8239",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 735,
+    "name": "Petal Paper PP855",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "bill_id": "5830"
+  },
+  {
+    "transaction_id": "BK8394",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 96.21,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8395",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 32334,
+    "name": "Payroll and withholding",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8396",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 454,
+    "name": "Card service fees / weekly",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8189",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": -7820,
+    "name": "Web Store Clearing HH-7300",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9389",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8397",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": 152.48,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8398",
+    "date": "2026-08-16",
+    "account_id": "operating",
+    "amount": 76.02,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8208",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": -1475,
+    "name": "FOLDING RIVER reserve J8736",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8399",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": 75.94,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8122",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -2124,
+    "name": "Coyote Step HH-7223",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9322",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8123",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -1656,
+    "name": "Sunday Ferry HH-7224",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9323",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8190",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -6256,
+    "name": "WanderCart HH-7301",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9390",
+    "memo": "Gross 7360 less platform fee 920 and returns 184"
+  },
+  {
+    "transaction_id": "BK8203",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -4692,
+    "name": "Web Store Clearing HH-7314",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9403",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8209",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": 92,
+    "name": "Card network provisional debit CB85 HH-7310",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8400",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": 106.12,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8401",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": 6056,
+    "name": "Shore Loom / fabric release",
+    "iso_currency_code": "USD",
+    "pending": false
+  },
+  {
+    "transaction_id": "BK8204",
+    "date": "2026-08-19",
+    "account_id": "operating",
+    "amount": -2992,
+    "name": "Web Store Clearing HH-7315",
+    "iso_currency_code": "USD",
+    "pending": false,
+    "payment_id": "9404",
+    "memo": "USD settlement"
+  },
+  {
+    "transaction_id": "BK8402",
+    "date": "2026-08-19",
+    "account_id": "operating",
+    "amount": 110.44,
+    "name": "DockPost labels / daily meter",
+    "iso_currency_code": "USD",
+    "pending": false
+  }
+]

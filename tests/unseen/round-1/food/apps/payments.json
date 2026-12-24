@@ -1,0 +1,1880 @@
+[
+  {
+    "Id": "9601",
+    "TxnDate": "2026-08-20",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TotalAmt": 4353,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4353,
+        "LinkedTxn": [
+          {
+            "TxnId": "8701",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9602",
+    "TxnDate": "2026-08-08",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TotalAmt": 5121,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5121,
+        "LinkedTxn": [
+          {
+            "TxnId": "8702",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9603",
+    "TxnDate": "2026-08-14",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TotalAmt": 7467,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7467,
+        "LinkedTxn": [
+          {
+            "TxnId": "8703",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9604",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TotalAmt": 5610,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5610,
+        "LinkedTxn": [
+          {
+            "TxnId": "8704",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9605",
+    "TxnDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TotalAmt": 7226,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7226,
+        "LinkedTxn": [
+          {
+            "TxnId": "8705",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9606",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TotalAmt": 6180,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6180,
+        "LinkedTxn": [
+          {
+            "TxnId": "8706",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9607",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "821",
+      "name": "Rusty Pear Shop"
+    },
+    "TotalAmt": 11358,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5007,
+        "LinkedTxn": [
+          {
+            "TxnId": "8707",
+            "TxnType": "Invoice"
+          }
+        ]
+      },
+      {
+        "Amount": 6351,
+        "LinkedTxn": [
+          {
+            "TxnId": "8708",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9608",
+    "TxnDate": "2026-08-25",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TotalAmt": 8218,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8218,
+        "LinkedTxn": [
+          {
+            "TxnId": "8709",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9609",
+    "TxnDate": "2026-08-31",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TotalAmt": 5245,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5245,
+        "LinkedTxn": [
+          {
+            "TxnId": "8710",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9610",
+    "TxnDate": "2026-08-31",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TotalAmt": 9364,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9364,
+        "LinkedTxn": [
+          {
+            "TxnId": "8711",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9611",
+    "TxnDate": "2026-08-29",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TotalAmt": 6064,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6064,
+        "LinkedTxn": [
+          {
+            "TxnId": "8712",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9612",
+    "TxnDate": "2026-08-25",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TotalAmt": 6807,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6807,
+        "LinkedTxn": [
+          {
+            "TxnId": "8713",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9613",
+    "TxnDate": "2026-09-05",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TotalAmt": 9108,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9108,
+        "LinkedTxn": [
+          {
+            "TxnId": "8714",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9614",
+    "TxnDate": "2026-09-02",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TotalAmt": 8701,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8701,
+        "LinkedTxn": [
+          {
+            "TxnId": "8715",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9615",
+    "TxnDate": "2026-08-31",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TotalAmt": 5178,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5178,
+        "LinkedTxn": [
+          {
+            "TxnId": "8716",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9616",
+    "TxnDate": "2026-09-03",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TotalAmt": 8001,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8001,
+        "LinkedTxn": [
+          {
+            "TxnId": "8717",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9617",
+    "TxnDate": "2026-08-24",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TotalAmt": 5370,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5370,
+        "LinkedTxn": [
+          {
+            "TxnId": "8718",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9618",
+    "TxnDate": "2026-08-26",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TotalAmt": 5301,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5301,
+        "LinkedTxn": [
+          {
+            "TxnId": "8719",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9619",
+    "TxnDate": "2026-08-30",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TotalAmt": 7921,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7921,
+        "LinkedTxn": [
+          {
+            "TxnId": "8720",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9620",
+    "TxnDate": "2026-09-07",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TotalAmt": 5895,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5895,
+        "LinkedTxn": [
+          {
+            "TxnId": "8721",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9621",
+    "TxnDate": "2026-08-30",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TotalAmt": 6177,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6177,
+        "LinkedTxn": [
+          {
+            "TxnId": "8722",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9622",
+    "TxnDate": "2026-08-29",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TotalAmt": 8218,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8218,
+        "LinkedTxn": [
+          {
+            "TxnId": "8723",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9623",
+    "TxnDate": "2026-09-04",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TotalAmt": 5474,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5474,
+        "LinkedTxn": [
+          {
+            "TxnId": "8724",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9624",
+    "TxnDate": "2026-08-30",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TotalAmt": 4227,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4227,
+        "LinkedTxn": [
+          {
+            "TxnId": "8725",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9625",
+    "TxnDate": "2026-09-19",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TotalAmt": 5952,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5952,
+        "LinkedTxn": [
+          {
+            "TxnId": "8726",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9626",
+    "TxnDate": "2026-09-07",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TotalAmt": 3807,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3807,
+        "LinkedTxn": [
+          {
+            "TxnId": "8727",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9627",
+    "TxnDate": "2026-09-15",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TotalAmt": 6417,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6417,
+        "LinkedTxn": [
+          {
+            "TxnId": "8728",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9628",
+    "TxnDate": "2026-09-13",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TotalAmt": 6738,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6738,
+        "LinkedTxn": [
+          {
+            "TxnId": "8729",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9629",
+    "TxnDate": "2026-09-07",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TotalAmt": 6315,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6315,
+        "LinkedTxn": [
+          {
+            "TxnId": "8730",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9630",
+    "TxnDate": "2026-09-15",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TotalAmt": 6425,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6425,
+        "LinkedTxn": [
+          {
+            "TxnId": "8731",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9631",
+    "TxnDate": "2026-09-21",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TotalAmt": 6987,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6987,
+        "LinkedTxn": [
+          {
+            "TxnId": "8732",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9632",
+    "TxnDate": "2026-09-13",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TotalAmt": 6944,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6944,
+        "LinkedTxn": [
+          {
+            "TxnId": "8733",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9633",
+    "TxnDate": "2026-09-26",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TotalAmt": 8462,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8462,
+        "LinkedTxn": [
+          {
+            "TxnId": "8734",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9634",
+    "TxnDate": "2026-09-30",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TotalAmt": 8481,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8481,
+        "LinkedTxn": [
+          {
+            "TxnId": "8735",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9635",
+    "TxnDate": "2026-09-19",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TotalAmt": 7539,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7539,
+        "LinkedTxn": [
+          {
+            "TxnId": "8736",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9636",
+    "TxnDate": "2026-10-01",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TotalAmt": 5451,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5451,
+        "LinkedTxn": [
+          {
+            "TxnId": "8737",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9637",
+    "TxnDate": "2026-09-21",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TotalAmt": 7257,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7257,
+        "LinkedTxn": [
+          {
+            "TxnId": "8738",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9638",
+    "TxnDate": "2026-10-07",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TotalAmt": 7061,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7061,
+        "LinkedTxn": [
+          {
+            "TxnId": "8739",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9639",
+    "TxnDate": "2026-09-27",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TotalAmt": 6201,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6201,
+        "LinkedTxn": [
+          {
+            "TxnId": "8740",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9640",
+    "TxnDate": "2026-09-24",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TotalAmt": 5523,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5523,
+        "LinkedTxn": [
+          {
+            "TxnId": "8741",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9641",
+    "TxnDate": "2026-09-28",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TotalAmt": 7986,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7986,
+        "LinkedTxn": [
+          {
+            "TxnId": "8742",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9642",
+    "TxnDate": "2026-09-27",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TotalAmt": 3801,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3801,
+        "LinkedTxn": [
+          {
+            "TxnId": "8743",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9643",
+    "TxnDate": "2026-10-12",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TotalAmt": 4356,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4356,
+        "LinkedTxn": [
+          {
+            "TxnId": "8744",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9644",
+    "TxnDate": "2026-09-27",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TotalAmt": 6728,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6728,
+        "LinkedTxn": [
+          {
+            "TxnId": "8745",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9645",
+    "TxnDate": "2026-10-01",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TotalAmt": 4704,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4704,
+        "LinkedTxn": [
+          {
+            "TxnId": "8746",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9646",
+    "TxnDate": "2026-10-15",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TotalAmt": 4797,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4797,
+        "LinkedTxn": [
+          {
+            "TxnId": "8747",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9647",
+    "TxnDate": "2026-10-04",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TotalAmt": 6819,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6819,
+        "LinkedTxn": [
+          {
+            "TxnId": "8748",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9648",
+    "TxnDate": "2026-10-14",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TotalAmt": 5811,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5811,
+        "LinkedTxn": [
+          {
+            "TxnId": "8749",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9649",
+    "TxnDate": "2026-10-15",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TotalAmt": 4749,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4749,
+        "LinkedTxn": [
+          {
+            "TxnId": "8750",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9650",
+    "TxnDate": "2026-10-04",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TotalAmt": 7457,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7457,
+        "LinkedTxn": [
+          {
+            "TxnId": "8751",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9651",
+    "TxnDate": "2026-10-19",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TotalAmt": 3909,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3909,
+        "LinkedTxn": [
+          {
+            "TxnId": "8752",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9652",
+    "TxnDate": "2026-10-23",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TotalAmt": 8771,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8771,
+        "LinkedTxn": [
+          {
+            "TxnId": "8753",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9653",
+    "TxnDate": "2026-10-08",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TotalAmt": 7597,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7597,
+        "LinkedTxn": [
+          {
+            "TxnId": "8754",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9654",
+    "TxnDate": "2026-10-09",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TotalAmt": 5097,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5097,
+        "LinkedTxn": [
+          {
+            "TxnId": "8755",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9655",
+    "TxnDate": "2026-10-16",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TotalAmt": 5310,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5310,
+        "LinkedTxn": [
+          {
+            "TxnId": "8756",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9656",
+    "TxnDate": "2026-10-21",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TotalAmt": 7427,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7427,
+        "LinkedTxn": [
+          {
+            "TxnId": "8757",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9657",
+    "TxnDate": "2026-10-31",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TotalAmt": 4317,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4317,
+        "LinkedTxn": [
+          {
+            "TxnId": "8758",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9658",
+    "TxnDate": "2026-10-13",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TotalAmt": 5340,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5340,
+        "LinkedTxn": [
+          {
+            "TxnId": "8759",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9659",
+    "TxnDate": "2026-11-01",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TotalAmt": 7280,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7280,
+        "LinkedTxn": [
+          {
+            "TxnId": "8760",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9660",
+    "TxnDate": "2026-10-26",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TotalAmt": 4790,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4790,
+        "LinkedTxn": [
+          {
+            "TxnId": "8761",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9661",
+    "TxnDate": "2026-11-01",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TotalAmt": 5336,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5336,
+        "LinkedTxn": [
+          {
+            "TxnId": "8762",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9662",
+    "TxnDate": "2026-10-26",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TotalAmt": 8305,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8305,
+        "LinkedTxn": [
+          {
+            "TxnId": "8763",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9663",
+    "TxnDate": "2026-10-26",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TotalAmt": 6511,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6511,
+        "LinkedTxn": [
+          {
+            "TxnId": "8764",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9664",
+    "TxnDate": "2026-10-31",
+    "CustomerRef": {
+      "value": "795",
+      "name": "West Dyke Market"
+    },
+    "TotalAmt": 1287,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1287,
+        "LinkedTxn": [
+          {
+            "TxnId": "8773",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9665",
+    "TxnDate": "2026-10-30",
+    "CustomerRef": {
+      "value": "796",
+      "name": "Blackcap Pantry"
+    },
+    "TotalAmt": 2223,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2223,
+        "LinkedTxn": [
+          {
+            "TxnId": "8774",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9666",
+    "TxnDate": "2026-11-01",
+    "CustomerRef": {
+      "value": "797",
+      "name": "Mallow Coffee"
+    },
+    "TotalAmt": 858,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 858,
+        "LinkedTxn": [
+          {
+            "TxnId": "8775",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9667",
+    "TxnDate": "2026-10-29",
+    "CustomerRef": {
+      "value": "798",
+      "name": "Waxwing General"
+    },
+    "TotalAmt": 2736,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2736,
+        "LinkedTxn": [
+          {
+            "TxnId": "8776",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9668",
+    "TxnDate": "2026-11-02",
+    "CustomerRef": {
+      "value": "799",
+      "name": "Little Sprig"
+    },
+    "TotalAmt": 2738,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2738,
+        "LinkedTxn": [
+          {
+            "TxnId": "8777",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9669",
+    "TxnDate": "2026-11-05",
+    "CustomerRef": {
+      "value": "800",
+      "name": "Quayside Canteen"
+    },
+    "TotalAmt": 1092,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1092,
+        "LinkedTxn": [
+          {
+            "TxnId": "8778",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9670",
+    "TxnDate": "2026-11-03",
+    "CustomerRef": {
+      "value": "801",
+      "name": "Ochre Grocery"
+    },
+    "TotalAmt": 1480,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1480,
+        "LinkedTxn": [
+          {
+            "TxnId": "8779",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9671",
+    "TxnDate": "2026-11-04",
+    "CustomerRef": {
+      "value": "802",
+      "name": "Chanterelle Corner"
+    },
+    "TotalAmt": 1365,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1365,
+        "LinkedTxn": [
+          {
+            "TxnId": "8780",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9672",
+    "TxnDate": "2026-11-02",
+    "CustomerRef": {
+      "value": "803",
+      "name": "Longshore Larder"
+    },
+    "TotalAmt": 2622,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2622,
+        "LinkedTxn": [
+          {
+            "TxnId": "8781",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9673",
+    "TxnDate": "2026-11-07",
+    "CustomerRef": {
+      "value": "804",
+      "name": "Hollow Tree Hotel"
+    },
+    "TotalAmt": 1092,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1092,
+        "LinkedTxn": [
+          {
+            "TxnId": "8782",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9674",
+    "TxnDate": "2026-11-10",
+    "CustomerRef": {
+      "value": "805",
+      "name": "Half Tide Foods"
+    },
+    "TotalAmt": 1596,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1596,
+        "LinkedTxn": [
+          {
+            "TxnId": "8783",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9675",
+    "TxnDate": "2026-11-07",
+    "CustomerRef": {
+      "value": "806",
+      "name": "Fernbank Gifts"
+    },
+    "TotalAmt": 3108,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3108,
+        "LinkedTxn": [
+          {
+            "TxnId": "8784",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9676",
+    "TxnDate": "2026-11-08",
+    "CustomerRef": {
+      "value": "807",
+      "name": "Pickle Jar General"
+    },
+    "TotalAmt": 702,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 702,
+        "LinkedTxn": [
+          {
+            "TxnId": "8785",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9677",
+    "TxnDate": "2026-11-12",
+    "CustomerRef": {
+      "value": "808",
+      "name": "Hopsack Kitchen"
+    },
+    "TotalAmt": 1924,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1924,
+        "LinkedTxn": [
+          {
+            "TxnId": "8786",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9678",
+    "TxnDate": "2026-11-11",
+    "CustomerRef": {
+      "value": "809",
+      "name": "Round Bluff Store"
+    },
+    "TotalAmt": 1482,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1482,
+        "LinkedTxn": [
+          {
+            "TxnId": "8787",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9679",
+    "TxnDate": "2026-11-14",
+    "CustomerRef": {
+      "value": "810",
+      "name": "Pump House Goods"
+    },
+    "TotalAmt": 1824,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1824,
+        "LinkedTxn": [
+          {
+            "TxnId": "8788",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9680",
+    "TxnDate": "2026-11-17",
+    "CustomerRef": {
+      "value": "811",
+      "name": "Finback Market"
+    },
+    "TotalAmt": 1092,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1092,
+        "LinkedTxn": [
+          {
+            "TxnId": "8789",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9681",
+    "TxnDate": "2026-11-13",
+    "CustomerRef": {
+      "value": "812",
+      "name": "Cornice Bakery"
+    },
+    "TotalAmt": 798,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 798,
+        "LinkedTxn": [
+          {
+            "TxnId": "8790",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9682",
+    "TxnDate": "2026-11-14",
+    "CustomerRef": {
+      "value": "813",
+      "name": "Pome Deli"
+    },
+    "TotalAmt": 3478,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3478,
+        "LinkedTxn": [
+          {
+            "TxnId": "8791",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9683",
+    "TxnDate": "2026-11-17",
+    "CustomerRef": {
+      "value": "814",
+      "name": "Tall Nettles"
+    },
+    "TotalAmt": 1014,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1014,
+        "LinkedTxn": [
+          {
+            "TxnId": "8792",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9684",
+    "TxnDate": "2026-11-15",
+    "CustomerRef": {
+      "value": "815",
+      "name": "Skein & Spoon"
+    },
+    "TotalAmt": 3330,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3330,
+        "LinkedTxn": [
+          {
+            "TxnId": "8793",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9685",
+    "TxnDate": "2026-11-15",
+    "CustomerRef": {
+      "value": "816",
+      "name": "Lookout Pantry"
+    },
+    "TotalAmt": 1443,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1443,
+        "LinkedTxn": [
+          {
+            "TxnId": "8794",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9686",
+    "TxnDate": "2026-11-15",
+    "CustomerRef": {
+      "value": "817",
+      "name": "Buckwheat House"
+    },
+    "TotalAmt": 1482,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1482,
+        "LinkedTxn": [
+          {
+            "TxnId": "8795",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9687",
+    "TxnDate": "2026-11-16",
+    "CustomerRef": {
+      "value": "818",
+      "name": "Wild Garlic Foods"
+    },
+    "TotalAmt": 1911,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1911,
+        "LinkedTxn": [
+          {
+            "TxnId": "8796",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9688",
+    "TxnDate": "2026-11-18",
+    "CustomerRef": {
+      "value": "819",
+      "name": "Slough Road Farmstand"
+    },
+    "TotalAmt": 1995,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1995,
+        "LinkedTxn": [
+          {
+            "TxnId": "8797",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9689",
+    "TxnDate": "2026-11-18",
+    "CustomerRef": {
+      "value": "820",
+      "name": "Anchor Beet"
+    },
+    "TotalAmt": 1776,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1776,
+        "LinkedTxn": [
+          {
+            "TxnId": "8798",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,2407 @@
+[
+ {
+  "Id": "3001",
+  "TxnDate": "2026-10-07",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 382.52,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 382.52,
+    "LinkedTxn": [
+     {
+      "TxnId": "1101",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3002",
+  "TxnDate": "2026-10-09",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 1479.56,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1479.56,
+    "LinkedTxn": [
+     {
+      "TxnId": "1102",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3003",
+  "TxnDate": "2026-09-15",
+  "CustomerRef": {
+   "value": "39",
+   "name": "Ruth Ellingson"
+  },
+  "TotalAmt": 1125.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1125.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1103",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3004",
+  "TxnDate": "2026-09-17",
+  "CustomerRef": {
+   "value": "45",
+   "name": "Derek Yellowhorn"
+  },
+  "TotalAmt": 414.02,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 414.02,
+    "LinkedTxn": [
+     {
+      "TxnId": "1104",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3005",
+  "TxnDate": "2026-10-02",
+  "CustomerRef": {
+   "value": "9",
+   "name": "Marlborough Florist"
+  },
+  "TotalAmt": 684.6,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 684.6,
+    "LinkedTxn": [
+     {
+      "TxnId": "1105",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3006",
+  "TxnDate": "2026-10-02",
+  "CustomerRef": {
+   "value": "1",
+   "name": "Prairie Courier Co"
+  },
+  "TotalAmt": 711.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 711.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1106",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3007",
+  "TxnDate": "2026-10-06",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 855.33,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 855.33,
+    "LinkedTxn": [
+     {
+      "TxnId": "1107",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3008",
+  "TxnDate": "2026-10-23",
+  "CustomerRef": {
+   "value": "7",
+   "name": "Foothills Home Care Society"
+  },
+  "TotalAmt": 772.8,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 772.8,
+    "LinkedTxn": [
+     {
+      "TxnId": "1108",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3009",
+  "TxnDate": "2026-10-14",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 693.95,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 693.95,
+    "LinkedTxn": [
+     {
+      "TxnId": "1109",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3010",
+  "TxnDate": "2026-09-21",
+  "CustomerRef": {
+   "value": "46",
+   "name": "Sarah Whitcombe"
+  },
+  "TotalAmt": 683.55,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 683.55,
+    "LinkedTxn": [
+     {
+      "TxnId": "1110",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3011",
+  "TxnDate": "2026-09-23",
+  "CustomerRef": {
+   "value": "13",
+   "name": "Owen Bertrand"
+  },
+  "TotalAmt": 811.02,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 811.02,
+    "LinkedTxn": [
+     {
+      "TxnId": "1111",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3012",
+  "TxnDate": "2026-10-22",
+  "CustomerRef": {
+   "value": "10",
+   "name": "Inglewood Coffee Roasters"
+  },
+  "TotalAmt": 569.94,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 569.94,
+    "LinkedTxn": [
+     {
+      "TxnId": "1112",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3013",
+  "TxnDate": "2026-10-22",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 483.53,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 483.53,
+    "LinkedTxn": [
+     {
+      "TxnId": "1113",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3014",
+  "TxnDate": "2026-10-07",
+  "CustomerRef": {
+   "value": "15",
+   "name": "Mandeep Sidhu"
+  },
+  "TotalAmt": 405.3,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 405.3,
+    "LinkedTxn": [
+     {
+      "TxnId": "1114",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3015",
+  "TxnDate": "2026-10-01",
+  "CustomerRef": {
+   "value": "30",
+   "name": "Fatima Qureshi"
+  },
+  "TotalAmt": 510.3,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 510.3,
+    "LinkedTxn": [
+     {
+      "TxnId": "1115",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3016",
+  "TxnDate": "2026-10-19",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 502.95,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 502.95,
+    "LinkedTxn": [
+     {
+      "TxnId": "1116",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3017",
+  "TxnDate": "2026-10-16",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 911.4,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 911.4,
+    "LinkedTxn": [
+     {
+      "TxnId": "1117",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3018",
+  "TxnDate": "2026-10-09",
+  "CustomerRef": {
+   "value": "15",
+   "name": "Mandeep Sidhu"
+  },
+  "TotalAmt": 736.31,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 736.31,
+    "LinkedTxn": [
+     {
+      "TxnId": "1118",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3019",
+  "TxnDate": "2026-10-06",
+  "CustomerRef": {
+   "value": "33",
+   "name": "Mohammed Al-Sayed"
+  },
+  "TotalAmt": 240.77,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 240.77,
+    "LinkedTxn": [
+     {
+      "TxnId": "1119",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3020",
+  "TxnDate": "2026-10-23",
+  "CustomerRef": {
+   "value": "1",
+   "name": "Prairie Courier Co"
+  },
+  "TotalAmt": 768.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 768.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1120",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3021",
+  "TxnDate": "2026-10-29",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 1016.93,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1016.93,
+    "LinkedTxn": [
+     {
+      "TxnId": "1121",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3022",
+  "TxnDate": "2026-10-13",
+  "CustomerRef": {
+   "value": "44",
+   "name": "Marisol Castillo"
+  },
+  "TotalAmt": 753.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 753.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1122",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3023",
+  "TxnDate": "2026-10-15",
+  "CustomerRef": {
+   "value": "11",
+   "name": "Harjit Gill"
+  },
+  "TotalAmt": 1446.64,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1446.64,
+    "LinkedTxn": [
+     {
+      "TxnId": "1123",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3024",
+  "TxnDate": "2026-10-15",
+  "CustomerRef": {
+   "value": "27",
+   "name": "Rosa Medina"
+  },
+  "TotalAmt": 996.19,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 996.19,
+    "LinkedTxn": [
+     {
+      "TxnId": "1124",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3025",
+  "TxnDate": "2026-10-07",
+  "CustomerRef": {
+   "value": "21",
+   "name": "Linda Park"
+  },
+  "TotalAmt": 719.25,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 719.25,
+    "LinkedTxn": [
+     {
+      "TxnId": "1125",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3026",
+  "TxnDate": "2026-11-05",
+  "CustomerRef": {
+   "value": "9",
+   "name": "Marlborough Florist"
+  },
+  "TotalAmt": 892.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 892.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1126",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3027",
+  "TxnDate": "2026-10-19",
+  "CustomerRef": {
+   "value": "25",
+   "name": "Chantelle Beaulieu"
+  },
+  "TotalAmt": 893.76,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 893.76,
+    "LinkedTxn": [
+     {
+      "TxnId": "1127",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3028",
+  "TxnDate": "2026-10-15",
+  "CustomerRef": {
+   "value": "26",
+   "name": "Graham Pettersen"
+  },
+  "TotalAmt": 1256.06,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1256.06,
+    "LinkedTxn": [
+     {
+      "TxnId": "1128",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3029",
+  "TxnDate": "2026-11-05",
+  "CustomerRef": {
+   "value": "8",
+   "name": "Twin Spruce Landscaping"
+  },
+  "TotalAmt": 923.74,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 923.74,
+    "LinkedTxn": [
+     {
+      "TxnId": "1129",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3030",
+  "TxnDate": "2026-10-09",
+  "CustomerRef": {
+   "value": "36",
+   "name": "Heather MacLeod"
+  },
+  "TotalAmt": 1031.1,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1031.1,
+    "LinkedTxn": [
+     {
+      "TxnId": "1130",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3031",
+  "TxnDate": "2026-11-10",
+  "CustomerRef": {
+   "value": "10",
+   "name": "Inglewood Coffee Roasters"
+  },
+  "TotalAmt": 406.35,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 406.35,
+    "LinkedTxn": [
+     {
+      "TxnId": "1131",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3032",
+  "TxnDate": "2026-10-20",
+  "CustomerRef": {
+   "value": "19",
+   "name": "Ahmed Farouk"
+  },
+  "TotalAmt": 398.48,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 398.48,
+    "LinkedTxn": [
+     {
+      "TxnId": "1132",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3033",
+  "TxnDate": "2026-10-19",
+  "CustomerRef": {
+   "value": "40",
+   "name": "Colin Fraser"
+  },
+  "TotalAmt": 1170.96,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1170.96,
+    "LinkedTxn": [
+     {
+      "TxnId": "1133",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3034",
+  "TxnDate": "2026-10-30",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 357.53,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 357.53,
+    "LinkedTxn": [
+     {
+      "TxnId": "1134",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3035",
+  "TxnDate": "2026-10-19",
+  "CustomerRef": {
+   "value": "22",
+   "name": "Paul Desjardins"
+  },
+  "TotalAmt": 952.46,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 952.46,
+    "LinkedTxn": [
+     {
+      "TxnId": "1135",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3036",
+  "TxnDate": "2026-11-04",
+  "CustomerRef": {
+   "value": "1",
+   "name": "Prairie Courier Co"
+  },
+  "TotalAmt": 344.93,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 344.93,
+    "LinkedTxn": [
+     {
+      "TxnId": "1136",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3037",
+  "TxnDate": "2026-11-04",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 768.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 768.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1137",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3038",
+  "TxnDate": "2026-10-16",
+  "CustomerRef": {
+   "value": "12",
+   "name": "Brenda Kostiuk"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1138",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3039",
+  "TxnDate": "2026-10-16",
+  "CustomerRef": {
+   "value": "16",
+   "name": "Theresa Ng"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1139",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3040",
+  "TxnDate": "2026-10-30",
+  "CustomerRef": {
+   "value": "2",
+   "name": "Bow Valley Plumbing & Heating"
+  },
+  "TotalAmt": 864.15,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 864.15,
+    "LinkedTxn": [
+     {
+      "TxnId": "1140",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3041",
+  "TxnDate": "2026-11-06",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 573.3,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 573.3,
+    "LinkedTxn": [
+     {
+      "TxnId": "1141",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3042",
+  "TxnDate": "2026-10-20",
+  "CustomerRef": {
+   "value": "28",
+   "name": "Darnell Brooks"
+  },
+  "TotalAmt": 414.02,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 414.02,
+    "LinkedTxn": [
+     {
+      "TxnId": "1142",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3043",
+  "TxnDate": "2026-10-27",
+  "CustomerRef": {
+   "value": "39",
+   "name": "Ruth Ellingson"
+  },
+  "TotalAmt": 667.28,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 667.28,
+    "LinkedTxn": [
+     {
+      "TxnId": "1144",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3044",
+  "TxnDate": "2026-10-22",
+  "CustomerRef": {
+   "value": "42",
+   "name": "Natalia Petrova"
+  },
+  "TotalAmt": 1055.04,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1055.04,
+    "LinkedTxn": [
+     {
+      "TxnId": "1145",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3045",
+  "TxnDate": "2026-10-27",
+  "CustomerRef": {
+   "value": "45",
+   "name": "Derek Yellowhorn"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1146",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3046",
+  "TxnDate": "2026-10-29",
+  "CustomerRef": {
+   "value": "18",
+   "name": "Karen Lacroix"
+  },
+  "TotalAmt": 154.77,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 154.77,
+    "LinkedTxn": [
+     {
+      "TxnId": "1147",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3047",
+  "TxnDate": "2026-10-26",
+  "CustomerRef": {
+   "value": "36",
+   "name": "Heather MacLeod"
+  },
+  "TotalAmt": 337.05,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 337.05,
+    "LinkedTxn": [
+     {
+      "TxnId": "1148",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3048",
+  "TxnDate": "2026-10-28",
+  "CustomerRef": {
+   "value": "14",
+   "name": "Gary Whitfield"
+  },
+  "TotalAmt": 560.18,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 560.18,
+    "LinkedTxn": [
+     {
+      "TxnId": "1150",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3049",
+  "TxnDate": "2026-10-23",
+  "CustomerRef": {
+   "value": "34",
+   "name": "Corinne Dupuis"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1151",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3050",
+  "TxnDate": "2026-10-27",
+  "CustomerRef": {
+   "value": "35",
+   "name": "Ben Okonkwo"
+  },
+  "TotalAmt": 699.83,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 699.83,
+    "LinkedTxn": [
+     {
+      "TxnId": "1152",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3051",
+  "TxnDate": "2026-11-20",
+  "CustomerRef": {
+   "value": "7",
+   "name": "Foothills Home Care Society"
+  },
+  "TotalAmt": 1106.44,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1106.44,
+    "LinkedTxn": [
+     {
+      "TxnId": "1153",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3052",
+  "TxnDate": "2026-11-17",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 622.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 622.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1154",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3053",
+  "TxnDate": "2026-10-30",
+  "CustomerRef": {
+   "value": "18",
+   "name": "Karen Lacroix"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1155",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3054",
+  "TxnDate": "2026-10-30",
+  "CustomerRef": {
+   "value": "20",
+   "name": "Jessica Moreau"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1156",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3055",
+  "TxnDate": "2026-10-30",
+  "CustomerRef": {
+   "value": "33",
+   "name": "Mohammed Al-Sayed"
+  },
+  "TotalAmt": 465.99,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 465.99,
+    "LinkedTxn": [
+     {
+      "TxnId": "1157",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3056",
+  "TxnDate": "2026-10-26",
+  "CustomerRef": {
+   "value": "39",
+   "name": "Ruth Ellingson"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1158",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3057",
+  "TxnDate": "2026-10-28",
+  "CustomerRef": {
+   "value": "17",
+   "name": "Sunil Patel"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1159",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3058",
+  "TxnDate": "2026-11-17",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 529.73,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 529.73,
+    "LinkedTxn": [
+     {
+      "TxnId": "1160",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3059",
+  "TxnDate": "2026-11-05",
+  "CustomerRef": {
+   "value": "29",
+   "name": "Yuki Tanabe"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1161",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3060",
+  "TxnDate": "2026-11-06",
+  "CustomerRef": {
+   "value": "24",
+   "name": "Victor Huang"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1162",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3061",
+  "TxnDate": "2026-11-13",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 854.49,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 854.49,
+    "LinkedTxn": [
+     {
+      "TxnId": "1163",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3062",
+  "TxnDate": "2026-11-27",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 622.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 622.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1164",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3063",
+  "TxnDate": "2026-11-04",
+  "CustomerRef": {
+   "value": "20",
+   "name": "Jessica Moreau"
+  },
+  "TotalAmt": 207.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 207.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1165",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3064",
+  "TxnDate": "2026-11-06",
+  "CustomerRef": {
+   "value": "32",
+   "name": "Irene Babich"
+  },
+  "TotalAmt": 327.39,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 327.39,
+    "LinkedTxn": [
+     {
+      "TxnId": "1166",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3065",
+  "TxnDate": "2026-11-25",
+  "CustomerRef": {
+   "value": "1",
+   "name": "Prairie Courier Co"
+  },
+  "TotalAmt": 529.2,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 529.2,
+    "LinkedTxn": [
+     {
+      "TxnId": "1167",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3066",
+  "TxnDate": "2026-11-06",
+  "CustomerRef": {
+   "value": "18",
+   "name": "Karen Lacroix"
+  },
+  "TotalAmt": 1125.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1125.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1168",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3067",
+  "TxnDate": "2026-11-09",
+  "CustomerRef": {
+   "value": "24",
+   "name": "Victor Huang"
+  },
+  "TotalAmt": 525.53,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 525.53,
+    "LinkedTxn": [
+     {
+      "TxnId": "1169",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3068",
+  "TxnDate": "2026-11-02",
+  "CustomerRef": {
+   "value": "45",
+   "name": "Derek Yellowhorn"
+  },
+  "TotalAmt": 519.75,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 519.75,
+    "LinkedTxn": [
+     {
+      "TxnId": "1170",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3069",
+  "TxnDate": "2026-11-19",
+  "CustomerRef": {
+   "value": "2",
+   "name": "Bow Valley Plumbing & Heating"
+  },
+  "TotalAmt": 1028.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1028.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1171",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3070",
+  "TxnDate": "2026-11-06",
+  "CustomerRef": {
+   "value": "12",
+   "name": "Brenda Kostiuk"
+  },
+  "TotalAmt": 893.76,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 893.76,
+    "LinkedTxn": [
+     {
+      "TxnId": "1172",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3071",
+  "TxnDate": "2026-11-26",
+  "CustomerRef": {
+   "value": "10",
+   "name": "Inglewood Coffee Roasters"
+  },
+  "TotalAmt": 1125.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1125.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1173",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3072",
+  "TxnDate": "2026-11-10",
+  "CustomerRef": {
+   "value": "17",
+   "name": "Sunil Patel"
+  },
+  "TotalAmt": 733.43,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 733.43,
+    "LinkedTxn": [
+     {
+      "TxnId": "1174",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3073",
+  "TxnDate": "2026-11-11",
+  "CustomerRef": {
+   "value": "37",
+   "name": "Tran Van Duc"
+  },
+  "TotalAmt": 684.6,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 684.6,
+    "LinkedTxn": [
+     {
+      "TxnId": "1175",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3074",
+  "TxnDate": "2026-12-04",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 223.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 223.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1176",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3075",
+  "TxnDate": "2026-12-08",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 499.28,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 499.28,
+    "LinkedTxn": [
+     {
+      "TxnId": "1177",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3076",
+  "TxnDate": "2026-12-03",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 878.06,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 878.06,
+    "LinkedTxn": [
+     {
+      "TxnId": "1178",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3077",
+  "TxnDate": "2026-12-09",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 497.18,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 497.18,
+    "LinkedTxn": [
+     {
+      "TxnId": "1179",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3078",
+  "TxnDate": "2026-11-13",
+  "CustomerRef": {
+   "value": "12",
+   "name": "Brenda Kostiuk"
+  },
+  "TotalAmt": 456.23,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 456.23,
+    "LinkedTxn": [
+     {
+      "TxnId": "1180",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3079",
+  "TxnDate": "2026-11-20",
+  "CustomerRef": {
+   "value": "31",
+   "name": "Steve Kowal"
+  },
+  "TotalAmt": 613.2,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 613.2,
+    "LinkedTxn": [
+     {
+      "TxnId": "1181",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3080",
+  "TxnDate": "2026-12-08",
+  "CustomerRef": {
+   "value": "1",
+   "name": "Prairie Courier Co"
+  },
+  "TotalAmt": 782.46,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 782.46,
+    "LinkedTxn": [
+     {
+      "TxnId": "1184",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3081",
+  "TxnDate": "2026-11-27",
+  "CustomerRef": {
+   "value": "16",
+   "name": "Theresa Ng"
+  },
+  "TotalAmt": 213.68,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 213.68,
+    "LinkedTxn": [
+     {
+      "TxnId": "1185",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3082",
+  "TxnDate": "2026-12-15",
+  "CustomerRef": {
+   "value": "8",
+   "name": "Twin Spruce Landscaping"
+  },
+  "TotalAmt": 480.8,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 480.8,
+    "LinkedTxn": [
+     {
+      "TxnId": "1186",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3083",
+  "TxnDate": "2026-11-27",
+  "CustomerRef": {
+   "value": "30",
+   "name": "Fatima Qureshi"
+  },
+  "TotalAmt": 510.3,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 510.3,
+    "LinkedTxn": [
+     {
+      "TxnId": "1187",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3084",
+  "TxnDate": "2026-11-23",
+  "CustomerRef": {
+   "value": "34",
+   "name": "Corinne Dupuis"
+  },
+  "TotalAmt": 266.7,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 266.7,
+    "LinkedTxn": [
+     {
+      "TxnId": "1188",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3085",
+  "TxnDate": "2026-11-27",
+  "CustomerRef": {
+   "value": "38",
+   "name": "Linda Park"
+  },
+  "TotalAmt": 266.7,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 266.7,
+    "LinkedTxn": [
+     {
+      "TxnId": "1189",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3086",
+  "TxnDate": "2026-12-09",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 635.78,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 635.78,
+    "LinkedTxn": [
+     {
+      "TxnId": "1190",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3087",
+  "TxnDate": "2026-12-15",
+  "CustomerRef": {
+   "value": "5",
+   "name": "Sundance Mobile Glass"
+  },
+  "TotalAmt": 693.95,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 693.95,
+    "LinkedTxn": [
+     {
+      "TxnId": "1191",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3088",
+  "TxnDate": "2026-12-25",
+  "CustomerRef": {
+   "value": "7",
+   "name": "Foothills Home Care Society"
+  },
+  "TotalAmt": 320.25,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 320.25,
+    "LinkedTxn": [
+     {
+      "TxnId": "1192",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3089",
+  "TxnDate": "2026-12-22",
+  "CustomerRef": {
+   "value": "9",
+   "name": "Marlborough Florist"
+  },
+  "TotalAmt": 1264.31,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1264.31,
+    "LinkedTxn": [
+     {
+      "TxnId": "1193",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3090",
+  "TxnDate": "2026-12-21",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 532.88,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 532.88,
+    "LinkedTxn": [
+     {
+      "TxnId": "1194",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3091",
+  "TxnDate": "2026-12-04",
+  "CustomerRef": {
+   "value": "41",
+   "name": "Amrit Dhaliwal"
+  },
+  "TotalAmt": 433.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 433.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1195",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3092",
+  "TxnDate": "2026-11-27",
+  "CustomerRef": {
+   "value": "42",
+   "name": "Natalia Petrova"
+  },
+  "TotalAmt": 801.15,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 801.15,
+    "LinkedTxn": [
+     {
+      "TxnId": "1196",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3093",
+  "TxnDate": "2026-12-23",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 519.54,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 519.54,
+    "LinkedTxn": [
+     {
+      "TxnId": "1198",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3094",
+  "TxnDate": "2026-12-08",
+  "CustomerRef": {
+   "value": "29",
+   "name": "Yuki Tanabe"
+  },
+  "TotalAmt": 179.03,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 179.03,
+    "LinkedTxn": [
+     {
+      "TxnId": "1199",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3095",
+  "TxnDate": "2026-12-04",
+  "CustomerRef": {
+   "value": "23",
+   "name": "Megan O'Rourke"
+  },
+  "TotalAmt": 429.87,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 429.87,
+    "LinkedTxn": [
+     {
+      "TxnId": "1200",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3096",
+  "TxnDate": "2026-12-01",
+  "CustomerRef": {
+   "value": "24",
+   "name": "Victor Huang"
+  },
+  "TotalAmt": 1550.59,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1550.59,
+    "LinkedTxn": [
+     {
+      "TxnId": "1201",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3097",
+  "TxnDate": "2026-11-30",
+  "CustomerRef": {
+   "value": "27",
+   "name": "Rosa Medina"
+  },
+  "TotalAmt": 1126.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 1126.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1202",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3098",
+  "TxnDate": "2026-12-10",
+  "CustomerRef": {
+   "value": "43",
+   "name": "Hugo Lindgren"
+  },
+  "TotalAmt": 213.68,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 213.68,
+    "LinkedTxn": [
+     {
+      "TxnId": "1203",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3099",
+  "TxnDate": "2026-12-29",
+  "CustomerRef": {
+   "value": "6",
+   "name": "Elbow River Catering"
+  },
+  "TotalAmt": 329.6,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 329.6,
+    "LinkedTxn": [
+     {
+      "TxnId": "1206",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3100",
+  "TxnDate": "2026-12-08",
+  "CustomerRef": {
+   "value": "23",
+   "name": "Megan O'Rourke"
+  },
+  "TotalAmt": 368.55,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 368.55,
+    "LinkedTxn": [
+     {
+      "TxnId": "1207",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3101",
+  "TxnDate": "2027-01-05",
+  "CustomerRef": {
+   "value": "8",
+   "name": "Twin Spruce Landscaping"
+  },
+  "TotalAmt": 635.25,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 635.25,
+    "LinkedTxn": [
+     {
+      "TxnId": "1208",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3102",
+  "TxnDate": "2027-01-06",
+  "CustomerRef": {
+   "value": "3",
+   "name": "Calder Property Group"
+  },
+  "TotalAmt": 368.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 368.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1209",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3103",
+  "TxnDate": "2026-12-11",
+  "CustomerRef": {
+   "value": "15",
+   "name": "Mandeep Sidhu"
+  },
+  "TotalAmt": 682.5,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 682.5,
+    "LinkedTxn": [
+     {
+      "TxnId": "1211",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3104",
+  "TxnDate": "2027-01-08",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 322.56,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 322.56,
+    "LinkedTxn": [
+     {
+      "TxnId": "1212",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3105",
+  "TxnDate": "2026-12-16",
+  "CustomerRef": {
+   "value": "27",
+   "name": "Rosa Medina"
+  },
+  "TotalAmt": 839.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 839.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1214",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3106",
+  "TxnDate": "2026-12-21",
+  "CustomerRef": {
+   "value": "28",
+   "name": "Darnell Brooks"
+  },
+  "TotalAmt": 407.4,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 407.4,
+    "LinkedTxn": [
+     {
+      "TxnId": "1217",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3107",
+  "TxnDate": "2026-12-21",
+  "CustomerRef": {
+   "value": "31",
+   "name": "Steve Kowal"
+  },
+  "TotalAmt": 126,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 126,
+    "LinkedTxn": [
+     {
+      "TxnId": "1218",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3108",
+  "TxnDate": "2027-01-04",
+  "CustomerRef": {
+   "value": "35",
+   "name": "Ben Okonkwo"
+  },
+  "TotalAmt": 422.63,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 422.63,
+    "LinkedTxn": [
+     {
+      "TxnId": "1221",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3109",
+  "TxnDate": "2027-01-04",
+  "CustomerRef": {
+   "value": "36",
+   "name": "Heather MacLeod"
+  },
+  "TotalAmt": 354.9,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 354.9,
+    "LinkedTxn": [
+     {
+      "TxnId": "1223",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3110",
+  "TxnDate": "2027-01-07",
+  "CustomerRef": {
+   "value": "37",
+   "name": "Tran Van Duc"
+  },
+  "TotalAmt": 727.13,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 727.13,
+    "LinkedTxn": [
+     {
+      "TxnId": "1225",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3111",
+  "TxnDate": "2027-01-06",
+  "CustomerRef": {
+   "value": "40",
+   "name": "Colin Fraser"
+  },
+  "TotalAmt": 437.33,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 437.33,
+    "LinkedTxn": [
+     {
+      "TxnId": "1226",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3112",
+  "TxnDate": "2027-01-06",
+  "CustomerRef": {
+   "value": "42",
+   "name": "Natalia Petrova"
+  },
+  "TotalAmt": 344.4,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 344.4,
+    "LinkedTxn": [
+     {
+      "TxnId": "1229",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3113",
+  "TxnDate": "2026-10-24",
+  "CustomerRef": {
+   "value": "21",
+   "name": "Linda Park"
+  },
+  "TotalAmt": 93.45,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 93.45,
+    "LinkedTxn": [
+     {
+      "TxnId": "1143",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3114",
+  "TxnDate": "2026-12-14",
+  "CustomerRef": {
+   "value": "4",
+   "name": "Nosehill Electric Ltd"
+  },
+  "TotalAmt": 2940,
+  "UnappliedAmt": 0,
+  "Line": [
+   {
+    "Amount": 2940,
+    "LinkedTxn": [
+     {
+      "TxnId": "1183",
+      "TxnType": "Invoice"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "Id": "3115",
+  "TxnDate": "2026-12-22",
+  "CustomerRef": {
+   "value": "13",
+   "name": "Owen Bertrand"
+  },
+  "TotalAmt": 600,
+  "UnappliedAmt": 600,
+  "Line": []
+ }
+]

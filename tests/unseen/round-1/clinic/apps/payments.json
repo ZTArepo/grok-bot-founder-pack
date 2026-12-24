@@ -1,0 +1,2291 @@
+[
+  {
+    "Id": "12001",
+    "TxnDate": "2026-04-26",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9101",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12002",
+    "TxnDate": "2026-04-29",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9102",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12003",
+    "TxnDate": "2026-04-29",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9103",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12004",
+    "TxnDate": "2026-04-30",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9104",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12005",
+    "TxnDate": "2026-05-01",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9105",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12006",
+    "TxnDate": "2026-05-02",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9106",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12007",
+    "TxnDate": "2026-05-06",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Jonas Lee"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9107",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12008",
+    "TxnDate": "2026-05-06",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9108",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12009",
+    "TxnDate": "2026-05-06",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9109",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12010",
+    "TxnDate": "2026-05-08",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Rory King"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9110",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12011",
+    "TxnDate": "2026-05-09",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Alex Marin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9111",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12012",
+    "TxnDate": "2026-05-10",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9112",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12013",
+    "TxnDate": "2026-05-13",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9113",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12014",
+    "TxnDate": "2026-05-13",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9114",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12015",
+    "TxnDate": "2026-05-14",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9115",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12016",
+    "TxnDate": "2026-05-16",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9116",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12017",
+    "TxnDate": "2026-05-17",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Dena Ames"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9117",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12018",
+    "TxnDate": "2026-05-20",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Alex Marin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9118",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12019",
+    "TxnDate": "2026-05-20",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9119",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12020",
+    "TxnDate": "2026-05-21",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9120",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12021",
+    "TxnDate": "2026-05-22",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9121",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12022",
+    "TxnDate": "2026-05-24",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Sylvie Frost"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9122",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12023",
+    "TxnDate": "2026-05-27",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9123",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12024",
+    "TxnDate": "2026-05-27",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Arlo Day"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9124",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12025",
+    "TxnDate": "2026-05-28",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9125",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12026",
+    "TxnDate": "2026-05-29",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9126",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12027",
+    "TxnDate": "2026-05-30",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9127",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12028",
+    "TxnDate": "2026-06-03",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9128",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12029",
+    "TxnDate": "2026-06-03",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9129",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12030",
+    "TxnDate": "2026-06-03",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Bess Wong"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9130",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12031",
+    "TxnDate": "2026-06-05",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Grace Yeo"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9131",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12032",
+    "TxnDate": "2026-06-06",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9132",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12033",
+    "TxnDate": "2026-06-07",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9133",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12034",
+    "TxnDate": "2026-06-10",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9134",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12035",
+    "TxnDate": "2026-06-10",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Hugo Ellis"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9135",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12036",
+    "TxnDate": "2026-06-11",
+    "CustomerRef": {
+      "value": "209",
+      "name": "Tessa Bush"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9136",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12037",
+    "TxnDate": "2026-06-13",
+    "CustomerRef": {
+      "value": "222",
+      "name": "Kari Moss"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9137",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12038",
+    "TxnDate": "2026-06-14",
+    "CustomerRef": {
+      "value": "235",
+      "name": "Sky Klein"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9138",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12039",
+    "TxnDate": "2026-06-17",
+    "CustomerRef": {
+      "value": "202",
+      "name": "Bram Finch"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9139",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12040",
+    "TxnDate": "2026-06-17",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Samira Kay"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9140",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12041",
+    "TxnDate": "2026-06-18",
+    "CustomerRef": {
+      "value": "228",
+      "name": "Don Pike"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9141",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12042",
+    "TxnDate": "2026-06-19",
+    "CustomerRef": {
+      "value": "241",
+      "name": "Liana Sun"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9142",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12043",
+    "TxnDate": "2026-06-21",
+    "CustomerRef": {
+      "value": "208",
+      "name": "Oren Clay"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9143",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12044",
+    "TxnDate": "2026-06-24",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Will Grant"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9144",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12045",
+    "TxnDate": "2026-06-24",
+    "CustomerRef": {
+      "value": "234",
+      "name": "Mac York"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9145",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12046",
+    "TxnDate": "2026-06-25",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Inez West"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9146",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12047",
+    "TxnDate": "2026-06-26",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9147",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12048",
+    "TxnDate": "2026-06-27",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9148",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12049",
+    "TxnDate": "2026-07-01",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9149",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12050",
+    "TxnDate": "2026-07-01",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9150",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12051",
+    "TxnDate": "2026-07-01",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9151",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12052",
+    "TxnDate": "2026-07-03",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9152",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12053",
+    "TxnDate": "2026-07-04",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Jonas Lee"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9153",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12054",
+    "TxnDate": "2026-07-05",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9154",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12055",
+    "TxnDate": "2026-07-08",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9155",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12056",
+    "TxnDate": "2026-07-08",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Rory King"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9156",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12057",
+    "TxnDate": "2026-07-09",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Alex Marin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9157",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12058",
+    "TxnDate": "2026-07-11",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9158",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12059",
+    "TxnDate": "2026-07-12",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9159",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12060",
+    "TxnDate": "2026-07-15",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9160",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12061",
+    "TxnDate": "2026-07-15",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9161",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12062",
+    "TxnDate": "2026-07-16",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9162",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12063",
+    "TxnDate": "2026-07-17",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Dena Ames"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9163",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12064",
+    "TxnDate": "2026-07-19",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Alex Marin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9164",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12065",
+    "TxnDate": "2026-07-22",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9165",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12066",
+    "TxnDate": "2026-07-22",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9166",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12067",
+    "TxnDate": "2026-07-23",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9167",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12068",
+    "TxnDate": "2026-07-24",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Sylvie Frost"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9168",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12069",
+    "TxnDate": "2026-07-25",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9169",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12070",
+    "TxnDate": "2026-07-29",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Arlo Day"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9170",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12071",
+    "TxnDate": "2026-07-29",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9171",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12072",
+    "TxnDate": "2026-07-29",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9172",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12073",
+    "TxnDate": "2026-07-31",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9173",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12074",
+    "TxnDate": "2026-08-01",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9174",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12075",
+    "TxnDate": "2026-08-02",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9175",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12076",
+    "TxnDate": "2026-08-05",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Bess Wong"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9176",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12077",
+    "TxnDate": "2026-08-05",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Grace Yeo"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9177",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12078",
+    "TxnDate": "2026-08-06",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9178",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12079",
+    "TxnDate": "2026-08-08",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9179",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12080",
+    "TxnDate": "2026-08-09",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TotalAmt": 42,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 42,
+        "LinkedTxn": [
+          {
+            "TxnId": "9180",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12083",
+    "TxnDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9183",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12084",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TotalAmt": 123,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 123,
+        "LinkedTxn": [
+          {
+            "TxnId": "9184",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12085",
+    "TxnDate": "2026-07-14",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TotalAmt": 348,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 348,
+        "LinkedTxn": [
+          {
+            "TxnId": "9185",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12089",
+    "TxnDate": "2026-07-16",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TotalAmt": 45,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 45,
+        "LinkedTxn": [
+          {
+            "TxnId": "9189",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12091",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9191",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12092",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9192",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12093",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9193",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12094",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Samira Kay"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9194",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12095",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9195",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12096",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9196",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12097",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9197",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12098",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9198",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12099",
+    "TxnDate": "2026-08-13",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9199",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12100",
+    "TxnDate": "2026-08-13",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Will Grant"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9200",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12103",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9203",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12104",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9204",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12105",
+    "TxnDate": "2026-08-10",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9205",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12106",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9206",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12107",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "228",
+      "name": "Don Pike"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9207",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12108",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9208",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12109",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9209",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12110",
+    "TxnDate": "2026-08-12",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9210",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12111",
+    "TxnDate": "2026-08-13",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9211",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12112",
+    "TxnDate": "2026-08-14",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9212",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12119",
+    "TxnDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9219",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12121",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Hugo Ellis"
+    },
+    "TotalAmt": 96,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 96,
+        "LinkedTxn": [
+          {
+            "TxnId": "9221",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12122",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TotalAmt": 120,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 120,
+        "LinkedTxn": [
+          {
+            "TxnId": "9222",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12123",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TotalAmt": 126,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 126,
+        "LinkedTxn": [
+          {
+            "TxnId": "9223",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "12124",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "9224",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  }
+]

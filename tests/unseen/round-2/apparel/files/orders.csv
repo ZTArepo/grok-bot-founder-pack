@@ -1,0 +1,41 @@
+order,account,ship / plan,style,units,route,desk note
+J8701,Lagoon Supply,2026-04-23,TN,36,collect,replenishment
+J8702,Pale Alder Outfitters,2026-04-27,SL,36,collect,store floor
+J8703,Folding River,2026-05-01,LF,120,collect,wall set
+J8704,Mica Trek,2026-05-05,CV,76,collect,core lot
+J8705,Woven Arrow,2026-05-09,TN,84,collect,replenishment
+J8706,Piping Plover,2026-05-13,SL,42,collect,store floor
+J8707,March Fern,2026-05-17,LF,36,collect,wall set
+J8708,Long Grade Trading,2026-05-21,CV,120,collect,core lot
+J8709,Kelpie & Knot,2026-05-25,TN,84,collect,replenishment
+J8710,Montara Walk Co,2026-05-29,SL,120,collect,store floor
+J8711,Kern Green,2026-06-02,LF,54,collect,wall set
+J8712,Sandbar Sport,2026-06-06,CV,84,collect,core lot
+J8713,Junco Boot Room,2026-06-10,TN,42,collect,replenishment
+J8714,Cattle Gate Goods,2026-06-14,SL,88,collect,store floor
+J8715,Wren Post,2026-06-18,LF,36,collect,wall set
+J8716,Beacon Switch,2026-06-22,CV,120,collect,core lot
+J8717,Avocet Landing,2026-06-26,TN,42,collect,replenishment
+J8718,Douglas Row,2026-06-30,SL,54,collect,store floor
+J8719,Oak Thread,2026-07-06,SL,84,collect,wall set
+J8720,Verde Tin,2026-07-09,TN,38,collect,core lot
+J8721,Fallow Ridge Goods,2026-07-12,TN,88,collect,replenishment
+J8722,Lucky Bluff,2026-07-16,SL,42,collect,store floor
+J8723,Coyote Step,2026-07-20,LF,36,collect,wall set
+J8724,Sunday Ferry,2026-07-24,CV,36,collect,core lot
+J8725,Mixed Pine,2026-07-28,TN,84,collect,replenishment
+J8726,Ember Tote,2026-08-01,SL,88,collect,store floor
+J8727,Tidewheel,2026-08-10,CV,56,collect,honey
+J8728,Poppy Scout,2026-08-11,SL,96,collect,"clay, packed 12 each"
+J8729,Upwash,2026-08-12,TN,26,collect,black / cut sheet Jul
+J8730,Half Acre Trek,2026-08-13,LF,48,collect,"lilac, final pick incl 6 add-ons"
+J8731,Spur House,2026-08-14,CV,40,collect,fawn / Reno PO RN8
+J8732,Spur House,2026-08-14,CV,40,collect,fawn / Sparks PO SP7
+J8733,Lagoon Supply,2026-08-17,SL,60,collect,clay
+J8734,Sandbar Sport,2026-08-18,LF,36,collect,lilac
+J8735,Pale Alder Outfitters,2026-08-19,TN,26,collect,"kelp M / ship complete only, carrier 15:00 PT"
+J8736,Folding River,2026-09-04,LF,50,collect,"fog / pre-order, half to reserve, balance at shipment"
+J8737,Mica Trek,2026-08-25,CV,68,collect,chalk
+J8738,Piping Plover,2026-08-26,SL,120,collect,blue
+J8739,March Fern,2026-08-28,TN,45,collect,black
+J8740,Kelpie & Knot,2026-09-03,LF,62,collect,lilac

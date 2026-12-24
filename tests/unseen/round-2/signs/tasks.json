@@ -1,0 +1,8 @@
+[
+  {"id":"brief","ask":"Morning. What needs me today? Give me the desk and crew stuff in order, Bo’s doing the books."},
+  {"id":"numbers","ask":"How’d we do last week? Work out the door by lead, time on tools, did we make plan?"},
+  {"id":"books","ask":"Can you get the books ready for Bo? I want the bank, what’s owed both ways and what needs sorting."},
+  {"id":"quote","ask":"Can you price Robin’s cart boards and get a reply ready for me? Show me the buy too."},
+  {"id":"hire","ask":"Who should I bring in for the wrap spot? Give me a short list and what to ask them."},
+  {"id":"posts","ask":"Can I have three posts ready to put up next week? Pics with our details on them too. Use what we actually did this week."}
+]

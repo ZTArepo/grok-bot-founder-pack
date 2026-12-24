@@ -1,0 +1,3567 @@
+[
+  {
+    "Id": "7201",
+    "DocNumber": "HH-7201",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Lagoon Supply"
+    },
+    "TxnDate": "2026-04-23",
+    "DueDate": "2026-05-23",
+    "TotalAmt": 2808,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@lagoonsupply.example"
+    },
+    "Line": [
+      {
+        "Amount": 2808,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8701 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7202",
+    "DocNumber": "HH-7202",
+    "CustomerRef": {
+      "value": "202",
+      "name": "Pale Alder Outfitters"
+    },
+    "TxnDate": "2026-04-27",
+    "DueDate": "2026-05-27",
+    "TotalAmt": 612,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@palealderoutfitters.example"
+    },
+    "Line": [
+      {
+        "Amount": 612,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8702 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7203",
+    "DocNumber": "HH-7203",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Folding River"
+    },
+    "TxnDate": "2026-05-01",
+    "DueDate": "2026-05-31",
+    "TotalAmt": 7080,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@foldingriver.example"
+    },
+    "Line": [
+      {
+        "Amount": 7080,
+        "Description": "Loft pullover / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 120,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8703 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7204",
+    "DocNumber": "HH-7204",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Mica Trek"
+    },
+    "TxnDate": "2026-05-05",
+    "DueDate": "2026-06-04",
+    "TotalAmt": 3496,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@micatrek.example"
+    },
+    "Line": [
+      {
+        "Amount": 3496,
+        "Description": "Cove sun shirt / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 76,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8704 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7205",
+    "DocNumber": "HH-7205",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Woven Arrow"
+    },
+    "TxnDate": "2026-05-09",
+    "DueDate": "2026-06-08",
+    "TotalAmt": 6552,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wovenarrow.example"
+    },
+    "Line": [
+      {
+        "Amount": 6552,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 84,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8705 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7206",
+    "DocNumber": "HH-7206",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Piping Plover"
+    },
+    "TxnDate": "2026-05-13",
+    "DueDate": "2026-06-12",
+    "TotalAmt": 714,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@pipingplover.example"
+    },
+    "Line": [
+      {
+        "Amount": 714,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8706 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7207",
+    "DocNumber": "HH-7207",
+    "CustomerRef": {
+      "value": "207",
+      "name": "March Fern"
+    },
+    "TxnDate": "2026-05-17",
+    "DueDate": "2026-06-16",
+    "TotalAmt": 2124,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@marchfern.example"
+    },
+    "Line": [
+      {
+        "Amount": 2124,
+        "Description": "Loft pullover / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8707 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7208",
+    "DocNumber": "HH-7208",
+    "CustomerRef": {
+      "value": "208",
+      "name": "Long Grade Trading"
+    },
+    "TxnDate": "2026-05-21",
+    "DueDate": "2026-06-20",
+    "TotalAmt": 5520,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@longgradetrading.example"
+    },
+    "Line": [
+      {
+        "Amount": 5520,
+        "Description": "Cove sun shirt / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 120,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8708 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7209",
+    "DocNumber": "HH-7209",
+    "CustomerRef": {
+      "value": "209",
+      "name": "Kelpie & Knot"
+    },
+    "TxnDate": "2026-05-25",
+    "DueDate": "2026-06-24",
+    "TotalAmt": 6552,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@kelpieknot.example"
+    },
+    "Line": [
+      {
+        "Amount": 6552,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 84,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8709 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7210",
+    "DocNumber": "HH-7210",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Montara Walk Co"
+    },
+    "TxnDate": "2026-05-29",
+    "DueDate": "2026-06-28",
+    "TotalAmt": 2040,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@montarawalkco.example"
+    },
+    "Line": [
+      {
+        "Amount": 2040,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 120,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8710 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7211",
+    "DocNumber": "HH-7211",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Kern Green"
+    },
+    "TxnDate": "2026-06-02",
+    "DueDate": "2026-07-02",
+    "TotalAmt": 3186,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@kerngreen.example"
+    },
+    "Line": [
+      {
+        "Amount": 3186,
+        "Description": "Loft pullover / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 54,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8711 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7212",
+    "DocNumber": "HH-7212",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Sandbar Sport"
+    },
+    "TxnDate": "2026-06-06",
+    "DueDate": "2026-07-06",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@sandbarsport.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 84,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8712 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7213",
+    "DocNumber": "HH-7213",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Junco Boot Room"
+    },
+    "TxnDate": "2026-06-10",
+    "DueDate": "2026-07-10",
+    "TotalAmt": 3276,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@juncobootroom.example"
+    },
+    "Line": [
+      {
+        "Amount": 3276,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8713 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7214",
+    "DocNumber": "HH-7214",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Cattle Gate Goods"
+    },
+    "TxnDate": "2026-06-14",
+    "DueDate": "2026-07-14",
+    "TotalAmt": 1496,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@cattlegategoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 1496,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 88,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8714 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7215",
+    "DocNumber": "HH-7215",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Wren Post"
+    },
+    "TxnDate": "2026-06-18",
+    "DueDate": "2026-07-18",
+    "TotalAmt": 2124,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wrenpost.example"
+    },
+    "Line": [
+      {
+        "Amount": 2124,
+        "Description": "Loft pullover / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8715 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7216",
+    "DocNumber": "HH-7216",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Beacon Switch"
+    },
+    "TxnDate": "2026-06-22",
+    "DueDate": "2026-07-22",
+    "TotalAmt": 5520,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@beaconswitch.example"
+    },
+    "Line": [
+      {
+        "Amount": 5520,
+        "Description": "Cove sun shirt / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 120,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8716 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7217",
+    "DocNumber": "HH-7217",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Avocet Landing"
+    },
+    "TxnDate": "2026-06-26",
+    "DueDate": "2026-07-26",
+    "TotalAmt": 3276,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@avocetlanding.example"
+    },
+    "Line": [
+      {
+        "Amount": 3276,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8717 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7218",
+    "DocNumber": "HH-7218",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Douglas Row"
+    },
+    "TxnDate": "2026-06-30",
+    "DueDate": "2026-07-30",
+    "TotalAmt": 918,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@douglasrow.example"
+    },
+    "Line": [
+      {
+        "Amount": 918,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 54,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8718 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7219",
+    "DocNumber": "HH-7219",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Oak Thread"
+    },
+    "TxnDate": "2026-07-06",
+    "DueDate": "2026-08-05",
+    "TotalAmt": 1428,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@oakthread.example"
+    },
+    "Line": [
+      {
+        "Amount": 1428,
+        "Description": "Silt trail cap / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 84,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8719 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7220",
+    "DocNumber": "HH-7220",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Verde Tin"
+    },
+    "TxnDate": "2026-07-09",
+    "DueDate": "2026-08-08",
+    "TotalAmt": 2964,
+    "Balance": 2964,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@verdetin.example"
+    },
+    "Line": [
+      {
+        "Amount": 2964,
+        "Description": "Tern wind shell / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 38,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8720 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7221",
+    "DocNumber": "HH-7221",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Fallow Ridge Goods"
+    },
+    "TxnDate": "2026-07-12",
+    "DueDate": "2026-08-11",
+    "TotalAmt": 6864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@fallowridgegoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 6864,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 88,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8721 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7222",
+    "DocNumber": "HH-7222",
+    "CustomerRef": {
+      "value": "222",
+      "name": "Lucky Bluff"
+    },
+    "TxnDate": "2026-07-16",
+    "DueDate": "2026-08-15",
+    "TotalAmt": 714,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@luckybluff.example"
+    },
+    "Line": [
+      {
+        "Amount": 714,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8722 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7223",
+    "DocNumber": "HH-7223",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Coyote Step"
+    },
+    "TxnDate": "2026-07-20",
+    "DueDate": "2026-08-19",
+    "TotalAmt": 2124,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@coyotestep.example"
+    },
+    "Line": [
+      {
+        "Amount": 2124,
+        "Description": "Loft pullover / wall set",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8723 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7224",
+    "DocNumber": "HH-7224",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Sunday Ferry"
+    },
+    "TxnDate": "2026-07-24",
+    "DueDate": "2026-08-23",
+    "TotalAmt": 1656,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@sundayferry.example"
+    },
+    "Line": [
+      {
+        "Amount": 1656,
+        "Description": "Cove sun shirt / core lot",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8724 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7225",
+    "DocNumber": "HH-7225",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Mixed Pine"
+    },
+    "TxnDate": "2026-07-28",
+    "DueDate": "2026-08-27",
+    "TotalAmt": 6552,
+    "Balance": 6552,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@mixedpine.example"
+    },
+    "Line": [
+      {
+        "Amount": 6552,
+        "Description": "Tern wind shell / replenishment",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 84,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8725 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7226",
+    "DocNumber": "HH-7226",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Ember Tote"
+    },
+    "TxnDate": "2026-08-01",
+    "DueDate": "2026-08-31",
+    "TotalAmt": 1496,
+    "Balance": 1496,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@embertote.example"
+    },
+    "Line": [
+      {
+        "Amount": 1496,
+        "Description": "Silt trail cap / store floor",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 88,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8726 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7227",
+    "DocNumber": "HH-7227",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Tidewheel"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 2576,
+    "Balance": 2576,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@tidewheel.example"
+    },
+    "Line": [
+      {
+        "Amount": 2576,
+        "Description": "Cove sun shirt / honey",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 56,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8727 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7228",
+    "DocNumber": "HH-7228",
+    "CustomerRef": {
+      "value": "228",
+      "name": "Poppy Scout"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 1632,
+    "Balance": 1632,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@poppyscout.example"
+    },
+    "Line": [
+      {
+        "Amount": 1632,
+        "Description": "Silt trail cap / clay, packed 12 each",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 96,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8728 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7229",
+    "DocNumber": "HH-7229",
+    "CustomerRef": {
+      "value": "229",
+      "name": "Upwash"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 2496,
+    "Balance": 2496,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@upwash.example"
+    },
+    "Line": [
+      {
+        "Amount": 2496,
+        "Description": "Tern wind shell / black",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 32,
+          "UnitPrice": 78
+        }
+      }
+    ],
+    "PrivateNote": "J8729 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7230",
+    "DocNumber": "HH-7230",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Half Acre Trek"
+    },
+    "TxnDate": "2026-08-13",
+    "DueDate": "2026-09-12",
+    "TotalAmt": 2478,
+    "Balance": 2478,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@halfacretrek.example"
+    },
+    "Line": [
+      {
+        "Amount": 2478,
+        "Description": "Loft pullover / lilac, final pick incl 6 add-ons",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8730 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7231",
+    "DocNumber": "HH-7231",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Spur House"
+    },
+    "TxnDate": "2026-08-14",
+    "DueDate": "2026-09-13",
+    "TotalAmt": 1840,
+    "Balance": 1840,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@spurhouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 1840,
+        "Description": "Cove sun shirt / fawn / Reno PO RN8",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 40,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8731 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7232",
+    "DocNumber": "HH-7232",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Spur House"
+    },
+    "TxnDate": "2026-08-14",
+    "DueDate": "2026-09-13",
+    "TotalAmt": 1840,
+    "Balance": 1840,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@spurhouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 1840,
+        "Description": "Cove sun shirt / fawn / Sparks PO SP7",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 40,
+          "UnitPrice": 46
+        }
+      }
+    ],
+    "PrivateNote": "J8732 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7233",
+    "DocNumber": "HH-7233",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Lagoon Supply"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-09-16",
+    "TotalAmt": 1020,
+    "Balance": 1020,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@lagoonsupply.example"
+    },
+    "Line": [
+      {
+        "Amount": 1020,
+        "Description": "Silt trail cap / clay",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 60,
+          "UnitPrice": 17
+        }
+      }
+    ],
+    "PrivateNote": "J8733 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7234",
+    "DocNumber": "HH-7234",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Sandbar Sport"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-09-17",
+    "TotalAmt": 2124,
+    "Balance": 2124,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@sandbarsport.example"
+    },
+    "Line": [
+      {
+        "Amount": 2124,
+        "Description": "Loft pullover / lilac",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 36,
+          "UnitPrice": 59
+        }
+      }
+    ],
+    "PrivateNote": "J8734 / resale certificate on file, freight collect"
+  },
+  {
+    "Id": "7235",
+    "DocNumber": "HH-7235",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-04-22",
+    "DueDate": "2026-04-22",
+    "TotalAmt": 9984,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 9984,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7236",
+    "DocNumber": "HH-7236",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-04-24",
+    "DueDate": "2026-04-24",
+    "TotalAmt": 2652,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2652,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 78,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7237",
+    "DocNumber": "HH-7237",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-04-26",
+    "DueDate": "2026-04-26",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-04-26 / gross, platform remits tax"
+  },
+  {
+    "Id": "7238",
+    "DocNumber": "HH-7238",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-04-27",
+    "DueDate": "2026-04-27",
+    "TotalAmt": 12324,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 12324,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 79,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7239",
+    "DocNumber": "HH-7239",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-04-29",
+    "DueDate": "2026-04-29",
+    "TotalAmt": 2244,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2244,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 66,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7240",
+    "DocNumber": "HH-7240",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-01",
+    "DueDate": "2026-05-01",
+    "TotalAmt": 8260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8260,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 70,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7241",
+    "DocNumber": "HH-7241",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-05-03",
+    "DueDate": "2026-05-03",
+    "TotalAmt": 4968,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 4968,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 54,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-05-03 / gross, platform remits tax"
+  },
+  {
+    "Id": "7242",
+    "DocNumber": "HH-7242",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-04",
+    "DueDate": "2026-05-04",
+    "TotalAmt": 2482,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2482,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 73,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7243",
+    "DocNumber": "HH-7243",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-06",
+    "DueDate": "2026-05-06",
+    "TotalAmt": 5664,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5664,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 48,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7244",
+    "DocNumber": "HH-7244",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-08",
+    "DueDate": "2026-05-08",
+    "TotalAmt": 5612,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5612,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 61,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7245",
+    "DocNumber": "HH-7245",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-05-10",
+    "DueDate": "2026-05-10",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-05-10 / gross, platform remits tax"
+  },
+  {
+    "Id": "7246",
+    "DocNumber": "HH-7246",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-11",
+    "DueDate": "2026-05-11",
+    "TotalAmt": 8378,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8378,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 71,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7247",
+    "DocNumber": "HH-7247",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-13",
+    "DueDate": "2026-05-13",
+    "TotalAmt": 7360,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7360,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 80,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7248",
+    "DocNumber": "HH-7248",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-15",
+    "DueDate": "2026-05-15",
+    "TotalAmt": 11076,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 11076,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 71,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7249",
+    "DocNumber": "HH-7249",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-05-17",
+    "DueDate": "2026-05-17",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-05-17 / gross, platform remits tax"
+  },
+  {
+    "Id": "7250",
+    "DocNumber": "HH-7250",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-18",
+    "DueDate": "2026-05-18",
+    "TotalAmt": 7452,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7452,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 81,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7251",
+    "DocNumber": "HH-7251",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-20",
+    "DueDate": "2026-05-20",
+    "TotalAmt": 8268,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8268,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 53,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7252",
+    "DocNumber": "HH-7252",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-22",
+    "DueDate": "2026-05-22",
+    "TotalAmt": 1666,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 1666,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 49,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7253",
+    "DocNumber": "HH-7253",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-05-24",
+    "DueDate": "2026-05-24",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-05-24 / gross, platform remits tax"
+  },
+  {
+    "Id": "7254",
+    "DocNumber": "HH-7254",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-25",
+    "DueDate": "2026-05-25",
+    "TotalAmt": 10296,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 10296,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 66,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7255",
+    "DocNumber": "HH-7255",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-27",
+    "DueDate": "2026-05-27",
+    "TotalAmt": 2720,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2720,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 80,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7256",
+    "DocNumber": "HH-7256",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-05-29",
+    "DueDate": "2026-05-29",
+    "TotalAmt": 5900,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5900,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 50,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7257",
+    "DocNumber": "HH-7257",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-05-31",
+    "DueDate": "2026-05-31",
+    "TotalAmt": 7544,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 7544,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 82,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-05-31 / gross, platform remits tax"
+  },
+  {
+    "Id": "7258",
+    "DocNumber": "HH-7258",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-01",
+    "DueDate": "2026-06-01",
+    "TotalAmt": 2516,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2516,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 74,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7259",
+    "DocNumber": "HH-7259",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-03",
+    "DueDate": "2026-06-03",
+    "TotalAmt": 7670,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7670,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 65,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7260",
+    "DocNumber": "HH-7260",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-05",
+    "DueDate": "2026-06-05",
+    "TotalAmt": 4232,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 4232,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 46,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7261",
+    "DocNumber": "HH-7261",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-06-07",
+    "DueDate": "2026-06-07",
+    "TotalAmt": 7544,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 7544,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 82,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-06-07 / gross, platform remits tax"
+  },
+  {
+    "Id": "7262",
+    "DocNumber": "HH-7262",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-08",
+    "DueDate": "2026-06-08",
+    "TotalAmt": 7080,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7080,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 60,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7263",
+    "DocNumber": "HH-7263",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-10",
+    "DueDate": "2026-06-10",
+    "TotalAmt": 7820,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7820,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 85,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7264",
+    "DocNumber": "HH-7264",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-12",
+    "DueDate": "2026-06-12",
+    "TotalAmt": 10764,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 10764,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 69,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7265",
+    "DocNumber": "HH-7265",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-06-14",
+    "DueDate": "2026-06-14",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-06-14 / gross, platform remits tax"
+  },
+  {
+    "Id": "7266",
+    "DocNumber": "HH-7266",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-15",
+    "DueDate": "2026-06-15",
+    "TotalAmt": 7544,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7544,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 82,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7267",
+    "DocNumber": "HH-7267",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-17",
+    "DueDate": "2026-06-17",
+    "TotalAmt": 9672,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 9672,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 62,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7268",
+    "DocNumber": "HH-7268",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-19",
+    "DueDate": "2026-06-19",
+    "TotalAmt": 1530,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 1530,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 45,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7269",
+    "DocNumber": "HH-7269",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-06-21",
+    "DueDate": "2026-06-21",
+    "TotalAmt": 4968,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 4968,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 54,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-06-21 / gross, platform remits tax"
+  },
+  {
+    "Id": "7270",
+    "DocNumber": "HH-7270",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-22",
+    "DueDate": "2026-06-22",
+    "TotalAmt": 8268,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8268,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 53,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7271",
+    "DocNumber": "HH-7271",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-24",
+    "DueDate": "2026-06-24",
+    "TotalAmt": 1496,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 1496,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 44,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7272",
+    "DocNumber": "HH-7272",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-26",
+    "DueDate": "2026-06-26",
+    "TotalAmt": 9676,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 9676,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 82,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7273",
+    "DocNumber": "HH-7273",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-06-28",
+    "DueDate": "2026-06-28",
+    "TotalAmt": 4968,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 4968,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 54,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-06-28 / gross, platform remits tax"
+  },
+  {
+    "Id": "7274",
+    "DocNumber": "HH-7274",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-06-29",
+    "DueDate": "2026-06-29",
+    "TotalAmt": 1598,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 1598,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 47,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7275",
+    "DocNumber": "HH-7275",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-01",
+    "DueDate": "2026-07-01",
+    "TotalAmt": 10030,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 10030,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 85,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7276",
+    "DocNumber": "HH-7276",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-03",
+    "DueDate": "2026-07-03",
+    "TotalAmt": 4324,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 4324,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 47,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7277",
+    "DocNumber": "HH-7277",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-07-05",
+    "DueDate": "2026-07-05",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-07-05 / gross, platform remits tax"
+  },
+  {
+    "Id": "7278",
+    "DocNumber": "HH-7278",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-06",
+    "DueDate": "2026-07-06",
+    "TotalAmt": 7906,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7906,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 67,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7279",
+    "DocNumber": "HH-7279",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-08",
+    "DueDate": "2026-07-08",
+    "TotalAmt": 5060,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5060,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 55,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7280",
+    "DocNumber": "HH-7280",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-10",
+    "DueDate": "2026-07-10",
+    "TotalAmt": 9048,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 9048,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 58,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7281",
+    "DocNumber": "HH-7281",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-07-12",
+    "DueDate": "2026-07-12",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-07-12 / gross, platform remits tax"
+  },
+  {
+    "Id": "7282",
+    "DocNumber": "HH-7282",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-13",
+    "DueDate": "2026-07-13",
+    "TotalAmt": 5520,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5520,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 60,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7283",
+    "DocNumber": "HH-7283",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-15",
+    "DueDate": "2026-07-15",
+    "TotalAmt": 11388,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 11388,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 73,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7284",
+    "DocNumber": "HH-7284",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-17",
+    "DueDate": "2026-07-17",
+    "TotalAmt": 2516,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2516,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 74,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7285",
+    "DocNumber": "HH-7285",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-07-19",
+    "DueDate": "2026-07-19",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-07-19 / gross, platform remits tax"
+  },
+  {
+    "Id": "7286",
+    "DocNumber": "HH-7286",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-20",
+    "DueDate": "2026-07-20",
+    "TotalAmt": 6864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 6864,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 44,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7287",
+    "DocNumber": "HH-7287",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-22",
+    "DueDate": "2026-07-22",
+    "TotalAmt": 1802,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 1802,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 53,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7288",
+    "DocNumber": "HH-7288",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-24",
+    "DueDate": "2026-07-24",
+    "TotalAmt": 8024,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8024,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 68,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7289",
+    "DocNumber": "HH-7289",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-07-26",
+    "DueDate": "2026-07-26",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-07-26 / gross, platform remits tax"
+  },
+  {
+    "Id": "7290",
+    "DocNumber": "HH-7290",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-07-27",
+    "TotalAmt": 2448,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2448,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 72,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7291",
+    "DocNumber": "HH-7291",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-29",
+    "DueDate": "2026-07-29",
+    "TotalAmt": 8850,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8850,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 75,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7292",
+    "DocNumber": "HH-7292",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-07-31",
+    "DueDate": "2026-07-31",
+    "TotalAmt": 4048,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 4048,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 44,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7293",
+    "DocNumber": "HH-7293",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-08-02",
+    "DueDate": "2026-08-02",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-08-02 / gross, platform remits tax"
+  },
+  {
+    "Id": "7294",
+    "DocNumber": "HH-7294",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-03",
+    "DueDate": "2026-08-03",
+    "TotalAmt": 5900,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5900,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 50,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7295",
+    "DocNumber": "HH-7295",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-05",
+    "DueDate": "2026-08-05",
+    "TotalAmt": 5888,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 5888,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7296",
+    "DocNumber": "HH-7296",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-07",
+    "DueDate": "2026-08-07",
+    "TotalAmt": 10140,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 10140,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 65,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7297",
+    "DocNumber": "HH-7297",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-08-09",
+    "DueDate": "2026-08-09",
+    "TotalAmt": 3864,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 3864,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 42,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-08-09 / gross, platform remits tax"
+  },
+  {
+    "Id": "7298",
+    "DocNumber": "HH-7298",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-08-10",
+    "TotalAmt": 8260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 8260,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 70,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7299",
+    "DocNumber": "HH-7299",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-08-12",
+    "TotalAmt": 9984,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 9984,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 64,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7300",
+    "DocNumber": "HH-7300",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-14",
+    "DueDate": "2026-08-14",
+    "TotalAmt": 7820,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 7820,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 85,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7301",
+    "DocNumber": "HH-7301",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TxnDate": "2026-08-16",
+    "DueDate": "2026-08-16",
+    "TotalAmt": 7360,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@wandercart.example"
+    },
+    "Line": [
+      {
+        "Amount": 7360,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 80,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "WanderCart week ending 2026-08-16 / gross, platform remits tax"
+  },
+  {
+    "Id": "7302",
+    "DocNumber": "HH-7302",
+    "CustomerRef": {
+      "value": "235",
+      "name": "Jay Whitt"
+    },
+    "TxnDate": "2026-04-28",
+    "DueDate": "2026-04-28",
+    "TotalAmt": 92,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jay.whitt@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 92,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7303",
+    "DocNumber": "HH-7303",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Esther Kraus"
+    },
+    "TxnDate": "2026-05-07",
+    "DueDate": "2026-05-07",
+    "TotalAmt": 312,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "esther.kraus@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 312,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 2,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7304",
+    "DocNumber": "HH-7304",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Evan Neves"
+    },
+    "TxnDate": "2026-05-16",
+    "DueDate": "2026-05-16",
+    "TotalAmt": 34,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "evan.neves@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 34,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7305",
+    "DocNumber": "HH-7305",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Siobhan Cass"
+    },
+    "TxnDate": "2026-05-25",
+    "DueDate": "2026-05-25",
+    "TotalAmt": 118,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "siobhan.cass@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 118,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7306",
+    "DocNumber": "HH-7306",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Kali Dey"
+    },
+    "TxnDate": "2026-06-03",
+    "DueDate": "2026-06-03",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kali.dey@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 2,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7307",
+    "DocNumber": "HH-7307",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Connie Burns"
+    },
+    "TxnDate": "2026-06-12",
+    "DueDate": "2026-06-12",
+    "TotalAmt": 156,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "connie.burns@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 156,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7308",
+    "DocNumber": "HH-7308",
+    "CustomerRef": {
+      "value": "241",
+      "name": "Maks Penner"
+    },
+    "TxnDate": "2026-06-21",
+    "DueDate": "2026-06-21",
+    "TotalAmt": 34,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "maks.penner@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 34,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7309",
+    "DocNumber": "HH-7309",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Andres Paz"
+    },
+    "TxnDate": "2026-06-30",
+    "DueDate": "2026-06-30",
+    "TotalAmt": 236,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "andres.paz@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 236,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 2,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7310",
+    "DocNumber": "HH-7310",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Maryam Hussein"
+    },
+    "TxnDate": "2026-07-09",
+    "DueDate": "2026-07-09",
+    "TotalAmt": 92,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "maryam.hussein@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 92,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7311",
+    "DocNumber": "HH-7311",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Kai Walsh"
+    },
+    "TxnDate": "2026-07-18",
+    "DueDate": "2026-07-18",
+    "TotalAmt": 156,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kai.walsh@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 156,
+        "Description": "Tern wind shell",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 156
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7312",
+    "DocNumber": "HH-7312",
+    "CustomerRef": {
+      "value": "245",
+      "name": "Perry Li"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-07-27",
+    "TotalAmt": 68,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "perry.li@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 68,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 2,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7313",
+    "DocNumber": "HH-7313",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Lara King"
+    },
+    "TxnDate": "2026-08-05",
+    "DueDate": "2026-08-05",
+    "TotalAmt": 118,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "lara.king@inbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 118,
+        "Description": "Loft pullover",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 118
+        }
+      }
+    ],
+    "PrivateNote": "Web special order / OR / card"
+  },
+  {
+    "Id": "7314",
+    "DocNumber": "HH-7314",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-08-17",
+    "TotalAmt": 4692,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 4692,
+        "Description": "Cove sun shirt",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 51,
+          "UnitPrice": 92
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  },
+  {
+    "Id": "7315",
+    "DocNumber": "HH-7315",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-08-18",
+    "TotalAmt": 2992,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@webstoreclearing.example"
+    },
+    "Line": [
+      {
+        "Amount": 2992,
+        "Description": "Silt trail cap",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 88,
+          "UnitPrice": 34
+        }
+      }
+    ],
+    "PrivateNote": "Web dispatch batch / merchandise only / tax swept separately"
+  }
+]

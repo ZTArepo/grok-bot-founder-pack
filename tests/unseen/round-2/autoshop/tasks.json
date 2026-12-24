@@ -1,0 +1,8 @@
+[
+  {"id": "brief", "ask": "what needs me today? got a crazy week, just tell me what matters"},
+  {"id": "numbers", "ask": "how did last week go? hours, money, anything weird"},
+  {"id": "books", "ask": "colleen wants december stuff by friday. can you get the books ready for her"},
+  {"id": "quote", "ask": "somebody emailed asking for a price on winter tires. can you work it out and get me a reply i can send"},
+  {"id": "hire", "ask": "who should i interview for the tech job?"},
+  {"id": "posts", "ask": "need 3 posts for next week, ready to go. use whats actually been happening"}
+]

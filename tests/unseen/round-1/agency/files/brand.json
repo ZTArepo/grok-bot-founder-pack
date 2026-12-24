@@ -1,0 +1,19 @@
+{
+  "name": "Caliche Creative",
+  "legal_name": "Caliche Creative LLC",
+  "colours": {"caliche_white": "#F3EDE2", "limestone": "#C9B89A", "cedar": "#2F4A3A", "chile": "#C4442B", "ink": "#1E1E1E"},
+  "fonts": {"headline": "Recoleta", "body": "Inter"},
+  "phone": "210-555-0147",
+  "email": "hello@calichecreative.example",
+  "website": "https://calichecreative.example",
+  "address": "418 Blue Star St, Suite 210, San Antonio, TX 78204",
+  "instagram": "@calichecreative",
+  "tagline": "Built on solid ground.",
+  "voice": ["warm", "plain-spoken", "a little dry", "proud of the Hill Country, never hokey"],
+  "never_say": [
+    "cheap", "guaranteed results", "#1 agency", "y'all-ternative or any made-up Texas puns",
+    "naming a client or showing their work before they have approved it publicly",
+    "anything about a client's dispute, delay or bill",
+    "we do paid ads (we refer that out)"
+  ]
+}

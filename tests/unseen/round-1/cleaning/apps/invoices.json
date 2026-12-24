@@ -1,0 +1,5384 @@
+[
+  {
+    "Id": "1",
+    "DocNumber": "1001",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Fairlawn Family Dental"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2450.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@fairlawnfamilydental.example"
+    },
+    "Line": [
+      {
+        "Amount": 2450.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2450
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "2",
+    "DocNumber": "1002",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 3200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "3",
+    "DocNumber": "1003",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Stow Kent Orthopedics"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 9850.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@stowkentortho.example"
+    },
+    "Line": [
+      {
+        "Amount": 9850.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 9850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "4",
+    "DocNumber": "1004",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Merriman Valley Law Group"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1400.0,
+    "Balance": 1400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "accounting@merrimanvalleylaw.example"
+    },
+    "Line": [
+      {
+        "Amount": 1400.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "5",
+    "DocNumber": "1005",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Akron Tool & Die"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 4600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "payables@akrontooldie.example"
+    },
+    "Line": [
+      {
+        "Amount": 4600.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "6",
+    "DocNumber": "1006",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 2900.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "7",
+    "DocNumber": "1007",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1350.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "8",
+    "DocNumber": "1008",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 3750.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 3750.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3750
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "9",
+    "DocNumber": "1009",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1450.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 1450.0,
+        "Description": "Seasonal snow & ice management - November 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1450
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "10",
+    "DocNumber": "1010",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Green Valley Pediatrics"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 4200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@greenvalleypeds.example"
+    },
+    "Line": [
+      {
+        "Amount": 4200.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "11",
+    "DocNumber": "1011",
+    "CustomerRef": {
+      "value": "10",
+      "name": "Cascade Insurance Partners"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2650.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@cascadeinsurancepartners.example"
+    },
+    "Line": [
+      {
+        "Amount": 2650.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2650
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "12",
+    "DocNumber": "1012",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Tallmadge Physical Therapy"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "frontdesk@tallmadgept.example"
+    },
+    "Line": [
+      {
+        "Amount": 1900.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "13",
+    "DocNumber": "1013",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Portage Lakes Veterinary Clinic"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 3300.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@portagelakesvet.example"
+    },
+    "Line": [
+      {
+        "Amount": 3300.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3300
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "14",
+    "DocNumber": "1014",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Summit Mortgage Co."
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2150.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ops@summitmortgageco.example"
+    },
+    "Line": [
+      {
+        "Amount": 2150.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "15",
+    "DocNumber": "1015",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 8400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 8400.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 8400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "16",
+    "DocNumber": "1016",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Cuyahoga Falls Eye Care"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2250.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@cfeyecare.example"
+    },
+    "Line": [
+      {
+        "Amount": 2250.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2250
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "17",
+    "DocNumber": "1017",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Wallhaven Coworking"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 6800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "priya@wallhavencowork.example"
+    },
+    "Line": [
+      {
+        "Amount": 6800.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 6800
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "18",
+    "DocNumber": "1018",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Barberton Title Agency"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 850.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@barbertontitle.example"
+    },
+    "Line": [
+      {
+        "Amount": 850.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "19",
+    "DocNumber": "1019",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 7900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 7900.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 7900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "20",
+    "DocNumber": "1020",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 1800.0,
+        "Description": "Seasonal snow & ice management - November 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1800
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "21",
+    "DocNumber": "1021",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Firestone Park Pharmacy"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rx@firestoneparkpharmacy.example"
+    },
+    "Line": [
+      {
+        "Amount": 1600.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "22",
+    "DocNumber": "1022",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 5400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 5400.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 5400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "23",
+    "DocNumber": "1023",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Kenmore Blvd Animal Hospital"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@kenmoreanimal.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "24",
+    "DocNumber": "1024",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Bath Township Montessori"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 4750.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@bathmontessori.example"
+    },
+    "Line": [
+      {
+        "Amount": 4750.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4750
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "25",
+    "DocNumber": "1025",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 12600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 12600.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 12600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "26",
+    "DocNumber": "1026",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2100.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 2100.0,
+        "Description": "Seasonal snow & ice management - November 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2100
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "27",
+    "DocNumber": "1027",
+    "CustomerRef": {
+      "value": "24",
+      "name": "Lakemore Engineering"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2050.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@lakemoreeng.example"
+    },
+    "Line": [
+      {
+        "Amount": 2050.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2050
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "28",
+    "DocNumber": "1028",
+    "CustomerRef": {
+      "value": "25",
+      "name": "Goodyear Heights Dental Lab"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1150.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "lab@goodyearheightsdental.example"
+    },
+    "Line": [
+      {
+        "Amount": 1150.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "29",
+    "DocNumber": "1029",
+    "CustomerRef": {
+      "value": "26",
+      "name": "Silver Lake Financial Advisors"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 1350.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@silverlakefa.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "November 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "30",
+    "DocNumber": "1030",
+    "CustomerRef": {
+      "value": "28",
+      "name": "Fairlawn Heights HOA"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 2400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "board@fairlawnheightshoa.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "Seasonal snow & ice management - November 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "31",
+    "DocNumber": "1031",
+    "CustomerRef": {
+      "value": "32",
+      "name": "Twinsburg Commerce Center"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 3200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gnovak@twinsburgcommerce.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "Seasonal snow & ice management - November 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "32",
+    "DocNumber": "1032",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-11-23",
+    "DueDate": "2026-12-23",
+    "TotalAmt": 3800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 3800.0,
+        "Description": "Quarterly floor scrub & recoat - warehouse office and breakroom (Job 7101)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "FLOOR-RECOAT"
+          },
+          "Qty": 1,
+          "UnitPrice": 3800
+        }
+      }
+    ],
+    "PrivateNote": "Job 7101"
+  },
+  {
+    "Id": "33",
+    "DocNumber": "1033",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 590.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "34",
+    "DocNumber": "1034",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 380.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "35",
+    "DocNumber": "1035",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 365.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "36",
+    "DocNumber": "1036",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 495.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "37",
+    "DocNumber": "1037",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 575.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "38",
+    "DocNumber": "1038",
+    "CustomerRef": {
+      "value": "27",
+      "name": "Gateway Pointe Apartments"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 495.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "leasing@gatewaypointe.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "39",
+    "DocNumber": "1039",
+    "CustomerRef": {
+      "value": "29",
+      "name": "Hudson Crossing Medical Plaza"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 605.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rcastillo@hudsoncrossingmed.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 45.0,
+        "Description": "Additional sidewalk, per 100 ft (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 3,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "40",
+    "DocNumber": "1040",
+    "CustomerRef": {
+      "value": "30",
+      "name": "Cuyahoga Falls Moose Lodge"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 300.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "secretary@cfmooselodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "41",
+    "DocNumber": "1041",
+    "CustomerRef": {
+      "value": "31",
+      "name": "Sand Run Office Park"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 560.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pm@sandrunoffice.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "42",
+    "DocNumber": "1042",
+    "CustomerRef": {
+      "value": "33",
+      "name": "Ghent Square Shops"
+    },
+    "TxnDate": "2026-11-30",
+    "DueDate": "2026-12-30",
+    "TotalAmt": 380.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@ghentsquare.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Nov 28-29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "43",
+    "DocNumber": "1043",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Fairlawn Family Dental"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2450.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@fairlawnfamilydental.example"
+    },
+    "Line": [
+      {
+        "Amount": 2450.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2450
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "44",
+    "DocNumber": "1044",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 3200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "45",
+    "DocNumber": "1045",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Stow Kent Orthopedics"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 9850.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@stowkentortho.example"
+    },
+    "Line": [
+      {
+        "Amount": 9850.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 9850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "46",
+    "DocNumber": "1046",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Merriman Valley Law Group"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1400.0,
+    "Balance": 1400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "accounting@merrimanvalleylaw.example"
+    },
+    "Line": [
+      {
+        "Amount": 1400.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "47",
+    "DocNumber": "1047",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Akron Tool & Die"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 4600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "payables@akrontooldie.example"
+    },
+    "Line": [
+      {
+        "Amount": 4600.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "48",
+    "DocNumber": "1048",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 2900.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "49",
+    "DocNumber": "1049",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1350.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "50",
+    "DocNumber": "1050",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 3750.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 3750.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3750
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "51",
+    "DocNumber": "1051",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1450.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 1450.0,
+        "Description": "Seasonal snow & ice management - December 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1450
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "52",
+    "DocNumber": "1052",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Green Valley Pediatrics"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 4200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@greenvalleypeds.example"
+    },
+    "Line": [
+      {
+        "Amount": 4200.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "53",
+    "DocNumber": "1053",
+    "CustomerRef": {
+      "value": "10",
+      "name": "Cascade Insurance Partners"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2650.0,
+    "Balance": 2650.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@cascadeinsurancepartners.example"
+    },
+    "Line": [
+      {
+        "Amount": 2650.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2650
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "54",
+    "DocNumber": "1054",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Tallmadge Physical Therapy"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "frontdesk@tallmadgept.example"
+    },
+    "Line": [
+      {
+        "Amount": 1900.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "55",
+    "DocNumber": "1055",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Portage Lakes Veterinary Clinic"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 3300.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@portagelakesvet.example"
+    },
+    "Line": [
+      {
+        "Amount": 3300.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3300
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "56",
+    "DocNumber": "1056",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Summit Mortgage Co."
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2150.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ops@summitmortgageco.example"
+    },
+    "Line": [
+      {
+        "Amount": 2150.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "57",
+    "DocNumber": "1057",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 8400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 8400.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 8400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "58",
+    "DocNumber": "1058",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Cuyahoga Falls Eye Care"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2250.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@cfeyecare.example"
+    },
+    "Line": [
+      {
+        "Amount": 2250.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2250
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "59",
+    "DocNumber": "1059",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Wallhaven Coworking"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 6800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "priya@wallhavencowork.example"
+    },
+    "Line": [
+      {
+        "Amount": 6800.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 6800
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "60",
+    "DocNumber": "1060",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Barberton Title Agency"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 850.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@barbertontitle.example"
+    },
+    "Line": [
+      {
+        "Amount": 850.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "61",
+    "DocNumber": "1061",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 7900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 7900.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 7900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "62",
+    "DocNumber": "1062",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 1800.0,
+        "Description": "Seasonal snow & ice management - December 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1800
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "63",
+    "DocNumber": "1063",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Firestone Park Pharmacy"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rx@firestoneparkpharmacy.example"
+    },
+    "Line": [
+      {
+        "Amount": 1600.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "64",
+    "DocNumber": "1064",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 5400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 5400.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 5400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "65",
+    "DocNumber": "1065",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Kenmore Blvd Animal Hospital"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@kenmoreanimal.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "66",
+    "DocNumber": "1066",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Bath Township Montessori"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 4750.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@bathmontessori.example"
+    },
+    "Line": [
+      {
+        "Amount": 4750.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4750
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "67",
+    "DocNumber": "1067",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 12600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 12600.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 12600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "68",
+    "DocNumber": "1068",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2100.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 2100.0,
+        "Description": "Seasonal snow & ice management - December 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2100
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "69",
+    "DocNumber": "1069",
+    "CustomerRef": {
+      "value": "24",
+      "name": "Lakemore Engineering"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2050.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@lakemoreeng.example"
+    },
+    "Line": [
+      {
+        "Amount": 2050.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2050
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "70",
+    "DocNumber": "1070",
+    "CustomerRef": {
+      "value": "25",
+      "name": "Goodyear Heights Dental Lab"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1150.0,
+    "Balance": 1150.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "lab@goodyearheightsdental.example"
+    },
+    "Line": [
+      {
+        "Amount": 1150.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "71",
+    "DocNumber": "1071",
+    "CustomerRef": {
+      "value": "26",
+      "name": "Silver Lake Financial Advisors"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 1350.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@silverlakefa.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "December 2026 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "72",
+    "DocNumber": "1072",
+    "CustomerRef": {
+      "value": "28",
+      "name": "Fairlawn Heights HOA"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 2400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "board@fairlawnheightshoa.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "Seasonal snow & ice management - December 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "73",
+    "DocNumber": "1073",
+    "CustomerRef": {
+      "value": "32",
+      "name": "Twinsburg Commerce Center"
+    },
+    "TxnDate": "2026-12-01",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 3200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gnovak@twinsburgcommerce.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "Seasonal snow & ice management - December 2026 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "74",
+    "DocNumber": "1074",
+    "CustomerRef": {
+      "value": "35",
+      "name": "Akron Children's Dance Academy"
+    },
+    "TxnDate": "2026-12-03",
+    "DueDate": "2027-01-02",
+    "TotalAmt": 1900.0,
+    "Balance": 1900.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "director@akrondance.example"
+    },
+    "Line": [
+      {
+        "Amount": 1900.0,
+        "Description": "Studio floor strip & refinish, 5,000 sq ft @ $0.38 (Job 7102)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "FLOOR-STRIP"
+          },
+          "Qty": 5000,
+          "UnitPrice": 0.38
+        }
+      }
+    ],
+    "PrivateNote": "Job 7102"
+  },
+  {
+    "Id": "75",
+    "DocNumber": "1075",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 970.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 60.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 4,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "76",
+    "DocNumber": "1076",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 625.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 330.0,
+        "Description": "Snow plowing - medium lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "77",
+    "DocNumber": "1077",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 595.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 330.0,
+        "Description": "Snow plowing - medium lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "78",
+    "DocNumber": "1078",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 780.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "79",
+    "DocNumber": "1079",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 940.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "80",
+    "DocNumber": "1080",
+    "CustomerRef": {
+      "value": "27",
+      "name": "Gateway Pointe Apartments"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 780.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "leasing@gatewaypointe.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "81",
+    "DocNumber": "1081",
+    "CustomerRef": {
+      "value": "29",
+      "name": "Hudson Crossing Medical Plaza"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 1000.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rcastillo@hudsoncrossingmed.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 90.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 6,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "82",
+    "DocNumber": "1082",
+    "CustomerRef": {
+      "value": "30",
+      "name": "Cuyahoga Falls Moose Lodge"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 465.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "secretary@cfmooselodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 330.0,
+        "Description": "Snow plowing - medium lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "83",
+    "DocNumber": "1083",
+    "CustomerRef": {
+      "value": "31",
+      "name": "Sand Run Office Park"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 910.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pm@sandrunoffice.example"
+    },
+    "Line": [
+      {
+        "Amount": 570.0,
+        "Description": "Snow plowing - large lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "84",
+    "DocNumber": "1084",
+    "CustomerRef": {
+      "value": "33",
+      "name": "Ghent Square Shops"
+    },
+    "TxnDate": "2026-12-14",
+    "DueDate": "2027-01-13",
+    "TotalAmt": 625.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@ghentsquare.example"
+    },
+    "Line": [
+      {
+        "Amount": 330.0,
+        "Description": "Snow plowing - medium lot (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 9-10)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "85",
+    "DocNumber": "1085",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 895.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 60.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 4,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "86",
+    "DocNumber": "1086",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 595.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 270.0,
+        "Description": "Lot salt application - medium (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "87",
+    "DocNumber": "1087",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 565.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 270.0,
+        "Description": "Lot salt application - medium (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "88",
+    "DocNumber": "1088",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 705.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "89",
+    "DocNumber": "1089",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 865.0,
+    "Balance": 865.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "90",
+    "DocNumber": "1090",
+    "CustomerRef": {
+      "value": "27",
+      "name": "Gateway Pointe Apartments"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 705.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "leasing@gatewaypointe.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "91",
+    "DocNumber": "1091",
+    "CustomerRef": {
+      "value": "29",
+      "name": "Hudson Crossing Medical Plaza"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 925.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rcastillo@hudsoncrossingmed.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 90.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 6,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "92",
+    "DocNumber": "1092",
+    "CustomerRef": {
+      "value": "30",
+      "name": "Cuyahoga Falls Moose Lodge"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 435.0,
+    "Balance": 435.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "secretary@cfmooselodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 270.0,
+        "Description": "Lot salt application - medium (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 135
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "93",
+    "DocNumber": "1093",
+    "CustomerRef": {
+      "value": "31",
+      "name": "Sand Run Office Park"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 835.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pm@sandrunoffice.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 420.0,
+        "Description": "Lot salt application - large (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 2,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "94",
+    "DocNumber": "1094",
+    "CustomerRef": {
+      "value": "33",
+      "name": "Ghent Square Shops"
+    },
+    "TxnDate": "2026-12-21",
+    "DueDate": "2027-01-20",
+    "TotalAmt": 595.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@ghentsquare.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 270.0,
+        "Description": "Lot salt application - medium (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "95",
+    "DocNumber": "1095",
+    "CustomerRef": {
+      "value": "33",
+      "name": "Ghent Square Shops"
+    },
+    "TxnDate": "2026-12-23",
+    "DueDate": "2027-01-22",
+    "TotalAmt": 595.0,
+    "Balance": 595.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@ghentsquare.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 270.0,
+        "Description": "Lot salt application - medium (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 2,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 130.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 2,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 16-17)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "96",
+    "DocNumber": "1096",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Fairlawn Family Dental"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2450.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@fairlawnfamilydental.example"
+    },
+    "Line": [
+      {
+        "Amount": 2450.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2450
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "97",
+    "DocNumber": "1097",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 3200.0,
+    "Balance": 3200.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "98",
+    "DocNumber": "1098",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Stow Kent Orthopedics"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 9850.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@stowkentortho.example"
+    },
+    "Line": [
+      {
+        "Amount": 9850.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 9850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "99",
+    "DocNumber": "1099",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Merriman Valley Law Group"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1400.0,
+    "Balance": 1400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "accounting@merrimanvalleylaw.example"
+    },
+    "Line": [
+      {
+        "Amount": 1400.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "100",
+    "DocNumber": "1100",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Akron Tool & Die"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 4600.0,
+    "Balance": 4600.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "payables@akrontooldie.example"
+    },
+    "Line": [
+      {
+        "Amount": 4600.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "101",
+    "DocNumber": "1101",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2900.0,
+    "Balance": 2900.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 2900.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "102",
+    "DocNumber": "1102",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1350.0,
+    "Balance": 1350.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "103",
+    "DocNumber": "1103",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 3750.0,
+    "Balance": 3750.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 3750.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3750
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "104",
+    "DocNumber": "1104",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Copley Road Credit Union"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1450.0,
+    "Balance": 1450.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@copleyroadcu.example"
+    },
+    "Line": [
+      {
+        "Amount": 1450.0,
+        "Description": "Seasonal snow & ice management - January 2027 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1450
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "105",
+    "DocNumber": "1105",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Green Valley Pediatrics"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 4200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@greenvalleypeds.example"
+    },
+    "Line": [
+      {
+        "Amount": 4200.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4200
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "106",
+    "DocNumber": "1106",
+    "CustomerRef": {
+      "value": "10",
+      "name": "Cascade Insurance Partners"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2650.0,
+    "Balance": 2650.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "billing@cascadeinsurancepartners.example"
+    },
+    "Line": [
+      {
+        "Amount": 2650.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2650
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "107",
+    "DocNumber": "1107",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Tallmadge Physical Therapy"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1900.0,
+    "Balance": 1900.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "frontdesk@tallmadgept.example"
+    },
+    "Line": [
+      {
+        "Amount": 1900.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "108",
+    "DocNumber": "1108",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Portage Lakes Veterinary Clinic"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 3300.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@portagelakesvet.example"
+    },
+    "Line": [
+      {
+        "Amount": 3300.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 3300
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "109",
+    "DocNumber": "1109",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Summit Mortgage Co."
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2150.0,
+    "Balance": 2150.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ops@summitmortgageco.example"
+    },
+    "Line": [
+      {
+        "Amount": 2150.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "110",
+    "DocNumber": "1110",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 8400.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 8400.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 8400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "111",
+    "DocNumber": "1111",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Cuyahoga Falls Eye Care"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2250.0,
+    "Balance": 2250.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@cfeyecare.example"
+    },
+    "Line": [
+      {
+        "Amount": 2250.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2250
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "112",
+    "DocNumber": "1112",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Wallhaven Coworking"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 6800.0,
+    "Balance": 6800.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "priya@wallhavencowork.example"
+    },
+    "Line": [
+      {
+        "Amount": 6800.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 6800
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "113",
+    "DocNumber": "1113",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Barberton Title Agency"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 850.0,
+    "Balance": 850.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@barbertontitle.example"
+    },
+    "Line": [
+      {
+        "Amount": 850.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 850
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "114",
+    "DocNumber": "1114",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 7900.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 7900.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 7900
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "115",
+    "DocNumber": "1115",
+    "CustomerRef": {
+      "value": "18",
+      "name": "North Hill Senior Center"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1800.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "facilities@northhillsenior.example"
+    },
+    "Line": [
+      {
+        "Amount": 1800.0,
+        "Description": "Seasonal snow & ice management - January 2027 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 1800
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "116",
+    "DocNumber": "1116",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Firestone Park Pharmacy"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1600.0,
+    "Balance": 1600.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rx@firestoneparkpharmacy.example"
+    },
+    "Line": [
+      {
+        "Amount": 1600.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "117",
+    "DocNumber": "1117",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 5400.0,
+    "Balance": 5400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 5400.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 5400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "118",
+    "DocNumber": "1118",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Kenmore Blvd Animal Hospital"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2400.0,
+    "Balance": 2400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@kenmoreanimal.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "119",
+    "DocNumber": "1119",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Bath Township Montessori"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 6100.0,
+    "Balance": 6100.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@bathmontessori.example"
+    },
+    "Line": [
+      {
+        "Amount": 4750.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 4750
+        }
+      },
+      {
+        "Amount": 1350.0,
+        "Description": "New wing nightly cleaning - from Jan 1 (signed Dec 15)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "120",
+    "DocNumber": "1120",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 12600.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 12600.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 12600
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "121",
+    "DocNumber": "1121",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Chapel Hill Medical Suites"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2100.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "awhitfield@chapelhillmedical.example"
+    },
+    "Line": [
+      {
+        "Amount": 2100.0,
+        "Description": "Seasonal snow & ice management - January 2027 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2100
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "122",
+    "DocNumber": "1122",
+    "CustomerRef": {
+      "value": "24",
+      "name": "Lakemore Engineering"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2050.0,
+    "Balance": 2050.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "admin@lakemoreeng.example"
+    },
+    "Line": [
+      {
+        "Amount": 2050.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 2050
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "123",
+    "DocNumber": "1123",
+    "CustomerRef": {
+      "value": "25",
+      "name": "Goodyear Heights Dental Lab"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1150.0,
+    "Balance": 1150.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "lab@goodyearheightsdental.example"
+    },
+    "Line": [
+      {
+        "Amount": 1150.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1150
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "124",
+    "DocNumber": "1124",
+    "CustomerRef": {
+      "value": "26",
+      "name": "Silver Lake Financial Advisors"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 1350.0,
+    "Balance": 1350.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@silverlakefa.example"
+    },
+    "Line": [
+      {
+        "Amount": 1350.0,
+        "Description": "January 2027 janitorial service - per agreement",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "JAN-MONTHLY"
+          },
+          "Qty": 1,
+          "UnitPrice": 1350
+        }
+      }
+    ],
+    "PrivateNote": "Monthly contract, net 15"
+  },
+  {
+    "Id": "125",
+    "DocNumber": "1125",
+    "CustomerRef": {
+      "value": "28",
+      "name": "Fairlawn Heights HOA"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 2400.0,
+    "Balance": 2400.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "board@fairlawnheightshoa.example"
+    },
+    "Line": [
+      {
+        "Amount": 2400.0,
+        "Description": "Seasonal snow & ice management - January 2027 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 2400
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "126",
+    "DocNumber": "1126",
+    "CustomerRef": {
+      "value": "32",
+      "name": "Twinsburg Commerce Center"
+    },
+    "TxnDate": "2027-01-01",
+    "DueDate": "2027-01-16",
+    "TotalAmt": 3200.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gnovak@twinsburgcommerce.example"
+    },
+    "Line": [
+      {
+        "Amount": 3200.0,
+        "Description": "Seasonal snow & ice management - January 2027 (Nov-Mar flat rate)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SNOW-SEASON"
+          },
+          "Qty": 1,
+          "UnitPrice": 3200
+        }
+      }
+    ],
+    "PrivateNote": "Seasonal flat rate, unlimited pushes per agreement"
+  },
+  {
+    "Id": "127",
+    "DocNumber": "1127",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Highland Square Plaza"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 590.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "manager@highlandsquareplaza.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 30.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 2,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "128",
+    "DocNumber": "1128",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Hudson Village Commons"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 380.0,
+    "Balance": 380.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@hudsonvillagecommons.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "129",
+    "DocNumber": "1129",
+    "CustomerRef": {
+      "value": "7",
+      "name": "St. Brendan Lutheran Church"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 365.0,
+    "Balance": 365.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@stbrendanakron.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "130",
+    "DocNumber": "1130",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Ellet Distribution Warehouse"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 495.0,
+    "Balance": 495.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "ap@elletdistribution.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "131",
+    "DocNumber": "1131",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Montrose Auto Group"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 575.0,
+    "Balance": 575.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gpruitt@montroseauto.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "132",
+    "DocNumber": "1132",
+    "CustomerRef": {
+      "value": "27",
+      "name": "Gateway Pointe Apartments"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 495.0,
+    "Balance": 495.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "leasing@gatewaypointe.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "133",
+    "DocNumber": "1133",
+    "CustomerRef": {
+      "value": "29",
+      "name": "Hudson Crossing Medical Plaza"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 605.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rcastillo@hudsoncrossingmed.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 45.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 3,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "134",
+    "DocNumber": "1134",
+    "CustomerRef": {
+      "value": "30",
+      "name": "Cuyahoga Falls Moose Lodge"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 300.0,
+    "Balance": 300.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "secretary@cfmooselodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "135",
+    "DocNumber": "1135",
+    "CustomerRef": {
+      "value": "31",
+      "name": "Sand Run Office Park"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 560.0,
+    "Balance": 560.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pm@sandrunoffice.example"
+    },
+    "Line": [
+      {
+        "Amount": 285.0,
+        "Description": "Snow plowing - large lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 285
+        }
+      },
+      {
+        "Amount": 210.0,
+        "Description": "Lot salt application - large (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-L"
+          },
+          "Qty": 1,
+          "UnitPrice": 210
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "136",
+    "DocNumber": "1136",
+    "CustomerRef": {
+      "value": "33",
+      "name": "Ghent Square Shops"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 380.0,
+    "Balance": 380.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@ghentsquare.example"
+    },
+    "Line": [
+      {
+        "Amount": 165.0,
+        "Description": "Snow plowing - medium lot (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "PLOW-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 165
+        }
+      },
+      {
+        "Amount": 135.0,
+        "Description": "Lot salt application - medium (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "SALT-M"
+          },
+          "Qty": 1,
+          "UnitPrice": 135
+        }
+      },
+      {
+        "Amount": 65.0,
+        "Description": "Sidewalk shovel & ice melt (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK"
+          },
+          "Qty": 1,
+          "UnitPrice": 65
+        }
+      },
+      {
+        "Amount": 15.0,
+        "Description": "Additional sidewalk, per 100 ft (Dec 29)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "WALK-X"
+          },
+          "Qty": 1,
+          "UnitPrice": 15
+        }
+      }
+    ],
+    "PrivateNote": "Per-visit snow, net 30"
+  },
+  {
+    "Id": "137",
+    "DocNumber": "1137",
+    "CustomerRef": {
+      "value": "37",
+      "name": "Copley Furniture Outlet"
+    },
+    "TxnDate": "2027-01-04",
+    "DueDate": "2027-02-03",
+    "TotalAmt": 1152.0,
+    "Balance": 1152.0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "store@copleyfurniture.example"
+    },
+    "Line": [
+      {
+        "Amount": 1152.0,
+        "Description": "Carpet extraction - showroom, 4,800 sq ft (Job 7103)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "CARPET-EXT"
+          },
+          "Qty": 4800,
+          "UnitPrice": 0.24
+        }
+      }
+    ],
+    "PrivateNote": "Job 7103"
+  },
+  {
+    "Id": "138",
+    "DocNumber": "1138",
+    "CustomerRef": {
+      "value": "36",
+      "name": "Arlington Street Bakery"
+    },
+    "TxnDate": "2027-01-06",
+    "DueDate": "2027-02-05",
+    "TotalAmt": 576.0,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "orders@arlingtonbakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 576.0,
+        "Description": "Kitchen & front-of-house deep clean, 12 crew-hours (Job 7105)",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "DEEP-CLEAN"
+          },
+          "Qty": 12,
+          "UnitPrice": 48
+        }
+      }
+    ],
+    "PrivateNote": "Job 7105"
+  }
+]

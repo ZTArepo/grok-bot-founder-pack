@@ -1,0 +1,422 @@
+[
+ {
+  "id": "9001",
+  "properties": {
+   "dealname": "Ward rear addition",
+   "amount": "148000",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-02T12:00:00Z",
+   "hs_lastmodifieddate": "2026-10-02T15:00:00Z",
+   "customer_id": "1"
+  },
+  "createdAt": "2026-08-31T15:00:00Z",
+  "updatedAt": "2026-10-02T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9002",
+  "properties": {
+   "dealname": "Delacroix kitchen + main floor",
+   "amount": "86500",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-02T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-02T15:00:00Z",
+   "customer_id": "2"
+  },
+  "createdAt": "2026-09-28T15:00:00Z",
+  "updatedAt": "2026-11-02T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9003",
+  "properties": {
+   "dealname": "Ashworth two-storey addition",
+   "amount": "185000",
+   "dealstage": "decisionmakerboughtin",
+   "closedate": "2027-01-31T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-17T15:00:00Z",
+   "customer_id": "15"
+  },
+  "createdAt": "2026-11-22T15:00:00Z",
+  "updatedAt": "2026-12-17T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9004",
+  "properties": {
+   "dealname": "Tate kitchen + dining",
+   "amount": "62400",
+   "dealstage": "closedwon",
+   "closedate": "2026-08-03T12:00:00Z",
+   "hs_lastmodifieddate": "2026-08-03T15:00:00Z",
+   "customer_id": "5"
+  },
+  "createdAt": "2026-07-21T15:00:00Z",
+  "updatedAt": "2026-08-03T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9005",
+  "properties": {
+   "dealname": "Hollis ensuite",
+   "amount": "32000",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-13T12:00:00Z",
+   "hs_lastmodifieddate": "2026-10-13T15:00:00Z",
+   "customer_id": "6"
+  },
+  "createdAt": "2026-09-16T15:00:00Z",
+  "updatedAt": "2026-10-13T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9006",
+  "properties": {
+   "dealname": "Greer main bath + powder",
+   "amount": "28000",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-10T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-10T15:00:00Z",
+   "customer_id": "8"
+  },
+  "createdAt": "2026-10-20T15:00:00Z",
+  "updatedAt": "2026-11-10T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9007",
+  "properties": {
+   "dealname": "Venn sunroom",
+   "amount": "38000",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2027-02-15T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-20T15:00:00Z",
+   "customer_id": "16"
+  },
+  "createdAt": "2026-11-29T15:00:00Z",
+  "updatedAt": "2026-12-20T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9008",
+  "properties": {
+   "dealname": "Thibault laundry + mudroom",
+   "amount": "18400",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-20T12:00:00Z",
+   "hs_lastmodifieddate": "2026-10-20T15:00:00Z",
+   "customer_id": "10"
+  },
+  "createdAt": "2026-09-30T15:00:00Z",
+  "updatedAt": "2026-10-20T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9009",
+  "properties": {
+   "dealname": "Brooks basement (3 phases)",
+   "amount": "41500",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-26T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-26T15:00:00Z",
+   "customer_id": "11"
+  },
+  "createdAt": "2026-10-24T15:00:00Z",
+  "updatedAt": "2026-11-26T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9010",
+  "properties": {
+   "dealname": "Abernethy basement",
+   "amount": "54800",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-08T12:00:00Z",
+   "hs_lastmodifieddate": "2026-07-08T15:00:00Z",
+   "customer_id": "20"
+  },
+  "createdAt": "2026-06-17T15:00:00Z",
+  "updatedAt": "2026-07-08T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9011",
+  "properties": {
+   "dealname": "Osei kitchen",
+   "amount": "71500",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-28T12:00:00Z",
+   "hs_lastmodifieddate": "2026-07-28T15:00:00Z",
+   "customer_id": "22"
+  },
+  "createdAt": "2026-07-03T15:00:00Z",
+  "updatedAt": "2026-07-28T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9012",
+  "properties": {
+   "dealname": "Solberg kitchen (wall removal)",
+   "amount": "46800",
+   "dealstage": "closedwon",
+   "closedate": "2026-12-15T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-15T15:00:00Z",
+   "customer_id": "13"
+  },
+  "createdAt": "2026-11-07T15:00:00Z",
+  "updatedAt": "2026-12-15T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9013",
+  "properties": {
+   "dealname": "Wrona ensuite + closet",
+   "amount": "38900",
+   "dealstage": "closedwon",
+   "closedate": "2026-09-09T12:00:00Z",
+   "hs_lastmodifieddate": "2026-09-09T15:00:00Z",
+   "customer_id": "24"
+  },
+  "createdAt": "2026-08-10T15:00:00Z",
+  "updatedAt": "2026-09-09T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9014",
+  "properties": {
+   "dealname": "Mehta second-floor bath",
+   "amount": "26500",
+   "dealstage": "closedwon",
+   "closedate": "2026-10-28T12:00:00Z",
+   "hs_lastmodifieddate": "2026-10-28T15:00:00Z",
+   "customer_id": "27"
+  },
+  "createdAt": "2026-10-09T15:00:00Z",
+  "updatedAt": "2026-10-28T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9015",
+  "properties": {
+   "dealname": "Fournier sunroom conversion",
+   "amount": "44200",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-21T12:00:00Z",
+   "hs_lastmodifieddate": "2026-07-21T15:00:00Z",
+   "customer_id": "28"
+  },
+  "createdAt": "2026-07-10T15:00:00Z",
+  "updatedAt": "2026-07-21T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9016",
+  "properties": {
+   "dealname": "Okonkwo kitchen + laundry",
+   "amount": "58700",
+   "dealstage": "closedwon",
+   "closedate": "2026-08-26T12:00:00Z",
+   "hs_lastmodifieddate": "2026-08-26T15:00:00Z",
+   "customer_id": "32"
+  },
+  "createdAt": "2026-08-15T15:00:00Z",
+  "updatedAt": "2026-08-26T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9017",
+  "properties": {
+   "dealname": "Demir basement",
+   "amount": "49600",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-17T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-17T15:00:00Z",
+   "customer_id": "35"
+  },
+  "createdAt": "2026-10-29T15:00:00Z",
+  "updatedAt": "2026-11-17T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9018",
+  "properties": {
+   "dealname": "Brennan main bath",
+   "amount": "23900",
+   "dealstage": "contractsent",
+   "closedate": "2027-01-29T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-09T15:00:00Z",
+   "customer_id": "19"
+  },
+  "createdAt": "2026-11-17T15:00:00Z",
+  "updatedAt": "2026-12-09T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9019",
+  "properties": {
+   "dealname": "Jaworski ensuite",
+   "amount": "29800",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-24T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-24T15:00:00Z",
+   "customer_id": "38"
+  },
+  "createdAt": "2026-10-24T15:00:00Z",
+  "updatedAt": "2026-11-24T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9020",
+  "properties": {
+   "dealname": "Kaur basement apartment",
+   "amount": "92000",
+   "dealstage": "presentationscheduled",
+   "closedate": "2027-03-15T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-02T15:00:00Z",
+   "customer_id": "17"
+  },
+  "createdAt": "2026-11-09T15:00:00Z",
+  "updatedAt": "2026-12-02T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9021",
+  "properties": {
+   "dealname": "Lindqvist basement rec room",
+   "amount": "50000",
+   "dealstage": "appointmentscheduled",
+   "closedate": "2027-02-26T12:00:00Z",
+   "hs_lastmodifieddate": "2027-01-11T15:00:00Z",
+   "customer_id": "18"
+  },
+  "createdAt": "2026-12-27T15:00:00Z",
+  "updatedAt": "2027-01-11T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9022",
+  "properties": {
+   "dealname": "Lam basement bath + bar",
+   "amount": "24400",
+   "dealstage": "closedwon",
+   "closedate": "2026-12-18T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-18T15:00:00Z",
+   "customer_id": "40"
+  },
+  "createdAt": "2026-12-04T15:00:00Z",
+  "updatedAt": "2026-12-18T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9023",
+  "properties": {
+   "dealname": "Szabo hall bath",
+   "amount": "12800",
+   "dealstage": "closedwon",
+   "closedate": "2027-01-07T12:00:00Z",
+   "hs_lastmodifieddate": "2027-01-07T15:00:00Z",
+   "customer_id": "41"
+  },
+  "createdAt": "2026-12-11T15:00:00Z",
+  "updatedAt": "2027-01-07T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9024",
+  "properties": {
+   "dealname": "Fairweather kitchen",
+   "amount": "64000",
+   "dealstage": "presentationscheduled",
+   "closedate": "2027-02-28T12:00:00Z",
+   "hs_lastmodifieddate": "2027-01-08T15:00:00Z",
+   "customer_id": "42"
+  },
+  "createdAt": "2026-12-21T15:00:00Z",
+  "updatedAt": "2027-01-08T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9025",
+  "properties": {
+   "dealname": "Bhandari deck",
+   "amount": "18500",
+   "dealstage": "closedlost",
+   "closedate": "2026-11-30T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-30T15:00:00Z",
+   "customer_id": "43"
+  },
+  "createdAt": "2026-11-18T15:00:00Z",
+  "updatedAt": "2026-11-30T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9026",
+  "properties": {
+   "dealname": "Dubois attic conversion",
+   "amount": "78000",
+   "dealstage": "qualifiedtobuy",
+   "closedate": "2027-04-30T12:00:00Z",
+   "hs_lastmodifieddate": "2027-01-05T15:00:00Z",
+   "customer_id": "44"
+  },
+  "createdAt": "2026-12-10T15:00:00Z",
+  "updatedAt": "2027-01-05T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9027",
+  "properties": {
+   "dealname": "Callahan accessibility bath",
+   "amount": "21900",
+   "dealstage": "closedwon",
+   "closedate": "2026-11-18T12:00:00Z",
+   "hs_lastmodifieddate": "2026-11-18T15:00:00Z",
+   "customer_id": "34"
+  },
+  "createdAt": "2026-10-29T15:00:00Z",
+  "updatedAt": "2026-11-18T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9028",
+  "properties": {
+   "dealname": "Sutherland kitchen",
+   "amount": "66300",
+   "dealstage": "closedwon",
+   "closedate": "2026-07-14T12:00:00Z",
+   "hs_lastmodifieddate": "2026-07-14T15:00:00Z",
+   "customer_id": "37"
+  },
+  "createdAt": "2026-07-02T15:00:00Z",
+  "updatedAt": "2026-07-14T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9029",
+  "properties": {
+   "dealname": "McTeer second kitchen quote",
+   "amount": "31000",
+   "dealstage": "closedlost",
+   "closedate": "2026-12-01T12:00:00Z",
+   "hs_lastmodifieddate": "2026-12-01T15:00:00Z",
+   "customer_id": "26"
+  },
+  "createdAt": "2026-11-20T15:00:00Z",
+  "updatedAt": "2026-12-01T15:00:00Z",
+  "archived": false
+ },
+ {
+  "id": "9030",
+  "properties": {
+   "dealname": "Watanabe deck + pergola",
+   "amount": "21200",
+   "dealstage": "closedwon",
+   "closedate": "2026-08-25T12:00:00Z",
+   "hs_lastmodifieddate": "2026-08-25T15:00:00Z",
+   "customer_id": "39"
+  },
+  "createdAt": "2026-07-24T15:00:00Z",
+  "updatedAt": "2026-08-25T15:00:00Z",
+  "archived": false
+ }
+]

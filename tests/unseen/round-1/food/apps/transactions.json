@@ -1,0 +1,2477 @@
+[
+  {
+    "transaction_id": "bc9301",
+    "date": "2026-07-22",
+    "account_id": "operating",
+    "amount": -2301.82,
+    "name": "BasketPay web clearing net 2026-07-22",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9302",
+    "date": "2026-07-23",
+    "account_id": "operating",
+    "amount": -2684.97,
+    "name": "BasketPay web clearing net 2026-07-23",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9303",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": -2614.86,
+    "name": "BasketPay web clearing net 2026-07-24",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9304",
+    "date": "2026-07-24",
+    "account_id": "operating",
+    "amount": 406.79,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9305",
+    "date": "2026-07-25",
+    "account_id": "operating",
+    "amount": -3157.27,
+    "name": "BasketPay web clearing net 2026-07-25",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9306",
+    "date": "2026-07-26",
+    "account_id": "operating",
+    "amount": -2659.52,
+    "name": "BasketPay web clearing net 2026-07-26",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9307",
+    "date": "2026-07-27",
+    "account_id": "operating",
+    "amount": -3398.84,
+    "name": "BasketPay web clearing net 2026-07-27",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9308",
+    "date": "2026-07-28",
+    "account_id": "operating",
+    "amount": -1875.14,
+    "name": "BasketPay web clearing net 2026-07-28",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9309",
+    "date": "2026-07-29",
+    "account_id": "operating",
+    "amount": -3388.55,
+    "name": "BasketPay web clearing net 2026-07-29",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9310",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": -3290.93,
+    "name": "BasketPay web clearing net 2026-07-30",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9311",
+    "date": "2026-07-30",
+    "account_id": "operating",
+    "amount": 49828,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9312",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": -1762.47,
+    "name": "BasketPay web clearing net 2026-07-31",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9313",
+    "date": "2026-07-31",
+    "account_id": "operating",
+    "amount": 356.73,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9314",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": -3249.34,
+    "name": "BasketPay web clearing net 2026-08-01",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9315",
+    "date": "2026-08-01",
+    "account_id": "operating",
+    "amount": 13650,
+    "name": "Port Kettle Estates warehouse",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9316",
+    "date": "2026-08-02",
+    "account_id": "operating",
+    "amount": -2396.99,
+    "name": "BasketPay web clearing net 2026-08-02",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9317",
+    "date": "2026-08-03",
+    "account_id": "operating",
+    "amount": -2901.34,
+    "name": "BasketPay web clearing net 2026-08-03",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9318",
+    "date": "2026-08-04",
+    "account_id": "operating",
+    "amount": -2690.57,
+    "name": "BasketPay web clearing net 2026-08-04",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9319",
+    "date": "2026-08-05",
+    "account_id": "operating",
+    "amount": -2442.85,
+    "name": "BasketPay web clearing net 2026-08-05",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9320",
+    "date": "2026-08-06",
+    "account_id": "operating",
+    "amount": -3021.15,
+    "name": "BasketPay web clearing net 2026-08-06",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9321",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": -3340.17,
+    "name": "BasketPay web clearing net 2026-08-07",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9322",
+    "date": "2026-08-07",
+    "account_id": "operating",
+    "amount": 404.14,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9323",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": -1924.8,
+    "name": "BasketPay web clearing net 2026-08-08",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9451",
+    "date": "2026-08-08",
+    "account_id": "operating",
+    "amount": -5121,
+    "name": "EFT Blackcap Pantry BQ-4702",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9324",
+    "date": "2026-08-09",
+    "account_id": "operating",
+    "amount": -2309.84,
+    "name": "BasketPay web clearing net 2026-08-09",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9325",
+    "date": "2026-08-10",
+    "account_id": "operating",
+    "amount": -2443.35,
+    "name": "BasketPay web clearing net 2026-08-10",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9326",
+    "date": "2026-08-11",
+    "account_id": "operating",
+    "amount": -3306.93,
+    "name": "BasketPay web clearing net 2026-08-11",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9327",
+    "date": "2026-08-12",
+    "account_id": "operating",
+    "amount": -2300.67,
+    "name": "BasketPay web clearing net 2026-08-12",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9513",
+    "date": "2026-08-12",
+    "account_id": "operating",
+    "amount": 10858,
+    "name": "Trellis Orchards BCS-8150",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9328",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": -2934.14,
+    "name": "BasketPay web clearing net 2026-08-13",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9329",
+    "date": "2026-08-13",
+    "account_id": "operating",
+    "amount": 51132,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9330",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": -1882.3,
+    "name": "BasketPay web clearing net 2026-08-14",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9331",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 591.65,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9452",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": -7467,
+    "name": "EFT Mallow Coffee BQ-4703",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9514",
+    "date": "2026-08-14",
+    "account_id": "operating",
+    "amount": 11543,
+    "name": "Saltgrass Milling BCS-8151",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9332",
+    "date": "2026-08-15",
+    "account_id": "operating",
+    "amount": -2820.94,
+    "name": "BasketPay web clearing net 2026-08-15",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9333",
+    "date": "2026-08-16",
+    "account_id": "operating",
+    "amount": -2383.14,
+    "name": "BasketPay web clearing net 2026-08-16",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9334",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": -3154.88,
+    "name": "BasketPay web clearing net 2026-08-17",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9454",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": -7226,
+    "name": "EFT Little Sprig BQ-4705",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9515",
+    "date": "2026-08-17",
+    "account_id": "operating",
+    "amount": 7338,
+    "name": "Surge Sea Farms BCS-8152",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9335",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -2369.5,
+    "name": "BasketPay web clearing net 2026-08-18",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9453",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -5610,
+    "name": "EFT Waxwing General BQ-4704",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9455",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -6180,
+    "name": "EFT Quayside Canteen BQ-4706",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9456",
+    "date": "2026-08-18",
+    "account_id": "operating",
+    "amount": -11358,
+    "name": "EFT Rusty Pear Shop BQ-4707 BQ-4708",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9336",
+    "date": "2026-08-19",
+    "account_id": "operating",
+    "amount": -3346.57,
+    "name": "BasketPay web clearing net 2026-08-19",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9337",
+    "date": "2026-08-20",
+    "account_id": "operating",
+    "amount": -2058.4,
+    "name": "BasketPay web clearing net 2026-08-20",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9450",
+    "date": "2026-08-20",
+    "account_id": "operating",
+    "amount": -4353,
+    "name": "EFT West Dyke Market BQ-4701",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9516",
+    "date": "2026-08-20",
+    "account_id": "operating",
+    "amount": 8632,
+    "name": "Port Paper Works BCS-8153",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9338",
+    "date": "2026-08-21",
+    "account_id": "operating",
+    "amount": -2198.39,
+    "name": "BasketPay web clearing net 2026-08-21",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9339",
+    "date": "2026-08-21",
+    "account_id": "operating",
+    "amount": 602.52,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9340",
+    "date": "2026-08-22",
+    "account_id": "operating",
+    "amount": -2028.33,
+    "name": "BasketPay web clearing net 2026-08-22",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9517",
+    "date": "2026-08-22",
+    "account_id": "operating",
+    "amount": 7466,
+    "name": "Trellis Orchards BCS-8154",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9341",
+    "date": "2026-08-23",
+    "account_id": "operating",
+    "amount": -1872.76,
+    "name": "BasketPay web clearing net 2026-08-23",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9342",
+    "date": "2026-08-24",
+    "account_id": "operating",
+    "amount": -2595.54,
+    "name": "BasketPay web clearing net 2026-08-24",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9466",
+    "date": "2026-08-24",
+    "account_id": "operating",
+    "amount": -5370,
+    "name": "EFT Cornice Bakery BQ-4718",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9343",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": -2740.05,
+    "name": "BasketPay web clearing net 2026-08-25",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9457",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": -8218,
+    "name": "EFT Longshore Larder BQ-4709",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9461",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": -6807,
+    "name": "EFT Pickle Jar General BQ-4713",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9518",
+    "date": "2026-08-25",
+    "account_id": "operating",
+    "amount": 11722,
+    "name": "Saltgrass Milling BCS-8155",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9344",
+    "date": "2026-08-26",
+    "account_id": "operating",
+    "amount": -1942.44,
+    "name": "BasketPay web clearing net 2026-08-26",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9467",
+    "date": "2026-08-26",
+    "account_id": "operating",
+    "amount": -5301,
+    "name": "EFT Pome Deli BQ-4719",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9345",
+    "date": "2026-08-27",
+    "account_id": "operating",
+    "amount": -2940.3,
+    "name": "BasketPay web clearing net 2026-08-27",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9346",
+    "date": "2026-08-27",
+    "account_id": "operating",
+    "amount": 49703,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9347",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": -2849.86,
+    "name": "BasketPay web clearing net 2026-08-28",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9348",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": 563.15,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9519",
+    "date": "2026-08-28",
+    "account_id": "operating",
+    "amount": 7871,
+    "name": "Surge Sea Farms BCS-8156",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9349",
+    "date": "2026-08-29",
+    "account_id": "operating",
+    "amount": -3206.6,
+    "name": "BasketPay web clearing net 2026-08-29",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9460",
+    "date": "2026-08-29",
+    "account_id": "operating",
+    "amount": -6064,
+    "name": "EFT Fernbank Gifts BQ-4712",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9471",
+    "date": "2026-08-29",
+    "account_id": "operating",
+    "amount": -8218,
+    "name": "EFT Buckwheat House BQ-4723",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9350",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -2907.03,
+    "name": "BasketPay web clearing net 2026-08-30",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9468",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -7921,
+    "name": "EFT Tall Nettles BQ-4720",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9470",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -6177,
+    "name": "EFT Lookout Pantry BQ-4722",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9473",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": -4227,
+    "name": "EFT Slough Road Farmstand BQ-4725",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9520",
+    "date": "2026-08-30",
+    "account_id": "operating",
+    "amount": 10145,
+    "name": "Port Paper Works BCS-8157",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9351",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -1814.27,
+    "name": "BasketPay web clearing net 2026-08-31",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9458",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -5245,
+    "name": "EFT Hollow Tree Hotel BQ-4710",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9459",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -9364,
+    "name": "EFT Half Tide Foods BQ-4711",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9464",
+    "date": "2026-08-31",
+    "account_id": "operating",
+    "amount": -5178,
+    "name": "EFT Pump House Goods BQ-4716",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9352",
+    "date": "2026-09-01",
+    "account_id": "operating",
+    "amount": -3165.86,
+    "name": "BasketPay web clearing net 2026-09-01",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9353",
+    "date": "2026-09-01",
+    "account_id": "operating",
+    "amount": 13650,
+    "name": "Port Kettle Estates warehouse",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9354",
+    "date": "2026-09-02",
+    "account_id": "operating",
+    "amount": -3044.72,
+    "name": "BasketPay web clearing net 2026-09-02",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9463",
+    "date": "2026-09-02",
+    "account_id": "operating",
+    "amount": -8701,
+    "name": "EFT Round Bluff Store BQ-4715",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9521",
+    "date": "2026-09-02",
+    "account_id": "operating",
+    "amount": 8643,
+    "name": "Trellis Orchards BCS-8158",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9355",
+    "date": "2026-09-03",
+    "account_id": "operating",
+    "amount": -2199.78,
+    "name": "BasketPay web clearing net 2026-09-03",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9465",
+    "date": "2026-09-03",
+    "account_id": "operating",
+    "amount": -8001,
+    "name": "EFT Finback Market BQ-4717",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9356",
+    "date": "2026-09-04",
+    "account_id": "operating",
+    "amount": -3228.25,
+    "name": "BasketPay web clearing net 2026-09-04",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9357",
+    "date": "2026-09-04",
+    "account_id": "operating",
+    "amount": 355.02,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9472",
+    "date": "2026-09-04",
+    "account_id": "operating",
+    "amount": -5474,
+    "name": "EFT Wild Garlic Foods BQ-4724",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9358",
+    "date": "2026-09-05",
+    "account_id": "operating",
+    "amount": -1858.64,
+    "name": "BasketPay web clearing net 2026-09-05",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9462",
+    "date": "2026-09-05",
+    "account_id": "operating",
+    "amount": -9108,
+    "name": "EFT Hopsack Kitchen BQ-4714",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9522",
+    "date": "2026-09-05",
+    "account_id": "operating",
+    "amount": 10330,
+    "name": "Saltgrass Milling BCS-8159",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9359",
+    "date": "2026-09-06",
+    "account_id": "operating",
+    "amount": -1870.54,
+    "name": "BasketPay web clearing net 2026-09-06",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9360",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": -1973.62,
+    "name": "BasketPay web clearing net 2026-09-07",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9469",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": -5895,
+    "name": "EFT Skein & Spoon BQ-4721",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9475",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": -3807,
+    "name": "EFT West Dyke Market BQ-4727",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9478",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": -6315,
+    "name": "EFT Waxwing General BQ-4730",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9523",
+    "date": "2026-09-07",
+    "account_id": "operating",
+    "amount": 7273,
+    "name": "Surge Sea Farms BCS-8160",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9361",
+    "date": "2026-09-08",
+    "account_id": "operating",
+    "amount": -2407.27,
+    "name": "BasketPay web clearing net 2026-09-08",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9362",
+    "date": "2026-09-09",
+    "account_id": "operating",
+    "amount": -3308.28,
+    "name": "BasketPay web clearing net 2026-09-09",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9363",
+    "date": "2026-09-10",
+    "account_id": "operating",
+    "amount": -2146.21,
+    "name": "BasketPay web clearing net 2026-09-10",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9364",
+    "date": "2026-09-10",
+    "account_id": "operating",
+    "amount": 50028,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9524",
+    "date": "2026-09-10",
+    "account_id": "operating",
+    "amount": 10542,
+    "name": "Port Paper Works BCS-8161",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9365",
+    "date": "2026-09-11",
+    "account_id": "operating",
+    "amount": -3158.16,
+    "name": "BasketPay web clearing net 2026-09-11",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9366",
+    "date": "2026-09-11",
+    "account_id": "operating",
+    "amount": 608.31,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9367",
+    "date": "2026-09-12",
+    "account_id": "operating",
+    "amount": -2388.67,
+    "name": "BasketPay web clearing net 2026-09-12",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9368",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": -1976.33,
+    "name": "BasketPay web clearing net 2026-09-13",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9477",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": -6738,
+    "name": "EFT Mallow Coffee BQ-4729",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9481",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": -6944,
+    "name": "EFT Ochre Grocery BQ-4733",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9525",
+    "date": "2026-09-13",
+    "account_id": "operating",
+    "amount": 9035,
+    "name": "Trellis Orchards BCS-8162",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9369",
+    "date": "2026-09-14",
+    "account_id": "operating",
+    "amount": -2621.59,
+    "name": "BasketPay web clearing net 2026-09-14",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9370",
+    "date": "2026-09-15",
+    "account_id": "operating",
+    "amount": -3222.37,
+    "name": "BasketPay web clearing net 2026-09-15",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9476",
+    "date": "2026-09-15",
+    "account_id": "operating",
+    "amount": -6417,
+    "name": "EFT Blackcap Pantry BQ-4728",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9479",
+    "date": "2026-09-15",
+    "account_id": "operating",
+    "amount": -6425,
+    "name": "EFT Little Sprig BQ-4731",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9371",
+    "date": "2026-09-16",
+    "account_id": "operating",
+    "amount": -2007.63,
+    "name": "BasketPay web clearing net 2026-09-16",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9526",
+    "date": "2026-09-16",
+    "account_id": "operating",
+    "amount": 9189,
+    "name": "Saltgrass Milling BCS-8163",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9372",
+    "date": "2026-09-17",
+    "account_id": "operating",
+    "amount": -2770.55,
+    "name": "BasketPay web clearing net 2026-09-17",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9373",
+    "date": "2026-09-18",
+    "account_id": "operating",
+    "amount": -2241.67,
+    "name": "BasketPay web clearing net 2026-09-18",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9374",
+    "date": "2026-09-18",
+    "account_id": "operating",
+    "amount": 645.71,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9527",
+    "date": "2026-09-18",
+    "account_id": "operating",
+    "amount": 9995,
+    "name": "Surge Sea Farms BCS-8164",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9375",
+    "date": "2026-09-19",
+    "account_id": "operating",
+    "amount": -2033.08,
+    "name": "BasketPay web clearing net 2026-09-19",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9474",
+    "date": "2026-09-19",
+    "account_id": "operating",
+    "amount": -5952,
+    "name": "EFT Anchor Beet BQ-4726",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9484",
+    "date": "2026-09-19",
+    "account_id": "operating",
+    "amount": -7539,
+    "name": "EFT Hollow Tree Hotel BQ-4736",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9376",
+    "date": "2026-09-20",
+    "account_id": "operating",
+    "amount": -1887.26,
+    "name": "BasketPay web clearing net 2026-09-20",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9377",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": -3362.01,
+    "name": "BasketPay web clearing net 2026-09-21",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9480",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": -6987,
+    "name": "EFT Quayside Canteen BQ-4732",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9486",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": -7257,
+    "name": "EFT Fernbank Gifts BQ-4738",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9528",
+    "date": "2026-09-21",
+    "account_id": "operating",
+    "amount": 11413,
+    "name": "Port Paper Works BCS-8165",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9378",
+    "date": "2026-09-22",
+    "account_id": "operating",
+    "amount": -3051.13,
+    "name": "BasketPay web clearing net 2026-09-22",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9379",
+    "date": "2026-09-23",
+    "account_id": "operating",
+    "amount": -2094.96,
+    "name": "BasketPay web clearing net 2026-09-23",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9380",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": -2864.82,
+    "name": "BasketPay web clearing net 2026-09-24",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9381",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": 49416,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9489",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": -5523,
+    "name": "EFT Round Bluff Store BQ-4741",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9529",
+    "date": "2026-09-24",
+    "account_id": "operating",
+    "amount": 11407,
+    "name": "Trellis Orchards BCS-8166",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9382",
+    "date": "2026-09-25",
+    "account_id": "operating",
+    "amount": -2239.53,
+    "name": "BasketPay web clearing net 2026-09-25",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9383",
+    "date": "2026-09-25",
+    "account_id": "operating",
+    "amount": 325.94,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9384",
+    "date": "2026-09-26",
+    "account_id": "operating",
+    "amount": -2396.07,
+    "name": "BasketPay web clearing net 2026-09-26",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9482",
+    "date": "2026-09-26",
+    "account_id": "operating",
+    "amount": -8462,
+    "name": "EFT Chanterelle Corner BQ-4734",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9530",
+    "date": "2026-09-26",
+    "account_id": "operating",
+    "amount": 7866,
+    "name": "Saltgrass Milling BCS-8167",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9385",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -1846.92,
+    "name": "BasketPay web clearing net 2026-09-27",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9488",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -6201,
+    "name": "EFT Hopsack Kitchen BQ-4740",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9491",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -3801,
+    "name": "EFT Finback Market BQ-4743",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9493",
+    "date": "2026-09-27",
+    "account_id": "operating",
+    "amount": -6728,
+    "name": "EFT Pome Deli BQ-4745",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9386",
+    "date": "2026-09-28",
+    "account_id": "operating",
+    "amount": -2616.46,
+    "name": "BasketPay web clearing net 2026-09-28",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9490",
+    "date": "2026-09-28",
+    "account_id": "operating",
+    "amount": -7986,
+    "name": "EFT Pump House Goods BQ-4742",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9387",
+    "date": "2026-09-29",
+    "account_id": "operating",
+    "amount": -2168.22,
+    "name": "BasketPay web clearing net 2026-09-29",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9531",
+    "date": "2026-09-29",
+    "account_id": "operating",
+    "amount": 9911,
+    "name": "Surge Sea Farms BCS-8168",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9388",
+    "date": "2026-09-30",
+    "account_id": "operating",
+    "amount": -2939.86,
+    "name": "BasketPay web clearing net 2026-09-30",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9483",
+    "date": "2026-09-30",
+    "account_id": "operating",
+    "amount": -8481,
+    "name": "EFT Longshore Larder BQ-4735",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9389",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": -3180.02,
+    "name": "BasketPay web clearing net 2026-10-01",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9390",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": 13650,
+    "name": "Port Kettle Estates warehouse",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9485",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": -5451,
+    "name": "EFT Half Tide Foods BQ-4737",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9494",
+    "date": "2026-10-01",
+    "account_id": "operating",
+    "amount": -4704,
+    "name": "EFT Tall Nettles BQ-4746",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9391",
+    "date": "2026-10-02",
+    "account_id": "operating",
+    "amount": -2870.31,
+    "name": "BasketPay web clearing net 2026-10-02",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9392",
+    "date": "2026-10-02",
+    "account_id": "operating",
+    "amount": 640.45,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9532",
+    "date": "2026-10-02",
+    "account_id": "operating",
+    "amount": 11526,
+    "name": "Port Paper Works BCS-8169",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9393",
+    "date": "2026-10-03",
+    "account_id": "operating",
+    "amount": -1775.21,
+    "name": "BasketPay web clearing net 2026-10-03",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9394",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": -3052.13,
+    "name": "BasketPay web clearing net 2026-10-04",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9496",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": -6819,
+    "name": "EFT Lookout Pantry BQ-4748",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9499",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": -7457,
+    "name": "EFT Slough Road Farmstand BQ-4751",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9533",
+    "date": "2026-10-04",
+    "account_id": "operating",
+    "amount": 7235,
+    "name": "Trellis Orchards BCS-8170",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9395",
+    "date": "2026-10-05",
+    "account_id": "operating",
+    "amount": -3241.6,
+    "name": "BasketPay web clearing net 2026-10-05",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9396",
+    "date": "2026-10-06",
+    "account_id": "operating",
+    "amount": -2519.88,
+    "name": "BasketPay web clearing net 2026-10-06",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9397",
+    "date": "2026-10-07",
+    "account_id": "operating",
+    "amount": -1824.06,
+    "name": "BasketPay web clearing net 2026-10-07",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9487",
+    "date": "2026-10-07",
+    "account_id": "operating",
+    "amount": -7061,
+    "name": "EFT Pickle Jar General BQ-4739",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9534",
+    "date": "2026-10-07",
+    "account_id": "operating",
+    "amount": 11621,
+    "name": "Saltgrass Milling BCS-8171",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9398",
+    "date": "2026-10-08",
+    "account_id": "operating",
+    "amount": -2121.38,
+    "name": "BasketPay web clearing net 2026-10-08",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9399",
+    "date": "2026-10-08",
+    "account_id": "operating",
+    "amount": 50509,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9502",
+    "date": "2026-10-08",
+    "account_id": "operating",
+    "amount": -7597,
+    "name": "EFT Blackcap Pantry BQ-4754",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9400",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": -1886.08,
+    "name": "BasketPay web clearing net 2026-10-09",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9401",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": 322.54,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9503",
+    "date": "2026-10-09",
+    "account_id": "operating",
+    "amount": -5097,
+    "name": "EFT Mallow Coffee BQ-4755",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9402",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": -1777.7,
+    "name": "BasketPay web clearing net 2026-10-10",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9535",
+    "date": "2026-10-10",
+    "account_id": "operating",
+    "amount": 7779,
+    "name": "Surge Sea Farms BCS-8172",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9403",
+    "date": "2026-10-11",
+    "account_id": "operating",
+    "amount": -1832.11,
+    "name": "BasketPay web clearing net 2026-10-11",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9404",
+    "date": "2026-10-12",
+    "account_id": "operating",
+    "amount": -2946.06,
+    "name": "BasketPay web clearing net 2026-10-12",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9492",
+    "date": "2026-10-12",
+    "account_id": "operating",
+    "amount": -4356,
+    "name": "EFT Cornice Bakery BQ-4744",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9536",
+    "date": "2026-10-12",
+    "account_id": "operating",
+    "amount": 8281,
+    "name": "Port Paper Works BCS-8173",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9405",
+    "date": "2026-10-13",
+    "account_id": "operating",
+    "amount": -2534.26,
+    "name": "BasketPay web clearing net 2026-10-13",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9507",
+    "date": "2026-10-13",
+    "account_id": "operating",
+    "amount": -5340,
+    "name": "EFT Ochre Grocery BQ-4759",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9406",
+    "date": "2026-10-14",
+    "account_id": "operating",
+    "amount": -3100.15,
+    "name": "BasketPay web clearing net 2026-10-14",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9497",
+    "date": "2026-10-14",
+    "account_id": "operating",
+    "amount": -5811,
+    "name": "EFT Buckwheat House BQ-4749",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9407",
+    "date": "2026-10-15",
+    "account_id": "operating",
+    "amount": -3357.48,
+    "name": "BasketPay web clearing net 2026-10-15",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9495",
+    "date": "2026-10-15",
+    "account_id": "operating",
+    "amount": -4797,
+    "name": "EFT Skein & Spoon BQ-4747",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9498",
+    "date": "2026-10-15",
+    "account_id": "operating",
+    "amount": -4749,
+    "name": "EFT Wild Garlic Foods BQ-4750",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9537",
+    "date": "2026-10-15",
+    "account_id": "operating",
+    "amount": 8595,
+    "name": "Trellis Orchards BCS-8174",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9408",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": -3178.55,
+    "name": "BasketPay web clearing net 2026-10-16",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9409",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": 617.26,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9504",
+    "date": "2026-10-16",
+    "account_id": "operating",
+    "amount": -5310,
+    "name": "EFT Waxwing General BQ-4756",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9410",
+    "date": "2026-10-17",
+    "account_id": "operating",
+    "amount": -3261.48,
+    "name": "BasketPay web clearing net 2026-10-17",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9411",
+    "date": "2026-10-18",
+    "account_id": "operating",
+    "amount": -1812.64,
+    "name": "BasketPay web clearing net 2026-10-18",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9538",
+    "date": "2026-10-18",
+    "account_id": "operating",
+    "amount": 7070,
+    "name": "Saltgrass Milling BCS-8175",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9412",
+    "date": "2026-10-19",
+    "account_id": "operating",
+    "amount": -2437.01,
+    "name": "BasketPay web clearing net 2026-10-19",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9500",
+    "date": "2026-10-19",
+    "account_id": "operating",
+    "amount": -3909,
+    "name": "EFT Anchor Beet BQ-4752",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9413",
+    "date": "2026-10-20",
+    "account_id": "operating",
+    "amount": -2491.05,
+    "name": "BasketPay web clearing net 2026-10-20",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9414",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": -2019.48,
+    "name": "BasketPay web clearing net 2026-10-21",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9505",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": -7427,
+    "name": "EFT Little Sprig BQ-4757",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9539",
+    "date": "2026-10-21",
+    "account_id": "operating",
+    "amount": 10127,
+    "name": "Surge Sea Farms BCS-8176",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9415",
+    "date": "2026-10-22",
+    "account_id": "operating",
+    "amount": -3412.26,
+    "name": "BasketPay web clearing net 2026-10-22",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9416",
+    "date": "2026-10-22",
+    "account_id": "operating",
+    "amount": 50927,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9417",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": -3382.59,
+    "name": "BasketPay web clearing net 2026-10-23",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9418",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": 557.49,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9501",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": -8771,
+    "name": "EFT West Dyke Market BQ-4753",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9540",
+    "date": "2026-10-23",
+    "account_id": "operating",
+    "amount": 8854,
+    "name": "Port Paper Works BCS-8177",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9419",
+    "date": "2026-10-24",
+    "account_id": "operating",
+    "amount": -2374.36,
+    "name": "BasketPay web clearing net 2026-10-24",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9420",
+    "date": "2026-10-25",
+    "account_id": "operating",
+    "amount": -3255.21,
+    "name": "BasketPay web clearing net 2026-10-25",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9421",
+    "date": "2026-10-26",
+    "account_id": "operating",
+    "amount": -3152.15,
+    "name": "BasketPay web clearing net 2026-10-26",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9509",
+    "date": "2026-10-26",
+    "account_id": "operating",
+    "amount": -4790,
+    "name": "EFT Longshore Larder BQ-4761",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9511",
+    "date": "2026-10-26",
+    "account_id": "operating",
+    "amount": -8305,
+    "name": "EFT Half Tide Foods BQ-4763",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9512",
+    "date": "2026-10-26",
+    "account_id": "operating",
+    "amount": -6511,
+    "name": "EFT Fernbank Gifts BQ-4764",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9541",
+    "date": "2026-10-26",
+    "account_id": "operating",
+    "amount": 8393,
+    "name": "Trellis Orchards BCS-8178",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9422",
+    "date": "2026-10-27",
+    "account_id": "operating",
+    "amount": -2104.06,
+    "name": "BasketPay web clearing net 2026-10-27",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9423",
+    "date": "2026-10-28",
+    "account_id": "operating",
+    "amount": -2152.12,
+    "name": "BasketPay web clearing net 2026-10-28",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9424",
+    "date": "2026-10-29",
+    "account_id": "operating",
+    "amount": -3042.32,
+    "name": "BasketPay web clearing net 2026-10-29",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9542",
+    "date": "2026-10-29",
+    "account_id": "operating",
+    "amount": 11456,
+    "name": "Saltgrass Milling BCS-8179",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9552",
+    "date": "2026-10-29",
+    "account_id": "operating",
+    "amount": -2736,
+    "name": "EFT Waxwing General BQ-4776",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9425",
+    "date": "2026-10-30",
+    "account_id": "operating",
+    "amount": -1829.75,
+    "name": "BasketPay web clearing net 2026-10-30",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9426",
+    "date": "2026-10-30",
+    "account_id": "operating",
+    "amount": 417.43,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9550",
+    "date": "2026-10-30",
+    "account_id": "operating",
+    "amount": -2223,
+    "name": "EFT Blackcap Pantry BQ-4774",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9427",
+    "date": "2026-10-31",
+    "account_id": "operating",
+    "amount": -2878.84,
+    "name": "BasketPay web clearing net 2026-10-31",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9506",
+    "date": "2026-10-31",
+    "account_id": "operating",
+    "amount": -4317,
+    "name": "EFT Quayside Canteen BQ-4758",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9543",
+    "date": "2026-10-31",
+    "account_id": "operating",
+    "amount": 10672,
+    "name": "Surge Sea Farms BCS-8180",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9549",
+    "date": "2026-10-31",
+    "account_id": "operating",
+    "amount": -1287,
+    "name": "EFT West Dyke Market BQ-4773",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9428",
+    "date": "2026-11-01",
+    "account_id": "operating",
+    "amount": -2582.31,
+    "name": "BasketPay web clearing net 2026-11-01",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9429",
+    "date": "2026-11-01",
+    "account_id": "operating",
+    "amount": 13650,
+    "name": "Port Kettle Estates warehouse",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9508",
+    "date": "2026-11-01",
+    "account_id": "operating",
+    "amount": -7280,
+    "name": "EFT Chanterelle Corner BQ-4760",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9510",
+    "date": "2026-11-01",
+    "account_id": "operating",
+    "amount": -5336,
+    "name": "EFT Hollow Tree Hotel BQ-4762",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9551",
+    "date": "2026-11-01",
+    "account_id": "operating",
+    "amount": -858,
+    "name": "EFT Mallow Coffee BQ-4775",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9430",
+    "date": "2026-11-02",
+    "account_id": "operating",
+    "amount": -2396.98,
+    "name": "BasketPay web clearing net 2026-11-02",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9553",
+    "date": "2026-11-02",
+    "account_id": "operating",
+    "amount": -2738,
+    "name": "EFT Little Sprig BQ-4777",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9557",
+    "date": "2026-11-02",
+    "account_id": "operating",
+    "amount": -2622,
+    "name": "EFT Longshore Larder BQ-4781",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9431",
+    "date": "2026-11-03",
+    "account_id": "operating",
+    "amount": -2326.87,
+    "name": "BasketPay web clearing net 2026-11-03",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9544",
+    "date": "2026-11-03",
+    "account_id": "operating",
+    "amount": 7141,
+    "name": "Port Paper Works BCS-8181",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9555",
+    "date": "2026-11-03",
+    "account_id": "operating",
+    "amount": -1480,
+    "name": "EFT Ochre Grocery BQ-4779",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9432",
+    "date": "2026-11-04",
+    "account_id": "operating",
+    "amount": -3365.55,
+    "name": "BasketPay web clearing net 2026-11-04",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9556",
+    "date": "2026-11-04",
+    "account_id": "operating",
+    "amount": -1365,
+    "name": "EFT Chanterelle Corner BQ-4780",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9433",
+    "date": "2026-11-05",
+    "account_id": "operating",
+    "amount": -3013.35,
+    "name": "BasketPay web clearing net 2026-11-05",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9434",
+    "date": "2026-11-05",
+    "account_id": "operating",
+    "amount": 50975,
+    "name": "WageMap direct pay",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9554",
+    "date": "2026-11-05",
+    "account_id": "operating",
+    "amount": -1092,
+    "name": "EFT Quayside Canteen BQ-4778",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9435",
+    "date": "2026-11-06",
+    "account_id": "operating",
+    "amount": -2164.15,
+    "name": "BasketPay web clearing net 2026-11-06",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9436",
+    "date": "2026-11-06",
+    "account_id": "operating",
+    "amount": 415.35,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9545",
+    "date": "2026-11-06",
+    "account_id": "operating",
+    "amount": 10289,
+    "name": "Trellis Orchards BCS-8182",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9437",
+    "date": "2026-11-07",
+    "account_id": "operating",
+    "amount": -2033.59,
+    "name": "BasketPay web clearing net 2026-11-07",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9558",
+    "date": "2026-11-07",
+    "account_id": "operating",
+    "amount": -1092,
+    "name": "EFT Hollow Tree Hotel BQ-4782",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9560",
+    "date": "2026-11-07",
+    "account_id": "operating",
+    "amount": -3108,
+    "name": "EFT Fernbank Gifts BQ-4784",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9438",
+    "date": "2026-11-08",
+    "account_id": "operating",
+    "amount": -2417.79,
+    "name": "BasketPay web clearing net 2026-11-08",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9546",
+    "date": "2026-11-08",
+    "account_id": "operating",
+    "amount": 8641,
+    "name": "Saltgrass Milling BCS-8183",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9561",
+    "date": "2026-11-08",
+    "account_id": "operating",
+    "amount": -702,
+    "name": "EFT Pickle Jar General BQ-4785",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9439",
+    "date": "2026-11-09",
+    "account_id": "operating",
+    "amount": -2167.09,
+    "name": "BasketPay web clearing net 2026-11-09",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9440",
+    "date": "2026-11-10",
+    "account_id": "operating",
+    "amount": -1880.48,
+    "name": "BasketPay web clearing net 2026-11-10",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9559",
+    "date": "2026-11-10",
+    "account_id": "operating",
+    "amount": -1596,
+    "name": "EFT Half Tide Foods BQ-4783",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9441",
+    "date": "2026-11-11",
+    "account_id": "operating",
+    "amount": -1960.72,
+    "name": "BasketPay web clearing net 2026-11-11",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9547",
+    "date": "2026-11-11",
+    "account_id": "operating",
+    "amount": 7823,
+    "name": "Surge Sea Farms BCS-8184",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9563",
+    "date": "2026-11-11",
+    "account_id": "operating",
+    "amount": -1482,
+    "name": "EFT Round Bluff Store BQ-4787",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9442",
+    "date": "2026-11-12",
+    "account_id": "operating",
+    "amount": -2655.57,
+    "name": "BasketPay web clearing net 2026-11-12",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9562",
+    "date": "2026-11-12",
+    "account_id": "operating",
+    "amount": -1924,
+    "name": "EFT Hopsack Kitchen BQ-4786",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9443",
+    "date": "2026-11-13",
+    "account_id": "operating",
+    "amount": -2633.54,
+    "name": "BasketPay web clearing net 2026-11-13",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9444",
+    "date": "2026-11-13",
+    "account_id": "operating",
+    "amount": 396.49,
+    "name": "Pacific Route diesel card",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9566",
+    "date": "2026-11-13",
+    "account_id": "operating",
+    "amount": -798,
+    "name": "EFT Cornice Bakery BQ-4790",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9445",
+    "date": "2026-11-14",
+    "account_id": "operating",
+    "amount": -3295.45,
+    "name": "BasketPay web clearing net 2026-11-14",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9548",
+    "date": "2026-11-14",
+    "account_id": "operating",
+    "amount": 11730,
+    "name": "Port Paper Works BCS-8185",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9564",
+    "date": "2026-11-14",
+    "account_id": "operating",
+    "amount": -1824,
+    "name": "EFT Pump House Goods BQ-4788",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9567",
+    "date": "2026-11-14",
+    "account_id": "operating",
+    "amount": -3478,
+    "name": "EFT Pome Deli BQ-4791",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9446",
+    "date": "2026-11-15",
+    "account_id": "operating",
+    "amount": -2679.51,
+    "name": "BasketPay web clearing net 2026-11-15",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9569",
+    "date": "2026-11-15",
+    "account_id": "operating",
+    "amount": -3330,
+    "name": "EFT Skein & Spoon BQ-4793",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9570",
+    "date": "2026-11-15",
+    "account_id": "operating",
+    "amount": -1443,
+    "name": "EFT Lookout Pantry BQ-4794",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9571",
+    "date": "2026-11-15",
+    "account_id": "operating",
+    "amount": -1482,
+    "name": "EFT Buckwheat House BQ-4795",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9447",
+    "date": "2026-11-16",
+    "account_id": "operating",
+    "amount": -2312.21,
+    "name": "BasketPay web clearing net 2026-11-16",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9572",
+    "date": "2026-11-16",
+    "account_id": "operating",
+    "amount": -1911,
+    "name": "EFT Wild Garlic Foods BQ-4796",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9448",
+    "date": "2026-11-17",
+    "account_id": "operating",
+    "amount": -2878.39,
+    "name": "BasketPay web clearing net 2026-11-17",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9565",
+    "date": "2026-11-17",
+    "account_id": "operating",
+    "amount": -1092,
+    "name": "EFT Finback Market BQ-4789",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9568",
+    "date": "2026-11-17",
+    "account_id": "operating",
+    "amount": -1014,
+    "name": "EFT Tall Nettles BQ-4792",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9575",
+    "date": "2026-11-17",
+    "account_id": "operating",
+    "amount": -3697,
+    "name": "EFT WICKLOW RETAIL LP / SETTLE WRK88",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9449",
+    "date": "2026-11-18",
+    "account_id": "operating",
+    "amount": -2301.12,
+    "name": "BasketPay web clearing net 2026-11-18",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9573",
+    "date": "2026-11-18",
+    "account_id": "operating",
+    "amount": -1995,
+    "name": "EFT Slough Road Farmstand BQ-4797",
+    "iso_currency_code": "CAD",
+    "pending": false
+  },
+  {
+    "transaction_id": "bc9574",
+    "date": "2026-11-18",
+    "account_id": "operating",
+    "amount": -1776,
+    "name": "EFT Anchor Beet BQ-4798",
+    "iso_currency_code": "CAD",
+    "pending": false
+  }
+]

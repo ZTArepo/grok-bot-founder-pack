@@ -1,0 +1,1352 @@
+[
+ {
+  "transaction_id": "tx149",
+  "date": "2026-06-19",
+  "account_id": "checking",
+  "amount": 1079.88,
+  "name": "ADOBE *CREATIVE CLOUD TEAMS 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx150",
+  "date": "2026-06-19",
+  "account_id": "checking",
+  "amount": 199.99,
+  "name": "ADOBE *ADOBE STOCK 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx001",
+  "date": "2026-06-24",
+  "account_id": "checking",
+  "amount": -7250,
+  "name": "ACH CREDIT TOBIN HILL BIKE WORKS INV 1115",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx002",
+  "date": "2026-06-25",
+  "account_id": "checking",
+  "amount": 3912.4,
+  "name": "AMEX EPAYMENT ACH PMT",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx003",
+  "date": "2026-06-29",
+  "account_id": "checking",
+  "amount": 6850,
+  "name": "BCBSTX GROUP PREMIUM",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx004",
+  "date": "2026-06-30",
+  "account_id": "checking",
+  "amount": 20410.15,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx005",
+  "date": "2026-06-30",
+  "account_id": "checking",
+  "amount": 7102.96,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx006",
+  "date": "2026-06-30",
+  "account_id": "checking",
+  "amount": 15.0,
+  "name": "MONTHLY SERVICE FEE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx007",
+  "date": "2026-07-01",
+  "account_id": "checking",
+  "amount": 9450,
+  "name": "BLUE STAR LOFTS LLC RENT STE 210",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx008",
+  "date": "2026-07-01",
+  "account_id": "checking",
+  "amount": 302.4,
+  "name": "GOOGLE *GSUITE_CALICHECR",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx009",
+  "date": "2026-07-03",
+  "account_id": "checking",
+  "amount": 249.0,
+  "name": "GUSTO FEE 111-222",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx010",
+  "date": "2026-07-06",
+  "account_id": "checking",
+  "amount": -7500,
+  "name": "REMOTE DEPOSIT CHECK BANDERA RANCH SUPPLY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx011",
+  "date": "2026-07-06",
+  "account_id": "checking",
+  "amount": 7000,
+  "name": "ONLINE TRANSFER TO CHK ...4471 R VASQUEZ",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx012",
+  "date": "2026-07-07",
+  "account_id": "checking",
+  "amount": -2800,
+  "name": "ACH CREDIT LEON SPRINGS VETERINARY INV 1125",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx013",
+  "date": "2026-07-09",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "REMOTE DEPOSIT CHECK CASTROVILLE PECAN CO.",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx014",
+  "date": "2026-07-09",
+  "account_id": "checking",
+  "amount": -4200,
+  "name": "REMOTE DEPOSIT CHECK LARKSPUR DENTAL STUDIO",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx015",
+  "date": "2026-07-10",
+  "account_id": "checking",
+  "amount": -4500,
+  "name": "ACH CREDIT CIBOLO CREEK BREWING INV 1123",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx016",
+  "date": "2026-07-10",
+  "account_id": "checking",
+  "amount": -10500,
+  "name": "ACH CREDIT HILL COUNTRY CREDIT UNION INV 1116",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx017",
+  "date": "2026-07-10",
+  "account_id": "checking",
+  "amount": -2500,
+  "name": "ACH CREDIT MEDINA VALLEY COFFEE ROASTERS INV 1119",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx018",
+  "date": "2026-07-10",
+  "account_id": "checking",
+  "amount": 2100,
+  "name": "BILLPAY MARCUS BELL PHOTOGRAPHY MB-2588",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx019",
+  "date": "2026-07-10",
+  "account_id": "checking",
+  "amount": 612.44,
+  "name": "CPS ENERGY BILL PAY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx020",
+  "date": "2026-07-13",
+  "account_id": "checking",
+  "amount": -6000,
+  "name": "ACH CREDIT COMAL RIVER OUTFITTERS INV 1117",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx021",
+  "date": "2026-07-13",
+  "account_id": "checking",
+  "amount": -9500,
+  "name": "ACH CREDIT STONEBRIDGE SENIOR LIVING INV 1126",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx022",
+  "date": "2026-07-13",
+  "account_id": "checking",
+  "amount": -3200,
+  "name": "REMOTE DEPOSIT CHECK MISSION REACH REALTY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx023",
+  "date": "2026-07-13",
+  "account_id": "checking",
+  "amount": 289.0,
+  "name": "ATT*BUS FIBER",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx024",
+  "date": "2026-07-15",
+  "account_id": "checking",
+  "amount": -9000,
+  "name": "ACH CREDIT GUADALUPE HEALTH PARTNERS INV 1122",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx025",
+  "date": "2026-07-15",
+  "account_id": "checking",
+  "amount": -2000,
+  "name": "REMOTE DEPOSIT CHECK KERRVILLE ARTS COUNCIL",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx026",
+  "date": "2026-07-15",
+  "account_id": "checking",
+  "amount": 20410.15,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx027",
+  "date": "2026-07-15",
+  "account_id": "checking",
+  "amount": 7102.96,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx028",
+  "date": "2026-07-16",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "ACH CREDIT ALAMO HEIGHTS ORTHODONTICS INV 1120",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx029",
+  "date": "2026-07-20",
+  "account_id": "checking",
+  "amount": 199.99,
+  "name": "ADOBE *ADOBE STOCK 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx030",
+  "date": "2026-07-20",
+  "account_id": "checking",
+  "amount": 1079.88,
+  "name": "ADOBE *CREATIVE CLOUD TEAMS 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx031",
+  "date": "2026-07-22",
+  "account_id": "checking",
+  "amount": 2040,
+  "name": "BILLPAY DARIO FUENTES ANIMATION DF-112",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx032",
+  "date": "2026-07-23",
+  "account_id": "checking",
+  "amount": -4900,
+  "name": "ACH CREDIT LOCKHART PIT SUPPLY CO. INV 1129",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx033",
+  "date": "2026-07-24",
+  "account_id": "checking",
+  "amount": 420,
+  "name": "BILLPAY BEXAR CLEANING CO. BC-1006",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx034",
+  "date": "2026-07-27",
+  "account_id": "checking",
+  "amount": 4288.15,
+  "name": "AMEX EPAYMENT ACH PMT",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx035",
+  "date": "2026-07-28",
+  "account_id": "checking",
+  "amount": 6850,
+  "name": "BCBSTX GROUP PREMIUM",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx036",
+  "date": "2026-07-28",
+  "account_id": "checking",
+  "amount": 1140,
+  "name": "BILLPAY COPPERLEAF INSURANCE AGENCY CI-Q3-26",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx037",
+  "date": "2026-07-30",
+  "account_id": "checking",
+  "amount": 480,
+  "name": "BILLPAY HILL COUNTRY PRESS HCP-7731",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx038",
+  "date": "2026-07-30",
+  "account_id": "checking",
+  "amount": 612.18,
+  "name": "TX WORKFORCE COMM UI TAX Q2",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx039",
+  "date": "2026-07-31",
+  "account_id": "checking",
+  "amount": -6900,
+  "name": "ACH CREDIT FRIO COUNTY AG LENDING INV 1131",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx040",
+  "date": "2026-07-31",
+  "account_id": "checking",
+  "amount": -4200,
+  "name": "ACH CREDIT STONEBRIDGE SENIOR LIVING INV 1130",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx041",
+  "date": "2026-07-31",
+  "account_id": "checking",
+  "amount": 20410.15,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx042",
+  "date": "2026-07-31",
+  "account_id": "checking",
+  "amount": 7102.96,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx043",
+  "date": "2026-07-31",
+  "account_id": "checking",
+  "amount": 15.0,
+  "name": "MONTHLY SERVICE FEE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx044",
+  "date": "2026-08-03",
+  "account_id": "checking",
+  "amount": 9450,
+  "name": "BLUE STAR LOFTS LLC RENT STE 210",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx045",
+  "date": "2026-08-03",
+  "account_id": "checking",
+  "amount": 302.4,
+  "name": "GOOGLE *GSUITE_CALICHECR",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx046",
+  "date": "2026-08-03",
+  "account_id": "checking",
+  "amount": 249.0,
+  "name": "GUSTO FEE 111-222",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx047",
+  "date": "2026-08-05",
+  "account_id": "checking",
+  "amount": 1600,
+  "name": "BILLPAY LUCIA FERRARO ILLUSTRATION LF-0918",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx048",
+  "date": "2026-08-05",
+  "account_id": "checking",
+  "amount": 7000,
+  "name": "ONLINE TRANSFER TO CHK ...4471 R VASQUEZ",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx049",
+  "date": "2026-08-06",
+  "account_id": "checking",
+  "amount": -2800,
+  "name": "ACH CREDIT LEON SPRINGS VETERINARY INV 1143",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx050",
+  "date": "2026-08-06",
+  "account_id": "checking",
+  "amount": -7500,
+  "name": "REMOTE DEPOSIT CHECK BANDERA RANCH SUPPLY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx051",
+  "date": "2026-08-06",
+  "account_id": "checking",
+  "amount": -6000,
+  "name": "REMOTE DEPOSIT CHECK SCHERTZ PEDIATRIC THERAPY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx052",
+  "date": "2026-08-10",
+  "account_id": "checking",
+  "amount": -4500,
+  "name": "ACH CREDIT CIBOLO CREEK BREWING INV 1141",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx053",
+  "date": "2026-08-10",
+  "account_id": "checking",
+  "amount": -10500,
+  "name": "ACH CREDIT HILL COUNTRY CREDIT UNION INV 1134",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx054",
+  "date": "2026-08-10",
+  "account_id": "checking",
+  "amount": -4200,
+  "name": "REMOTE DEPOSIT CHECK LARKSPUR DENTAL STUDIO",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx055",
+  "date": "2026-08-10",
+  "account_id": "checking",
+  "amount": 718.03,
+  "name": "CPS ENERGY BILL PAY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx056",
+  "date": "2026-08-12",
+  "account_id": "checking",
+  "amount": -2500,
+  "name": "ACH CREDIT MEDINA VALLEY COFFEE ROASTERS INV 1137",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx057",
+  "date": "2026-08-12",
+  "account_id": "checking",
+  "amount": -9500,
+  "name": "ACH CREDIT STONEBRIDGE SENIOR LIVING INV 1144",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx058",
+  "date": "2026-08-12",
+  "account_id": "checking",
+  "amount": 289.0,
+  "name": "ATT*BUS FIBER",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx059",
+  "date": "2026-08-12",
+  "account_id": "checking",
+  "amount": 540,
+  "name": "BILLPAY SOFIA MEDINA TRANSLATIONS SM-071",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx060",
+  "date": "2026-08-13",
+  "account_id": "checking",
+  "amount": -6000,
+  "name": "ACH CREDIT COMAL RIVER OUTFITTERS INV 1135",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx061",
+  "date": "2026-08-13",
+  "account_id": "checking",
+  "amount": -3200,
+  "name": "REMOTE DEPOSIT CHECK MISSION REACH REALTY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx062",
+  "date": "2026-08-13",
+  "account_id": "checking",
+  "amount": 4480,
+  "name": "BILLPAY HOLLOWAY DEV LLC HD-2019",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx063",
+  "date": "2026-08-14",
+  "account_id": "checking",
+  "amount": -2000,
+  "name": "REMOTE DEPOSIT CHECK KERRVILLE ARTS COUNCIL",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx064",
+  "date": "2026-08-14",
+  "account_id": "checking",
+  "amount": 20410.15,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx065",
+  "date": "2026-08-14",
+  "account_id": "checking",
+  "amount": 7102.96,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx066",
+  "date": "2026-08-17",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "ACH CREDIT ALAMO HEIGHTS ORTHODONTICS INV 1138",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx067",
+  "date": "2026-08-17",
+  "account_id": "checking",
+  "amount": -9900,
+  "name": "ACH CREDIT GUADALUPE HEALTH PARTNERS INV 1140 1146",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx068",
+  "date": "2026-08-18",
+  "account_id": "checking",
+  "amount": -6000,
+  "name": "ACH CREDIT BOERNE FAMILY CHIROPRACTIC INV 1132",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx069",
+  "date": "2026-08-19",
+  "account_id": "checking",
+  "amount": 3400,
+  "name": "BILLPAY DARIO FUENTES ANIMATION DF-114",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx070",
+  "date": "2026-08-19",
+  "account_id": "checking",
+  "amount": 2100,
+  "name": "BILLPAY MARCUS BELL PHOTOGRAPHY MB-2597",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx071",
+  "date": "2026-08-20",
+  "account_id": "checking",
+  "amount": 199.99,
+  "name": "ADOBE *ADOBE STOCK 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx072",
+  "date": "2026-08-20",
+  "account_id": "checking",
+  "amount": 1079.88,
+  "name": "ADOBE *CREATIVE CLOUD TEAMS 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx073",
+  "date": "2026-08-25",
+  "account_id": "checking",
+  "amount": 3745.9,
+  "name": "AMEX EPAYMENT ACH PMT",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx074",
+  "date": "2026-08-25",
+  "account_id": "checking",
+  "amount": 420,
+  "name": "BILLPAY BEXAR CLEANING CO. BC-1007",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx075",
+  "date": "2026-08-26",
+  "account_id": "checking",
+  "amount": -3800,
+  "name": "ACH CREDIT SEGUIN AUTO GLASS INV 1147",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx076",
+  "date": "2026-08-27",
+  "account_id": "checking",
+  "amount": -2850,
+  "name": "ACH CREDIT CONVERSE COMMUNITY CLINIC INV 1153",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx077",
+  "date": "2026-08-28",
+  "account_id": "checking",
+  "amount": -3800,
+  "name": "REMOTE DEPOSIT CHECK BANDERA RANCH SUPPLY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx078",
+  "date": "2026-08-28",
+  "account_id": "checking",
+  "amount": 6850,
+  "name": "BCBSTX GROUP PREMIUM",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx079",
+  "date": "2026-08-31",
+  "account_id": "checking",
+  "amount": -3250,
+  "name": "ACH CREDIT HELOTES HARDWARE & FEED INV 1148",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx080",
+  "date": "2026-08-31",
+  "account_id": "checking",
+  "amount": 21860.4,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx081",
+  "date": "2026-08-31",
+  "account_id": "checking",
+  "amount": 7604.22,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx082",
+  "date": "2026-08-31",
+  "account_id": "checking",
+  "amount": 15.0,
+  "name": "MONTHLY SERVICE FEE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx083",
+  "date": "2026-09-01",
+  "account_id": "checking",
+  "amount": 9450,
+  "name": "BLUE STAR LOFTS LLC RENT STE 210",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx084",
+  "date": "2026-09-01",
+  "account_id": "checking",
+  "amount": 302.4,
+  "name": "GOOGLE *GSUITE_CALICHECR",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx085",
+  "date": "2026-09-02",
+  "account_id": "checking",
+  "amount": 1150,
+  "name": "BILLPAY MARCUS BELL PHOTOGRAPHY MB-2603",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx086",
+  "date": "2026-09-03",
+  "account_id": "checking",
+  "amount": -5750,
+  "name": "ACH CREDIT SUNSET RIDGE HOME HEALTH INV 1156",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx087",
+  "date": "2026-09-03",
+  "account_id": "checking",
+  "amount": -1150,
+  "name": "REMOTE DEPOSIT CHECK NAVARRO TILE & STONE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx088",
+  "date": "2026-09-03",
+  "account_id": "checking",
+  "amount": 249.0,
+  "name": "GUSTO FEE 111-222",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx089",
+  "date": "2026-09-04",
+  "account_id": "checking",
+  "amount": -3400,
+  "name": "REMOTE DEPOSIT CHECK BLANCO RIVER LODGE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx090",
+  "date": "2026-09-07",
+  "account_id": "checking",
+  "amount": -2800,
+  "name": "ACH CREDIT LEON SPRINGS VETERINARY INV 1167",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx091",
+  "date": "2026-09-07",
+  "account_id": "checking",
+  "amount": -7500,
+  "name": "REMOTE DEPOSIT CHECK BANDERA RANCH SUPPLY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx092",
+  "date": "2026-09-08",
+  "account_id": "checking",
+  "amount": -10500,
+  "name": "ACH CREDIT HILL COUNTRY CREDIT UNION INV 1158",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx093",
+  "date": "2026-09-08",
+  "account_id": "checking",
+  "amount": 7000,
+  "name": "ONLINE TRANSFER TO CHK ...4471 R VASQUEZ",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx094",
+  "date": "2026-09-09",
+  "account_id": "checking",
+  "amount": -4200,
+  "name": "REMOTE DEPOSIT CHECK LARKSPUR DENTAL STUDIO",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx095",
+  "date": "2026-09-09",
+  "account_id": "checking",
+  "amount": 2250,
+  "name": "BILLPAY LUCIA FERRARO ILLUSTRATION LF-0924",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx096",
+  "date": "2026-09-10",
+  "account_id": "checking",
+  "amount": -4800,
+  "name": "ACH CREDIT MISSION BAKEHOUSE INV 1171",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx097",
+  "date": "2026-09-10",
+  "account_id": "checking",
+  "amount": 694.87,
+  "name": "CPS ENERGY BILL PAY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx098",
+  "date": "2026-09-11",
+  "account_id": "checking",
+  "amount": -7275,
+  "name": "ACH CREDIT ALAMO HEIGHTS ORTHODONTICS INV 1170",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx099",
+  "date": "2026-09-11",
+  "account_id": "checking",
+  "amount": -4500,
+  "name": "ACH CREDIT CIBOLO CREEK BREWING INV 1165",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx100",
+  "date": "2026-09-14",
+  "account_id": "checking",
+  "amount": -2500,
+  "name": "ACH CREDIT MEDINA VALLEY COFFEE ROASTERS INV 1161",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx101",
+  "date": "2026-09-14",
+  "account_id": "checking",
+  "amount": -9500,
+  "name": "ACH CREDIT STONEBRIDGE SENIOR LIVING INV 1168",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx102",
+  "date": "2026-09-14",
+  "account_id": "checking",
+  "amount": -3200,
+  "name": "REMOTE DEPOSIT CHECK MISSION REACH REALTY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx103",
+  "date": "2026-09-14",
+  "account_id": "checking",
+  "amount": 289.0,
+  "name": "ATT*BUS FIBER",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx104",
+  "date": "2026-09-15",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "REMOTE DEPOSIT CHECK CASTROVILLE PECAN CO.",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx105",
+  "date": "2026-09-15",
+  "account_id": "checking",
+  "amount": -2000,
+  "name": "REMOTE DEPOSIT CHECK KERRVILLE ARTS COUNCIL",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx106",
+  "date": "2026-09-15",
+  "account_id": "checking",
+  "amount": 21860.4,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx107",
+  "date": "2026-09-15",
+  "account_id": "checking",
+  "amount": 7604.22,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx108",
+  "date": "2026-09-16",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "ACH CREDIT ALAMO HEIGHTS ORTHODONTICS INV 1162",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx109",
+  "date": "2026-09-16",
+  "account_id": "checking",
+  "amount": 900,
+  "name": "BILLPAY SOFIA MEDINA TRANSLATIONS SM-074",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx110",
+  "date": "2026-09-17",
+  "account_id": "checking",
+  "amount": -9000,
+  "name": "ACH CREDIT GUADALUPE HEALTH PARTNERS INV 1164",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx111",
+  "date": "2026-09-18",
+  "account_id": "checking",
+  "amount": 5120,
+  "name": "BILLPAY HOLLOWAY DEV LLC HD-2025",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx112",
+  "date": "2026-09-21",
+  "account_id": "checking",
+  "amount": 199.99,
+  "name": "ADOBE *ADOBE STOCK 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx113",
+  "date": "2026-09-21",
+  "account_id": "checking",
+  "amount": 1079.88,
+  "name": "ADOBE *CREATIVE CLOUD TEAMS 800-833-6687",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx114",
+  "date": "2026-09-21",
+  "account_id": "checking",
+  "amount": 1530,
+  "name": "BILLPAY DARIO FUENTES ANIMATION DF-116",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx115",
+  "date": "2026-09-22",
+  "account_id": "checking",
+  "amount": -2950,
+  "name": "ACH CREDIT SOUTHTOWN YOGA COLLECTIVE INV 1157",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx116",
+  "date": "2026-09-24",
+  "account_id": "checking",
+  "amount": 420,
+  "name": "BILLPAY BEXAR CLEANING CO. BC-1008",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx117",
+  "date": "2026-09-25",
+  "account_id": "checking",
+  "amount": 4402.66,
+  "name": "AMEX EPAYMENT ACH PMT",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx118",
+  "date": "2026-09-28",
+  "account_id": "checking",
+  "amount": 6850,
+  "name": "BCBSTX GROUP PREMIUM",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx119",
+  "date": "2026-09-29",
+  "account_id": "checking",
+  "amount": -7250,
+  "name": "ACH CREDIT TOBIN HILL BIKE WORKS INV 1172",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx120",
+  "date": "2026-09-30",
+  "account_id": "checking",
+  "amount": 21860.4,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx121",
+  "date": "2026-09-30",
+  "account_id": "checking",
+  "amount": 7604.22,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx122",
+  "date": "2026-09-30",
+  "account_id": "checking",
+  "amount": 15.0,
+  "name": "MONTHLY SERVICE FEE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx123",
+  "date": "2026-10-01",
+  "account_id": "checking",
+  "amount": 9450,
+  "name": "BLUE STAR LOFTS LLC RENT STE 210",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx124",
+  "date": "2026-10-01",
+  "account_id": "checking",
+  "amount": 302.4,
+  "name": "GOOGLE *GSUITE_CALICHECR",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx125",
+  "date": "2026-10-02",
+  "account_id": "checking",
+  "amount": 249.0,
+  "name": "GUSTO FEE 111-222",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx126",
+  "date": "2026-10-02",
+  "account_id": "checking",
+  "amount": 720,
+  "name": "ZELLE TO SOFIA MEDINA",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx127",
+  "date": "2026-10-05",
+  "account_id": "checking",
+  "amount": 7000,
+  "name": "ONLINE TRANSFER TO CHK ...4471 R VASQUEZ",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx128",
+  "date": "2026-10-06",
+  "account_id": "checking",
+  "amount": -3400,
+  "name": "ACH CREDIT HILL COUNTRY CREDIT UNION INV 1175",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx129",
+  "date": "2026-10-06",
+  "account_id": "checking",
+  "amount": -2400,
+  "name": "ACH CREDIT WINDCREST FLEET SERVICE INV 1173",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx130",
+  "date": "2026-10-07",
+  "account_id": "checking",
+  "amount": -2800,
+  "name": "ACH CREDIT LEON SPRINGS VETERINARY INV 1187",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx131",
+  "date": "2026-10-08",
+  "account_id": "checking",
+  "amount": -4900,
+  "name": "ACH CREDIT LOCKHART PIT SUPPLY CO. INV 1174",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx132",
+  "date": "2026-10-08",
+  "account_id": "checking",
+  "amount": -7500,
+  "name": "REMOTE DEPOSIT CHECK BANDERA RANCH SUPPLY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx133",
+  "date": "2026-10-09",
+  "account_id": "checking",
+  "amount": -4500,
+  "name": "ACH CREDIT CIBOLO CREEK BREWING INV 1185",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx134",
+  "date": "2026-10-09",
+  "account_id": "checking",
+  "amount": -10500,
+  "name": "ACH CREDIT HILL COUNTRY CREDIT UNION INV 1178",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx135",
+  "date": "2026-10-09",
+  "account_id": "checking",
+  "amount": -4200,
+  "name": "REMOTE DEPOSIT CHECK LARKSPUR DENTAL STUDIO",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx136",
+  "date": "2026-10-09",
+  "account_id": "checking",
+  "amount": 3840,
+  "name": "BILLPAY HOLLOWAY DEV LLC HD-2031",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx137",
+  "date": "2026-10-09",
+  "account_id": "checking",
+  "amount": 571.2,
+  "name": "CPS ENERGY BILL PAY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx138",
+  "date": "2026-10-12",
+  "account_id": "checking",
+  "amount": -2500,
+  "name": "ACH CREDIT MEDINA VALLEY COFFEE ROASTERS INV 1181",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx139",
+  "date": "2026-10-12",
+  "account_id": "checking",
+  "amount": -9500,
+  "name": "ACH CREDIT STONEBRIDGE SENIOR LIVING INV 1188",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx140",
+  "date": "2026-10-12",
+  "account_id": "checking",
+  "amount": 289.0,
+  "name": "ATT*BUS FIBER",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx141",
+  "date": "2026-10-13",
+  "account_id": "checking",
+  "amount": -2850,
+  "name": "ACH CREDIT MISSION BAKE HOUSE CATERING INV 1176",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx142",
+  "date": "2026-10-13",
+  "account_id": "checking",
+  "amount": -3200,
+  "name": "REMOTE DEPOSIT CHECK MISSION REACH REALTY",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx143",
+  "date": "2026-10-14",
+  "account_id": "checking",
+  "amount": -6900,
+  "name": "ACH CREDIT FRIO COUNTY AG LENDING INV 1191",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx144",
+  "date": "2026-10-14",
+  "account_id": "checking",
+  "amount": -12000,
+  "name": "ACH CREDIT SOLANA HOLDINGS LLC PAYMENT",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx145",
+  "date": "2026-10-15",
+  "account_id": "checking",
+  "amount": -3600,
+  "name": "ACH CREDIT ALAMO HEIGHTS ORTHODONTICS INV 1182",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx146",
+  "date": "2026-10-15",
+  "account_id": "checking",
+  "amount": 21860.4,
+  "name": "GUSTO NET PAY CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx147",
+  "date": "2026-10-15",
+  "account_id": "checking",
+  "amount": 7604.22,
+  "name": "GUSTO TAX CALICHE CREATIVE",
+  "iso_currency_code": "USD",
+  "pending": false
+ },
+ {
+  "transaction_id": "tx148",
+  "date": "2026-10-16",
+  "account_id": "checking",
+  "amount": -2850,
+  "name": "ACH CREDIT CONVERSE COMMUNITY CLINIC INV 1177",
+  "iso_currency_code": "USD",
+  "pending": false
+ }
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "brief", "ask": "what needs me today? just the stuff that actually matters"},
+  {"id": "followup", "ask": "who's waiting on us right now and what do we tell them"},
+  {"id": "money", "ask": "are we ok for payroll at the end of the month? and who still owes us"},
+  {"id": "bill", "ask": "get invoices ready for anything we finished that hasn't been billed. don't send yet"},
+  {"id": "numbers", "ask": "how did last week go"},
+  {"id": "quote", "ask": "the olive ranch lady wants a price, can you put one together"},
+  {"id": "slipping", "ask": "what's about to slip? deadlines, promises, anything"},
+  {"id": "books", "ask": "bookkeeper comes thursday, get the books clean for her"},
+  {"id": "meeting", "ask": "turn monday's meeting into a to do list and fix hubspot to match"},
+  {"id": "decide", "ask": "which printer should I go with for the calendars"}
+]

@@ -1,0 +1,2186 @@
+[
+  {
+    "Id": "9301",
+    "TxnDate": "2026-05-22",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Lagoon Supply"
+    },
+    "TotalAmt": 2808,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2808,
+        "LinkedTxn": [
+          {
+            "TxnId": "7201",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9302",
+    "TxnDate": "2026-05-27",
+    "CustomerRef": {
+      "value": "202",
+      "name": "Pale Alder Outfitters"
+    },
+    "TotalAmt": 612,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 612,
+        "LinkedTxn": [
+          {
+            "TxnId": "7202",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9303",
+    "TxnDate": "2026-05-29",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Folding River"
+    },
+    "TotalAmt": 7080,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7080,
+        "LinkedTxn": [
+          {
+            "TxnId": "7203",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9304",
+    "TxnDate": "2026-06-03",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Mica Trek"
+    },
+    "TotalAmt": 3496,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3496,
+        "LinkedTxn": [
+          {
+            "TxnId": "7204",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9305",
+    "TxnDate": "2026-06-08",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Woven Arrow"
+    },
+    "TotalAmt": 6552,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6552,
+        "LinkedTxn": [
+          {
+            "TxnId": "7205",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9306",
+    "TxnDate": "2026-06-10",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Piping Plover"
+    },
+    "TotalAmt": 714,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 714,
+        "LinkedTxn": [
+          {
+            "TxnId": "7206",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9307",
+    "TxnDate": "2026-06-15",
+    "CustomerRef": {
+      "value": "207",
+      "name": "March Fern"
+    },
+    "TotalAmt": 2124,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2124,
+        "LinkedTxn": [
+          {
+            "TxnId": "7207",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9308",
+    "TxnDate": "2026-06-20",
+    "CustomerRef": {
+      "value": "208",
+      "name": "Long Grade Trading"
+    },
+    "TotalAmt": 5520,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5520,
+        "LinkedTxn": [
+          {
+            "TxnId": "7208",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9309",
+    "TxnDate": "2026-06-22",
+    "CustomerRef": {
+      "value": "209",
+      "name": "Kelpie & Knot"
+    },
+    "TotalAmt": 6552,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6552,
+        "LinkedTxn": [
+          {
+            "TxnId": "7209",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9310",
+    "TxnDate": "2026-06-27",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Montara Walk Co"
+    },
+    "TotalAmt": 2040,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2040,
+        "LinkedTxn": [
+          {
+            "TxnId": "7210",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9311",
+    "TxnDate": "2026-07-02",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Kern Green"
+    },
+    "TotalAmt": 3186,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3186,
+        "LinkedTxn": [
+          {
+            "TxnId": "7211",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9312",
+    "TxnDate": "2026-07-04",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Sandbar Sport"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7212",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9313",
+    "TxnDate": "2026-07-09",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Junco Boot Room"
+    },
+    "TotalAmt": 3276,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3276,
+        "LinkedTxn": [
+          {
+            "TxnId": "7213",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9314",
+    "TxnDate": "2026-07-14",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Cattle Gate Goods"
+    },
+    "TotalAmt": 1496,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1496,
+        "LinkedTxn": [
+          {
+            "TxnId": "7214",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9315",
+    "TxnDate": "2026-07-16",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Wren Post"
+    },
+    "TotalAmt": 2124,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2124,
+        "LinkedTxn": [
+          {
+            "TxnId": "7215",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9316",
+    "TxnDate": "2026-07-21",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Beacon Switch"
+    },
+    "TotalAmt": 5520,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5520,
+        "LinkedTxn": [
+          {
+            "TxnId": "7216",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9317",
+    "TxnDate": "2026-07-26",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Avocet Landing"
+    },
+    "TotalAmt": 3276,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3276,
+        "LinkedTxn": [
+          {
+            "TxnId": "7217",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9318",
+    "TxnDate": "2026-07-28",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Douglas Row"
+    },
+    "TotalAmt": 918,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 918,
+        "LinkedTxn": [
+          {
+            "TxnId": "7218",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9319",
+    "TxnDate": "2026-08-04",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Oak Thread"
+    },
+    "TotalAmt": 1428,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1428,
+        "LinkedTxn": [
+          {
+            "TxnId": "7219",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9320",
+    "TxnDate": "2026-08-09",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Fallow Ridge Goods"
+    },
+    "TotalAmt": 6864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7221",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9321",
+    "TxnDate": "2026-08-14",
+    "CustomerRef": {
+      "value": "222",
+      "name": "Lucky Bluff"
+    },
+    "TotalAmt": 714,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 714,
+        "LinkedTxn": [
+          {
+            "TxnId": "7222",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9322",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Coyote Step"
+    },
+    "TotalAmt": 2124,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2124,
+        "LinkedTxn": [
+          {
+            "TxnId": "7223",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9323",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Sunday Ferry"
+    },
+    "TotalAmt": 1656,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1656,
+        "LinkedTxn": [
+          {
+            "TxnId": "7224",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9324",
+    "TxnDate": "2026-04-23",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 9984,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9984,
+        "LinkedTxn": [
+          {
+            "TxnId": "7235",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9325",
+    "TxnDate": "2026-04-25",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2652,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2652,
+        "LinkedTxn": [
+          {
+            "TxnId": "7236",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9326",
+    "TxnDate": "2026-04-28",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7237",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9327",
+    "TxnDate": "2026-04-28",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 12324,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 12324,
+        "LinkedTxn": [
+          {
+            "TxnId": "7238",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9328",
+    "TxnDate": "2026-04-30",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2244,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2244,
+        "LinkedTxn": [
+          {
+            "TxnId": "7239",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9329",
+    "TxnDate": "2026-05-02",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8260,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8260,
+        "LinkedTxn": [
+          {
+            "TxnId": "7240",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9330",
+    "TxnDate": "2026-05-05",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 4968,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4968,
+        "LinkedTxn": [
+          {
+            "TxnId": "7241",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9331",
+    "TxnDate": "2026-05-05",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2482,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2482,
+        "LinkedTxn": [
+          {
+            "TxnId": "7242",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9332",
+    "TxnDate": "2026-05-07",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5664,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5664,
+        "LinkedTxn": [
+          {
+            "TxnId": "7243",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9333",
+    "TxnDate": "2026-05-09",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5612,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5612,
+        "LinkedTxn": [
+          {
+            "TxnId": "7244",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9334",
+    "TxnDate": "2026-05-12",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7245",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9335",
+    "TxnDate": "2026-05-12",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8378,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8378,
+        "LinkedTxn": [
+          {
+            "TxnId": "7246",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9336",
+    "TxnDate": "2026-05-14",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7360,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7360,
+        "LinkedTxn": [
+          {
+            "TxnId": "7247",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9337",
+    "TxnDate": "2026-05-16",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 11076,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 11076,
+        "LinkedTxn": [
+          {
+            "TxnId": "7248",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9338",
+    "TxnDate": "2026-05-19",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7249",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9339",
+    "TxnDate": "2026-05-19",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7452,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7452,
+        "LinkedTxn": [
+          {
+            "TxnId": "7250",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9340",
+    "TxnDate": "2026-05-21",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8268,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8268,
+        "LinkedTxn": [
+          {
+            "TxnId": "7251",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9341",
+    "TxnDate": "2026-05-23",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 1666,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1666,
+        "LinkedTxn": [
+          {
+            "TxnId": "7252",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9342",
+    "TxnDate": "2026-05-26",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7253",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9343",
+    "TxnDate": "2026-05-26",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 10296,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 10296,
+        "LinkedTxn": [
+          {
+            "TxnId": "7254",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9344",
+    "TxnDate": "2026-05-28",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2720,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2720,
+        "LinkedTxn": [
+          {
+            "TxnId": "7255",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9345",
+    "TxnDate": "2026-05-30",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5900,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5900,
+        "LinkedTxn": [
+          {
+            "TxnId": "7256",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9346",
+    "TxnDate": "2026-06-02",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 7544,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7544,
+        "LinkedTxn": [
+          {
+            "TxnId": "7257",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9347",
+    "TxnDate": "2026-06-02",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2516,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2516,
+        "LinkedTxn": [
+          {
+            "TxnId": "7258",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9348",
+    "TxnDate": "2026-06-04",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7670,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7670,
+        "LinkedTxn": [
+          {
+            "TxnId": "7259",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9349",
+    "TxnDate": "2026-06-06",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 4232,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4232,
+        "LinkedTxn": [
+          {
+            "TxnId": "7260",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9350",
+    "TxnDate": "2026-06-09",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 7544,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7544,
+        "LinkedTxn": [
+          {
+            "TxnId": "7261",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9351",
+    "TxnDate": "2026-06-09",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7080,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7080,
+        "LinkedTxn": [
+          {
+            "TxnId": "7262",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9352",
+    "TxnDate": "2026-06-11",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7820,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7820,
+        "LinkedTxn": [
+          {
+            "TxnId": "7263",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9353",
+    "TxnDate": "2026-06-13",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 10764,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 10764,
+        "LinkedTxn": [
+          {
+            "TxnId": "7264",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9354",
+    "TxnDate": "2026-06-16",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7265",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9355",
+    "TxnDate": "2026-06-16",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7544,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7544,
+        "LinkedTxn": [
+          {
+            "TxnId": "7266",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9356",
+    "TxnDate": "2026-06-18",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 9672,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9672,
+        "LinkedTxn": [
+          {
+            "TxnId": "7267",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9357",
+    "TxnDate": "2026-06-20",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 1530,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1530,
+        "LinkedTxn": [
+          {
+            "TxnId": "7268",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9358",
+    "TxnDate": "2026-06-23",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 4968,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4968,
+        "LinkedTxn": [
+          {
+            "TxnId": "7269",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9359",
+    "TxnDate": "2026-06-23",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8268,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8268,
+        "LinkedTxn": [
+          {
+            "TxnId": "7270",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9360",
+    "TxnDate": "2026-06-25",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 1496,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1496,
+        "LinkedTxn": [
+          {
+            "TxnId": "7271",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9361",
+    "TxnDate": "2026-06-27",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 9676,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9676,
+        "LinkedTxn": [
+          {
+            "TxnId": "7272",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9362",
+    "TxnDate": "2026-06-30",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 4968,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4968,
+        "LinkedTxn": [
+          {
+            "TxnId": "7273",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9363",
+    "TxnDate": "2026-06-30",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 1598,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1598,
+        "LinkedTxn": [
+          {
+            "TxnId": "7274",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9364",
+    "TxnDate": "2026-07-02",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 10030,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 10030,
+        "LinkedTxn": [
+          {
+            "TxnId": "7275",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9365",
+    "TxnDate": "2026-07-04",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 4324,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4324,
+        "LinkedTxn": [
+          {
+            "TxnId": "7276",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9366",
+    "TxnDate": "2026-07-07",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7277",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9367",
+    "TxnDate": "2026-07-07",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7906,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7906,
+        "LinkedTxn": [
+          {
+            "TxnId": "7278",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9368",
+    "TxnDate": "2026-07-09",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5060,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5060,
+        "LinkedTxn": [
+          {
+            "TxnId": "7279",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9369",
+    "TxnDate": "2026-07-11",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 9048,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9048,
+        "LinkedTxn": [
+          {
+            "TxnId": "7280",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9370",
+    "TxnDate": "2026-07-14",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7281",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9371",
+    "TxnDate": "2026-07-14",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5520,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5520,
+        "LinkedTxn": [
+          {
+            "TxnId": "7282",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9372",
+    "TxnDate": "2026-07-16",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 11388,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 11388,
+        "LinkedTxn": [
+          {
+            "TxnId": "7283",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9373",
+    "TxnDate": "2026-07-18",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2516,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2516,
+        "LinkedTxn": [
+          {
+            "TxnId": "7284",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9374",
+    "TxnDate": "2026-07-21",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7285",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9375",
+    "TxnDate": "2026-07-21",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 6864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 6864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7286",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9376",
+    "TxnDate": "2026-07-23",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 1802,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 1802,
+        "LinkedTxn": [
+          {
+            "TxnId": "7287",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9377",
+    "TxnDate": "2026-07-25",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8024,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8024,
+        "LinkedTxn": [
+          {
+            "TxnId": "7288",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9378",
+    "TxnDate": "2026-07-28",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7289",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9379",
+    "TxnDate": "2026-07-28",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2448,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2448,
+        "LinkedTxn": [
+          {
+            "TxnId": "7290",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9380",
+    "TxnDate": "2026-07-30",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8850,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8850,
+        "LinkedTxn": [
+          {
+            "TxnId": "7291",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9381",
+    "TxnDate": "2026-08-01",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 4048,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4048,
+        "LinkedTxn": [
+          {
+            "TxnId": "7292",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9382",
+    "TxnDate": "2026-08-04",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7293",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9383",
+    "TxnDate": "2026-08-04",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5900,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5900,
+        "LinkedTxn": [
+          {
+            "TxnId": "7294",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9384",
+    "TxnDate": "2026-08-06",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 5888,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 5888,
+        "LinkedTxn": [
+          {
+            "TxnId": "7295",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9385",
+    "TxnDate": "2026-08-08",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 10140,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 10140,
+        "LinkedTxn": [
+          {
+            "TxnId": "7296",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9386",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 3864,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 3864,
+        "LinkedTxn": [
+          {
+            "TxnId": "7297",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9387",
+    "TxnDate": "2026-08-11",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 8260,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 8260,
+        "LinkedTxn": [
+          {
+            "TxnId": "7298",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9388",
+    "TxnDate": "2026-08-13",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 9984,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 9984,
+        "LinkedTxn": [
+          {
+            "TxnId": "7299",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9389",
+    "TxnDate": "2026-08-15",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 7820,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7820,
+        "LinkedTxn": [
+          {
+            "TxnId": "7300",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9390",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "234",
+      "name": "WanderCart"
+    },
+    "TotalAmt": 7360,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 7360,
+        "LinkedTxn": [
+          {
+            "TxnId": "7301",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9391",
+    "TxnDate": "2026-04-29",
+    "CustomerRef": {
+      "value": "235",
+      "name": "Jay Whitt"
+    },
+    "TotalAmt": 92,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 92,
+        "LinkedTxn": [
+          {
+            "TxnId": "7302",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9392",
+    "TxnDate": "2026-05-08",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Esther Kraus"
+    },
+    "TotalAmt": 312,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 312,
+        "LinkedTxn": [
+          {
+            "TxnId": "7303",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9393",
+    "TxnDate": "2026-05-17",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Evan Neves"
+    },
+    "TotalAmt": 34,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 34,
+        "LinkedTxn": [
+          {
+            "TxnId": "7304",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9394",
+    "TxnDate": "2026-05-26",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Siobhan Cass"
+    },
+    "TotalAmt": 118,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 118,
+        "LinkedTxn": [
+          {
+            "TxnId": "7305",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9395",
+    "TxnDate": "2026-06-04",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Kali Dey"
+    },
+    "TotalAmt": 184,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 184,
+        "LinkedTxn": [
+          {
+            "TxnId": "7306",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9396",
+    "TxnDate": "2026-06-13",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Connie Burns"
+    },
+    "TotalAmt": 156,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 156,
+        "LinkedTxn": [
+          {
+            "TxnId": "7307",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9397",
+    "TxnDate": "2026-06-22",
+    "CustomerRef": {
+      "value": "241",
+      "name": "Maks Penner"
+    },
+    "TotalAmt": 34,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 34,
+        "LinkedTxn": [
+          {
+            "TxnId": "7308",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9398",
+    "TxnDate": "2026-07-01",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Andres Paz"
+    },
+    "TotalAmt": 236,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 236,
+        "LinkedTxn": [
+          {
+            "TxnId": "7309",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9399",
+    "TxnDate": "2026-07-10",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Maryam Hussein"
+    },
+    "TotalAmt": 92,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 92,
+        "LinkedTxn": [
+          {
+            "TxnId": "7310",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9400",
+    "TxnDate": "2026-07-19",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Kai Walsh"
+    },
+    "TotalAmt": 156,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 156,
+        "LinkedTxn": [
+          {
+            "TxnId": "7311",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9401",
+    "TxnDate": "2026-07-28",
+    "CustomerRef": {
+      "value": "245",
+      "name": "Perry Li"
+    },
+    "TotalAmt": 68,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 68,
+        "LinkedTxn": [
+          {
+            "TxnId": "7312",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9402",
+    "TxnDate": "2026-08-06",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Lara King"
+    },
+    "TotalAmt": 118,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 118,
+        "LinkedTxn": [
+          {
+            "TxnId": "7313",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9403",
+    "TxnDate": "2026-08-18",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 4692,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 4692,
+        "LinkedTxn": [
+          {
+            "TxnId": "7314",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": "9404",
+    "TxnDate": "2026-08-19",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Web Store Clearing"
+    },
+    "TotalAmt": 2992,
+    "UnappliedAmt": 0,
+    "Line": [
+      {
+        "Amount": 2992,
+        "LinkedTxn": [
+          {
+            "TxnId": "7315",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ]
+  }
+]

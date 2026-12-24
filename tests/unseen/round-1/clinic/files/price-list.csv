@@ -1,0 +1,12 @@
+code,label,USD,per,from,through,desk note
+EX,Dental exam,126,visit,2026-01-01,2026-12-31,
+EV,Physio evaluation,184,visit,2026-01-01,2026-12-31,can add screen if signed
+SC,Movement screen,42,screen,2026-01-01,2026-12-31,
+PT,Physio visit,120,visit,2026-01-01,2026-12-31,
+MP,Cove physio visit,96,visit,2026-01-01,2026-12-31,active plans
+CL,Cleaning,96,visit,2026-01-01,2026-12-31,
+MC,Cove cleaning,0,first per term,2026-01-01,2026-12-31,
+MB,Cove annual plan,348,year,2026-01-01,2026-12-31,
+WS-A,Office movement workshop,150,60 minutes,2026-01-01,2026-07-31,local only
+SET,Local setup,75,site per day,2026-01-01,2026-12-31,workshops required
+WS-B,Office movement workshop,130,30 minutes,2026-08-01,2026-12-31,whole blocks only

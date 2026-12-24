@@ -1,0 +1,15 @@
+Item,Unit,Price,Valid from,Valid to,Notes
+Companion care - weekday (Mon-Fri),hour,34.00,2025-01-01,2026-12-31,old rate
+Companion care - weekend (Sat-Sun),hour,37.00,2025-01-01,2026-12-31,old rate
+Companion care - holiday,hour,51.00,2025-01-01,2026-12-31,old rate
+Companion care - weekday (Mon-Fri),hour,36.00,2027-01-01,,
+Companion care - weekend (Sat-Sun),hour,39.00,2027-01-01,,
+Companion care - holiday,hour,54.00,2027-01-01,,"New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving, Christmas Day ONLY"
+Minimum visit,visit,3 hrs,2025-01-01,,shorter visits are billed as 3 hours at that day's rate
+Start-of-service fee (new private clients),one-time,150.00,2025-01-01,,"home visit, care plan, caregiver intro. on first invoice"
+NEW CLIENT WINTER SPECIAL - start fee waived,one-time,0.00,2026-11-01,2027-01-31,only for clients who came from the senior center flyer
+Errands / shopping in caregiver's car,mile,0.70,2027-01-01,,added to next invoice at cost
+Overnight (10pm-8am),night,280.00,2024-01-01,2025-06-30,DISCONTINUED
+Raritan Valley Respite Program,hour,31.50,2025-04-01,,per provider agreement Schedule A
+Crossroads Care Management,hour,33.00,2026-01-01,,authorizations in 15 min units
+Lantern Care Navigators,hour,32.00,2026-01-01,,

@@ -1,0 +1,105 @@
+RARITAN VALLEY RESPITE PROGRAM
+PROVIDER SERVICES AGREEMENT
+
+Agreement No. RVRP-PSA-2025-014
+
+This Provider Services Agreement ("Agreement") is entered into as of March 17, 2025, by and between Raritan Valley Respite Program, a New Jersey nonprofit corporation, 200 Grove Street, Somerville, NJ 08876 (the "Program"), and Bluestem Home Care LLC, 41 Division Street, Suite 2B, Somerville, NJ 08876 (the "Provider").
+
+1. PURPOSE
+
+1.1 The Program arranges in-home respite and companion services for older adults and their family caregivers ("Participants") in Somerset and Hunterdon Counties. The Provider furnishes non-medical companion services to Participants referred by the Program under the terms below.
+
+1.2 Nothing in this Agreement obligates the Program to refer any minimum number of Participants or hours to the Provider.
+
+2. TERM AND RENEWAL
+
+2.1 Term. This Agreement takes effect April 1, 2025 and continues through March 31, 2026 (the "Initial Term").
+
+2.2 Automatic renewal. At the end of the Initial Term and each renewal term, this Agreement renews automatically for a further twelve (12) month term running April 1 through March 31, unless terminated under Section 9.
+
+2.3 Rates on renewal. The rates in Schedule A remain in effect for each renewal term unless the Provider submits a written rate adjustment request to the Program's Provider Relations office no later than forty-five (45) calendar days before the end of the then-current term. Requests may be sent by email to Provider Relations. A request received after that date will be considered only for the following renewal term. The Program will respond to a timely request before the start of the new term.
+
+2.4 The Program may adjust rates on renewal on thirty (30) days' written notice where its own state funding changes.
+
+3. SERVICES AND AUTHORIZATIONS
+
+3.1 Services. Companion services include supervision for safety, conversation and social activity, light meal preparation, light housekeeping related to the Participant, errands and accompanying the Participant on outings. The Provider shall not perform any hands-on medical or nursing task.
+
+3.2 Authorizations. For each Participant the Program issues a written service authorization stating the Participant code, the maximum weekly hours, and the effective date. Authorizations are issued in hours unless stated otherwise.
+
+3.3 Hours above authorization. The Program pays only for hours delivered within the authorization in effect for the week (Monday through Sunday) in which the service is delivered. Any additional hours, days or visits require a new or amended written authorization from the Program before the service is delivered. Requests from a Participant or family member do not amend an authorization. Hours delivered without prior authorization are not payable by the Program and may not be billed to the Participant or family unless the family has agreed in writing, in advance, to pay privately at the Provider's private rate.
+
+3.4 Caregiver continuity. The Provider will make reasonable efforts to assign a consistent caregiver to each Participant and will notify the Program of any permanent caregiver change within five (5) business days.
+
+4. BILLING AND PAYMENT
+
+4.1 The Provider invoices the Program monthly, in arrears, no later than the fifth (5th) business day of the following month. Each invoice lists, per Participant code, the total hours delivered and the Schedule A rate.
+
+4.2 The Program pays undisputed invoices within thirty (30) days of receipt by ACH to the Provider's account on file.
+
+4.3 The Program may audit visit records against invoices. Overpayments identified in an audit will be offset against later payments.
+
+5. CALL-OUTS AND MISSED VISITS
+
+5.1 If a scheduled visit cannot be staffed, the Provider will notify the Program and the family before 9:00 a.m. on the day of the visit, or as soon as known.
+
+5.2 Missed visits are not billed. Partial visits are billed only for the time actually delivered.
+
+6. RECORDS
+
+6.1 The Provider keeps electronic visit records showing the caregiver, Participant code, date, clock-in and clock-out time for each visit, and retains them for six (6) years.
+
+6.2 Participant information is used only to deliver services under this Agreement and is not shared, published or used in marketing in any form.
+
+7. ANNUAL COMPLIANCE DOCUMENTS
+
+7.1 Each year, by the date the Program announces to providers in writing (normally in February), the Provider shall upload to the Program's provider portal:
+(a) the Program's annual provider attestation, signed by the Provider's owner or administrator; and
+(b) a current certificate of insurance showing the coverage required by Section 8 and naming "Raritan Valley Respite Program" as certificate holder.
+
+7.2 If either document is missing after the announced date, the Program will pause new referrals to the Provider until both are received. Existing Participants are not affected by a pause.
+
+8. INSURANCE
+
+8.1 The Provider maintains, at its own cost: general liability insurance of at least $1,000,000 per occurrence and $2,000,000 aggregate; workers' compensation insurance as required by New Jersey law; and an employee dishonesty (crime) bond of at least $25,000.
+
+8.2 The Provider notifies the Program within ten (10) days of any cancellation or material change in coverage.
+
+9. TERMINATION
+
+9.1 Either party may terminate this Agreement without cause on sixty (60) days' written notice.
+
+9.2 Either party may terminate immediately for a material breach not cured within ten (10) days of written notice.
+
+9.3 On termination the Provider will cooperate in transferring Participants to another provider without interruption of service.
+
+10. EMPLOYEES
+
+10.1 All caregivers are employees of the Provider. The Provider is responsible for wages, overtime, payroll taxes and background checks. The Provider confirms each caregiver has passed a criminal background check before the first visit.
+
+11. NON-SOLICITATION
+
+11.1 During the term and for twelve (12) months after, the Provider will not offer private services directly to a Participant referred by the Program, except as allowed in Section 3.3.
+
+12. GENERAL
+
+12.1 Notices under Sections 2 and 9 must be in writing and sent to: Program - Provider Relations, Raritan Valley Respite Program, 200 Grove Street, Somerville, NJ 08876, providers@rvrp.example; Provider - Renata Kowalczyk, Owner, at the address above, renata@bluestemcare.example.
+
+12.2 This Agreement is governed by the laws of the State of New Jersey. It is the entire agreement between the parties and may be amended only in writing signed by both parties.
+
+
+SCHEDULE A - RATES (effective April 1, 2025)
+
+Service                                   Unit    Rate
+Companion / respite care, any day         hour    $31.50
+Holiday visits                            hour    $31.50 (no holiday premium)
+Mileage                                   -       not reimbursed
+
+
+SIGNATURES
+
+Raritan Valley Respite Program                    Bluestem Home Care LLC
+
+By: ___Joan Whitfield_______________              By: ___Renata Kowalczyk______________
+Joan Whitfield, Executive Director                Renata Kowalczyk, Owner
+Date: 3/17/2025                                   Date: 3/17/2025

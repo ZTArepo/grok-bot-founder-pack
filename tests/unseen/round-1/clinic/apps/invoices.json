@@ -1,0 +1,3549 @@
+[
+  {
+    "Id": "9101",
+    "DocNumber": "HC7301",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TxnDate": "2026-04-24",
+    "DueDate": "2026-05-24",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "vic.wade@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9102",
+    "DocNumber": "HC7302",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TxnDate": "2026-04-27",
+    "DueDate": "2026-05-27",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pia.yu@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9103",
+    "DocNumber": "HC7303",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TxnDate": "2026-04-27",
+    "DueDate": "2026-05-27",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gwen.fox@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9104",
+    "DocNumber": "HC7304",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TxnDate": "2026-04-28",
+    "DueDate": "2026-05-28",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "liv.patel@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9105",
+    "DocNumber": "HC7305",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TxnDate": "2026-04-29",
+    "DueDate": "2026-05-29",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "faye.polk@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9106",
+    "DocNumber": "HC7306",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TxnDate": "2026-04-30",
+    "DueDate": "2026-05-30",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sara.holt@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9107",
+    "DocNumber": "HC7307",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Jonas Lee"
+    },
+    "TxnDate": "2026-05-04",
+    "DueDate": "2026-06-03",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jonas.lee@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9108",
+    "DocNumber": "HC7308",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TxnDate": "2026-05-04",
+    "DueDate": "2026-06-03",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rita.dunn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9109",
+    "DocNumber": "HC7309",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TxnDate": "2026-05-04",
+    "DueDate": "2026-06-03",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "anil.ray@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9110",
+    "DocNumber": "HC7310",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Rory King"
+    },
+    "TxnDate": "2026-05-06",
+    "DueDate": "2026-06-05",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rory.king@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9111",
+    "DocNumber": "HC7311",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Alex Marin"
+    },
+    "TxnDate": "2026-05-07",
+    "DueDate": "2026-06-06",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "alex.marin.l@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9112",
+    "DocNumber": "HC7312",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TxnDate": "2026-05-08",
+    "DueDate": "2026-06-07",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "mari.grove@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9113",
+    "DocNumber": "HC7313",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TxnDate": "2026-05-11",
+    "DueDate": "2026-06-10",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kit.wood@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9114",
+    "DocNumber": "HC7314",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TxnDate": "2026-05-11",
+    "DueDate": "2026-06-10",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "may.irwin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9115",
+    "DocNumber": "HC7315",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TxnDate": "2026-05-12",
+    "DueDate": "2026-06-11",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "galen.ho@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9116",
+    "DocNumber": "HC7316",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TxnDate": "2026-05-14",
+    "DueDate": "2026-06-13",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jada.giles@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9117",
+    "DocNumber": "HC7317",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Dena Ames"
+    },
+    "TxnDate": "2026-05-15",
+    "DueDate": "2026-06-14",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "dena.ames@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9118",
+    "DocNumber": "HC7318",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Alex Marin"
+    },
+    "TxnDate": "2026-05-18",
+    "DueDate": "2026-06-17",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "alex.marin.d@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9119",
+    "DocNumber": "HC7319",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TxnDate": "2026-05-18",
+    "DueDate": "2026-06-17",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "dean.bell@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9120",
+    "DocNumber": "HC7320",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TxnDate": "2026-05-19",
+    "DueDate": "2026-06-18",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "cora.kline@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9121",
+    "DocNumber": "HC7321",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TxnDate": "2026-05-20",
+    "DueDate": "2026-06-19",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "paula.jose@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9122",
+    "DocNumber": "HC7322",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Sylvie Frost"
+    },
+    "TxnDate": "2026-05-22",
+    "DueDate": "2026-06-21",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sylvie.frost@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9123",
+    "DocNumber": "HC7323",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TxnDate": "2026-05-25",
+    "DueDate": "2026-06-24",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jose.pond@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9124",
+    "DocNumber": "HC7324",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Arlo Day"
+    },
+    "TxnDate": "2026-05-25",
+    "DueDate": "2026-06-24",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "arlo.day@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9125",
+    "DocNumber": "HC7325",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TxnDate": "2026-05-26",
+    "DueDate": "2026-06-25",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gino.lin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9126",
+    "DocNumber": "HC7326",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TxnDate": "2026-05-27",
+    "DueDate": "2026-06-26",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "adela.nix@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9127",
+    "DocNumber": "HC7327",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TxnDate": "2026-05-28",
+    "DueDate": "2026-06-27",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rafi.luz@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9128",
+    "DocNumber": "HC7328",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TxnDate": "2026-06-01",
+    "DueDate": "2026-07-01",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "nico.winn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9129",
+    "DocNumber": "HC7329",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TxnDate": "2026-06-01",
+    "DueDate": "2026-07-01",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "enzo.carr@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9130",
+    "DocNumber": "HC7330",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Bess Wong"
+    },
+    "TxnDate": "2026-06-01",
+    "DueDate": "2026-07-01",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "bess.wong@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9131",
+    "DocNumber": "HC7331",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Grace Yeo"
+    },
+    "TxnDate": "2026-06-03",
+    "DueDate": "2026-07-03",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "grace.yeo@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9132",
+    "DocNumber": "HC7332",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TxnDate": "2026-06-04",
+    "DueDate": "2026-07-04",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "tori.watts@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9133",
+    "DocNumber": "HC7333",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TxnDate": "2026-06-05",
+    "DueDate": "2026-07-05",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "marlon.lowe@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9134",
+    "DocNumber": "HC7334",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TxnDate": "2026-06-08",
+    "DueDate": "2026-07-08",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "india.song@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9135",
+    "DocNumber": "HC7335",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Hugo Ellis"
+    },
+    "TxnDate": "2026-06-08",
+    "DueDate": "2026-07-08",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "hugo.ellis@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9136",
+    "DocNumber": "HC7336",
+    "CustomerRef": {
+      "value": "209",
+      "name": "Tessa Bush"
+    },
+    "TxnDate": "2026-06-09",
+    "DueDate": "2026-07-09",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "tessa.bush@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9137",
+    "DocNumber": "HC7337",
+    "CustomerRef": {
+      "value": "222",
+      "name": "Kari Moss"
+    },
+    "TxnDate": "2026-06-11",
+    "DueDate": "2026-07-11",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kari.moss@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9138",
+    "DocNumber": "HC7338",
+    "CustomerRef": {
+      "value": "235",
+      "name": "Sky Klein"
+    },
+    "TxnDate": "2026-06-12",
+    "DueDate": "2026-07-12",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sky.klein@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9139",
+    "DocNumber": "HC7339",
+    "CustomerRef": {
+      "value": "202",
+      "name": "Bram Finch"
+    },
+    "TxnDate": "2026-06-15",
+    "DueDate": "2026-07-15",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "bram.finch@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9140",
+    "DocNumber": "HC7340",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Samira Kay"
+    },
+    "TxnDate": "2026-06-15",
+    "DueDate": "2026-07-15",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "samira.kay@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9141",
+    "DocNumber": "HC7341",
+    "CustomerRef": {
+      "value": "228",
+      "name": "Don Pike"
+    },
+    "TxnDate": "2026-06-16",
+    "DueDate": "2026-07-16",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "don.pike@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9142",
+    "DocNumber": "HC7342",
+    "CustomerRef": {
+      "value": "241",
+      "name": "Liana Sun"
+    },
+    "TxnDate": "2026-06-17",
+    "DueDate": "2026-07-17",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "liana.sun@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9143",
+    "DocNumber": "HC7343",
+    "CustomerRef": {
+      "value": "208",
+      "name": "Oren Clay"
+    },
+    "TxnDate": "2026-06-19",
+    "DueDate": "2026-07-19",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "oren.clay@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9144",
+    "DocNumber": "HC7344",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Will Grant"
+    },
+    "TxnDate": "2026-06-22",
+    "DueDate": "2026-07-22",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "will.grant@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9145",
+    "DocNumber": "HC7345",
+    "CustomerRef": {
+      "value": "234",
+      "name": "Mac York"
+    },
+    "TxnDate": "2026-06-22",
+    "DueDate": "2026-07-22",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "mac.york@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9146",
+    "DocNumber": "HC7346",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Inez West"
+    },
+    "TxnDate": "2026-06-23",
+    "DueDate": "2026-07-23",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "inez.west@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9147",
+    "DocNumber": "HC7347",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TxnDate": "2026-06-24",
+    "DueDate": "2026-07-24",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "vic.wade@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9148",
+    "DocNumber": "HC7348",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TxnDate": "2026-06-25",
+    "DueDate": "2026-07-25",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pia.yu@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9149",
+    "DocNumber": "HC7349",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TxnDate": "2026-06-29",
+    "DueDate": "2026-07-29",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gwen.fox@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9150",
+    "DocNumber": "HC7350",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TxnDate": "2026-06-29",
+    "DueDate": "2026-07-29",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "liv.patel@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9151",
+    "DocNumber": "HC7351",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TxnDate": "2026-06-29",
+    "DueDate": "2026-07-29",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "faye.polk@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9152",
+    "DocNumber": "HC7352",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TxnDate": "2026-07-01",
+    "DueDate": "2026-07-31",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sara.holt@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9153",
+    "DocNumber": "HC7353",
+    "CustomerRef": {
+      "value": "246",
+      "name": "Jonas Lee"
+    },
+    "TxnDate": "2026-07-02",
+    "DueDate": "2026-08-01",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jonas.lee@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9154",
+    "DocNumber": "HC7354",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TxnDate": "2026-07-03",
+    "DueDate": "2026-08-02",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rita.dunn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9155",
+    "DocNumber": "HC7355",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TxnDate": "2026-07-06",
+    "DueDate": "2026-08-05",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "anil.ray@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9156",
+    "DocNumber": "HC7356",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Rory King"
+    },
+    "TxnDate": "2026-07-06",
+    "DueDate": "2026-08-05",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rory.king@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9157",
+    "DocNumber": "HC7357",
+    "CustomerRef": {
+      "value": "206",
+      "name": "Alex Marin"
+    },
+    "TxnDate": "2026-07-07",
+    "DueDate": "2026-08-06",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "alex.marin.l@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9158",
+    "DocNumber": "HC7358",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TxnDate": "2026-07-09",
+    "DueDate": "2026-08-08",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "mari.grove@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9159",
+    "DocNumber": "HC7359",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TxnDate": "2026-07-10",
+    "DueDate": "2026-08-09",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kit.wood@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9160",
+    "DocNumber": "HC7360",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TxnDate": "2026-07-13",
+    "DueDate": "2026-08-12",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "may.irwin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9161",
+    "DocNumber": "HC7361",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TxnDate": "2026-07-13",
+    "DueDate": "2026-08-12",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "galen.ho@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9162",
+    "DocNumber": "HC7362",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TxnDate": "2026-07-14",
+    "DueDate": "2026-08-13",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jada.giles@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9163",
+    "DocNumber": "HC7363",
+    "CustomerRef": {
+      "value": "238",
+      "name": "Dena Ames"
+    },
+    "TxnDate": "2026-07-15",
+    "DueDate": "2026-08-14",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "dena.ames@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9164",
+    "DocNumber": "HC7364",
+    "CustomerRef": {
+      "value": "205",
+      "name": "Alex Marin"
+    },
+    "TxnDate": "2026-07-17",
+    "DueDate": "2026-08-16",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "alex.marin.d@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9165",
+    "DocNumber": "HC7365",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TxnDate": "2026-07-20",
+    "DueDate": "2026-08-19",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "dean.bell@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9166",
+    "DocNumber": "HC7366",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TxnDate": "2026-07-20",
+    "DueDate": "2026-08-19",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "cora.kline@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9167",
+    "DocNumber": "HC7367",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TxnDate": "2026-07-21",
+    "DueDate": "2026-08-20",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "paula.jose@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9168",
+    "DocNumber": "HC7368",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Sylvie Frost"
+    },
+    "TxnDate": "2026-07-22",
+    "DueDate": "2026-08-21",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sylvie.frost@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9169",
+    "DocNumber": "HC7369",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TxnDate": "2026-07-23",
+    "DueDate": "2026-08-22",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jose.pond@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9170",
+    "DocNumber": "HC7370",
+    "CustomerRef": {
+      "value": "237",
+      "name": "Arlo Day"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-08-26",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "arlo.day@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9171",
+    "DocNumber": "HC7371",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-08-26",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gino.lin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9172",
+    "DocNumber": "HC7372",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TxnDate": "2026-07-27",
+    "DueDate": "2026-08-26",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "adela.nix@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9173",
+    "DocNumber": "HC7373",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TxnDate": "2026-07-29",
+    "DueDate": "2026-08-28",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rafi.luz@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9174",
+    "DocNumber": "HC7374",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TxnDate": "2026-07-30",
+    "DueDate": "2026-08-29",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "nico.winn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9175",
+    "DocNumber": "HC7375",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TxnDate": "2026-07-31",
+    "DueDate": "2026-08-30",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "enzo.carr@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9176",
+    "DocNumber": "HC7376",
+    "CustomerRef": {
+      "value": "223",
+      "name": "Bess Wong"
+    },
+    "TxnDate": "2026-08-03",
+    "DueDate": "2026-09-02",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "bess.wong@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9177",
+    "DocNumber": "HC7377",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Grace Yeo"
+    },
+    "TxnDate": "2026-08-03",
+    "DueDate": "2026-09-02",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "grace.yeo@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9178",
+    "DocNumber": "HC7378",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TxnDate": "2026-08-04",
+    "DueDate": "2026-09-03",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "tori.watts@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9179",
+    "DocNumber": "HC7379",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TxnDate": "2026-08-06",
+    "DueDate": "2026-09-05",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "marlon.lowe@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9180",
+    "DocNumber": "HC7380",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TxnDate": "2026-08-07",
+    "DueDate": "2026-09-06",
+    "TotalAmt": 42,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "india.song@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 42,
+        "Description": "Movement screen",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 42
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9181",
+    "DocNumber": "HC7381",
+    "CustomerRef": {
+      "value": "201",
+      "name": "Inez West"
+    },
+    "TxnDate": "2026-07-09",
+    "DueDate": "2026-08-08",
+    "TotalAmt": 184,
+    "Balance": 184,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "inez.west@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "Sun Palm only / SP711"
+  },
+  {
+    "Id": "9182",
+    "DocNumber": "HC7382",
+    "CustomerRef": {
+      "value": "202",
+      "name": "Bram Finch"
+    },
+    "TxnDate": "2026-07-10",
+    "DueDate": "2026-08-09",
+    "TotalAmt": 126,
+    "Balance": 126,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "bram.finch@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "Sun Palm only / SP712"
+  },
+  {
+    "Id": "9183",
+    "DocNumber": "HC7383",
+    "CustomerRef": {
+      "value": "203",
+      "name": "Tori Watts"
+    },
+    "TxnDate": "2026-07-11",
+    "DueDate": "2026-08-10",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "tori.watts@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "Sun Palm only / SP713"
+  },
+  {
+    "Id": "9184",
+    "DocNumber": "HC7384",
+    "CustomerRef": {
+      "value": "204",
+      "name": "Gino Lin"
+    },
+    "TxnDate": "2026-07-01",
+    "DueDate": "2026-07-31",
+    "TotalAmt": 184,
+    "Balance": 61,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gino.lin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "Sun Palm only / SP701"
+  },
+  {
+    "Id": "9185",
+    "DocNumber": "HC7385",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TxnDate": "2026-07-13",
+    "DueDate": "2026-08-12",
+    "TotalAmt": 348,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "liv.patel@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 348,
+        "Description": "Cove annual plan",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 348
+        }
+      }
+    ],
+    "PrivateNote": "Plan CV-L7 effective July 14 2026"
+  },
+  {
+    "Id": "9186",
+    "DocNumber": "HC7386",
+    "CustomerRef": {
+      "value": "207",
+      "name": "Liv Patel"
+    },
+    "TxnDate": "2026-07-13",
+    "DueDate": "2026-08-12",
+    "TotalAmt": 348,
+    "Balance": 348,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "liv.patel@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 348,
+        "Description": "Cove annual plan",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 348
+        }
+      }
+    ],
+    "PrivateNote": "Plan CV-L7 effective July 14 2026"
+  },
+  {
+    "Id": "9187",
+    "DocNumber": "HC7387",
+    "CustomerRef": {
+      "value": "208",
+      "name": "Oren Clay"
+    },
+    "TxnDate": "2026-07-12",
+    "DueDate": "2026-08-11",
+    "TotalAmt": 348,
+    "Balance": 348,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "oren.clay@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 348,
+        "Description": "Cove annual plan",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 348
+        }
+      }
+    ],
+    "PrivateNote": "Plan CV-O8 / July 13 2026"
+  },
+  {
+    "Id": "9188",
+    "DocNumber": "HC7388",
+    "CustomerRef": {
+      "value": "209",
+      "name": "Tessa Bush"
+    },
+    "TxnDate": "2026-07-08",
+    "DueDate": "2026-08-07",
+    "TotalAmt": 184,
+    "Balance": 184,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "tessa.bush@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "Self pay"
+  },
+  {
+    "Id": "9189",
+    "DocNumber": "HC7389",
+    "CustomerRef": {
+      "value": "210",
+      "name": "Enzo Carr"
+    },
+    "TxnDate": "2026-07-15",
+    "DueDate": "2026-08-14",
+    "TotalAmt": 120,
+    "Balance": 75,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "enzo.carr@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "Self pay"
+  },
+  {
+    "Id": "9190",
+    "DocNumber": "HC7390",
+    "CustomerRef": {
+      "value": "211",
+      "name": "Sylvie Frost"
+    },
+    "TxnDate": "2026-08-06",
+    "DueDate": "2026-09-05",
+    "TotalAmt": 126,
+    "Balance": 126,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sylvie.frost@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "Self pay"
+  },
+  {
+    "Id": "9191",
+    "DocNumber": "HC7391",
+    "CustomerRef": {
+      "value": "212",
+      "name": "Galen Ho"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "galen.ho@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V1"
+  },
+  {
+    "Id": "9192",
+    "DocNumber": "HC7392",
+    "CustomerRef": {
+      "value": "213",
+      "name": "Rita Dunn"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rita.dunn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V2 / Sun Palm ST50"
+  },
+  {
+    "Id": "9193",
+    "DocNumber": "HC7393",
+    "CustomerRef": {
+      "value": "214",
+      "name": "Vic Wade"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "vic.wade@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "V3 / Sun Palm ST50"
+  },
+  {
+    "Id": "9194",
+    "DocNumber": "HC7394",
+    "CustomerRef": {
+      "value": "215",
+      "name": "Samira Kay"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "samira.kay@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V4"
+  },
+  {
+    "Id": "9195",
+    "DocNumber": "HC7395",
+    "CustomerRef": {
+      "value": "216",
+      "name": "Marlon Lowe"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "marlon.lowe@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V5"
+  },
+  {
+    "Id": "9196",
+    "DocNumber": "HC7396",
+    "CustomerRef": {
+      "value": "217",
+      "name": "Adela Nix"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "adela.nix@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V6"
+  },
+  {
+    "Id": "9197",
+    "DocNumber": "HC7397",
+    "CustomerRef": {
+      "value": "218",
+      "name": "Dean Bell"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "dean.bell@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V7"
+  },
+  {
+    "Id": "9198",
+    "DocNumber": "HC7398",
+    "CustomerRef": {
+      "value": "219",
+      "name": "Mari Grove"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "mari.grove@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "V8"
+  },
+  {
+    "Id": "9199",
+    "DocNumber": "HC7399",
+    "CustomerRef": {
+      "value": "220",
+      "name": "Faye Polk"
+    },
+    "TxnDate": "2026-08-13",
+    "DueDate": "2026-09-12",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "faye.polk@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V9"
+  },
+  {
+    "Id": "9200",
+    "DocNumber": "HC7400",
+    "CustomerRef": {
+      "value": "221",
+      "name": "Will Grant"
+    },
+    "TxnDate": "2026-08-13",
+    "DueDate": "2026-09-12",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "will.grant@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V10"
+  },
+  {
+    "Id": "9203",
+    "DocNumber": "HC7403",
+    "CustomerRef": {
+      "value": "224",
+      "name": "Jose Pond"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jose.pond@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V13"
+  },
+  {
+    "Id": "9204",
+    "DocNumber": "HC7404",
+    "CustomerRef": {
+      "value": "225",
+      "name": "Jada Giles"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "jada.giles@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "V14"
+  },
+  {
+    "Id": "9205",
+    "DocNumber": "HC7405",
+    "CustomerRef": {
+      "value": "226",
+      "name": "Anil Ray"
+    },
+    "TxnDate": "2026-08-10",
+    "DueDate": "2026-09-09",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "anil.ray@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V15"
+  },
+  {
+    "Id": "9206",
+    "DocNumber": "HC7406",
+    "CustomerRef": {
+      "value": "227",
+      "name": "Pia Yu"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "pia.yu@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V16"
+  },
+  {
+    "Id": "9207",
+    "DocNumber": "HC7407",
+    "CustomerRef": {
+      "value": "228",
+      "name": "Don Pike"
+    },
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-09-10",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "don.pike@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V17"
+  },
+  {
+    "Id": "9208",
+    "DocNumber": "HC7408",
+    "CustomerRef": {
+      "value": "229",
+      "name": "India Song"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "india.song@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V18"
+  },
+  {
+    "Id": "9209",
+    "DocNumber": "HC7409",
+    "CustomerRef": {
+      "value": "230",
+      "name": "Rafi Luz"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "rafi.luz@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "V19"
+  },
+  {
+    "Id": "9210",
+    "DocNumber": "HC7410",
+    "CustomerRef": {
+      "value": "231",
+      "name": "Cora Kline"
+    },
+    "TxnDate": "2026-08-12",
+    "DueDate": "2026-09-11",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "cora.kline@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V20"
+  },
+  {
+    "Id": "9211",
+    "DocNumber": "HC7411",
+    "CustomerRef": {
+      "value": "232",
+      "name": "Kit Wood"
+    },
+    "TxnDate": "2026-08-13",
+    "DueDate": "2026-09-12",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "kit.wood@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V21"
+  },
+  {
+    "Id": "9212",
+    "DocNumber": "HC7412",
+    "CustomerRef": {
+      "value": "233",
+      "name": "Sara Holt"
+    },
+    "TxnDate": "2026-08-14",
+    "DueDate": "2026-09-13",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "sara.holt@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V22"
+  },
+  {
+    "Id": "9215",
+    "DocNumber": "HC7415",
+    "CustomerRef": {
+      "value": "236",
+      "name": "Grace Yeo"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-09-16",
+    "TotalAmt": 120,
+    "Balance": 120,
+    "EmailStatus": "NotSet",
+    "BillEmail": {
+      "Address": "grace.yeo@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V25"
+  },
+  {
+    "Id": "9218",
+    "DocNumber": "HC7418",
+    "CustomerRef": {
+      "value": "239",
+      "name": "Rory King"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-09-16",
+    "TotalAmt": 38,
+    "Balance": 38,
+    "EmailStatus": "NotSet",
+    "BillEmail": {
+      "Address": "rory.king@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 38,
+        "Description": "Late change",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 38
+        }
+      }
+    ],
+    "PrivateNote": "V28"
+  },
+  {
+    "Id": "9219",
+    "DocNumber": "HC7419",
+    "CustomerRef": {
+      "value": "240",
+      "name": "Gwen Fox"
+    },
+    "TxnDate": "2026-08-17",
+    "DueDate": "2026-09-16",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "gwen.fox@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V29"
+  },
+  {
+    "Id": "9221",
+    "DocNumber": "HC7421",
+    "CustomerRef": {
+      "value": "242",
+      "name": "Hugo Ellis"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-09-17",
+    "TotalAmt": 96,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "hugo.ellis@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 96,
+        "Description": "Cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 96
+        }
+      }
+    ],
+    "PrivateNote": "V31"
+  },
+  {
+    "Id": "9222",
+    "DocNumber": "HC7422",
+    "CustomerRef": {
+      "value": "243",
+      "name": "Nico Winn"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-09-17",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "nico.winn@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Physio visit",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "V32"
+  },
+  {
+    "Id": "9223",
+    "DocNumber": "HC7423",
+    "CustomerRef": {
+      "value": "244",
+      "name": "Paula Jose"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-09-17",
+    "TotalAmt": 126,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "paula.jose@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 126,
+        "Description": "Dental exam",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 126
+        }
+      }
+    ],
+    "PrivateNote": "V33"
+  },
+  {
+    "Id": "9224",
+    "DocNumber": "HC7424",
+    "CustomerRef": {
+      "value": "245",
+      "name": "May Irwin"
+    },
+    "TxnDate": "2026-08-18",
+    "DueDate": "2026-09-17",
+    "TotalAmt": 184,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "may.irwin@postbox.example"
+    },
+    "Line": [
+      {
+        "Amount": 184,
+        "Description": "Physio evaluation",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 184
+        }
+      }
+    ],
+    "PrivateNote": "V34"
+  }
+]

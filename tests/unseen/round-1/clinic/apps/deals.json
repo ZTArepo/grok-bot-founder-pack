@@ -1,0 +1,422 @@
+[
+  {
+    "id": "H501",
+    "properties": {
+      "dealname": "Alex Marin / Dunedin recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-08-20T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "205"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H502",
+    "properties": {
+      "dealname": "Alex Marin / Largo recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-08-21T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "206"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H503",
+    "properties": {
+      "dealname": "Citrus Row Books / Office sessions",
+      "amount": "930",
+      "dealstage": "contractsent",
+      "closedate": "2026-08-20T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "247"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H504",
+    "properties": {
+      "dealname": "Pinwheel Press / Office sessions",
+      "amount": "465",
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-08-21T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "248"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H505",
+    "properties": {
+      "dealname": "Pelican Loop Co-op / Team day",
+      "amount": "690",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-08-27T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "249"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H506",
+    "properties": {
+      "dealname": "Bay Stitch Guild / Office sessions",
+      "amount": "465",
+      "dealstage": "closedwon",
+      "closedate": "2026-08-12T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-12T18:50:00Z",
+      "customer_id": "250"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-12T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H507",
+    "properties": {
+      "dealname": "Sylvie Frost / Cove annual plan",
+      "amount": "348",
+      "dealstage": "contractsent",
+      "closedate": "2026-08-20T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "211"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H508",
+    "properties": {
+      "dealname": "Galen Ho / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-05T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-15T18:50:00Z",
+      "customer_id": "212"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-15T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H509",
+    "properties": {
+      "dealname": "Rita Dunn / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-08-29T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-16T18:50:00Z",
+      "customer_id": "213"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-16T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H510",
+    "properties": {
+      "dealname": "Vic Wade / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-07T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-07T18:50:00Z",
+      "customer_id": "214"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-07T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H511",
+    "properties": {
+      "dealname": "Samira Kay / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-08-31T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-08T18:50:00Z",
+      "customer_id": "215"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-08T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H512",
+    "properties": {
+      "dealname": "Marlon Lowe / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-09T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-09T18:50:00Z",
+      "customer_id": "216"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-09T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H513",
+    "properties": {
+      "dealname": "Adela Nix / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-02T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-10T18:50:00Z",
+      "customer_id": "217"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-10T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H514",
+    "properties": {
+      "dealname": "Dean Bell / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-11T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-11T18:50:00Z",
+      "customer_id": "218"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-11T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H515",
+    "properties": {
+      "dealname": "Mari Grove / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-04T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-12T18:50:00Z",
+      "customer_id": "219"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-12T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H516",
+    "properties": {
+      "dealname": "Faye Polk / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-13T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "220"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H517",
+    "properties": {
+      "dealname": "Will Grant / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-06T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-14T18:50:00Z",
+      "customer_id": "221"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-14T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H518",
+    "properties": {
+      "dealname": "Kari Moss / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-15T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-15T18:50:00Z",
+      "customer_id": "222"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-15T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H519",
+    "properties": {
+      "dealname": "Bess Wong / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-08T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-16T18:50:00Z",
+      "customer_id": "223"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-16T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H520",
+    "properties": {
+      "dealname": "Jose Pond / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-17T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-07T18:50:00Z",
+      "customer_id": "224"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-07T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H521",
+    "properties": {
+      "dealname": "Jada Giles / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-10T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-08T18:50:00Z",
+      "customer_id": "225"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-08T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H522",
+    "properties": {
+      "dealname": "Anil Ray / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-19T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-09T18:50:00Z",
+      "customer_id": "226"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-09T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H523",
+    "properties": {
+      "dealname": "Pia Yu / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-12T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-10T18:50:00Z",
+      "customer_id": "227"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-10T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H524",
+    "properties": {
+      "dealname": "Don Pike / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-21T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-11T18:50:00Z",
+      "customer_id": "228"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-11T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H525",
+    "properties": {
+      "dealname": "India Song / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-14T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-12T18:50:00Z",
+      "customer_id": "229"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-12T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H526",
+    "properties": {
+      "dealname": "Rafi Luz / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-23T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-13T18:50:00Z",
+      "customer_id": "230"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-13T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H527",
+    "properties": {
+      "dealname": "Cora Kline / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-16T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-14T18:50:00Z",
+      "customer_id": "231"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-14T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H528",
+    "properties": {
+      "dealname": "Kit Wood / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-25T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-15T18:50:00Z",
+      "customer_id": "232"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-15T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H529",
+    "properties": {
+      "dealname": "Sara Holt / Cove annual plan",
+      "amount": "348",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-18T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-16T18:50:00Z",
+      "customer_id": "233"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-16T18:50:00Z",
+    "archived": false
+  },
+  {
+    "id": "H530",
+    "properties": {
+      "dealname": "Mac York / Dental recall",
+      "amount": "126",
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-09-27T21:00:00Z",
+      "hs_lastmodifieddate": "2026-08-07T18:50:00Z",
+      "customer_id": "234"
+    },
+    "createdAt": "2026-07-20T14:25:00Z",
+    "updatedAt": "2026-08-07T18:50:00Z",
+    "archived": false
+  }
+]
