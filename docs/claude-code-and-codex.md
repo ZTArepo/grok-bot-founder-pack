@@ -2,7 +2,7 @@
 
 ## Let your Grok Bot team hand them work
 
-Tell your chief of staff: "Add Builder." Then tell Builder what you want built, or "Set up Claude Code".
+Tell your chief of staff: "Add the Builder helper." Then tell Builder what you want built, or "Set up Claude Code".
 
 - You need Claude Pro or ChatGPT Plus, or higher. One is enough.
 - Builder installs the official program on the bots' computer. **You** sign in, by taking over its screen from a computer or the phone app. Never paste a password or code into chat.
@@ -14,14 +14,14 @@ To undo it, tell Builder: "Sign out of Claude Code and Codex and remove them."
 
 ## Use the skills in Claude Code, without Grok Bot
 
-The skills work in Claude Code on your own computer. Two of the 22, `team-checkup` and `hand-off`, are only useful with Grok Bot. The code at the end pins the version we reviewed:
+The skills work in Claude Code on your own computer, and use whatever apps you've connected there. Two of the 17, `tune-up` and `hand-off`, are mostly for Grok Bot. The code at the end pins the version we reviewed:
 
 ```text
-/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#6b94545ebace26bfd2d729eb6671235cb1c91767
+/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#PINNED
 /plugin install founder-pack@zero-to-agent
 ```
 
-Check the address before you install. A plugin can run programs on your computer, and a copy under another name may not be ours. This one has no `hooks` folder. If you see one, stop.
+Check the address before you install. A plugin can run programs on your computer, and a copy under another name may not be ours. This one has no `hooks` folder. If you see one, stop. The `tools` folder holds three small programs the skills run: quotes, posts and reels.
 
 Then ask in plain words: "Who owes us money? The files are in this folder." Paste [RULES.md](../RULES.md) into your `CLAUDE.md` so the house rules apply too.
 
