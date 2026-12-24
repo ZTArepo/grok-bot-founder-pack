@@ -243,15 +243,15 @@ def line_taxes(line, entry, rates):
             "Ask the owner which listed taxes apply. Use each name once, or [] for none.")
     flag = key(entry.get("taxable", ""))
     listed = {k: number(entry[k].removesuffix("%"), k) for k in TAX_COLUMNS if entry.get(k)}
-    applied = any(rates[name] for name in names)
+    applied = {key(name): rates[name] for name in names}
+    for tax, rate in listed.items():
+        require(applied.get(tax, 0) == rate,
+                f"Ask the owner to check {tax.upper()} on {entry['item']}. It disagrees with the price list.")
     if flag or listed:
         taxable = flag in ("yes", "y", "true", "1", "taxable") if flag else any(listed.values())
         require(taxable or flag in ("", "no", "n", "false", "0", "exempt", "non taxable", "nontaxable"),
                 f"Ask the owner whether {entry['item']} is taxable or exempt.")
-        require(applied == taxable, f"{entry['item']} is {'taxable' if taxable else 'exempt'}. Ask the owner to check the taxes.")
-    for name, rate in rates.items():
-        require(key(name) not in listed or listed[key(name)] == (rate if name in names else 0),
-                f"Ask the owner to check {name} on {entry['item']}. It disagrees with the price list.")
+        require(any(applied.values()) == taxable, f"{entry['item']} is {'taxable' if taxable else 'exempt'}. Ask the owner to check the taxes.")
     return names
 
 
