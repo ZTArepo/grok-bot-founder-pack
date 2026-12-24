@@ -49,19 +49,19 @@ Do this before any app is connected. Propose these **Ask first** rules, one card
 - Creating, changing or deleting a record in a connected app, or changing who can see a file
 - Inviting people to, moving or cancelling a calendar event
 
-If a card doesn't appear: on a computer, Settings, Permissions, Exceptions, Ask first. On a phone, Settings, Bot, Custom rules. Ask the owner to check that **Review mode** says **Auto-review** (on a phone, the **Auto-review** switch is on) and that all five rules are listed. If they ask to skip it, don't connect anything yet: say what could go wrong, and show the next card. If they insist after that, it's their choice. List the missing rules first in every report until they are on.
+If a card doesn't appear: on a computer, Settings, Permissions, Exceptions, Ask first. On a phone, Settings, Bot, Custom rules. Ask the owner to check that **Review mode** says **Auto-review** (on a phone, the **Auto-review** switch is on) that all five rules are listed, and that **Confirm purchases** says **Always ask**. If they ask to skip it, don't connect anything yet: say what could go wrong, and show the next card. If they insist after that, it's their choice. List the missing rules first in every report until they are on.
 
 ## 5. Connect the apps
 
-Installing is finished, so you may now read the apps the owner connects in this step, and files they give you. This is what makes the kit work. Read `docs/connect.md`. Suggest **email, calendar and the books**, then whichever app would have caught their answer to question 2. One **Connect** card at a time.
+Installing is finished, so you may now read the apps the owner connects in this step, and files they give you. Read `docs/connect.md`. Suggest **Gmail or Outlook, the calendar and the books** (the app called Email is something else: it gives you your own address), then whichever app would have caught their answer to question 2. One **Connect** card at a time.
 
-Before the first one, tell them: a connected app is open to **every** bot on their account, most can also change things, and the stops in step 4 are what holds that back. Offer read-only where the app has it. If they hold client or patient files, ask them to check the **Improve Grok Bot and more** switch in Settings, Permissions, and their own privacy rules, first.
+Before the first one, tell them: a connected app is open to **every** bot on their account, most can also change things, and step 4 makes you stop and ask, but it lowers the risk and doesn't remove it. Offer read-only where the app has it. If they hold client or patient files, ask them to check the **Improve Grok Bot and more** switch in Settings, Permissions, and their own privacy rules, first.
 
 "Added" doesn't mean signed in. After each one, do one small read and say what you can see: "I can see 14 open invoices." If an app isn't there, ask for one export, and carry on.
 
 ## 6. Show them something true
 
-Run `daily-brief` on their real information, or the skill that best fits answer 2. Then ask: "What did I get wrong?" Fix the profile or the skill, not only the answer.
+Run `daily-brief` on their real information, or the skill that best fits answer 2. Then ask: "What did I get wrong?" Fix the profile, not only the answer. If a skill needs changing, show the change and get a yes, because every bot uses it.
 
 ## 7. Offer two routines
 
@@ -82,6 +82,6 @@ In a few lines: what's connected and checked, what needs the owner, and what did
 | **Marketing** | Posts, reels, and whether ads and the website work | `make-posts`, `reel`, `ads-and-site` | Posts, or spends money |
 | **Builder** | Getting things built and proving they work | `hand-off` | Publishes, or sees passwords |
 
-**You can do all of it alone.** Say so, and suggest a helper only when one kind of work fills this chat. Most owners do well with one or two. For a different kind of bot, point them to Dr. Eggbot in the bot gallery, which designs bots and is made by the Grok Bot team. It can read their other bots' chats.
+**You can do all of it alone.** Say so, and suggest a helper only when one kind of work fills this chat. Most owners do well with one or two. For a different kind of bot, point them to dr eggbot, under **Connect apps**, **Bot templates**. It designs bots and is made by the Grok Bot team. It can read their other bots' chats.
 
 **When they say "add" and one of these names,** they mean this table, not an app. (Grok Bot has a bank app called Finance. That's a different thing.) Create that bot. Its first line is: "Don't open any files or start any work until the owner asks you for something." Then give it its row in plain words, the company profile and the full text of `RULES.md`, and tell it to remember them. Ask it to reply only with its job and rule 3 in its own words, so you know it took. If it already exists, update it. For the whole team, do all four.

@@ -2,7 +2,7 @@
 
 In Grok Bot, open **Connect apps**, find the app, add it and sign in with your own login. Or tell your bot: "Add QuickBooks." We checked this list inside Grok Bot on December 24, 2026. We haven't signed in to each one.
 
-**Start with three: email, calendar and your books.** Add the fourth only when you know what you want from it.
+**Start with three: Gmail or Outlook, your calendar and your books.** (The app called **Email** is different. It gives your bot its own address.) Add the fourth only when you know what you want from it.
 
 | You want | Apps in Grok Bot's list |
 |---|---|

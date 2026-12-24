@@ -12,4 +12,4 @@ Grok Bot can't answer your phone or send texts by itself. Your phone service doe
 
 **An AI that answers the call** is a separate paid add-on in most phone services. If you use one, it should say it's an assistant, say it's AI when asked, always offer a person, send emergencies to a real number, and book only open slots.
 
-**The rules, in short.** Before you text people in the US, your phone service will ask you to register, which can take time. If you record calls, tell people first and say why. Florida and California need everyone's agreement, and Canadian privacy rules need you to tell them the purpose. Don't let an AI voice call people who haven't agreed to it. Check with a lawyer for your area.
+**The rules, in short.** Before you text people in the US, your phone service will ask you to register, which can take time. If you record calls, tell people first and say why. About a dozen US states, including California and Florida, need everyone's agreement, and Canadian privacy rules need you to tell them the purpose. Don't let an AI voice call people who haven't agreed to it. Check with a lawyer for your area.
