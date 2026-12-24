@@ -11,6 +11,7 @@ REQUEST.json (percentages are out of 100, use both tax fields even for "Exempt" 
    "discount_percent":0, "deposit_percent":20, "valid_for_days":14, "notes":"Site visit included."}
 Use the row printed by lines (CSV line number or "Sheet name!4"). Use one currency per list,
 columns Item, Unit, Price and optionally Minimum and Valid until (YYYY-MM-DD or M/D/YYYY).
+Use literal cell values. Mark currency in text or the price heading (default $).
 Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local PNG or JPEG):
   {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png"}
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
@@ -51,7 +52,7 @@ def workbook(path):
                 cells = {}
                 for c in row.findall("{*}c"):
                     kind, value = c.get("t"), c.findtext("{*}v", "")
-                    if c.find("{*}f") is not None or kind == "e":
+                    if c.find("{*}f") is not None or kind in ("e", "b"):
                         value = "#Formula or error"
                     elif kind == "s":
                         value = strings[int(value)]
@@ -78,11 +79,15 @@ def rows(path):
 
 
 HEADERS = {
-    "item": "item|item name|name|item description|description|service|product|product name|work|task|service description|product service|item service|service item|product description|service name",
+    "item": ("item|item name|name|item description|description|service|product|product name|work|task|service description|"
+             "product service|item service|service item|product description|service name|product item|description of work"),
     "unit": "unit|units|uom|u m|unit of measure|measure|per|priced per|sold by|billing unit|billing basis|basis|u o m|sold per",
-    "price": "price|rate|unit price|list price|unit cost|cost|unit rate|sell price|selling price|price per unit|retail price|price unit|price each|price ea|sales price",
-    "minimum": "minimum|min|minimum charge|min charge|minimum fee|min fee|minimum price|minimum cost|min price|minimum bill|minimum amount",
-    "expiry": "valid until|valid thru|valid through|valid to|expires|expiry|expiry date|expiration|expiration date|expires on|good until|valid until date|end date"
+    "price": ("price|rate|unit price|list price|unit cost|cost|unit rate|sell price|selling price|price per unit|"
+              "retail price|price unit|price each|price ea|sales price|base price|rate per unit|per unit"),
+    "minimum": ("minimum|min|minimum charge|min charge|minimum fee|min fee|minimum price|minimum cost|"
+                "min price|minimum bill|minimum amount|min cost|min bill"),
+    "expiry": ("valid until|valid thru|valid through|valid to|expires|expiry|expiry date|expiration|expiration date|"
+               "expires on|good until|valid until date|end date|price expires|price valid until")
 }
 
 
@@ -95,7 +100,7 @@ def expiry(value, epoch):
         return ""
     if epoch and re.fullmatch(r"\d{1,6}(?:\.0+)?", value):
         return (epoch + timedelta(days=int(Decimal(value)))).isoformat()
-    for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%Y/%m/%d", "%d-%b-%Y", "%b %d, %Y", "%B %d, %Y"):
+    for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%Y/%m/%d", "%d-%b-%Y", "%b %d, %Y", "%B %d, %Y"):
         try:
             return datetime.strptime(value, fmt).date().isoformat()
         except ValueError:
@@ -109,7 +114,8 @@ def currency(text):
 
 
 def money(value):
-    match = re.fullmatch(r"(?i)(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€])?\s*((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value)
+    prefix = r"(?i)(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€])?\s*"
+    match = re.fullmatch(prefix + r"((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value)
     require(match, f"Ask the owner for a single clear price or minimum in place of {value!r}.")
     return match[1].replace(",", "")
 
@@ -117,16 +123,20 @@ def money(value):
 def prices(path):
     result, sheet, columns = {}, None, {}
     currencies = set()
+    aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
     for prefix, number, cells, epoch in rows(path):
         if sheet != prefix:
             sheet, columns = prefix, {}
-        names = {}
+        names, unclear = {}, []
         for col, text in cells.items():
             label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip()
-            for name, aliases in HEADERS.items():
-                if label in aliases.split("|"):
-                    names.setdefault(name, []).append(col)
+            label = re.sub(r" (yyyy mm dd|mm dd yyyy|before tax|pre tax)$", "", label)
+            if label in aliases:
+                names.setdefault(aliases[label], []).append(col)
+            elif re.search(r"\b(min|minimum|expir\w*|valid|until)\b", label):
+                unclear.append(text)
         if {"item", "price", "unit"} <= names.keys():
+            require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{number}. Use Minimum or Valid until.")
             require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{number}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
             currencies.add(currency(cells[columns["price"]]))
@@ -137,6 +147,7 @@ def prices(path):
         if not item:
             continue
         row = prefix + number
+        require(row not in result, f"Ask the owner to fix duplicate row {row}.")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
             require(unit and "#Formula or error" not in (item, unit), "Ask the owner for a plain item and unit.")
@@ -174,10 +185,14 @@ def unit(s):
     return name
 
 
-def number(value, label, limit=100):
-    require(re.fullmatch(r"\d+(?:\.\d+)?", str(value)) and Decimal(value) <= limit,
-            f"Ask the owner for {label} between 0 and {limit}.")
-    return Decimal(value)
+def number(value, label, percent=True):
+    require(re.fullmatch(r"\d+(?:\.\d+)?", str(value)), f"Ask the owner for {label} as a non-negative number.")
+    n = Decimal(value)
+    if percent:
+        require(n <= 100, f"Ask the owner for {label} between 0 and 100.")
+    else:
+        require(n > 0, f"Ask the owner for a positive {label}.")
+    return n
 
 
 def cents(amount):
@@ -207,7 +222,8 @@ def calculate(request, table, rules, issued):
                     "For an unpriced line give only item and ask: true.")
             lines.append(dict(row=None, item=line["item"], status="to be confirmed"))
             continue
-        require(set(line) == {"row", "qty", "unit"}, "Give only row, qty and unit. Prices come from the list.")
+        require(line.get("ask", False) is False and line.keys() - {"ask"} == {"row", "qty", "unit"},
+                "Give only row, qty and unit. Prices come from the list.")
         row = str(line["row"])
         entry = table.get(row)
         require(entry, f"Unknown row {row}. Ask the owner which price list row to use.")
@@ -216,8 +232,7 @@ def calculate(request, table, rules, issued):
                 f"Row {row} expired on {entry['expiry']}. Ask the owner for a current price.")
         require(isinstance(line["unit"], str) and unit(entry["unit"]) and unit(line["unit"]) == unit(entry["unit"]),
                 f"Row {row} is priced per {entry['unit']}. Ask the owner for the quantity in that unit.")
-        qty = number(line["qty"], f"the quantity on row {row}", 10**12)
-        require(qty > 0, f"Ask the owner for a positive quantity on row {row}.")
+        qty = number(line["qty"], f"quantity on row {row}", percent=False)
         total = cents(max(Decimal(entry["price"]) * qty, Decimal(entry["minimum"])))
         subtotal += total
         until = min(until, entry["expiry"] or until)
@@ -294,7 +309,7 @@ table {{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}}
 tr {{break-inside:avoid}} td,th {{padding:11px 6px;border-bottom:1px solid #d9e2e5;text-align:right}}
 th {{text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid {color}}}
 td:first-child,th:first-child {{text-align:left;padding-left:0}} td:last-child {{font-weight:bold}}
-td:not(:first-child) {{white-space:nowrap}}
+td:nth-last-child(-n+2):not(:first-child) {{white-space:nowrap}}
 .summary {{width:52%;margin:20px 0 24px auto}} .summary td {{padding:6px 0}}
 .total {{font-weight:bold;font-size:19px;color:{color};border-top:2px solid}}
 footer {{border-top:1px solid #bacbd0;padding-top:16px;white-space:pre-line;font-size:14px}}
@@ -337,7 +352,12 @@ def write(q, rules, folder, out):
 
 
 def read(path):
-    return json.loads(path.read_text(encoding="utf-8-sig"), parse_float=str)
+    def unique(pairs):
+        fields = dict(pairs)
+        require(len(fields) == len(pairs), f"Remove duplicate fields from {path}.")
+        return fields
+
+    return json.loads(path.read_text(encoding="utf-8-sig"), parse_float=str, object_pairs_hook=unique)
 
 
 def main(command, first, second):
