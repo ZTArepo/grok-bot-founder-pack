@@ -1,0 +1,16 @@
+<main class="post offer {{photo-class}}"><div class="main">
+  {{#photo}}<div class="photo"><img data-photo data-focus="{{focus}}" data-turn="{{turn}}" src="{{{photo}}}" alt=""></div>{{/photo}}
+  <div class="stack">
+    <section class="A pad col box hero">
+      {{#label}}<span class="label">{{label}}</span>{{/label}}
+      <h1 class="h headline" data-fit="17 7" data-field="headline">{{headline}}</h1>
+    </section>
+    {{#has-lower}}<section class="P row box lower">
+      <div class="col grow pad">
+        {{#detail}}<p class="body" data-fit="4.6 3.2" data-field="detail">{{detail}}</p>{{/detail}}
+        {{#until}}<p class="until" data-fit="3.4 2.8" data-field="until">{{L-until}} {{until}}</p>{{/until}}
+      </div>
+      {{#price}}<div class="price B pad col"><span class="h" data-fit="13 9" data-field="price">{{price}}</span></div>{{/price}}
+    </section>{{/has-lower}}
+  </div>
+</div>{{{footer}}}</main>

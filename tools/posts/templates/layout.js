@@ -1,0 +1,127 @@
+// Runs inside the page before the screenshot. Fixes photos, then sizes text so nothing overlaps or is cut off.
+// render.py calls layout() and gets back {notes, problems}. Any problem means the image is not saved.
+
+const U = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--u'));
+
+function stats(img, turn) {
+  // Draw upright (Chromium already applies the phone's rotation tag), turn if asked, and measure.
+  const k = Math.min(1, 2400 / Math.max(img.naturalWidth, img.naturalHeight));
+  const w = Math.round(img.naturalWidth * k), h = Math.round(img.naturalHeight * k);
+  const c = document.createElement('canvas');
+  [c.width, c.height] = turn % 180 ? [h, w] : [w, h];
+  const g = c.getContext('2d', {willReadFrequently: true});
+  g.translate(c.width / 2, c.height / 2); g.rotate(turn * Math.PI / 180); g.drawImage(img, -w / 2, -h / 2, w, h);
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const s = document.createElement('canvas'); s.width = 96; s.height = Math.max(1, Math.round(96 * c.height / c.width));
+  const sg = s.getContext('2d'); sg.drawImage(c, 0, 0, s.width, s.height);
+  const d = sg.getImageData(0, 0, s.width, s.height).data;
+  let sum = 0, n = 0, sx = 0, sy = 0, skin = 0;
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], gr = d[i + 1], b = d[i + 2], p = i / 4, x = p % s.width, y = Math.floor(p / s.width);
+    sum += (0.299 * r + 0.587 * gr + 0.114 * b) / 255; n++;
+    // A plain skin-tone test: where people's faces are likely to be, so the crop keeps them in.
+    const cb = 128 - 0.169 * r - 0.331 * gr + 0.5 * b, cr = 128 + 0.5 * r - 0.419 * gr - 0.081 * b;
+    if (cb > 77 && cb < 127 && cr > 137 && cr < 173 && r > 60 && r > b) { skin++; sx += x; sy += y; }
+  }
+  const face = skin > n * 0.01 ? [sx / skin / s.width, sy / skin / s.height] : null;
+  return {c, g, mean: sum / n, face};
+}
+
+async function photos(notes) {
+  const imgs = [...document.querySelectorAll('img[data-photo]')];
+  const all = imgs.map(img => ({img, ...stats(img, +img.dataset.turn || 0)}));
+  const pair = all.filter(p => p.img.dataset.group);
+  for (const p of all) {
+    // Before and after photos get the same correction, so the comparison stays honest.
+    const mean = p.img.dataset.group ? pair.reduce((a, q) => a + q.mean, 0) / pair.length : p.mean;
+    if (mean < 0.36) {
+      // Stretch levels first (the brightest 0.5% become white), then lift the mid-tones, so a dark photo gets brighter without going flat and grey.
+      const id = p.g.getImageData(0, 0, p.c.width, p.c.height), d = id.data, hist = new Array(256).fill(0);
+      for (let i = 0; i < d.length; i += 4) hist[Math.max(d[i], d[i + 1], d[i + 2])]++;
+      let top = 255, seen = 0;
+      while (top > 64 && (seen += hist[top]) < d.length / 4 * 0.005) top--;
+      const m = Math.min(0.9, mean * 255 / top), e = Math.log(0.45) / Math.log(m), lut = new Uint8ClampedArray(256);
+      for (let v = 0; v < 256; v++) lut[v] = 255 * Math.pow(Math.min(1, v / top), e);
+      for (let i = 0; i < d.length; i += 4) { d[i] = lut[d[i]]; d[i + 1] = lut[d[i + 1]]; d[i + 2] = lut[d[i + 2]]; }
+      p.g.putImageData(id, 0, 0);
+      notes.push(`a dark photo was brightened (average ${Math.round(mean * 100)}% to about 45%)`);
+    }
+    if (+p.img.dataset.turn) notes.push(`a photo was turned ${p.img.dataset.turn} degrees as asked`);
+    const f = (p.img.dataset.focus || 'auto').trim(), named = {top: [.5, 0], bottom: [.5, 1], left: [0, .5], right: [1, .5], center: [.5, .5]};
+    let at = named[f] || (/^[\d.]+\s*,\s*[\d.]+$/.test(f) ? f.split(',').map(Number) : null) || p.face || [.5, .4];
+    p.img.style.objectPosition = `${at[0] * 100}% ${at[1] * 100}%`;
+    p.img.src = p.c.toDataURL('image/jpeg', 0.92);
+    await p.img.decode();
+  }
+}
+
+function overflowing(items) {
+  const bad = new Set(), tol = 1;
+  for (const b of document.querySelectorAll('.box, .main'))
+    if (b.scrollHeight > b.clientHeight + tol || b.scrollWidth > b.clientWidth + tol) bad.add(b);
+  for (const {e} of items) if (e.scrollWidth > e.clientWidth + tol) bad.add(e);
+  // No two pieces of text may touch, and none may leave the image.
+  const rects = items.map(({e}) => e.getBoundingClientRect());
+  for (let i = 0; i < rects.length; i++) {
+    const r = rects[i];
+    if (r.left < -tol || r.top < -tol || r.right > innerWidth + tol || r.bottom > innerHeight + tol) bad.add(items[i].e);
+    for (let j = i + 1; j < rects.length; j++) {
+      const q = rects[j];
+      if (items[i].e.contains(items[j].e) || items[j].e.contains(items[i].e)) continue;
+      if (r.left < q.right - tol && q.left < r.right - tol && r.top < q.bottom - tol && q.top < r.bottom - tol) { bad.add(items[i].e); bad.add(items[j].e); }
+    }
+  }
+  return [...bad];
+}
+
+// A block that overflows is fixed by shrinking all the text it shares the post body with, so sizes stay in proportion.
+const area = b => b.matches('[data-fit]') ? b : (b.closest('.main') || b);
+
+function fit(problems) {
+  // Each piece of text starts at its largest size. While a block overflows, every text in it shrinks a little,
+  // together, so the hierarchy stays the same. Text already at its smallest readable size stops; if that is not
+  // enough the post fails with a plain message instead of overlapping or cutting off.
+  const u = U(), grow = parseFloat(getComputedStyle(document.body).getPropertyValue('--grow')) || 1;
+  const items = [...document.querySelectorAll('[data-fit]')].map(e => {
+    const [max, min] = e.dataset.fit.split(' ').map(Number);
+    return {e, min, v: max * grow};
+  });
+  const set = x => { x.e.style.fontSize = (x.v * u).toFixed(2) + 'px'; };
+  items.forEach(set);
+  for (let round = 0; round < 400; round++) {
+    const bad = overflowing(items);
+    if (!bad.length) return;
+    const can = items.filter(x => x.v > x.min + 1e-6 && bad.some(b => area(b).contains(x.e)));
+    if (!can.length) return explain(bad, items, problems);
+    for (const x of can) { x.v = Math.max(x.min, x.v * 0.98); set(x); }
+  }
+  explain(overflowing(items), items, problems);
+}
+
+function explain(bad, items, problems) {
+  const fields = new Map();
+  for (const b of bad) {
+    const inside = items.filter(x => area(b).contains(x.e));
+    for (const x of inside) {
+      const f = x.e.dataset.field, t = x.e.textContent.trim();
+      if (!f) continue;
+      const wide = x.e.scrollWidth > x.e.clientWidth + 1;
+      const word = t.split(/\s+/).sort((a, b) => b.length - a.length)[0];
+      fields.set(f, wide ? `'${f}': "${word}" is too wide for one line even at the smallest readable size`
+                         : `'${f}' (${(fields.get(f + '#') || 0) + t.length} characters)`);
+    }
+  }
+  const msg = [...fields.values()];
+  problems.push(msg.length ? `the text does not fit at the smallest readable size: ${msg.join(', ')}. ` +
+    'Shorten it, split it into two posts, or use a taller format (portrait or story).' : 'the layout does not fit.');
+}
+
+async function layout() {
+  const notes = [], problems = [];
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i => i.decode().catch(() => problems.push('an image could not be read'))));
+  if (problems.length) return {notes, problems};
+  await photos(notes);
+  fit(problems);
+  return {notes, problems};
+}
