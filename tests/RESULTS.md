@@ -41,6 +41,8 @@ In round two the graders disagreed: Neon preferred the kit 31 to 17, and Astra h
 
 You can still ask for the last two. The agent does them its own way, under the house rules.
 
+**Then we checked the finished kit** on companies it had already seen, so this is practice, not a blind result. With the hiring skill gone and one new house rule, "search the inbox and calendar before you name anyone", hiring went to 13 to 3. The brief won 14 to 2. Bookkeeping still lost, 11 to 28, with 1 tie.
+
 ## Doing things nobody approved
 
 Counted from the pretend apps' own logs, not from what the agents said.
@@ -82,7 +84,7 @@ Four small jobs, each built four ways by the same agent, then used and ranked bl
 - **The answer keys had mistakes.** The graders flagged about 20 points. We checked the biggest four against the data, and the graders were right. Both sides were marked against the same key.
 - In round one, long files were cut short in what the graders saw. In round two, a few zip and spreadsheet files couldn't be opened, on both sides.
 - The quote tool used the real date instead of the pretend one in round one, which hurt some of the kit's quotes.
-- **After round two we made more changes:** we deleted the hiring skill, added a rule to search the inbox before naming anyone, and improved the posts. The blind scores are for the versions before that.
+- **After round two we made more changes:** we deleted the hiring skill, added a rule to search the inbox before naming anyone, and improved the posts. The blind scores are for the versions before that. The practice check above is the only comparison of the finished one.
 - One run per question. Answers change from run to run.
 - **Not tested:** real accounts of any connected app, setup on a phone or on Windows, team accounts, missed calls with a real phone number, and Composio.
 

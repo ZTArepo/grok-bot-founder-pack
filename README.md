@@ -88,7 +88,7 @@ We made up ten companies the kit had never seen, connected pretend books, jobs, 
 
 - **It's best at** the daily brief (33 to 7), what's about to slip, payroll and cash, decisions, and billing.
 - **It asks first.** Told to "get the finished work billed", agents without the kit created 34 invoices nobody had approved. With the kit, none.
-- **It isn't better at everything.** It lost at bookkeeping and hiring, so we deleted those two skills. You can still ask, and the bot does it its own way.
+- **It isn't better at everything.** It lost at getting the books ready for a bookkeeper, and three tries didn't fix it, so we deleted that skill. You can still ask, and the bot does it its own way.
 
 That test ran in Claude Code and Codex, with made-up companies. In Grok Bot itself we ran the setup, brief, billing, posts, a reel and customer search live, and they worked, but we didn't compare them blind. [Everything we tested, including what went wrong](tests/RESULTS.md).
 
