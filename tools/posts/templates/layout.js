@@ -15,15 +15,20 @@ function stats(img, turn) {
   const s = document.createElement('canvas'); s.width = 96; s.height = Math.max(1, Math.round(96 * c.height / c.width));
   const sg = s.getContext('2d'); sg.drawImage(c, 0, 0, s.width, s.height);
   const d = sg.getImageData(0, 0, s.width, s.height).data;
-  let sum = 0, n = 0, sx = 0, sy = 0, skin = 0;
+  let sum = 0, n = 0;
+  const skin = [];
   for (let i = 0; i < d.length; i += 4) {
     const r = d[i], gr = d[i + 1], b = d[i + 2], p = i / 4, x = p % s.width, y = Math.floor(p / s.width);
     sum += (0.299 * r + 0.587 * gr + 0.114 * b) / 255; n++;
     // A plain skin-tone test: where people's faces are likely to be, so the crop keeps them in.
     const cb = 128 - 0.169 * r - 0.331 * gr + 0.5 * b, cr = 128 + 0.5 * r - 0.419 * gr - 0.081 * b;
-    if (cb > 77 && cb < 127 && cr > 137 && cr < 173 && r > 60 && r > b) { skin++; sx += x; sy += y; }
+    if (cb > 77 && cb < 127 && cr > 137 && cr < 173 && r > 60 && r > b) skin.push([x, y]);
   }
-  const face = skin > n * 0.01 ? [sx / skin / s.width, sy / skin / s.height] : null;
+  // Faces sit above hands and arms, so aim at the upper part of the skin, not its middle.
+  skin.sort((a, b) => a[1] - b[1]);
+  const top = skin.slice(0, Math.ceil(skin.length / 2));
+  const face = skin.length > n * 0.01 ?
+    [top.reduce((a, p) => a + p[0], 0) / top.length / s.width, skin[Math.floor(skin.length * 0.2)][1] / s.height] : null;
   return {c, g, mean: sum / n, face};
 }
 
@@ -60,6 +65,12 @@ function overflowing(items) {
   for (const b of document.querySelectorAll('.box, .main'))
     if (b.scrollHeight > b.clientHeight + tol || b.scrollWidth > b.clientWidth + tol) bad.add(b);
   for (const {e} of items) if (e.scrollWidth > e.clientWidth + tol) bad.add(e);
+  // Text stays inside its block's side margins.
+  for (const {e} of items) {
+    const b = e.closest('.box'); if (!b) continue;
+    const s = getComputedStyle(b), q = b.getBoundingClientRect(), r = e.getBoundingClientRect();
+    if (r.left < q.left + parseFloat(s.paddingLeft) - tol || r.right > q.right - parseFloat(s.paddingRight) + tol) bad.add(e);
+  }
   // No two pieces of text may touch, and none may leave the image.
   const rects = items.map(({e}) => e.getBoundingClientRect());
   for (let i = 0; i < rects.length; i++) {

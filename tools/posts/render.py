@@ -437,7 +437,7 @@ def sheet(folder):
     cells = "".join(f"<figure><img src='file://{html.escape(f)}'><figcaption>{html.escape(os.path.basename(f))}</figcaption></figure>"
                     for f in files)
     page = ("<!doctype html><meta charset='utf-8'><style>body{margin:0;padding:24px;background:#E9E7E2;font:14px sans-serif;"
-            "display:grid;grid-template-columns:repeat(5,300px);gap:28px 20px;align-items:start;width:1600px;box-sizing:border-box}"
+            "display:grid;grid-template-columns:repeat(5,300px);gap:28px 20px;align-items:start;width:1628px;box-sizing:border-box}"
             "figure{margin:0}img{width:300px;display:block;box-shadow:0 1px 3px #0003}figcaption{margin-top:6px;color:#333;"
             f"word-break:break-all}}</style><body>{cells}</body>")
     out = os.path.join(folder, "sheet.png")  # made from the PNGs beside it, so it is safe to replace
@@ -445,11 +445,11 @@ def sheet(folder):
     try:
         path = os.path.join(tmp, "sheet.html")
         open(path, "w", encoding="utf-8").write(page)
-        chrome.load(path, 1600, 800)
+        chrome.load(path, 1628, 800)
         hgt = chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0))).then(() => document.body.scrollHeight)")
-        chrome.load(path, 1600, hgt)
+        chrome.load(path, 1628, hgt)
         chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0)))")
-        chrome.shot(out, 1600, hgt, replace=True)
+        chrome.shot(out, 1628, hgt, replace=True)
     finally:
         chrome.close()
         shutil.rmtree(tmp, ignore_errors=True)
