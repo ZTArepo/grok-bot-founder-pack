@@ -5,7 +5,7 @@ description: Use when the owner sends video or phone footage and wants a reel, c
 
 # Reel edit
 
-Turn raw footage into one vertical reel. `/workspace/founder-pack/tools/reel.py` does the cutting on your own computer. It uploads nothing and never changes the original. Run `reel.py ready` first. If speech to text is missing, say it's free and needs about 1 GB, and install it after a yes.
+Turn raw footage into one vertical reel. `tools/reel.py` in this pack does the cutting on your own computer: `/workspace/founder-pack/tools/reel.py` in Grok Bot, or `../../tools/reel.py` from this skill's folder when the pack is installed as a plugin. It uploads nothing and never changes the original. Run `reel.py ready` first. If speech to text is missing, say it's free and needs about 1 GB, and install it after a yes.
 
 1. **Listen and look.** Run `reel.py words`, read all of it, and look at a frame every two seconds.
 2. **Choose.** Keep the best take of each point. Cut false starts, repeats, long pauses and talk about filming. Open on the strongest line. Aim for 15 to 45 seconds. Never join pieces so that someone says something they didn't mean.
