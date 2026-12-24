@@ -1,9 +1,9 @@
 ---
-name: reel-edit
-description: Use when the owner sends video or phone footage and wants a reel, clips, captions or a shorter version.
+name: reel
+description: Use when the owner sends video or phone footage, or wants a reel, clip, TikTok, Short, captions, a script or a shot list.
 ---
 
-# Reel edit
+# Reel
 
 Turn raw footage into one vertical reel. `tools/reel.py` in this pack does the cutting on your own computer: `/workspace/founder-pack/tools/reel.py` in Grok Bot, or `../../tools/reel.py` from this skill's folder when the pack is installed as a plugin. It uploads nothing and never changes the original. Run `reel.py ready` first. If speech to text is missing, say it's free and needs about 1 GB, and install it after a yes.
 
@@ -17,4 +17,4 @@ Turn raw footage into one vertical reel. `tools/reel.py` in this pack does the c
 
 Hand over the reel, its length, what you cut and why, and a caption. Ask them to watch it through once, reading every caption, before they post. Never call it safe to post, and never post it.
 
-No footage? Offer `reel-script`.
+**No footage yet?** Write something they can film alone in ten minutes. One point from something real, two or three true openings under 12 words, 60 to 110 words the way they talk, the useful part in the first ten seconds, one next step at the end, and up to five phone shots with the words for each. Check every claim, price and promise against the company profile.
