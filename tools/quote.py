@@ -45,6 +45,31 @@ def workbook(path):
         def rich(node):
             return "".join(t.text or "" for t in node.iterfind(".//{*}t"))
 
+        formats, xfs = {}, []
+        if "xl/styles.xml" in book.namelist():
+            styles = xml("styles.xml")
+            formats = {f.get("numFmtId"): f.get("formatCode") for f in styles.findall("{*}numFmts/{*}numFmt")}
+            xfs = styles.findall("{*}cellXfs/{*}xf")
+
+        def percentage(cell):
+            if not xfs and "s" not in cell.attrib:
+                return False
+            message = f"Cannot read the number format at {cell.get('r')}. Ask the owner to check the spreadsheet."
+            style = cell.get("s", "0")
+            require(style.isdecimal() and int(style) < len(xfs), message)
+            fmt = xfs[int(style)].get("numFmtId", "")
+            require(fmt.isdecimal(), message)
+            if fmt not in formats:
+                require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
+                return int(fmt) in (9, 10)
+            # A quoted or escaped percent sign is literal. Don't guess between conflicting formats.
+            code = formats[fmt]
+            require(code, message)
+            code = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^]]*\]', "", code)
+            sections = code.split(";")[:2]
+            require('"' not in code and all(("%" in s) == ("%" in sections[0]) for s in sections if s), message)
+            return "%" in sections[0]
+
         strings = [rich(s) for s in xml("sharedStrings.xml")] if "xl/sharedStrings.xml" in book.namelist() else []
         targets = {r.get("Id"): r.get("Target") for r in xml("_rels/workbook.xml.rels")}
         root = xml("workbook.xml")
@@ -52,7 +77,7 @@ def workbook(path):
         epoch = date(1904, 1, 1) if props is not None and props.get("date1904") in ("1", "true") else date(1899, 12, 30)
         for sheet in root.findall(".//{*}sheet"):
             ref = next(v for k, v in sheet.items() if k.endswith("}id"))
-            target = posixpath.normpath("/xl/" + targets[ref]).lstrip("/")
+            target = posixpath.normpath(posixpath.join("/xl", targets[ref])).lstrip("/")
             page = ET.fromstring(book.read(target))
             for row in page.findall(".//{*}row"):
                 cells = {}
@@ -64,6 +89,8 @@ def workbook(path):
                         value = strings[int(value)]
                     elif kind == "inlineStr":
                         value = rich(c)
+                    elif kind in (None, "n") and value and percentage(c):
+                        value = format(Decimal(value) * 100, "f")
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
                 yield sheet.get("name") + "!", row.get("r"), cells, epoch
 
