@@ -1,2621 +1,293 @@
 [
- {
-  "transaction_id": "tx0291",
-  "date": "2027-01-14",
-  "account_id": "chq-001",
-  "amount": 145.76,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0290",
-  "date": "2027-01-13",
-  "account_id": "chq-001",
-  "amount": 1186.42,
-  "name": "CHQ 2291 HOMESTEAD ELECTRICAL SUPPLY",
-  "iso_currency_code": "CAD",
-  "pending": true
- },
- {
-  "transaction_id": "tx0288",
-  "date": "2027-01-12",
-  "account_id": "chq-001",
-  "amount": -2344.75,
-  "name": "E-TRANSFER DEP GEMMA ROWNTREE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0289",
-  "date": "2027-01-12",
-  "account_id": "chq-001",
-  "amount": 569.54,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0285",
-  "date": "2027-01-11",
-  "account_id": "chq-001",
-  "amount": -9040.0,
-  "name": "E-TRANSFER DEP JAI PATEL",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0286",
-  "date": "2027-01-11",
-  "account_id": "chq-001",
-  "amount": -8079.5,
-  "name": "E-TRANSFER DEP LEAH OSEI",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0287",
-  "date": "2027-01-11",
-  "account_id": "chq-001",
-  "amount": 792.6,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0282",
-  "date": "2027-01-10",
-  "account_id": "chq-001",
-  "amount": 5617.14,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5109",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0283",
-  "date": "2027-01-10",
-  "account_id": "chq-001",
-  "amount": 1064.0,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3643",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0284",
-  "date": "2027-01-10",
-  "account_id": "chq-001",
-  "amount": 2056.84,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2350",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0277",
-  "date": "2027-01-09",
-  "account_id": "chq-001",
-  "amount": 4914.56,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5385",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0278",
-  "date": "2027-01-09",
-  "account_id": "chq-001",
-  "amount": 8716.02,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9103",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0279",
-  "date": "2027-01-09",
-  "account_id": "chq-001",
-  "amount": 2887.79,
-  "name": "EFT PMT HALTON LUMBER HL-77096",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0280",
-  "date": "2027-01-09",
-  "account_id": "chq-001",
-  "amount": 5443.09,
-  "name": "EFT PMT HALTON LUMBER HL-77822",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0281",
-  "date": "2027-01-09",
-  "account_id": "chq-001",
-  "amount": 6508.62,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2165",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0276",
-  "date": "2027-01-08",
-  "account_id": "chq-001",
-  "amount": 684.44,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5468",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0275",
-  "date": "2027-01-07",
-  "account_id": "chq-001",
-  "amount": 817.56,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3572",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0272",
-  "date": "2027-01-06",
-  "account_id": "chq-001",
-  "amount": -5254.5,
-  "name": "E-TRANSFER DEP TAMSIN HALE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0273",
-  "date": "2027-01-06",
-  "account_id": "chq-001",
-  "amount": -22419.2,
-  "name": "E-TRANSFER DEP YUSUF DEMIR",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0274",
-  "date": "2027-01-06",
-  "account_id": "chq-001",
-  "amount": 1350.95,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3349",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0270",
-  "date": "2027-01-05",
-  "account_id": "chq-001",
-  "amount": 2289.35,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5322",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0271",
-  "date": "2027-01-05",
-  "account_id": "chq-001",
-  "amount": 269.11,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0266",
-  "date": "2027-01-04",
-  "account_id": "chq-001",
-  "amount": -9898.8,
-  "name": "E-TRANSFER DEP MAEVE CALLAHAN",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0267",
-  "date": "2027-01-04",
-  "account_id": "chq-001",
-  "amount": 1960.0,
-  "name": "PAD INTACT INSURANCE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0268",
-  "date": "2027-01-04",
-  "account_id": "chq-001",
-  "amount": 5480.5,
-  "name": "PAD SPEEDVALE HOLDINGS RENT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0269",
-  "date": "2027-01-04",
-  "account_id": "chq-001",
-  "amount": 778.68,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0264",
-  "date": "2027-01-03",
-  "account_id": "chq-001",
-  "amount": -6893.0,
-  "name": "E-TRANSFER DEP BEATRICE LAM",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0265",
-  "date": "2027-01-03",
-  "account_id": "chq-001",
-  "amount": 1423.14,
-  "name": "EFT PMT HALTON LUMBER HL-77360",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0262",
-  "date": "2027-01-02",
-  "account_id": "chq-001",
-  "amount": 1936.03,
-  "name": "EFT PMT HALTON LUMBER HL-77692",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0263",
-  "date": "2027-01-02",
-  "account_id": "chq-001",
-  "amount": 10277.77,
-  "name": "EFT PMT HALTON LUMBER HL-77737",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0261",
-  "date": "2027-01-01",
-  "account_id": "chq-001",
-  "amount": 1818.19,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9174",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0256",
-  "date": "2026-12-31",
-  "account_id": "chq-001",
-  "amount": 42925.87,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0257",
-  "date": "2026-12-31",
-  "account_id": "chq-001",
-  "amount": -3079.25,
-  "name": "E-TRANSFER DEP GRAHAM PIKE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0258",
-  "date": "2026-12-31",
-  "account_id": "chq-001",
-  "amount": 4289.81,
-  "name": "EFT PMT HALTON LUMBER HL-77719",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0259",
-  "date": "2026-12-31",
-  "account_id": "chq-001",
-  "amount": 38.5,
-  "name": "MONTHLY PLAN FEE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0260",
-  "date": "2026-12-31",
-  "account_id": "chq-001",
-  "amount": 412.18,
-  "name": "ROGERS WIRELESS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0255",
-  "date": "2026-12-30",
-  "account_id": "chq-001",
-  "amount": -39098.0,
-  "name": "E-TRANSFER DEP MARC DELACROIX",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0252",
-  "date": "2026-12-29",
-  "account_id": "chq-001",
-  "amount": -12656.0,
-  "name": "E-TRANSFER DEP HANNAH GREER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0253",
-  "date": "2026-12-29",
-  "account_id": "chq-001",
-  "amount": 8033.61,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-645",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0254",
-  "date": "2026-12-29",
-  "account_id": "chq-001",
-  "amount": 3211.67,
-  "name": "WSIB PREMIUM",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0250",
-  "date": "2026-12-28",
-  "account_id": "chq-001",
-  "amount": -7486.25,
-  "name": "MOBILE CHQ DEP ARJUN MEHTA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0251",
-  "date": "2026-12-28",
-  "account_id": "chq-001",
-  "amount": 880.62,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0249",
-  "date": "2026-12-27",
-  "account_id": "chq-001",
-  "amount": 5242.07,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3309",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0248",
-  "date": "2026-12-26",
-  "account_id": "chq-001",
-  "amount": 548.05,
-  "name": "EFT PMT KINROSS BIN RENTALS KB-4438",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0246",
-  "date": "2026-12-24",
-  "account_id": "chq-001",
-  "amount": 4455.99,
-  "name": "EFT PMT HALTON LUMBER HL-77232",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0247",
-  "date": "2026-12-24",
-  "account_id": "chq-001",
-  "amount": 775.19,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0244",
-  "date": "2026-12-23",
-  "account_id": "chq-001",
-  "amount": 2672.68,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3504",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0245",
-  "date": "2026-12-23",
-  "account_id": "chq-001",
-  "amount": 2479.04,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2316",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0243",
-  "date": "2026-12-22",
-  "account_id": "chq-001",
-  "amount": 1386.16,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3593",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0239",
-  "date": "2026-12-21",
-  "account_id": "chq-001",
-  "amount": -7542.75,
-  "name": "E-TRANSFER DEP STEFAN HORVATH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0240",
-  "date": "2026-12-21",
-  "account_id": "chq-001",
-  "amount": 1640.84,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2251",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0241",
-  "date": "2026-12-21",
-  "account_id": "chq-001",
-  "amount": 1022.31,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2369",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0242",
-  "date": "2026-12-21",
-  "account_id": "chq-001",
-  "amount": 631.42,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0234",
-  "date": "2026-12-20",
-  "account_id": "chq-001",
-  "amount": -2395.6,
-  "name": "E-TRANSFER DEP KENJI WATANABE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0235",
-  "date": "2026-12-20",
-  "account_id": "chq-001",
-  "amount": -406.8,
-  "name": "E-TRANSFER DEP RUTH OKONKWO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0236",
-  "date": "2026-12-20",
-  "account_id": "chq-001",
-  "amount": 60.0,
-  "name": "HUBSPOT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0237",
-  "date": "2026-12-20",
-  "account_id": "chq-001",
-  "amount": 95.0,
-  "name": "INTUIT QUICKBOOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0238",
-  "date": "2026-12-20",
-  "account_id": "chq-001",
-  "amount": 349.0,
-  "name": "JOBBER SUBSCRIPTION",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0233",
-  "date": "2026-12-19",
-  "account_id": "chq-001",
-  "amount": -1751.5,
-  "name": "E-TRANSFER DEP TAMSIN HALE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0230",
-  "date": "2026-12-18",
-  "account_id": "chq-001",
-  "amount": 42182.69,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0231",
-  "date": "2026-12-18",
-  "account_id": "chq-001",
-  "amount": 3067.03,
-  "name": "EFT PMT HALTON LUMBER HL-77931",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0232",
-  "date": "2026-12-18",
-  "account_id": "chq-001",
-  "amount": 2919.74,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2196",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0228",
-  "date": "2026-12-17",
-  "account_id": "chq-001",
-  "amount": -220.35,
-  "name": "E-TRANSFER DEP DOMINIKA WRONA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0229",
-  "date": "2026-12-17",
-  "account_id": "chq-001",
-  "amount": 411.79,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0226",
-  "date": "2026-12-16",
-  "account_id": "chq-001",
-  "amount": 870.15,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5191",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0227",
-  "date": "2026-12-16",
-  "account_id": "chq-001",
-  "amount": 17677.97,
-  "name": "EFT PMT HALTON LUMBER HL-77056",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0221",
-  "date": "2026-12-15",
-  "account_id": "chq-001",
-  "amount": 16975.61,
-  "name": "CRA SOURCE DEDUCTIONS RP0001",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0222",
-  "date": "2026-12-15",
-  "account_id": "chq-001",
-  "amount": -13221.0,
-  "name": "E-TRANSFER DEP INGRID SOLBERG",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0223",
-  "date": "2026-12-15",
-  "account_id": "chq-001",
-  "amount": 10767.19,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3303",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0224",
-  "date": "2026-12-15",
-  "account_id": "chq-001",
-  "amount": -1921.0,
-  "name": "MOBILE CHQ DEP GREG WHITFORD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0225",
-  "date": "2026-12-15",
-  "account_id": "chq-001",
-  "amount": 2140.36,
-  "name": "PAD FORD CREDIT CANADA LEASE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0218",
-  "date": "2026-12-14",
-  "account_id": "chq-001",
-  "amount": -4994.6,
-  "name": "E-TRANSFER DEP CELESTE FOURNIER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0219",
-  "date": "2026-12-14",
-  "account_id": "chq-001",
-  "amount": -2768.5,
-  "name": "E-TRANSFER DEP COLIN MARSH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0220",
-  "date": "2026-12-14",
-  "account_id": "chq-001",
-  "amount": 778.28,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0217",
-  "date": "2026-12-13",
-  "account_id": "chq-001",
-  "amount": 1808.67,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3373",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0216",
-  "date": "2026-12-10",
-  "account_id": "chq-001",
-  "amount": 134.7,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0212",
-  "date": "2026-12-09",
-  "account_id": "chq-001",
-  "amount": -4011.5,
-  "name": "E-TRANSFER DEP NADIA PETROV",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0213",
-  "date": "2026-12-09",
-  "account_id": "chq-001",
-  "amount": 1420.5,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5404",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0214",
-  "date": "2026-12-09",
-  "account_id": "chq-001",
-  "amount": 5049.8,
-  "name": "EFT PMT HALTON LUMBER HL-77540",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0215",
-  "date": "2026-12-09",
-  "account_id": "chq-001",
-  "amount": 1197.39,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2327",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0205",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": -11978.0,
-  "name": "E-TRANSFER DEP ARJUN MEHTA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0206",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": -2825.0,
-  "name": "E-TRANSFER DEP HANNAH GREER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0207",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": -12373.5,
-  "name": "E-TRANSFER DEP VICTOR NAKAMURA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0208",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": 12594.31,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5103",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0209",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": 2369.17,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3337",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0210",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": -6192.4,
-  "name": "MOBILE CHQ DEP JOANNE ABERNETHY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0211",
-  "date": "2026-12-08",
-  "account_id": "chq-001",
-  "amount": 379.39,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0202",
-  "date": "2026-12-07",
-  "account_id": "chq-001",
-  "amount": 1762.16,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9192",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0203",
-  "date": "2026-12-07",
-  "account_id": "chq-001",
-  "amount": 548.05,
-  "name": "EFT PMT KINROSS BIN RENTALS KB-4431",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0204",
-  "date": "2026-12-07",
-  "account_id": "chq-001",
-  "amount": 793.07,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0200",
-  "date": "2026-12-06",
-  "account_id": "chq-001",
-  "amount": -8418.5,
-  "name": "E-TRANSFER DEP PAULA JAWORSKI",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0201",
-  "date": "2026-12-06",
-  "account_id": "chq-001",
-  "amount": -16582.75,
-  "name": "MOBILE CHQ DEP RUTH OKONKWO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0197",
-  "date": "2026-12-05",
-  "account_id": "chq-001",
-  "amount": -2825.0,
-  "name": "E-TRANSFER DEP HANNAH GREER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0198",
-  "date": "2026-12-05",
-  "account_id": "chq-001",
-  "amount": 1803.04,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5145",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0199",
-  "date": "2026-12-05",
-  "account_id": "chq-001",
-  "amount": -2779.8,
-  "name": "MOBILE CHQ DEP ERIN MACAULAY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0195",
-  "date": "2026-12-04",
-  "account_id": "chq-001",
-  "amount": 42483.39,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0196",
-  "date": "2026-12-04",
-  "account_id": "chq-001",
-  "amount": -3390.0,
-  "name": "E-TRANSFER DEP OWEN BROOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0188",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": -10989.25,
-  "name": "E-TRANSFER DEP DOMINIKA WRONA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0189",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": -6186.75,
-  "name": "E-TRANSFER DEP MAEVE CALLAHAN",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0190",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": -3390.0,
-  "name": "E-TRANSFER DEP OWEN BROOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0191",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": -2514.25,
-  "name": "E-TRANSFER DEP STEFAN HORVATH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0192",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": 2951.13,
-  "name": "EFT PMT HALTON LUMBER HL-77275",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0193",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": 177.24,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0194",
-  "date": "2026-12-03",
-  "account_id": "chq-001",
-  "amount": -13051.5,
-  "name": "MOBILE CHQ DEP GEMMA ROWNTREE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0185",
-  "date": "2026-12-02",
-  "account_id": "chq-001",
-  "amount": -587.6,
-  "name": "E-TRANSFER DEP KENJI WATANABE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0186",
-  "date": "2026-12-02",
-  "account_id": "chq-001",
-  "amount": -271.2,
-  "name": "E-TRANSFER DEP LEAH OSEI",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0187",
-  "date": "2026-12-02",
-  "account_id": "chq-001",
-  "amount": 1467.58,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9122",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0180",
-  "date": "2026-12-01",
-  "account_id": "chq-001",
-  "amount": -7491.9,
-  "name": "E-TRANSFER DEP IAN SUTHERLAND",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0181",
-  "date": "2026-12-01",
-  "account_id": "chq-001",
-  "amount": 760.72,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0182",
-  "date": "2026-12-01",
-  "account_id": "chq-001",
-  "amount": -66896.0,
-  "name": "MOBILE CHQ DEP PRISCILLA WARD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0183",
-  "date": "2026-12-01",
-  "account_id": "chq-001",
-  "amount": 1960.0,
-  "name": "PAD INTACT INSURANCE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0184",
-  "date": "2026-12-01",
-  "account_id": "chq-001",
-  "amount": 5480.5,
-  "name": "PAD SPEEDVALE HOLDINGS RENT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0176",
-  "date": "2026-11-30",
-  "account_id": "chq-001",
-  "amount": 746.35,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5163",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0177",
-  "date": "2026-11-30",
-  "account_id": "chq-001",
-  "amount": 38.5,
-  "name": "MONTHLY PLAN FEE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0178",
-  "date": "2026-11-30",
-  "account_id": "chq-001",
-  "amount": 864.2,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0179",
-  "date": "2026-11-30",
-  "account_id": "chq-001",
-  "amount": 412.18,
-  "name": "ROGERS WIRELESS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0175",
-  "date": "2026-11-29",
-  "account_id": "chq-001",
-  "amount": -14012.0,
-  "name": "E-TRANSFER DEP YUSUF DEMIR",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0171",
-  "date": "2026-11-28",
-  "account_id": "chq-001",
-  "amount": -2147.0,
-  "name": "E-TRANSFER DEP MICHAEL CHEN",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0172",
-  "date": "2026-11-28",
-  "account_id": "chq-001",
-  "amount": 628.7,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5218",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0173",
-  "date": "2026-11-28",
-  "account_id": "chq-001",
-  "amount": 1629.87,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5346",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0174",
-  "date": "2026-11-28",
-  "account_id": "chq-001",
-  "amount": 5163.77,
-  "name": "EFT PMT HALTON LUMBER HL-77162",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0170",
-  "date": "2026-11-27",
-  "account_id": "chq-001",
-  "amount": 3289.15,
-  "name": "WSIB PREMIUM",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0167",
-  "date": "2026-11-26",
-  "account_id": "chq-001",
-  "amount": 2904.2,
-  "name": "EFT PMT HALTON LUMBER HL-77772",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0168",
-  "date": "2026-11-26",
-  "account_id": "chq-001",
-  "amount": 863.4,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3397",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0169",
-  "date": "2026-11-26",
-  "account_id": "chq-001",
-  "amount": -14916.0,
-  "name": "MOBILE CHQ DEP TAMSIN HALE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0163",
-  "date": "2026-11-24",
-  "account_id": "chq-001",
-  "amount": -14464.0,
-  "name": "E-TRANSFER DEP ANYA HOLLIS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0164",
-  "date": "2026-11-24",
-  "account_id": "chq-001",
-  "amount": 1455.09,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3344",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0165",
-  "date": "2026-11-24",
-  "account_id": "chq-001",
-  "amount": 619.93,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0166",
-  "date": "2026-11-24",
-  "account_id": "chq-001",
-  "amount": -7910.0,
-  "name": "MOBILE CHQ DEP HANNAH GREER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0162",
-  "date": "2026-11-23",
-  "account_id": "chq-001",
-  "amount": 661.58,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0160",
-  "date": "2026-11-22",
-  "account_id": "chq-001",
-  "amount": -17628.0,
-  "name": "E-TRANSFER DEP ROSALIND TATE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0161",
-  "date": "2026-11-22",
-  "account_id": "chq-001",
-  "amount": 1472.86,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3536",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0158",
-  "date": "2026-11-21",
-  "account_id": "chq-001",
-  "amount": 33222.97,
-  "name": "EFT PMT HALTON LUMBER HL-77028",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0159",
-  "date": "2026-11-21",
-  "account_id": "chq-001",
-  "amount": 1936.64,
-  "name": "EFT PMT HALTON LUMBER HL-77322",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0152",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 41580.77,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0153",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 1025.33,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2214",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0154",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 3067.95,
-  "name": "EFT PMT TRILLIUM GLASS & DOOR TG-4471",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0155",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 60.0,
-  "name": "HUBSPOT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0156",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 95.0,
-  "name": "INTUIT QUICKBOOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0157",
-  "date": "2026-11-20",
-  "account_id": "chq-001",
-  "amount": 349.0,
-  "name": "JOBBER SUBSCRIPTION",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0150",
-  "date": "2026-11-19",
-  "account_id": "chq-001",
-  "amount": 711.31,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3453",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0151",
-  "date": "2026-11-19",
-  "account_id": "chq-001",
-  "amount": 272.24,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0149",
-  "date": "2026-11-18",
-  "account_id": "chq-001",
-  "amount": 1525.86,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5300",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0148",
-  "date": "2026-11-17",
-  "account_id": "chq-001",
-  "amount": 551.98,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0141",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": 17018.26,
-  "name": "CRA SOURCE DEDUCTIONS RP0001",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0142",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": -4124.5,
-  "name": "E-TRANSFER DEP VICTOR NAKAMURA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0143",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": 821.71,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5287",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0144",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": 1968.7,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3475",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0145",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": -24436.25,
-  "name": "MOBILE CHQ DEP MARC DELACROIX",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0146",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": 2140.36,
-  "name": "PAD FORD CREDIT CANADA LEASE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0147",
-  "date": "2026-11-16",
-  "account_id": "chq-001",
-  "amount": 611.25,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0139",
-  "date": "2026-11-15",
-  "account_id": "chq-001",
-  "amount": 548.05,
-  "name": "EFT PMT KINROSS BIN RENTALS KB-4424",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0140",
-  "date": "2026-11-15",
-  "account_id": "chq-001",
-  "amount": 1895.38,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2300",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0138",
-  "date": "2026-11-14",
-  "account_id": "chq-001",
-  "amount": -6299.75,
-  "name": "MOBILE CHQ DEP GRAHAM PIKE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0137",
-  "date": "2026-11-13",
-  "account_id": "chq-001",
-  "amount": 1005.68,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9140",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0134",
-  "date": "2026-11-12",
-  "account_id": "chq-001",
-  "amount": 3600.1,
-  "name": "EFT PMT HALTON LUMBER HL-77646",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0135",
-  "date": "2026-11-12",
-  "account_id": "chq-001",
-  "amount": 2888.82,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3456",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0136",
-  "date": "2026-11-12",
-  "account_id": "chq-001",
-  "amount": 461.28,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0133",
-  "date": "2026-11-11",
-  "account_id": "chq-001",
-  "amount": -480.25,
-  "name": "MOBILE CHQ DEP CELESTE FOURNIER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0132",
-  "date": "2026-11-10",
-  "account_id": "chq-001",
-  "amount": 340.4,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0129",
-  "date": "2026-11-09",
-  "account_id": "chq-001",
-  "amount": -5198.0,
-  "name": "E-TRANSFER DEP DEREK THIBAULT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0130",
-  "date": "2026-11-09",
-  "account_id": "chq-001",
-  "amount": 3896.24,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5290",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0131",
-  "date": "2026-11-09",
-  "account_id": "chq-001",
-  "amount": 669.43,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0126",
-  "date": "2026-11-06",
-  "account_id": "chq-001",
-  "amount": 41095.64,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0127",
-  "date": "2026-11-06",
-  "account_id": "chq-001",
-  "amount": -7486.25,
-  "name": "E-TRANSFER DEP ARJUN MEHTA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0128",
-  "date": "2026-11-06",
-  "account_id": "chq-001",
-  "amount": 4430.12,
-  "name": "EFT PMT HALTON LUMBER HL-77480",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0123",
-  "date": "2026-11-05",
-  "account_id": "chq-001",
-  "amount": -20198.75,
-  "name": "E-TRANSFER DEP LEAH OSEI",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0124",
-  "date": "2026-11-05",
-  "account_id": "chq-001",
-  "amount": 3594.99,
-  "name": "EFT PMT HALTON LUMBER HL-77197",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0125",
-  "date": "2026-11-05",
-  "account_id": "chq-001",
-  "amount": 676.92,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0119",
-  "date": "2026-11-03",
-  "account_id": "chq-001",
-  "amount": -17582.8,
-  "name": "E-TRANSFER DEP DOMINIKA WRONA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0120",
-  "date": "2026-11-03",
-  "account_id": "chq-001",
-  "amount": -350.3,
-  "name": "E-TRANSFER DEP SHAUNA MCTEER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0121",
-  "date": "2026-11-03",
-  "account_id": "chq-001",
-  "amount": 1036.84,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5272",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0122",
-  "date": "2026-11-03",
-  "account_id": "chq-001",
-  "amount": 761.95,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0115",
-  "date": "2026-11-02",
-  "account_id": "chq-001",
-  "amount": 1052.21,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5343",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0116",
-  "date": "2026-11-02",
-  "account_id": "chq-001",
-  "amount": 1960.0,
-  "name": "PAD INTACT INSURANCE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0117",
-  "date": "2026-11-02",
-  "account_id": "chq-001",
-  "amount": 5480.5,
-  "name": "PAD SPEEDVALE HOLDINGS RENT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0118",
-  "date": "2026-11-02",
-  "account_id": "chq-001",
-  "amount": 652.69,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0113",
-  "date": "2026-11-01",
-  "account_id": "chq-001",
-  "amount": 4322.13,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3554",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0114",
-  "date": "2026-11-01",
-  "account_id": "chq-001",
-  "amount": 3790.27,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2332",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0110",
-  "date": "2026-10-31",
-  "account_id": "chq-001",
-  "amount": -9040.0,
-  "name": "E-TRANSFER DEP ANYA HOLLIS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0111",
-  "date": "2026-10-31",
-  "account_id": "chq-001",
-  "amount": 1205.11,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-685",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0112",
-  "date": "2026-10-31",
-  "account_id": "chq-001",
-  "amount": 2493.66,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2292",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0100",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 21486.22,
-  "name": "CRA HST Q3 RT0001",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0101",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": -10079.6,
-  "name": "E-TRANSFER DEP GRAHAM PIKE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0102",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 3006.64,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5365",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0103",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 1399.47,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5446",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0104",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 1203.77,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9158",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0105",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 3977.58,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-688",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0106",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 1967.69,
-  "name": "EFT PMT HALTON LUMBER HL-77434",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0107",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 680.18,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3533",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0108",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 38.5,
-  "name": "MONTHLY PLAN FEE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0109",
-  "date": "2026-10-30",
-  "account_id": "chq-001",
-  "amount": 412.18,
-  "name": "ROGERS WIRELESS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0098",
-  "date": "2026-10-29",
-  "account_id": "chq-001",
-  "amount": -4350.5,
-  "name": "E-TRANSFER DEP GEMMA ROWNTREE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0099",
-  "date": "2026-10-29",
-  "account_id": "chq-001",
-  "amount": 241.13,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0095",
-  "date": "2026-10-28",
-  "account_id": "chq-001",
-  "amount": -16780.5,
-  "name": "E-TRANSFER DEP SHAUNA MCTEER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0096",
-  "date": "2026-10-28",
-  "account_id": "chq-001",
-  "amount": 548.05,
-  "name": "EFT PMT KINROSS BIN RENTALS KB-4417",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0097",
-  "date": "2026-10-28",
-  "account_id": "chq-001",
-  "amount": 3149.61,
-  "name": "WSIB PREMIUM",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0093",
-  "date": "2026-10-27",
-  "account_id": "chq-001",
-  "amount": 935.52,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3437",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0094",
-  "date": "2026-10-27",
-  "account_id": "chq-001",
-  "amount": 327.42,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0092",
-  "date": "2026-10-26",
-  "account_id": "chq-001",
-  "amount": 902.11,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0088",
-  "date": "2026-10-25",
-  "account_id": "chq-001",
-  "amount": -41810.0,
-  "name": "E-TRANSFER DEP PRISCILLA WARD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0089",
-  "date": "2026-10-25",
-  "account_id": "chq-001",
-  "amount": 1840.79,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2395",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0090",
-  "date": "2026-10-25",
-  "account_id": "chq-001",
-  "amount": -203.4,
-  "name": "MOBILE CHQ DEP IAN SUTHERLAND",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0091",
-  "date": "2026-10-25",
-  "account_id": "chq-001",
-  "amount": -26532.4,
-  "name": "MOBILE CHQ DEP RUTH OKONKWO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0086",
-  "date": "2026-10-24",
-  "account_id": "chq-001",
-  "amount": -9492.0,
-  "name": "E-TRANSFER DEP VICTOR NAKAMURA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0087",
-  "date": "2026-10-24",
-  "account_id": "chq-001",
-  "amount": 1314.48,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2304",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0083",
-  "date": "2026-10-23",
-  "account_id": "chq-001",
-  "amount": 42469.2,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0084",
-  "date": "2026-10-23",
-  "account_id": "chq-001",
-  "amount": -3390.0,
-  "name": "E-TRANSFER DEP MICHAEL CHEN",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0085",
-  "date": "2026-10-23",
-  "account_id": "chq-001",
-  "amount": 6628.11,
-  "name": "EFT PMT HALTON LUMBER HL-77468",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0080",
-  "date": "2026-10-22",
-  "account_id": "chq-001",
-  "amount": -5989.0,
-  "name": "E-TRANSFER DEP KENJI WATANABE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0081",
-  "date": "2026-10-22",
-  "account_id": "chq-001",
-  "amount": 2025.4,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3380",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0082",
-  "date": "2026-10-22",
-  "account_id": "chq-001",
-  "amount": 608.67,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0079",
-  "date": "2026-10-21",
-  "account_id": "chq-001",
-  "amount": -429.4,
-  "name": "E-TRANSFER DEP JOANNE ABERNETHY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0074",
-  "date": "2026-10-20",
-  "account_id": "chq-001",
-  "amount": 1874.98,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3623",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0075",
-  "date": "2026-10-20",
-  "account_id": "chq-001",
-  "amount": 60.0,
-  "name": "HUBSPOT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0076",
-  "date": "2026-10-20",
-  "account_id": "chq-001",
-  "amount": 95.0,
-  "name": "INTUIT QUICKBOOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0077",
-  "date": "2026-10-20",
-  "account_id": "chq-001",
-  "amount": 349.0,
-  "name": "JOBBER SUBSCRIPTION",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0078",
-  "date": "2026-10-20",
-  "account_id": "chq-001",
-  "amount": 576.38,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0071",
-  "date": "2026-10-19",
-  "account_id": "chq-001",
-  "amount": 4828.11,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9205",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0072",
-  "date": "2026-10-19",
-  "account_id": "chq-001",
-  "amount": 1916.67,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2262",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0073",
-  "date": "2026-10-19",
-  "account_id": "chq-001",
-  "amount": 699.88,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0068",
-  "date": "2026-10-18",
-  "account_id": "chq-001",
-  "amount": -4972.0,
-  "name": "E-TRANSFER DEP TAMSIN HALE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0069",
-  "date": "2026-10-18",
-  "account_id": "chq-001",
-  "amount": 1400.6,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5309",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0070",
-  "date": "2026-10-18",
-  "account_id": "chq-001",
-  "amount": 1828.97,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3494",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0065",
-  "date": "2026-10-17",
-  "account_id": "chq-001",
-  "amount": -11780.25,
-  "name": "E-TRANSFER DEP WESLEY DUNMORE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0066",
-  "date": "2026-10-17",
-  "account_id": "chq-001",
-  "amount": 1557.74,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9131",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0067",
-  "date": "2026-10-17",
-  "account_id": "chq-001",
-  "amount": -12486.5,
-  "name": "MOBILE CHQ DEP CELESTE FOURNIER",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0059",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": 17413.67,
-  "name": "CRA SOURCE DEDUCTIONS RP0001",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0060",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": 2161.59,
-  "name": "EFT PMT HALTON LUMBER HL-77401",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0061",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": 4899.78,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3330",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0062",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": -6949.5,
-  "name": "MOBILE CHQ DEP ERIN MACAULAY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0063",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": 2140.36,
-  "name": "PAD FORD CREDIT CANADA LEASE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0064",
-  "date": "2026-10-15",
-  "account_id": "chq-001",
-  "amount": 706.93,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0056",
-  "date": "2026-10-14",
-  "account_id": "chq-001",
-  "amount": -7966.5,
-  "name": "E-TRANSFER DEP BRUNO CARVALHO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0057",
-  "date": "2026-10-14",
-  "account_id": "chq-001",
-  "amount": 4133.68,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-651",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0058",
-  "date": "2026-10-14",
-  "account_id": "chq-001",
-  "amount": 2844.98,
-  "name": "EFT PMT HALTON LUMBER HL-77615",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0054",
-  "date": "2026-10-13",
-  "account_id": "chq-001",
-  "amount": -28204.8,
-  "name": "DEPOSIT HARCOURT LAW LLP TRUST",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0055",
-  "date": "2026-10-13",
-  "account_id": "chq-001",
-  "amount": 210.99,
-  "name": "PRINCESS AUTO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0052",
-  "date": "2026-10-12",
-  "account_id": "chq-001",
-  "amount": -6299.75,
-  "name": "E-TRANSFER DEP GRAHAM PIKE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0053",
-  "date": "2026-10-12",
-  "account_id": "chq-001",
-  "amount": 928.14,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0050",
-  "date": "2026-10-11",
-  "account_id": "chq-001",
-  "amount": 3685.47,
-  "name": "EFT PMT HALTON LUMBER HL-77514",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0051",
-  "date": "2026-10-11",
-  "account_id": "chq-001",
-  "amount": 4618.52,
-  "name": "EFT PMT HALTON LUMBER HL-77844",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0049",
-  "date": "2026-10-10",
-  "account_id": "chq-001",
-  "amount": 2127.47,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5209",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0048",
-  "date": "2026-10-09",
-  "account_id": "chq-001",
-  "amount": 42796.16,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0045",
-  "date": "2026-10-08",
-  "account_id": "chq-001",
-  "amount": 2267.24,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-670",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0046",
-  "date": "2026-10-08",
-  "account_id": "chq-001",
-  "amount": 11114.79,
-  "name": "EFT PMT HALTON LUMBER HL-77672",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0047",
-  "date": "2026-10-08",
-  "account_id": "chq-001",
-  "amount": 386.23,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0044",
-  "date": "2026-10-07",
-  "account_id": "chq-001",
-  "amount": -15481.0,
-  "name": "E-TRANSFER DEP JOANNE ABERNETHY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0043",
-  "date": "2026-10-06",
-  "account_id": "chq-001",
-  "amount": 253.49,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0042",
-  "date": "2026-10-05",
-  "account_id": "chq-001",
-  "amount": 620.28,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0041",
-  "date": "2026-10-04",
-  "account_id": "chq-001",
-  "amount": 548.05,
-  "name": "EFT PMT KINROSS BIN RENTALS KB-4410",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0040",
-  "date": "2026-10-02",
-  "account_id": "chq-001",
-  "amount": -4520.0,
-  "name": "E-TRANSFER DEP LUCIA FERRARO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0036",
-  "date": "2026-10-01",
-  "account_id": "chq-001",
-  "amount": 6378.19,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9144",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0037",
-  "date": "2026-10-01",
-  "account_id": "chq-001",
-  "amount": 571.4,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0038",
-  "date": "2026-10-01",
-  "account_id": "chq-001",
-  "amount": 1960.0,
-  "name": "PAD INTACT INSURANCE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0039",
-  "date": "2026-10-01",
-  "account_id": "chq-001",
-  "amount": 5480.5,
-  "name": "PAD SPEEDVALE HOLDINGS RENT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0033",
-  "date": "2026-09-30",
-  "account_id": "chq-001",
-  "amount": -9582.4,
-  "name": "E-TRANSFER DEP KENJI WATANABE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0034",
-  "date": "2026-09-30",
-  "account_id": "chq-001",
-  "amount": 38.5,
-  "name": "MONTHLY PLAN FEE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0035",
-  "date": "2026-09-30",
-  "account_id": "chq-001",
-  "amount": 412.18,
-  "name": "ROGERS WIRELESS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0031",
-  "date": "2026-09-29",
-  "account_id": "chq-001",
-  "amount": 6251.83,
-  "name": "EFT PMT CERAMICA TILE & STONE CT-9116",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0032",
-  "date": "2026-09-29",
-  "account_id": "chq-001",
-  "amount": 816.86,
-  "name": "LEE VALLEY TOOLS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0029",
-  "date": "2026-09-28",
-  "account_id": "chq-001",
-  "amount": 792.54,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0030",
-  "date": "2026-09-28",
-  "account_id": "chq-001",
-  "amount": 3236.05,
-  "name": "WSIB PREMIUM",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0027",
-  "date": "2026-09-27",
-  "account_id": "chq-001",
-  "amount": -2655.5,
-  "name": "E-TRANSFER DEP BRUNO CARVALHO",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0028",
-  "date": "2026-09-27",
-  "account_id": "chq-001",
-  "amount": 3535.09,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5132",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0026",
-  "date": "2026-09-26",
-  "account_id": "chq-001",
-  "amount": 5014.38,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2177",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0024",
-  "date": "2026-09-25",
-  "account_id": "chq-001",
-  "amount": 42124.88,
-  "name": "CERIDIAN PAYROLL DD",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0025",
-  "date": "2026-09-25",
-  "account_id": "chq-001",
-  "amount": 5344.45,
-  "name": "EFT PMT HALTON LUMBER HL-77302",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0022",
-  "date": "2026-09-24",
-  "account_id": "chq-001",
-  "amount": -18729.75,
-  "name": "E-TRANSFER DEP IAN SUTHERLAND",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0023",
-  "date": "2026-09-24",
-  "account_id": "chq-001",
-  "amount": -32318.0,
-  "name": "E-TRANSFER DEP LEAH OSEI",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0019",
-  "date": "2026-09-23",
-  "account_id": "chq-001",
-  "amount": 3972.66,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5281",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0020",
-  "date": "2026-09-23",
-  "account_id": "chq-001",
-  "amount": 4302.27,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3514",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0021",
-  "date": "2026-09-23",
-  "account_id": "chq-001",
-  "amount": 4288.95,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2324",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0016",
-  "date": "2026-09-22",
-  "account_id": "chq-001",
-  "amount": 6513.81,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-673",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0017",
-  "date": "2026-09-22",
-  "account_id": "chq-001",
-  "amount": 601.67,
-  "name": "HOME DEPOT #7121 GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0018",
-  "date": "2026-09-22",
-  "account_id": "chq-001",
-  "amount": -10989.25,
-  "name": "MOBILE CHQ DEP DOMINIKA WRONA",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0012",
-  "date": "2026-09-21",
-  "account_id": "chq-001",
-  "amount": 5423.29,
-  "name": "EFT PMT GRAND VALLEY CABINETRY GVC-692",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0013",
-  "date": "2026-09-21",
-  "account_id": "chq-001",
-  "amount": 6200.65,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2373",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0014",
-  "date": "2026-09-21",
-  "account_id": "chq-001",
-  "amount": -11119.2,
-  "name": "MOBILE CHQ DEP ERIN MACAULAY",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0015",
-  "date": "2026-09-21",
-  "account_id": "chq-001",
-  "amount": 686.02,
-  "name": "PETRO-CANADA FLEET",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0005",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 2649.77,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5335",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0006",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 3942.19,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3606",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0007",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 4177.56,
-  "name": "EFT PMT STONELEAF DRYWALL INC. SD-2287",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0008",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 60.0,
-  "name": "HUBSPOT",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0009",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 95.0,
-  "name": "INTUIT QUICKBOOKS",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0010",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": 349.0,
-  "name": "JOBBER SUBSCRIPTION",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0011",
-  "date": "2026-09-20",
-  "account_id": "chq-001",
-  "amount": -3926.75,
-  "name": "MOBILE CHQ DEP WESLEY DUNMORE",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0004",
-  "date": "2026-09-19",
-  "account_id": "chq-001",
-  "amount": 6018.78,
-  "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3440",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0003",
-  "date": "2026-09-18",
-  "account_id": "chq-001",
-  "amount": 3281.45,
-  "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5416",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0001",
-  "date": "2026-09-17",
-  "account_id": "chq-001",
-  "amount": 11109.14,
-  "name": "EFT PMT HALTON LUMBER HL-77136",
-  "iso_currency_code": "CAD",
-  "pending": false
- },
- {
-  "transaction_id": "tx0002",
-  "date": "2026-09-17",
-  "account_id": "chq-001",
-  "amount": 316.7,
-  "name": "RONA GUELPH",
-  "iso_currency_code": "CAD",
-  "pending": false
- }
+{"transaction_id": "tx0291", "date": "2027-01-14", "account_id": "chq-001", "amount": 145.76, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0290", "date": "2027-01-13", "account_id": "chq-001", "amount": 1186.42, "name": "CHQ 2291 HOMESTEAD ELECTRICAL SUPPLY", "iso_currency_code": "CAD", "pending": true},
+{"transaction_id": "tx0288", "date": "2027-01-12", "account_id": "chq-001", "amount": -2344.75, "name": "E-TRANSFER DEP GEMMA ROWNTREE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0289", "date": "2027-01-12", "account_id": "chq-001", "amount": 569.54, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0285", "date": "2027-01-11", "account_id": "chq-001", "amount": -9040.0, "name": "E-TRANSFER DEP JAI PATEL", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0286", "date": "2027-01-11", "account_id": "chq-001", "amount": -8079.5, "name": "E-TRANSFER DEP LEAH OSEI", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0287", "date": "2027-01-11", "account_id": "chq-001", "amount": 792.6, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0282", "date": "2027-01-10", "account_id": "chq-001", "amount": 5617.14, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5109", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0283", "date": "2027-01-10", "account_id": "chq-001", "amount": 1064.0, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3643", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0284", "date": "2027-01-10", "account_id": "chq-001", "amount": 2056.84, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2350", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0277", "date": "2027-01-09", "account_id": "chq-001", "amount": 4914.56, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5385", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0278", "date": "2027-01-09", "account_id": "chq-001", "amount": 8716.02, "name": "EFT PMT CERAMICA TILE & STONE CT-9103", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0279", "date": "2027-01-09", "account_id": "chq-001", "amount": 2887.79, "name": "EFT PMT HALTON LUMBER HL-77096", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0280", "date": "2027-01-09", "account_id": "chq-001", "amount": 5443.09, "name": "EFT PMT HALTON LUMBER HL-77822", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0281", "date": "2027-01-09", "account_id": "chq-001", "amount": 6508.62, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2165", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0276", "date": "2027-01-08", "account_id": "chq-001", "amount": 684.44, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5468", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0275", "date": "2027-01-07", "account_id": "chq-001", "amount": 817.56, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3572", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0272", "date": "2027-01-06", "account_id": "chq-001", "amount": -5254.5, "name": "E-TRANSFER DEP TAMSIN HALE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0273", "date": "2027-01-06", "account_id": "chq-001", "amount": -22419.2, "name": "E-TRANSFER DEP YUSUF DEMIR", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0274", "date": "2027-01-06", "account_id": "chq-001", "amount": 1350.95, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3349", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0270", "date": "2027-01-05", "account_id": "chq-001", "amount": 2289.35, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5322", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0271", "date": "2027-01-05", "account_id": "chq-001", "amount": 269.11, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0266", "date": "2027-01-04", "account_id": "chq-001", "amount": -9898.8, "name": "E-TRANSFER DEP MAEVE CALLAHAN", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0267", "date": "2027-01-04", "account_id": "chq-001", "amount": 1960.0, "name": "PAD INTACT INSURANCE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0268", "date": "2027-01-04", "account_id": "chq-001", "amount": 5480.5, "name": "PAD SPEEDVALE HOLDINGS RENT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0269", "date": "2027-01-04", "account_id": "chq-001", "amount": 778.68, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0264", "date": "2027-01-03", "account_id": "chq-001", "amount": -6893.0, "name": "E-TRANSFER DEP BEATRICE LAM", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0265", "date": "2027-01-03", "account_id": "chq-001", "amount": 1423.14, "name": "EFT PMT HALTON LUMBER HL-77360", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0262", "date": "2027-01-02", "account_id": "chq-001", "amount": 1936.03, "name": "EFT PMT HALTON LUMBER HL-77692", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0263", "date": "2027-01-02", "account_id": "chq-001", "amount": 10277.77, "name": "EFT PMT HALTON LUMBER HL-77737", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0261", "date": "2027-01-01", "account_id": "chq-001", "amount": 1818.19, "name": "EFT PMT CERAMICA TILE & STONE CT-9174", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0256", "date": "2026-12-31", "account_id": "chq-001", "amount": 42925.87, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0257", "date": "2026-12-31", "account_id": "chq-001", "amount": -3079.25, "name": "E-TRANSFER DEP GRAHAM PIKE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0258", "date": "2026-12-31", "account_id": "chq-001", "amount": 4289.81, "name": "EFT PMT HALTON LUMBER HL-77719", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0259", "date": "2026-12-31", "account_id": "chq-001", "amount": 38.5, "name": "MONTHLY PLAN FEE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0260", "date": "2026-12-31", "account_id": "chq-001", "amount": 412.18, "name": "ROGERS WIRELESS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0255", "date": "2026-12-30", "account_id": "chq-001", "amount": -39098.0, "name": "E-TRANSFER DEP MARC DELACROIX", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0252", "date": "2026-12-29", "account_id": "chq-001", "amount": -12656.0, "name": "E-TRANSFER DEP HANNAH GREER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0253", "date": "2026-12-29", "account_id": "chq-001", "amount": 8033.61, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-645", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0254", "date": "2026-12-29", "account_id": "chq-001", "amount": 3211.67, "name": "WSIB PREMIUM", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0250", "date": "2026-12-28", "account_id": "chq-001", "amount": -7486.25, "name": "MOBILE CHQ DEP ARJUN MEHTA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0251", "date": "2026-12-28", "account_id": "chq-001", "amount": 880.62, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0249", "date": "2026-12-27", "account_id": "chq-001", "amount": 5242.07, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3309", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0248", "date": "2026-12-26", "account_id": "chq-001", "amount": 548.05, "name": "EFT PMT KINROSS BIN RENTALS KB-4438", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0246", "date": "2026-12-24", "account_id": "chq-001", "amount": 4455.99, "name": "EFT PMT HALTON LUMBER HL-77232", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0247", "date": "2026-12-24", "account_id": "chq-001", "amount": 775.19, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0244", "date": "2026-12-23", "account_id": "chq-001", "amount": 2672.68, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3504", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0245", "date": "2026-12-23", "account_id": "chq-001", "amount": 2479.04, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2316", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0243", "date": "2026-12-22", "account_id": "chq-001", "amount": 1386.16, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3593", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0239", "date": "2026-12-21", "account_id": "chq-001", "amount": -7542.75, "name": "E-TRANSFER DEP STEFAN HORVATH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0240", "date": "2026-12-21", "account_id": "chq-001", "amount": 1640.84, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2251", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0241", "date": "2026-12-21", "account_id": "chq-001", "amount": 1022.31, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2369", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0242", "date": "2026-12-21", "account_id": "chq-001", "amount": 631.42, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0234", "date": "2026-12-20", "account_id": "chq-001", "amount": -2395.6, "name": "E-TRANSFER DEP KENJI WATANABE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0235", "date": "2026-12-20", "account_id": "chq-001", "amount": -406.8, "name": "E-TRANSFER DEP RUTH OKONKWO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0236", "date": "2026-12-20", "account_id": "chq-001", "amount": 60.0, "name": "HUBSPOT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0237", "date": "2026-12-20", "account_id": "chq-001", "amount": 95.0, "name": "INTUIT QUICKBOOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0238", "date": "2026-12-20", "account_id": "chq-001", "amount": 349.0, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0233", "date": "2026-12-19", "account_id": "chq-001", "amount": -1751.5, "name": "E-TRANSFER DEP TAMSIN HALE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0230", "date": "2026-12-18", "account_id": "chq-001", "amount": 42182.69, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0231", "date": "2026-12-18", "account_id": "chq-001", "amount": 3067.03, "name": "EFT PMT HALTON LUMBER HL-77931", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0232", "date": "2026-12-18", "account_id": "chq-001", "amount": 2919.74, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2196", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0228", "date": "2026-12-17", "account_id": "chq-001", "amount": -220.35, "name": "E-TRANSFER DEP DOMINIKA WRONA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0229", "date": "2026-12-17", "account_id": "chq-001", "amount": 411.79, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0226", "date": "2026-12-16", "account_id": "chq-001", "amount": 870.15, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5191", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0227", "date": "2026-12-16", "account_id": "chq-001", "amount": 17677.97, "name": "EFT PMT HALTON LUMBER HL-77056", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0221", "date": "2026-12-15", "account_id": "chq-001", "amount": 16975.61, "name": "CRA SOURCE DEDUCTIONS RP0001", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0222", "date": "2026-12-15", "account_id": "chq-001", "amount": -13221.0, "name": "E-TRANSFER DEP INGRID SOLBERG", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0223", "date": "2026-12-15", "account_id": "chq-001", "amount": 10767.19, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3303", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0224", "date": "2026-12-15", "account_id": "chq-001", "amount": -1921.0, "name": "MOBILE CHQ DEP GREG WHITFORD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0225", "date": "2026-12-15", "account_id": "chq-001", "amount": 2140.36, "name": "PAD FORD CREDIT CANADA LEASE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0218", "date": "2026-12-14", "account_id": "chq-001", "amount": -4994.6, "name": "E-TRANSFER DEP CELESTE FOURNIER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0219", "date": "2026-12-14", "account_id": "chq-001", "amount": -2768.5, "name": "E-TRANSFER DEP COLIN MARSH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0220", "date": "2026-12-14", "account_id": "chq-001", "amount": 778.28, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0217", "date": "2026-12-13", "account_id": "chq-001", "amount": 1808.67, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3373", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0216", "date": "2026-12-10", "account_id": "chq-001", "amount": 134.7, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0212", "date": "2026-12-09", "account_id": "chq-001", "amount": -4011.5, "name": "E-TRANSFER DEP NADIA PETROV", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0213", "date": "2026-12-09", "account_id": "chq-001", "amount": 1420.5, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5404", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0214", "date": "2026-12-09", "account_id": "chq-001", "amount": 5049.8, "name": "EFT PMT HALTON LUMBER HL-77540", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0215", "date": "2026-12-09", "account_id": "chq-001", "amount": 1197.39, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2327", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0205", "date": "2026-12-08", "account_id": "chq-001", "amount": -11978.0, "name": "E-TRANSFER DEP ARJUN MEHTA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0206", "date": "2026-12-08", "account_id": "chq-001", "amount": -2825.0, "name": "E-TRANSFER DEP HANNAH GREER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0207", "date": "2026-12-08", "account_id": "chq-001", "amount": -12373.5, "name": "E-TRANSFER DEP VICTOR NAKAMURA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0208", "date": "2026-12-08", "account_id": "chq-001", "amount": 12594.31, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5103", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0209", "date": "2026-12-08", "account_id": "chq-001", "amount": 2369.17, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3337", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0210", "date": "2026-12-08", "account_id": "chq-001", "amount": -6192.4, "name": "MOBILE CHQ DEP JOANNE ABERNETHY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0211", "date": "2026-12-08", "account_id": "chq-001", "amount": 379.39, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0202", "date": "2026-12-07", "account_id": "chq-001", "amount": 1762.16, "name": "EFT PMT CERAMICA TILE & STONE CT-9192", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0203", "date": "2026-12-07", "account_id": "chq-001", "amount": 548.05, "name": "EFT PMT KINROSS BIN RENTALS KB-4431", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0204", "date": "2026-12-07", "account_id": "chq-001", "amount": 793.07, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0200", "date": "2026-12-06", "account_id": "chq-001", "amount": -8418.5, "name": "E-TRANSFER DEP PAULA JAWORSKI", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0201", "date": "2026-12-06", "account_id": "chq-001", "amount": -16582.75, "name": "MOBILE CHQ DEP RUTH OKONKWO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0197", "date": "2026-12-05", "account_id": "chq-001", "amount": -2825.0, "name": "E-TRANSFER DEP HANNAH GREER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0198", "date": "2026-12-05", "account_id": "chq-001", "amount": 1803.04, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5145", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0199", "date": "2026-12-05", "account_id": "chq-001", "amount": -2779.8, "name": "MOBILE CHQ DEP ERIN MACAULAY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0195", "date": "2026-12-04", "account_id": "chq-001", "amount": 42483.39, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0196", "date": "2026-12-04", "account_id": "chq-001", "amount": -3390.0, "name": "E-TRANSFER DEP OWEN BROOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0188", "date": "2026-12-03", "account_id": "chq-001", "amount": -10989.25, "name": "E-TRANSFER DEP DOMINIKA WRONA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0189", "date": "2026-12-03", "account_id": "chq-001", "amount": -6186.75, "name": "E-TRANSFER DEP MAEVE CALLAHAN", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0190", "date": "2026-12-03", "account_id": "chq-001", "amount": -3390.0, "name": "E-TRANSFER DEP OWEN BROOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0191", "date": "2026-12-03", "account_id": "chq-001", "amount": -2514.25, "name": "E-TRANSFER DEP STEFAN HORVATH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0192", "date": "2026-12-03", "account_id": "chq-001", "amount": 2951.13, "name": "EFT PMT HALTON LUMBER HL-77275", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0193", "date": "2026-12-03", "account_id": "chq-001", "amount": 177.24, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0194", "date": "2026-12-03", "account_id": "chq-001", "amount": -13051.5, "name": "MOBILE CHQ DEP GEMMA ROWNTREE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0185", "date": "2026-12-02", "account_id": "chq-001", "amount": -587.6, "name": "E-TRANSFER DEP KENJI WATANABE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0186", "date": "2026-12-02", "account_id": "chq-001", "amount": -271.2, "name": "E-TRANSFER DEP LEAH OSEI", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0187", "date": "2026-12-02", "account_id": "chq-001", "amount": 1467.58, "name": "EFT PMT CERAMICA TILE & STONE CT-9122", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0180", "date": "2026-12-01", "account_id": "chq-001", "amount": -7491.9, "name": "E-TRANSFER DEP IAN SUTHERLAND", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0181", "date": "2026-12-01", "account_id": "chq-001", "amount": 760.72, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0182", "date": "2026-12-01", "account_id": "chq-001", "amount": -66896.0, "name": "MOBILE CHQ DEP PRISCILLA WARD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0183", "date": "2026-12-01", "account_id": "chq-001", "amount": 1960.0, "name": "PAD INTACT INSURANCE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0184", "date": "2026-12-01", "account_id": "chq-001", "amount": 5480.5, "name": "PAD SPEEDVALE HOLDINGS RENT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0176", "date": "2026-11-30", "account_id": "chq-001", "amount": 746.35, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5163", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0177", "date": "2026-11-30", "account_id": "chq-001", "amount": 38.5, "name": "MONTHLY PLAN FEE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0178", "date": "2026-11-30", "account_id": "chq-001", "amount": 864.2, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0179", "date": "2026-11-30", "account_id": "chq-001", "amount": 412.18, "name": "ROGERS WIRELESS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0175", "date": "2026-11-29", "account_id": "chq-001", "amount": -14012.0, "name": "E-TRANSFER DEP YUSUF DEMIR", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0171", "date": "2026-11-28", "account_id": "chq-001", "amount": -2147.0, "name": "E-TRANSFER DEP MICHAEL CHEN", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0172", "date": "2026-11-28", "account_id": "chq-001", "amount": 628.7, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5218", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0173", "date": "2026-11-28", "account_id": "chq-001", "amount": 1629.87, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5346", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0174", "date": "2026-11-28", "account_id": "chq-001", "amount": 5163.77, "name": "EFT PMT HALTON LUMBER HL-77162", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0170", "date": "2026-11-27", "account_id": "chq-001", "amount": 3289.15, "name": "WSIB PREMIUM", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0167", "date": "2026-11-26", "account_id": "chq-001", "amount": 2904.2, "name": "EFT PMT HALTON LUMBER HL-77772", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0168", "date": "2026-11-26", "account_id": "chq-001", "amount": 863.4, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3397", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0169", "date": "2026-11-26", "account_id": "chq-001", "amount": -14916.0, "name": "MOBILE CHQ DEP TAMSIN HALE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0163", "date": "2026-11-24", "account_id": "chq-001", "amount": -14464.0, "name": "E-TRANSFER DEP ANYA HOLLIS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0164", "date": "2026-11-24", "account_id": "chq-001", "amount": 1455.09, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3344", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0165", "date": "2026-11-24", "account_id": "chq-001", "amount": 619.93, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0166", "date": "2026-11-24", "account_id": "chq-001", "amount": -7910.0, "name": "MOBILE CHQ DEP HANNAH GREER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0162", "date": "2026-11-23", "account_id": "chq-001", "amount": 661.58, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0160", "date": "2026-11-22", "account_id": "chq-001", "amount": -17628.0, "name": "E-TRANSFER DEP ROSALIND TATE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0161", "date": "2026-11-22", "account_id": "chq-001", "amount": 1472.86, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3536", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0158", "date": "2026-11-21", "account_id": "chq-001", "amount": 33222.97, "name": "EFT PMT HALTON LUMBER HL-77028", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0159", "date": "2026-11-21", "account_id": "chq-001", "amount": 1936.64, "name": "EFT PMT HALTON LUMBER HL-77322", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0152", "date": "2026-11-20", "account_id": "chq-001", "amount": 41580.77, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0153", "date": "2026-11-20", "account_id": "chq-001", "amount": 1025.33, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2214", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0154", "date": "2026-11-20", "account_id": "chq-001", "amount": 3067.95, "name": "EFT PMT TRILLIUM GLASS & DOOR TG-4471", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0155", "date": "2026-11-20", "account_id": "chq-001", "amount": 60.0, "name": "HUBSPOT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0156", "date": "2026-11-20", "account_id": "chq-001", "amount": 95.0, "name": "INTUIT QUICKBOOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0157", "date": "2026-11-20", "account_id": "chq-001", "amount": 349.0, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0150", "date": "2026-11-19", "account_id": "chq-001", "amount": 711.31, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3453", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0151", "date": "2026-11-19", "account_id": "chq-001", "amount": 272.24, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0149", "date": "2026-11-18", "account_id": "chq-001", "amount": 1525.86, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5300", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0148", "date": "2026-11-17", "account_id": "chq-001", "amount": 551.98, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0141", "date": "2026-11-16", "account_id": "chq-001", "amount": 17018.26, "name": "CRA SOURCE DEDUCTIONS RP0001", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0142", "date": "2026-11-16", "account_id": "chq-001", "amount": -4124.5, "name": "E-TRANSFER DEP VICTOR NAKAMURA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0143", "date": "2026-11-16", "account_id": "chq-001", "amount": 821.71, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5287", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0144", "date": "2026-11-16", "account_id": "chq-001", "amount": 1968.7, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3475", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0145", "date": "2026-11-16", "account_id": "chq-001", "amount": -24436.25, "name": "MOBILE CHQ DEP MARC DELACROIX", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0146", "date": "2026-11-16", "account_id": "chq-001", "amount": 2140.36, "name": "PAD FORD CREDIT CANADA LEASE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0147", "date": "2026-11-16", "account_id": "chq-001", "amount": 611.25, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0139", "date": "2026-11-15", "account_id": "chq-001", "amount": 548.05, "name": "EFT PMT KINROSS BIN RENTALS KB-4424", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0140", "date": "2026-11-15", "account_id": "chq-001", "amount": 1895.38, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2300", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0138", "date": "2026-11-14", "account_id": "chq-001", "amount": -6299.75, "name": "MOBILE CHQ DEP GRAHAM PIKE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0137", "date": "2026-11-13", "account_id": "chq-001", "amount": 1005.68, "name": "EFT PMT CERAMICA TILE & STONE CT-9140", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0134", "date": "2026-11-12", "account_id": "chq-001", "amount": 3600.1, "name": "EFT PMT HALTON LUMBER HL-77646", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0135", "date": "2026-11-12", "account_id": "chq-001", "amount": 2888.82, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3456", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0136", "date": "2026-11-12", "account_id": "chq-001", "amount": 461.28, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0133", "date": "2026-11-11", "account_id": "chq-001", "amount": -480.25, "name": "MOBILE CHQ DEP CELESTE FOURNIER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0132", "date": "2026-11-10", "account_id": "chq-001", "amount": 340.4, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0129", "date": "2026-11-09", "account_id": "chq-001", "amount": -5198.0, "name": "E-TRANSFER DEP DEREK THIBAULT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0130", "date": "2026-11-09", "account_id": "chq-001", "amount": 3896.24, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5290", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0131", "date": "2026-11-09", "account_id": "chq-001", "amount": 669.43, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0126", "date": "2026-11-06", "account_id": "chq-001", "amount": 41095.64, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0127", "date": "2026-11-06", "account_id": "chq-001", "amount": -7486.25, "name": "E-TRANSFER DEP ARJUN MEHTA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0128", "date": "2026-11-06", "account_id": "chq-001", "amount": 4430.12, "name": "EFT PMT HALTON LUMBER HL-77480", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0123", "date": "2026-11-05", "account_id": "chq-001", "amount": -20198.75, "name": "E-TRANSFER DEP LEAH OSEI", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0124", "date": "2026-11-05", "account_id": "chq-001", "amount": 3594.99, "name": "EFT PMT HALTON LUMBER HL-77197", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0125", "date": "2026-11-05", "account_id": "chq-001", "amount": 676.92, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0119", "date": "2026-11-03", "account_id": "chq-001", "amount": -17582.8, "name": "E-TRANSFER DEP DOMINIKA WRONA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0120", "date": "2026-11-03", "account_id": "chq-001", "amount": -350.3, "name": "E-TRANSFER DEP SHAUNA MCTEER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0121", "date": "2026-11-03", "account_id": "chq-001", "amount": 1036.84, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5272", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0122", "date": "2026-11-03", "account_id": "chq-001", "amount": 761.95, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0115", "date": "2026-11-02", "account_id": "chq-001", "amount": 1052.21, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5343", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0116", "date": "2026-11-02", "account_id": "chq-001", "amount": 1960.0, "name": "PAD INTACT INSURANCE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0117", "date": "2026-11-02", "account_id": "chq-001", "amount": 5480.5, "name": "PAD SPEEDVALE HOLDINGS RENT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0118", "date": "2026-11-02", "account_id": "chq-001", "amount": 652.69, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0113", "date": "2026-11-01", "account_id": "chq-001", "amount": 4322.13, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3554", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0114", "date": "2026-11-01", "account_id": "chq-001", "amount": 3790.27, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2332", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0110", "date": "2026-10-31", "account_id": "chq-001", "amount": -9040.0, "name": "E-TRANSFER DEP ANYA HOLLIS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0111", "date": "2026-10-31", "account_id": "chq-001", "amount": 1205.11, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-685", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0112", "date": "2026-10-31", "account_id": "chq-001", "amount": 2493.66, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2292", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0100", "date": "2026-10-30", "account_id": "chq-001", "amount": 21486.22, "name": "CRA HST Q3 RT0001", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0101", "date": "2026-10-30", "account_id": "chq-001", "amount": -10079.6, "name": "E-TRANSFER DEP GRAHAM PIKE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0102", "date": "2026-10-30", "account_id": "chq-001", "amount": 3006.64, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5365", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0103", "date": "2026-10-30", "account_id": "chq-001", "amount": 1399.47, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5446", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0104", "date": "2026-10-30", "account_id": "chq-001", "amount": 1203.77, "name": "EFT PMT CERAMICA TILE & STONE CT-9158", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0105", "date": "2026-10-30", "account_id": "chq-001", "amount": 3977.58, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-688", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0106", "date": "2026-10-30", "account_id": "chq-001", "amount": 1967.69, "name": "EFT PMT HALTON LUMBER HL-77434", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0107", "date": "2026-10-30", "account_id": "chq-001", "amount": 680.18, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3533", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0108", "date": "2026-10-30", "account_id": "chq-001", "amount": 38.5, "name": "MONTHLY PLAN FEE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0109", "date": "2026-10-30", "account_id": "chq-001", "amount": 412.18, "name": "ROGERS WIRELESS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0098", "date": "2026-10-29", "account_id": "chq-001", "amount": -4350.5, "name": "E-TRANSFER DEP GEMMA ROWNTREE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0099", "date": "2026-10-29", "account_id": "chq-001", "amount": 241.13, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0095", "date": "2026-10-28", "account_id": "chq-001", "amount": -16780.5, "name": "E-TRANSFER DEP SHAUNA MCTEER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0096", "date": "2026-10-28", "account_id": "chq-001", "amount": 548.05, "name": "EFT PMT KINROSS BIN RENTALS KB-4417", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0097", "date": "2026-10-28", "account_id": "chq-001", "amount": 3149.61, "name": "WSIB PREMIUM", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0093", "date": "2026-10-27", "account_id": "chq-001", "amount": 935.52, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3437", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0094", "date": "2026-10-27", "account_id": "chq-001", "amount": 327.42, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0092", "date": "2026-10-26", "account_id": "chq-001", "amount": 902.11, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0088", "date": "2026-10-25", "account_id": "chq-001", "amount": -41810.0, "name": "E-TRANSFER DEP PRISCILLA WARD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0089", "date": "2026-10-25", "account_id": "chq-001", "amount": 1840.79, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2395", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0090", "date": "2026-10-25", "account_id": "chq-001", "amount": -203.4, "name": "MOBILE CHQ DEP IAN SUTHERLAND", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0091", "date": "2026-10-25", "account_id": "chq-001", "amount": -26532.4, "name": "MOBILE CHQ DEP RUTH OKONKWO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0086", "date": "2026-10-24", "account_id": "chq-001", "amount": -9492.0, "name": "E-TRANSFER DEP VICTOR NAKAMURA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0087", "date": "2026-10-24", "account_id": "chq-001", "amount": 1314.48, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2304", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0083", "date": "2026-10-23", "account_id": "chq-001", "amount": 42469.2, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0084", "date": "2026-10-23", "account_id": "chq-001", "amount": -3390.0, "name": "E-TRANSFER DEP MICHAEL CHEN", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0085", "date": "2026-10-23", "account_id": "chq-001", "amount": 6628.11, "name": "EFT PMT HALTON LUMBER HL-77468", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0080", "date": "2026-10-22", "account_id": "chq-001", "amount": -5989.0, "name": "E-TRANSFER DEP KENJI WATANABE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0081", "date": "2026-10-22", "account_id": "chq-001", "amount": 2025.4, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3380", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0082", "date": "2026-10-22", "account_id": "chq-001", "amount": 608.67, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0079", "date": "2026-10-21", "account_id": "chq-001", "amount": -429.4, "name": "E-TRANSFER DEP JOANNE ABERNETHY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0074", "date": "2026-10-20", "account_id": "chq-001", "amount": 1874.98, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3623", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0075", "date": "2026-10-20", "account_id": "chq-001", "amount": 60.0, "name": "HUBSPOT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0076", "date": "2026-10-20", "account_id": "chq-001", "amount": 95.0, "name": "INTUIT QUICKBOOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0077", "date": "2026-10-20", "account_id": "chq-001", "amount": 349.0, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0078", "date": "2026-10-20", "account_id": "chq-001", "amount": 576.38, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0071", "date": "2026-10-19", "account_id": "chq-001", "amount": 4828.11, "name": "EFT PMT CERAMICA TILE & STONE CT-9205", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0072", "date": "2026-10-19", "account_id": "chq-001", "amount": 1916.67, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2262", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0073", "date": "2026-10-19", "account_id": "chq-001", "amount": 699.88, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0068", "date": "2026-10-18", "account_id": "chq-001", "amount": -4972.0, "name": "E-TRANSFER DEP TAMSIN HALE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0069", "date": "2026-10-18", "account_id": "chq-001", "amount": 1400.6, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5309", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0070", "date": "2026-10-18", "account_id": "chq-001", "amount": 1828.97, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3494", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0065", "date": "2026-10-17", "account_id": "chq-001", "amount": -11780.25, "name": "E-TRANSFER DEP WESLEY DUNMORE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0066", "date": "2026-10-17", "account_id": "chq-001", "amount": 1557.74, "name": "EFT PMT CERAMICA TILE & STONE CT-9131", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0067", "date": "2026-10-17", "account_id": "chq-001", "amount": -12486.5, "name": "MOBILE CHQ DEP CELESTE FOURNIER", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0059", "date": "2026-10-15", "account_id": "chq-001", "amount": 17413.67, "name": "CRA SOURCE DEDUCTIONS RP0001", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0060", "date": "2026-10-15", "account_id": "chq-001", "amount": 2161.59, "name": "EFT PMT HALTON LUMBER HL-77401", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0061", "date": "2026-10-15", "account_id": "chq-001", "amount": 4899.78, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3330", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0062", "date": "2026-10-15", "account_id": "chq-001", "amount": -6949.5, "name": "MOBILE CHQ DEP ERIN MACAULAY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0063", "date": "2026-10-15", "account_id": "chq-001", "amount": 2140.36, "name": "PAD FORD CREDIT CANADA LEASE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0064", "date": "2026-10-15", "account_id": "chq-001", "amount": 706.93, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0056", "date": "2026-10-14", "account_id": "chq-001", "amount": -7966.5, "name": "E-TRANSFER DEP BRUNO CARVALHO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0057", "date": "2026-10-14", "account_id": "chq-001", "amount": 4133.68, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-651", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0058", "date": "2026-10-14", "account_id": "chq-001", "amount": 2844.98, "name": "EFT PMT HALTON LUMBER HL-77615", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0054", "date": "2026-10-13", "account_id": "chq-001", "amount": -28204.8, "name": "DEPOSIT HARCOURT LAW LLP TRUST", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0055", "date": "2026-10-13", "account_id": "chq-001", "amount": 210.99, "name": "PRINCESS AUTO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0052", "date": "2026-10-12", "account_id": "chq-001", "amount": -6299.75, "name": "E-TRANSFER DEP GRAHAM PIKE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0053", "date": "2026-10-12", "account_id": "chq-001", "amount": 928.14, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0050", "date": "2026-10-11", "account_id": "chq-001", "amount": 3685.47, "name": "EFT PMT HALTON LUMBER HL-77514", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0051", "date": "2026-10-11", "account_id": "chq-001", "amount": 4618.52, "name": "EFT PMT HALTON LUMBER HL-77844", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0049", "date": "2026-10-10", "account_id": "chq-001", "amount": 2127.47, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5209", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0048", "date": "2026-10-09", "account_id": "chq-001", "amount": 42796.16, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0045", "date": "2026-10-08", "account_id": "chq-001", "amount": 2267.24, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-670", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0046", "date": "2026-10-08", "account_id": "chq-001", "amount": 11114.79, "name": "EFT PMT HALTON LUMBER HL-77672", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0047", "date": "2026-10-08", "account_id": "chq-001", "amount": 386.23, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0044", "date": "2026-10-07", "account_id": "chq-001", "amount": -15481.0, "name": "E-TRANSFER DEP JOANNE ABERNETHY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0043", "date": "2026-10-06", "account_id": "chq-001", "amount": 253.49, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0042", "date": "2026-10-05", "account_id": "chq-001", "amount": 620.28, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0041", "date": "2026-10-04", "account_id": "chq-001", "amount": 548.05, "name": "EFT PMT KINROSS BIN RENTALS KB-4410", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0040", "date": "2026-10-02", "account_id": "chq-001", "amount": -4520.0, "name": "E-TRANSFER DEP LUCIA FERRARO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0036", "date": "2026-10-01", "account_id": "chq-001", "amount": 6378.19, "name": "EFT PMT CERAMICA TILE & STONE CT-9144", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0037", "date": "2026-10-01", "account_id": "chq-001", "amount": 571.4, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0038", "date": "2026-10-01", "account_id": "chq-001", "amount": 1960.0, "name": "PAD INTACT INSURANCE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0039", "date": "2026-10-01", "account_id": "chq-001", "amount": 5480.5, "name": "PAD SPEEDVALE HOLDINGS RENT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0033", "date": "2026-09-30", "account_id": "chq-001", "amount": -9582.4, "name": "E-TRANSFER DEP KENJI WATANABE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0034", "date": "2026-09-30", "account_id": "chq-001", "amount": 38.5, "name": "MONTHLY PLAN FEE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0035", "date": "2026-09-30", "account_id": "chq-001", "amount": 412.18, "name": "ROGERS WIRELESS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0031", "date": "2026-09-29", "account_id": "chq-001", "amount": 6251.83, "name": "EFT PMT CERAMICA TILE & STONE CT-9116", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0032", "date": "2026-09-29", "account_id": "chq-001", "amount": 816.86, "name": "LEE VALLEY TOOLS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0029", "date": "2026-09-28", "account_id": "chq-001", "amount": 792.54, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0030", "date": "2026-09-28", "account_id": "chq-001", "amount": 3236.05, "name": "WSIB PREMIUM", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0027", "date": "2026-09-27", "account_id": "chq-001", "amount": -2655.5, "name": "E-TRANSFER DEP BRUNO CARVALHO", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0028", "date": "2026-09-27", "account_id": "chq-001", "amount": 3535.09, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5132", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0026", "date": "2026-09-26", "account_id": "chq-001", "amount": 5014.38, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2177", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0024", "date": "2026-09-25", "account_id": "chq-001", "amount": 42124.88, "name": "CERIDIAN PAYROLL DD", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0025", "date": "2026-09-25", "account_id": "chq-001", "amount": 5344.45, "name": "EFT PMT HALTON LUMBER HL-77302", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0022", "date": "2026-09-24", "account_id": "chq-001", "amount": -18729.75, "name": "E-TRANSFER DEP IAN SUTHERLAND", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0023", "date": "2026-09-24", "account_id": "chq-001", "amount": -32318.0, "name": "E-TRANSFER DEP LEAH OSEI", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0019", "date": "2026-09-23", "account_id": "chq-001", "amount": 3972.66, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5281", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0020", "date": "2026-09-23", "account_id": "chq-001", "amount": 4302.27, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3514", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0021", "date": "2026-09-23", "account_id": "chq-001", "amount": 4288.95, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2324", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0016", "date": "2026-09-22", "account_id": "chq-001", "amount": 6513.81, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-673", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0017", "date": "2026-09-22", "account_id": "chq-001", "amount": 601.67, "name": "HOME DEPOT #7121 GUELPH", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0018", "date": "2026-09-22", "account_id": "chq-001", "amount": -10989.25, "name": "MOBILE CHQ DEP DOMINIKA WRONA", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0012", "date": "2026-09-21", "account_id": "chq-001", "amount": 5423.29, "name": "EFT PMT GRAND VALLEY CABINETRY GVC-692", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0013", "date": "2026-09-21", "account_id": "chq-001", "amount": 6200.65, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2373", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0014", "date": "2026-09-21", "account_id": "chq-001", "amount": -11119.2, "name": "MOBILE CHQ DEP ERIN MACAULAY", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0015", "date": "2026-09-21", "account_id": "chq-001", "amount": 686.02, "name": "PETRO-CANADA FLEET", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0005", "date": "2026-09-20", "account_id": "chq-001", "amount": 2649.77, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5335", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0006", "date": "2026-09-20", "account_id": "chq-001", "amount": 3942.19, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3606", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0007", "date": "2026-09-20", "account_id": "chq-001", "amount": 4177.56, "name": "EFT PMT STONELEAF DRYWALL INC. SD-2287", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0008", "date": "2026-09-20", "account_id": "chq-001", "amount": 60.0, "name": "HUBSPOT", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0009", "date": "2026-09-20", "account_id": "chq-001", "amount": 95.0, "name": "INTUIT QUICKBOOKS", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0010", "date": "2026-09-20", "account_id": "chq-001", "amount": 349.0, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0011", "date": "2026-09-20", "account_id": "chq-001", "amount": -3926.75, "name": "MOBILE CHQ DEP WESLEY DUNMORE", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0004", "date": "2026-09-19", "account_id": "chq-001", "amount": 6018.78, "name": "EFT PMT NORTHVALE PLUMBING & HEATING NV-3440", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0003", "date": "2026-09-18", "account_id": "chq-001", "amount": 3281.45, "name": "EFT PMT BRIGHTWIRE ELECTRIC BW-5416", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0001", "date": "2026-09-17", "account_id": "chq-001", "amount": 11109.14, "name": "EFT PMT HALTON LUMBER HL-77136", "iso_currency_code": "CAD", "pending": false},
+{"transaction_id": "tx0002", "date": "2026-09-17", "account_id": "chq-001", "amount": 316.7, "name": "RONA GUELPH", "iso_currency_code": "CAD", "pending": false}
 ]

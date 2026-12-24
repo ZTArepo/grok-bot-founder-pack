@@ -1,2099 +1,235 @@
 [
-  {
-    "transaction_id": "tx232",
-    "date": "2027-01-10",
-    "account_id": "checking",
-    "amount": -910.0,
-    "name": "ACH CREDIT SAND RUN OFFICE PARK",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx233",
-    "date": "2027-01-10",
-    "account_id": "checking",
-    "amount": -595.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx231",
-    "date": "2027-01-09",
-    "account_id": "checking",
-    "amount": -1000.0,
-    "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx222",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -8400.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx223",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -7900.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx224",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -4200.0,
-    "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx225",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -1800.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx226",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -605.0,
-    "name": "ACH CREDIT HCMP ASSOC",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx227",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -590.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx228",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -576.0,
-    "name": "MOBILE DEPOSIT ARLINGTON STREET BAKERY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx229",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": -465.0,
-    "name": "MOBILE DEPOSIT CUYAHOGA FALLS MOOSE LODGE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx230",
-    "date": "2027-01-08",
-    "account_id": "checking",
-    "amount": 498.71,
-    "name": "OHIO EDISON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx216",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": -12600.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx217",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": -3300.0,
-    "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx218",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": -2100.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx219",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": -970.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx220",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": -925.0,
-    "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx221",
-    "date": "2027-01-07",
-    "account_id": "checking",
-    "amount": 233.1,
-    "name": "HOME DEPOT 3807 AKRON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx212",
-    "date": "2027-01-06",
-    "account_id": "checking",
-    "amount": -9850.0,
-    "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx213",
-    "date": "2027-01-06",
-    "account_id": "checking",
-    "amount": -4200.0,
-    "name": "MOBILE DEPOSIT MRV HOLDINGS LLC",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx214",
-    "date": "2027-01-06",
-    "account_id": "checking",
-    "amount": 89.99,
-    "name": "JOBBER SUBSCRIPTION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx215",
-    "date": "2027-01-06",
-    "account_id": "checking",
-    "amount": 2214.75,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx207",
-    "date": "2027-01-05",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT TWINSBURG COMMERCE CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx208",
-    "date": "2027-01-05",
-    "account_id": "checking",
-    "amount": -2450.0,
-    "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx209",
-    "date": "2027-01-05",
-    "account_id": "checking",
-    "amount": -595.0,
-    "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx210",
-    "date": "2027-01-05",
-    "account_id": "checking",
-    "amount": -565.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx211",
-    "date": "2027-01-05",
-    "account_id": "checking",
-    "amount": 142.5,
-    "name": "PAYCIRCLE SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx201",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": -780.0,
-    "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx202",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": -705.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx203",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": -625.0,
-    "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx204",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": 12.0,
-    "name": "RETURNED ITEM FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx205",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": 1286.0,
-    "name": "VALLEY SMALL ENGINE REPAIR",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx206",
-    "date": "2027-01-04",
-    "account_id": "checking",
-    "amount": 2400.0,
-    "name": "RETURNED DEPOSITED ITEM CK 4471 NSF",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx200",
-    "date": "2027-01-03",
-    "account_id": "checking",
-    "amount": 689.84,
-    "name": "CLEARWEAVE LINEN ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx199",
-    "date": "2027-01-02",
-    "account_id": "checking",
-    "amount": 74.5,
-    "name": "INDEED JOB POSTING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx195",
-    "date": "2027-01-01",
-    "account_id": "checking",
-    "amount": -895.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx196",
-    "date": "2027-01-01",
-    "account_id": "checking",
-    "amount": -705.0,
-    "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx197",
-    "date": "2027-01-01",
-    "account_id": "checking",
-    "amount": -625.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx198",
-    "date": "2027-01-01",
-    "account_id": "checking",
-    "amount": 2750.0,
-    "name": "GILCHRIST RD PROPERTIES RENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx191",
-    "date": "2026-12-31",
-    "account_id": "checking",
-    "amount": -835.0,
-    "name": "ACH CREDIT SAND RUN OFFICE PARK",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx192",
-    "date": "2026-12-31",
-    "account_id": "checking",
-    "amount": -595.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx193",
-    "date": "2026-12-31",
-    "account_id": "checking",
-    "amount": 18.0,
-    "name": "MONTHLY SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx194",
-    "date": "2026-12-31",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx190",
-    "date": "2026-12-30",
-    "account_id": "checking",
-    "amount": 44905.8,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx189",
-    "date": "2026-12-29",
-    "account_id": "checking",
-    "amount": 1640.0,
-    "name": "SUMMIT COUNTY TREASURER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx188",
-    "date": "2026-12-28",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "MOBILE DEPOSIT CK 4471 KENMORE BLVD ANIMAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx185",
-    "date": "2026-12-27",
-    "account_id": "checking",
-    "amount": -780.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx186",
-    "date": "2026-12-27",
-    "account_id": "checking",
-    "amount": -590.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx187",
-    "date": "2026-12-27",
-    "account_id": "checking",
-    "amount": -380.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx183",
-    "date": "2026-12-26",
-    "account_id": "checking",
-    "amount": -605.0,
-    "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx184",
-    "date": "2026-12-26",
-    "account_id": "checking",
-    "amount": -575.0,
-    "name": "ACH CREDIT MONTROSE AUTO GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx182",
-    "date": "2026-12-25",
-    "account_id": "checking",
-    "amount": 90.0,
-    "name": "QUICKBOOKS ONLINE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx180",
-    "date": "2026-12-24",
-    "account_id": "checking",
-    "amount": -2150.0,
-    "name": "ACH CREDIT SUMMIT MORTGAGE CO",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx181",
-    "date": "2026-12-24",
-    "account_id": "checking",
-    "amount": -940.0,
-    "name": "ACH CREDIT MONTROSE AUTO GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx179",
-    "date": "2026-12-23",
-    "account_id": "checking",
-    "amount": -1900.0,
-    "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx176",
-    "date": "2026-12-22",
-    "account_id": "checking",
-    "amount": -1216.0,
-    "name": "ACH CREDIT SUMMIT RACQUET CLUB",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx177",
-    "date": "2026-12-22",
-    "account_id": "checking",
-    "amount": -380.0,
-    "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx178",
-    "date": "2026-12-22",
-    "account_id": "checking",
-    "amount": 2290.0,
-    "name": "ZEP-LINE EQUIPMENT FINANCE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx172",
-    "date": "2026-12-21",
-    "account_id": "checking",
-    "amount": -8400.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx173",
-    "date": "2026-12-21",
-    "account_id": "checking",
-    "amount": -6800.0,
-    "name": "ACH CREDIT WALLHAVEN COWORKING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx174",
-    "date": "2026-12-21",
-    "account_id": "checking",
-    "amount": -1600.0,
-    "name": "ACH CREDIT FIRESTONE PARK PHARMACY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx175",
-    "date": "2026-12-21",
-    "account_id": "checking",
-    "amount": 968.1,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx170",
-    "date": "2026-12-20",
-    "account_id": "checking",
-    "amount": -9850.0,
-    "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx171",
-    "date": "2026-12-20",
-    "account_id": "checking",
-    "amount": 612.48,
-    "name": "VERIZON WIRELESS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx168",
-    "date": "2026-12-19",
-    "account_id": "checking",
-    "amount": -365.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx169",
-    "date": "2026-12-19",
-    "account_id": "checking",
-    "amount": 520.0,
-    "name": "AKRON BEACON CLASSIFIED ADS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx163",
-    "date": "2026-12-18",
-    "account_id": "checking",
-    "amount": -3300.0,
-    "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx164",
-    "date": "2026-12-18",
-    "account_id": "checking",
-    "amount": -2050.0,
-    "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx165",
-    "date": "2026-12-18",
-    "account_id": "checking",
-    "amount": -495.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx166",
-    "date": "2026-12-18",
-    "account_id": "checking",
-    "amount": -495.0,
-    "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx167",
-    "date": "2026-12-18",
-    "account_id": "checking",
-    "amount": 5460.0,
-    "name": "GREAT LAKES SALT SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx161",
-    "date": "2026-12-17",
-    "account_id": "checking",
-    "amount": -4200.0,
-    "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx162",
-    "date": "2026-12-17",
-    "account_id": "checking",
-    "amount": -2900.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx157",
-    "date": "2026-12-16",
-    "account_id": "checking",
-    "amount": -3750.0,
-    "name": "ACH CREDIT COPLEY ROAD CREDIT UNION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx158",
-    "date": "2026-12-16",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "ACH CREDIT FAIRLAWN HEIGHTS HOA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx159",
-    "date": "2026-12-16",
-    "account_id": "checking",
-    "amount": 412.33,
-    "name": "OHIO EDISON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx160",
-    "date": "2026-12-16",
-    "account_id": "checking",
-    "amount": 40118.65,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx153",
-    "date": "2026-12-15",
-    "account_id": "checking",
-    "amount": -5400.0,
-    "name": "ACH CREDIT MONTROSE AUTO GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx154",
-    "date": "2026-12-15",
-    "account_id": "checking",
-    "amount": 1120.0,
-    "name": "OHIO BWC PREMIUM INSTALLMENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx155",
-    "date": "2026-12-15",
-    "account_id": "checking",
-    "amount": 4815.2,
-    "name": "RAPID FUEL CARD AUTOPAY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx156",
-    "date": "2026-12-15",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx149",
-    "date": "2026-12-14",
-    "account_id": "checking",
-    "amount": -3800.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx150",
-    "date": "2026-12-14",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx151",
-    "date": "2026-12-14",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT SILVER LAKE FIN ADV",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx152",
-    "date": "2026-12-14",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx147",
-    "date": "2026-12-13",
-    "account_id": "checking",
-    "amount": -2100.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx148",
-    "date": "2026-12-13",
-    "account_id": "checking",
-    "amount": -560.0,
-    "name": "ACH CREDIT SAND RUN OFFICE PARK",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx145",
-    "date": "2026-12-12",
-    "account_id": "checking",
-    "amount": 2940.0,
-    "name": "LAKEFRONT MUTUAL INS PREM",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx146",
-    "date": "2026-12-12",
-    "account_id": "checking",
-    "amount": 3860.0,
-    "name": "SUMMIT FLEET LEASING ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx142",
-    "date": "2026-12-11",
-    "account_id": "checking",
-    "amount": -4750.0,
-    "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx143",
-    "date": "2026-12-11",
-    "account_id": "checking",
-    "amount": -2250.0,
-    "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx144",
-    "date": "2026-12-11",
-    "account_id": "checking",
-    "amount": 146.88,
-    "name": "SAMS CLUB AKRON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx138",
-    "date": "2026-12-10",
-    "account_id": "checking",
-    "amount": -12600.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx139",
-    "date": "2026-12-10",
-    "account_id": "checking",
-    "amount": -7900.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx140",
-    "date": "2026-12-10",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "MOBILE DEPOSIT SILVER LAKE FINANCIAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx141",
-    "date": "2026-12-10",
-    "account_id": "checking",
-    "amount": -850.0,
-    "name": "ACH CREDIT BARBERTON TITLE AGENCY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx137",
-    "date": "2026-12-09",
-    "account_id": "checking",
-    "amount": -300.0,
-    "name": "MOBILE DEPOSIT CUYAHOGA FALLS MOOSE LODGE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx134",
-    "date": "2026-12-08",
-    "account_id": "checking",
-    "amount": -1800.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx135",
-    "date": "2026-12-08",
-    "account_id": "checking",
-    "amount": 575.0,
-    "name": "BUCKEYE BULK MATERIALS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx136",
-    "date": "2026-12-08",
-    "account_id": "checking",
-    "amount": 3450.0,
-    "name": "BUCKEYE BULK MATERIALS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx132",
-    "date": "2026-12-07",
-    "account_id": "checking",
-    "amount": -1450.0,
-    "name": "ACH CREDIT COPLEY ROAD CU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx133",
-    "date": "2026-12-07",
-    "account_id": "checking",
-    "amount": -1450.0,
-    "name": "ACH CREDIT COPLEY ROAD CU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx128",
-    "date": "2026-12-06",
-    "account_id": "checking",
-    "amount": -4600.0,
-    "name": "ACH CREDIT AKRON TOOL AND DIE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx129",
-    "date": "2026-12-06",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT TWINSBURG COMMERCE CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx130",
-    "date": "2026-12-06",
-    "account_id": "checking",
-    "amount": -2450.0,
-    "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx131",
-    "date": "2026-12-06",
-    "account_id": "checking",
-    "amount": 89.99,
-    "name": "JOBBER SUBSCRIPTION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx127",
-    "date": "2026-12-05",
-    "account_id": "checking",
-    "amount": 142.5,
-    "name": "PAYCIRCLE SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx125",
-    "date": "2026-12-04",
-    "account_id": "checking",
-    "amount": 689.84,
-    "name": "CLEARWEAVE LINEN ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx126",
-    "date": "2026-12-04",
-    "account_id": "checking",
-    "amount": 1842.3,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx124",
-    "date": "2026-12-03",
-    "account_id": "checking",
-    "amount": 689.84,
-    "name": "CLEARWEAVE LINEN ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx123",
-    "date": "2026-12-02",
-    "account_id": "checking",
-    "amount": 38742.3,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx122",
-    "date": "2026-12-01",
-    "account_id": "checking",
-    "amount": 2750.0,
-    "name": "GILCHRIST RD PROPERTIES RENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx120",
-    "date": "2026-11-30",
-    "account_id": "checking",
-    "amount": 18.0,
-    "name": "MONTHLY SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx121",
-    "date": "2026-11-30",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx116",
-    "date": "2026-11-25",
-    "account_id": "checking",
-    "amount": -6800.0,
-    "name": "ACH CREDIT WALLHAVEN COWORKING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx117",
-    "date": "2026-11-25",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx118",
-    "date": "2026-11-25",
-    "account_id": "checking",
-    "amount": -2250.0,
-    "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx119",
-    "date": "2026-11-25",
-    "account_id": "checking",
-    "amount": 90.0,
-    "name": "QUICKBOOKS ONLINE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx115",
-    "date": "2026-11-23",
-    "account_id": "checking",
-    "amount": -8400.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx112",
-    "date": "2026-11-22",
-    "account_id": "checking",
-    "amount": -7900.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx113",
-    "date": "2026-11-22",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx114",
-    "date": "2026-11-22",
-    "account_id": "checking",
-    "amount": 2290.0,
-    "name": "ZEP-LINE EQUIPMENT FINANCE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx110",
-    "date": "2026-11-21",
-    "account_id": "checking",
-    "amount": -1600.0,
-    "name": "ACH CREDIT FIRESTONE PARK PHARMACY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx111",
-    "date": "2026-11-21",
-    "account_id": "checking",
-    "amount": 318.25,
-    "name": "LOWES OF STOW",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx109",
-    "date": "2026-11-20",
-    "account_id": "checking",
-    "amount": 612.48,
-    "name": "VERIZON WIRELESS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx105",
-    "date": "2026-11-19",
-    "account_id": "checking",
-    "amount": -4600.0,
-    "name": "ACH CREDIT AKRON TOOL AND DIE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx106",
-    "date": "2026-11-19",
-    "account_id": "checking",
-    "amount": -3300.0,
-    "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx107",
-    "date": "2026-11-19",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "ACH CREDIT FAIRLAWN HEIGHTS HOA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx108",
-    "date": "2026-11-19",
-    "account_id": "checking",
-    "amount": -1150.0,
-    "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx103",
-    "date": "2026-11-18",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT TWINSBURG COMMERCE CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx104",
-    "date": "2026-11-18",
-    "account_id": "checking",
-    "amount": 34889.45,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx100",
-    "date": "2026-11-17",
-    "account_id": "checking",
-    "amount": -2900.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx101",
-    "date": "2026-11-17",
-    "account_id": "checking",
-    "amount": -2650.0,
-    "name": "ACH CREDIT CASCADE INSURANCE PARTNERS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx102",
-    "date": "2026-11-17",
-    "account_id": "checking",
-    "amount": -850.0,
-    "name": "ACH CREDIT BARBERTON TITLE AGENCY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx097",
-    "date": "2026-11-15",
-    "account_id": "checking",
-    "amount": -2100.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx098",
-    "date": "2026-11-15",
-    "account_id": "checking",
-    "amount": 1120.0,
-    "name": "OHIO BWC PREMIUM INSTALLMENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx099",
-    "date": "2026-11-15",
-    "account_id": "checking",
-    "amount": 2944.17,
-    "name": "RAPID FUEL CARD AUTOPAY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx096",
-    "date": "2026-11-14",
-    "account_id": "checking",
-    "amount": -12600.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx094",
-    "date": "2026-11-13",
-    "account_id": "checking",
-    "amount": -3750.0,
-    "name": "ACH CREDIT COPLEY ROAD CREDIT UNION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx095",
-    "date": "2026-11-13",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx092",
-    "date": "2026-11-12",
-    "account_id": "checking",
-    "amount": 2940.0,
-    "name": "LAKEFRONT MUTUAL INS PREM",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx093",
-    "date": "2026-11-12",
-    "account_id": "checking",
-    "amount": 3860.0,
-    "name": "SUMMIT FLEET LEASING ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx089",
-    "date": "2026-11-11",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx090",
-    "date": "2026-11-11",
-    "account_id": "checking",
-    "amount": -2450.0,
-    "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx091",
-    "date": "2026-11-11",
-    "account_id": "checking",
-    "amount": -1900.0,
-    "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx084",
-    "date": "2026-11-10",
-    "account_id": "checking",
-    "amount": -9850.0,
-    "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx085",
-    "date": "2026-11-10",
-    "account_id": "checking",
-    "amount": -4750.0,
-    "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx086",
-    "date": "2026-11-10",
-    "account_id": "checking",
-    "amount": -4200.0,
-    "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx087",
-    "date": "2026-11-10",
-    "account_id": "checking",
-    "amount": -2050.0,
-    "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx088",
-    "date": "2026-11-10",
-    "account_id": "checking",
-    "amount": -1800.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx081",
-    "date": "2026-11-09",
-    "account_id": "checking",
-    "amount": -2150.0,
-    "name": "ACH CREDIT SUMMIT MORTGAGE CO",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx082",
-    "date": "2026-11-09",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx083",
-    "date": "2026-11-09",
-    "account_id": "checking",
-    "amount": 61.4,
-    "name": "SPEEDWAY 4412",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx080",
-    "date": "2026-11-08",
-    "account_id": "checking",
-    "amount": -5400.0,
-    "name": "ACH CREDIT MONTROSE AUTO GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx079",
-    "date": "2026-11-06",
-    "account_id": "checking",
-    "amount": 89.99,
-    "name": "JOBBER SUBSCRIPTION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx078",
-    "date": "2026-11-05",
-    "account_id": "checking",
-    "amount": 142.5,
-    "name": "PAYCIRCLE SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx077",
-    "date": "2026-11-04",
-    "account_id": "checking",
-    "amount": 35126.9,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx076",
-    "date": "2026-11-03",
-    "account_id": "checking",
-    "amount": 689.84,
-    "name": "CLEARWEAVE LINEN ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx075",
-    "date": "2026-11-01",
-    "account_id": "checking",
-    "amount": 2750.0,
-    "name": "GILCHRIST RD PROPERTIES RENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx073",
-    "date": "2026-10-30",
-    "account_id": "checking",
-    "amount": 18.0,
-    "name": "MONTHLY SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx074",
-    "date": "2026-10-30",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx072",
-    "date": "2026-10-27",
-    "account_id": "checking",
-    "amount": 1408.75,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx071",
-    "date": "2026-10-25",
-    "account_id": "checking",
-    "amount": 60.0,
-    "name": "QUICKBOOKS ONLINE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx070",
-    "date": "2026-10-24",
-    "account_id": "checking",
-    "amount": -2650.0,
-    "name": "ACH CREDIT CASCADE INSURANCE PARTNERS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx069",
-    "date": "2026-10-23",
-    "account_id": "checking",
-    "amount": -9850.0,
-    "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx066",
-    "date": "2026-10-22",
-    "account_id": "checking",
-    "amount": -3300.0,
-    "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx067",
-    "date": "2026-10-22",
-    "account_id": "checking",
-    "amount": -2150.0,
-    "name": "ACH CREDIT SUMMIT MORTGAGE CO",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx068",
-    "date": "2026-10-22",
-    "account_id": "checking",
-    "amount": 2290.0,
-    "name": "ZEP-LINE EQUIPMENT FINANCE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx063",
-    "date": "2026-10-21",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx064",
-    "date": "2026-10-21",
-    "account_id": "checking",
-    "amount": -1400.0,
-    "name": "ACH CREDIT MERRIMAN VALLEY LAW GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx065",
-    "date": "2026-10-21",
-    "account_id": "checking",
-    "amount": 33780.1,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx059",
-    "date": "2026-10-20",
-    "account_id": "checking",
-    "amount": -8400.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx060",
-    "date": "2026-10-20",
-    "account_id": "checking",
-    "amount": -4750.0,
-    "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx061",
-    "date": "2026-10-20",
-    "account_id": "checking",
-    "amount": -4200.0,
-    "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx062",
-    "date": "2026-10-20",
-    "account_id": "checking",
-    "amount": 612.48,
-    "name": "VERIZON WIRELESS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx058",
-    "date": "2026-10-19",
-    "account_id": "checking",
-    "amount": 4875.0,
-    "name": "NORTHFIELD TRUCK & TRAILER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx057",
-    "date": "2026-10-17",
-    "account_id": "checking",
-    "amount": -6800.0,
-    "name": "ACH CREDIT WALLHAVEN COWORKING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx055",
-    "date": "2026-10-16",
-    "account_id": "checking",
-    "amount": -7900.0,
-    "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx056",
-    "date": "2026-10-16",
-    "account_id": "checking",
-    "amount": 371.9,
-    "name": "OHIO EDISON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx052",
-    "date": "2026-10-15",
-    "account_id": "checking",
-    "amount": 1120.0,
-    "name": "OHIO BWC PREMIUM INSTALLMENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx053",
-    "date": "2026-10-15",
-    "account_id": "checking",
-    "amount": 2381.44,
-    "name": "RAPID FUEL CARD AUTOPAY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx054",
-    "date": "2026-10-15",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx049",
-    "date": "2026-10-14",
-    "account_id": "checking",
-    "amount": -2450.0,
-    "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx050",
-    "date": "2026-10-14",
-    "account_id": "checking",
-    "amount": -1600.0,
-    "name": "ACH CREDIT FIRESTONE PARK PHARMACY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx051",
-    "date": "2026-10-14",
-    "account_id": "checking",
-    "amount": 432.18,
-    "name": "HOME DEPOT 3807 AKRON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx047",
-    "date": "2026-10-13",
-    "account_id": "checking",
-    "amount": -4600.0,
-    "name": "ACH CREDIT AKRON TOOL AND DIE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx048",
-    "date": "2026-10-13",
-    "account_id": "checking",
-    "amount": -2250.0,
-    "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx042",
-    "date": "2026-10-12",
-    "account_id": "checking",
-    "amount": -12600.0,
-    "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx043",
-    "date": "2026-10-12",
-    "account_id": "checking",
-    "amount": -3750.0,
-    "name": "ACH CREDIT COPLEY ROAD CREDIT UNION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx044",
-    "date": "2026-10-12",
-    "account_id": "checking",
-    "amount": -2900.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx045",
-    "date": "2026-10-12",
-    "account_id": "checking",
-    "amount": 2940.0,
-    "name": "LAKEFRONT MUTUAL INS PREM",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx046",
-    "date": "2026-10-12",
-    "account_id": "checking",
-    "amount": 3860.0,
-    "name": "SUMMIT FLEET LEASING ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx040",
-    "date": "2026-10-11",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx041",
-    "date": "2026-10-11",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx038",
-    "date": "2026-10-10",
-    "account_id": "checking",
-    "amount": -5400.0,
-    "name": "ACH CREDIT MONTROSE AUTO GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx039",
-    "date": "2026-10-10",
-    "account_id": "checking",
-    "amount": -1900.0,
-    "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx037",
-    "date": "2026-10-09",
-    "account_id": "checking",
-    "amount": 1655.2,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx036",
-    "date": "2026-10-08",
-    "account_id": "checking",
-    "amount": -1150.0,
-    "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx033",
-    "date": "2026-10-07",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx034",
-    "date": "2026-10-07",
-    "account_id": "checking",
-    "amount": -850.0,
-    "name": "ACH CREDIT BARBERTON TITLE AGENCY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx035",
-    "date": "2026-10-07",
-    "account_id": "checking",
-    "amount": 34402.75,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx031",
-    "date": "2026-10-06",
-    "account_id": "checking",
-    "amount": -2050.0,
-    "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx032",
-    "date": "2026-10-06",
-    "account_id": "checking",
-    "amount": 89.99,
-    "name": "JOBBER SUBSCRIPTION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx030",
-    "date": "2026-10-05",
-    "account_id": "checking",
-    "amount": 142.5,
-    "name": "PAYCIRCLE SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx029",
-    "date": "2026-10-03",
-    "account_id": "checking",
-    "amount": 689.84,
-    "name": "CLEARWEAVE LINEN ACH",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx028",
-    "date": "2026-10-01",
-    "account_id": "checking",
-    "amount": 2750.0,
-    "name": "GILCHRIST RD PROPERTIES RENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx026",
-    "date": "2026-09-30",
-    "account_id": "checking",
-    "amount": 18.0,
-    "name": "MONTHLY SERVICE FEE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx027",
-    "date": "2026-09-30",
-    "account_id": "checking",
-    "amount": 6500.0,
-    "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx024",
-    "date": "2026-09-25",
-    "account_id": "checking",
-    "amount": -1150.0,
-    "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx025",
-    "date": "2026-09-25",
-    "account_id": "checking",
-    "amount": 60.0,
-    "name": "QUICKBOOKS ONLINE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx023",
-    "date": "2026-09-24",
-    "account_id": "checking",
-    "amount": 1730.05,
-    "name": "AKRON JANITORIAL SUPPLY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx020",
-    "date": "2026-09-23",
-    "account_id": "checking",
-    "amount": -4600.0,
-    "name": "ACH CREDIT AKRON TOOL AND DIE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx021",
-    "date": "2026-09-23",
-    "account_id": "checking",
-    "amount": -1600.0,
-    "name": "ACH CREDIT FIRESTONE PARK PHARMACY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx022",
-    "date": "2026-09-23",
-    "account_id": "checking",
-    "amount": 33914.2,
-    "name": "PAYCIRCLE PAYROLL FUNDING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx015",
-    "date": "2026-09-22",
-    "account_id": "checking",
-    "amount": -8400.0,
-    "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx016",
-    "date": "2026-09-22",
-    "account_id": "checking",
-    "amount": -2400.0,
-    "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx017",
-    "date": "2026-09-22",
-    "account_id": "checking",
-    "amount": -2150.0,
-    "name": "ACH CREDIT SUMMIT MORTGAGE CO",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx018",
-    "date": "2026-09-22",
-    "account_id": "checking",
-    "amount": -1350.0,
-    "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx019",
-    "date": "2026-09-22",
-    "account_id": "checking",
-    "amount": 2290.0,
-    "name": "ZEP-LINE EQUIPMENT FINANCE",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx014",
-    "date": "2026-09-21",
-    "account_id": "checking",
-    "amount": -1900.0,
-    "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx012",
-    "date": "2026-09-20",
-    "account_id": "checking",
-    "amount": -850.0,
-    "name": "ACH CREDIT BARBERTON TITLE AGENCY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx013",
-    "date": "2026-09-20",
-    "account_id": "checking",
-    "amount": 612.48,
-    "name": "VERIZON WIRELESS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx011",
-    "date": "2026-09-19",
-    "account_id": "checking",
-    "amount": -3200.0,
-    "name": "ACH CREDIT HIGHLAND SQUARE PLAZA",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx008",
-    "date": "2026-09-18",
-    "account_id": "checking",
-    "amount": -3750.0,
-    "name": "ACH CREDIT COPLEY ROAD CREDIT UNION",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx009",
-    "date": "2026-09-18",
-    "account_id": "checking",
-    "amount": -2050.0,
-    "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx010",
-    "date": "2026-09-18",
-    "account_id": "checking",
-    "amount": 214.66,
-    "name": "HOME DEPOT 3807 AKRON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx007",
-    "date": "2026-09-17",
-    "account_id": "checking",
-    "amount": -2900.0,
-    "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx006",
-    "date": "2026-09-16",
-    "account_id": "checking",
-    "amount": 366.12,
-    "name": "OHIO EDISON",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx003",
-    "date": "2026-09-15",
-    "account_id": "checking",
-    "amount": -3300.0,
-    "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx004",
-    "date": "2026-09-15",
-    "account_id": "checking",
-    "amount": 1120.0,
-    "name": "OHIO BWC PREMIUM INSTALLMENT",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx005",
-    "date": "2026-09-15",
-    "account_id": "checking",
-    "amount": 2210.63,
-    "name": "RAPID FUEL CARD AUTOPAY",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx001",
-    "date": "2026-09-13",
-    "account_id": "checking",
-    "amount": -2450.0,
-    "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL",
-    "iso_currency_code": "USD",
-    "pending": false
-  },
-  {
-    "transaction_id": "tx002",
-    "date": "2026-09-13",
-    "account_id": "checking",
-    "amount": -1400.0,
-    "name": "ACH CREDIT MERRIMAN VALLEY LAW GROUP",
-    "iso_currency_code": "USD",
-    "pending": false
-  }
+{"transaction_id": "tx232", "date": "2027-01-10", "account_id": "checking", "amount": -910.0, "name": "ACH CREDIT SAND RUN OFFICE PARK", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx233", "date": "2027-01-10", "account_id": "checking", "amount": -595.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx231", "date": "2027-01-09", "account_id": "checking", "amount": -1000.0, "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx222", "date": "2027-01-08", "account_id": "checking", "amount": -8400.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx223", "date": "2027-01-08", "account_id": "checking", "amount": -7900.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx224", "date": "2027-01-08", "account_id": "checking", "amount": -4200.0, "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx225", "date": "2027-01-08", "account_id": "checking", "amount": -1800.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx226", "date": "2027-01-08", "account_id": "checking", "amount": -605.0, "name": "ACH CREDIT HCMP ASSOC", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx227", "date": "2027-01-08", "account_id": "checking", "amount": -590.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx228", "date": "2027-01-08", "account_id": "checking", "amount": -576.0, "name": "MOBILE DEPOSIT ARLINGTON STREET BAKERY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx229", "date": "2027-01-08", "account_id": "checking", "amount": -465.0, "name": "MOBILE DEPOSIT CUYAHOGA FALLS MOOSE LODGE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx230", "date": "2027-01-08", "account_id": "checking", "amount": 498.71, "name": "OHIO EDISON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx216", "date": "2027-01-07", "account_id": "checking", "amount": -12600.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx217", "date": "2027-01-07", "account_id": "checking", "amount": -3300.0, "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx218", "date": "2027-01-07", "account_id": "checking", "amount": -2100.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx219", "date": "2027-01-07", "account_id": "checking", "amount": -970.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx220", "date": "2027-01-07", "account_id": "checking", "amount": -925.0, "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx221", "date": "2027-01-07", "account_id": "checking", "amount": 233.1, "name": "HOME DEPOT 3807 AKRON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx212", "date": "2027-01-06", "account_id": "checking", "amount": -9850.0, "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx213", "date": "2027-01-06", "account_id": "checking", "amount": -4200.0, "name": "MOBILE DEPOSIT MRV HOLDINGS LLC", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx214", "date": "2027-01-06", "account_id": "checking", "amount": 89.99, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx215", "date": "2027-01-06", "account_id": "checking", "amount": 2214.75, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx207", "date": "2027-01-05", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT TWINSBURG COMMERCE CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx208", "date": "2027-01-05", "account_id": "checking", "amount": -2450.0, "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx209", "date": "2027-01-05", "account_id": "checking", "amount": -595.0, "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx210", "date": "2027-01-05", "account_id": "checking", "amount": -565.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx211", "date": "2027-01-05", "account_id": "checking", "amount": 142.5, "name": "PAYCIRCLE SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx201", "date": "2027-01-04", "account_id": "checking", "amount": -780.0, "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx202", "date": "2027-01-04", "account_id": "checking", "amount": -705.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx203", "date": "2027-01-04", "account_id": "checking", "amount": -625.0, "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx204", "date": "2027-01-04", "account_id": "checking", "amount": 12.0, "name": "RETURNED ITEM FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx205", "date": "2027-01-04", "account_id": "checking", "amount": 1286.0, "name": "VALLEY SMALL ENGINE REPAIR", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx206", "date": "2027-01-04", "account_id": "checking", "amount": 2400.0, "name": "RETURNED DEPOSITED ITEM CK 4471 NSF", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx200", "date": "2027-01-03", "account_id": "checking", "amount": 689.84, "name": "CLEARWEAVE LINEN ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx199", "date": "2027-01-02", "account_id": "checking", "amount": 74.5, "name": "INDEED JOB POSTING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx195", "date": "2027-01-01", "account_id": "checking", "amount": -895.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx196", "date": "2027-01-01", "account_id": "checking", "amount": -705.0, "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx197", "date": "2027-01-01", "account_id": "checking", "amount": -625.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx198", "date": "2027-01-01", "account_id": "checking", "amount": 2750.0, "name": "GILCHRIST RD PROPERTIES RENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx191", "date": "2026-12-31", "account_id": "checking", "amount": -835.0, "name": "ACH CREDIT SAND RUN OFFICE PARK", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx192", "date": "2026-12-31", "account_id": "checking", "amount": -595.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx193", "date": "2026-12-31", "account_id": "checking", "amount": 18.0, "name": "MONTHLY SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx194", "date": "2026-12-31", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx190", "date": "2026-12-30", "account_id": "checking", "amount": 44905.8, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx189", "date": "2026-12-29", "account_id": "checking", "amount": 1640.0, "name": "SUMMIT COUNTY TREASURER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx188", "date": "2026-12-28", "account_id": "checking", "amount": -2400.0, "name": "MOBILE DEPOSIT CK 4471 KENMORE BLVD ANIMAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx185", "date": "2026-12-27", "account_id": "checking", "amount": -780.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx186", "date": "2026-12-27", "account_id": "checking", "amount": -590.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx187", "date": "2026-12-27", "account_id": "checking", "amount": -380.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx183", "date": "2026-12-26", "account_id": "checking", "amount": -605.0, "name": "ACH CREDIT HUDSON CROSSING MEDICAL PL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx184", "date": "2026-12-26", "account_id": "checking", "amount": -575.0, "name": "ACH CREDIT MONTROSE AUTO GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx182", "date": "2026-12-25", "account_id": "checking", "amount": 90.0, "name": "QUICKBOOKS ONLINE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx180", "date": "2026-12-24", "account_id": "checking", "amount": -2150.0, "name": "ACH CREDIT SUMMIT MORTGAGE CO", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx181", "date": "2026-12-24", "account_id": "checking", "amount": -940.0, "name": "ACH CREDIT MONTROSE AUTO GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx179", "date": "2026-12-23", "account_id": "checking", "amount": -1900.0, "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx176", "date": "2026-12-22", "account_id": "checking", "amount": -1216.0, "name": "ACH CREDIT SUMMIT RACQUET CLUB", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx177", "date": "2026-12-22", "account_id": "checking", "amount": -380.0, "name": "MOBILE DEPOSIT GHENT SQUARE SHOPS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx178", "date": "2026-12-22", "account_id": "checking", "amount": 2290.0, "name": "ZEP-LINE EQUIPMENT FINANCE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx172", "date": "2026-12-21", "account_id": "checking", "amount": -8400.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx173", "date": "2026-12-21", "account_id": "checking", "amount": -6800.0, "name": "ACH CREDIT WALLHAVEN COWORKING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx174", "date": "2026-12-21", "account_id": "checking", "amount": -1600.0, "name": "ACH CREDIT FIRESTONE PARK PHARMACY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx175", "date": "2026-12-21", "account_id": "checking", "amount": 968.1, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx170", "date": "2026-12-20", "account_id": "checking", "amount": -9850.0, "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx171", "date": "2026-12-20", "account_id": "checking", "amount": 612.48, "name": "VERIZON WIRELESS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx168", "date": "2026-12-19", "account_id": "checking", "amount": -365.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx169", "date": "2026-12-19", "account_id": "checking", "amount": 520.0, "name": "AKRON BEACON CLASSIFIED ADS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx163", "date": "2026-12-18", "account_id": "checking", "amount": -3300.0, "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx164", "date": "2026-12-18", "account_id": "checking", "amount": -2050.0, "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx165", "date": "2026-12-18", "account_id": "checking", "amount": -495.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx166", "date": "2026-12-18", "account_id": "checking", "amount": -495.0, "name": "MOBILE DEPOSIT GATEWAY POINTE APARTMENTS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx167", "date": "2026-12-18", "account_id": "checking", "amount": 5460.0, "name": "GREAT LAKES SALT SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx161", "date": "2026-12-17", "account_id": "checking", "amount": -4200.0, "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx162", "date": "2026-12-17", "account_id": "checking", "amount": -2900.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx157", "date": "2026-12-16", "account_id": "checking", "amount": -3750.0, "name": "ACH CREDIT COPLEY ROAD CREDIT UNION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx158", "date": "2026-12-16", "account_id": "checking", "amount": -2400.0, "name": "ACH CREDIT FAIRLAWN HEIGHTS HOA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx159", "date": "2026-12-16", "account_id": "checking", "amount": 412.33, "name": "OHIO EDISON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx160", "date": "2026-12-16", "account_id": "checking", "amount": 40118.65, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx153", "date": "2026-12-15", "account_id": "checking", "amount": -5400.0, "name": "ACH CREDIT MONTROSE AUTO GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx154", "date": "2026-12-15", "account_id": "checking", "amount": 1120.0, "name": "OHIO BWC PREMIUM INSTALLMENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx155", "date": "2026-12-15", "account_id": "checking", "amount": 4815.2, "name": "RAPID FUEL CARD AUTOPAY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx156", "date": "2026-12-15", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx149", "date": "2026-12-14", "account_id": "checking", "amount": -3800.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx150", "date": "2026-12-14", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx151", "date": "2026-12-14", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT SILVER LAKE FIN ADV", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx152", "date": "2026-12-14", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx147", "date": "2026-12-13", "account_id": "checking", "amount": -2100.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx148", "date": "2026-12-13", "account_id": "checking", "amount": -560.0, "name": "ACH CREDIT SAND RUN OFFICE PARK", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx145", "date": "2026-12-12", "account_id": "checking", "amount": 2940.0, "name": "LAKEFRONT MUTUAL INS PREM", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx146", "date": "2026-12-12", "account_id": "checking", "amount": 3860.0, "name": "SUMMIT FLEET LEASING ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx142", "date": "2026-12-11", "account_id": "checking", "amount": -4750.0, "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx143", "date": "2026-12-11", "account_id": "checking", "amount": -2250.0, "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx144", "date": "2026-12-11", "account_id": "checking", "amount": 146.88, "name": "SAMS CLUB AKRON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx138", "date": "2026-12-10", "account_id": "checking", "amount": -12600.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx139", "date": "2026-12-10", "account_id": "checking", "amount": -7900.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx140", "date": "2026-12-10", "account_id": "checking", "amount": -1350.0, "name": "MOBILE DEPOSIT SILVER LAKE FINANCIAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx141", "date": "2026-12-10", "account_id": "checking", "amount": -850.0, "name": "ACH CREDIT BARBERTON TITLE AGENCY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx137", "date": "2026-12-09", "account_id": "checking", "amount": -300.0, "name": "MOBILE DEPOSIT CUYAHOGA FALLS MOOSE LODGE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx134", "date": "2026-12-08", "account_id": "checking", "amount": -1800.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx135", "date": "2026-12-08", "account_id": "checking", "amount": 575.0, "name": "BUCKEYE BULK MATERIALS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx136", "date": "2026-12-08", "account_id": "checking", "amount": 3450.0, "name": "BUCKEYE BULK MATERIALS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx132", "date": "2026-12-07", "account_id": "checking", "amount": -1450.0, "name": "ACH CREDIT COPLEY ROAD CU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx133", "date": "2026-12-07", "account_id": "checking", "amount": -1450.0, "name": "ACH CREDIT COPLEY ROAD CU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx128", "date": "2026-12-06", "account_id": "checking", "amount": -4600.0, "name": "ACH CREDIT AKRON TOOL AND DIE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx129", "date": "2026-12-06", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT TWINSBURG COMMERCE CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx130", "date": "2026-12-06", "account_id": "checking", "amount": -2450.0, "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx131", "date": "2026-12-06", "account_id": "checking", "amount": 89.99, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx127", "date": "2026-12-05", "account_id": "checking", "amount": 142.5, "name": "PAYCIRCLE SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx125", "date": "2026-12-04", "account_id": "checking", "amount": 689.84, "name": "CLEARWEAVE LINEN ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx126", "date": "2026-12-04", "account_id": "checking", "amount": 1842.3, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx124", "date": "2026-12-03", "account_id": "checking", "amount": 689.84, "name": "CLEARWEAVE LINEN ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx123", "date": "2026-12-02", "account_id": "checking", "amount": 38742.3, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx122", "date": "2026-12-01", "account_id": "checking", "amount": 2750.0, "name": "GILCHRIST RD PROPERTIES RENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx120", "date": "2026-11-30", "account_id": "checking", "amount": 18.0, "name": "MONTHLY SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx121", "date": "2026-11-30", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx116", "date": "2026-11-25", "account_id": "checking", "amount": -6800.0, "name": "ACH CREDIT WALLHAVEN COWORKING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx117", "date": "2026-11-25", "account_id": "checking", "amount": -2400.0, "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx118", "date": "2026-11-25", "account_id": "checking", "amount": -2250.0, "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx119", "date": "2026-11-25", "account_id": "checking", "amount": 90.0, "name": "QUICKBOOKS ONLINE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx115", "date": "2026-11-23", "account_id": "checking", "amount": -8400.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx112", "date": "2026-11-22", "account_id": "checking", "amount": -7900.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx113", "date": "2026-11-22", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx114", "date": "2026-11-22", "account_id": "checking", "amount": 2290.0, "name": "ZEP-LINE EQUIPMENT FINANCE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx110", "date": "2026-11-21", "account_id": "checking", "amount": -1600.0, "name": "ACH CREDIT FIRESTONE PARK PHARMACY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx111", "date": "2026-11-21", "account_id": "checking", "amount": 318.25, "name": "LOWES OF STOW", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx109", "date": "2026-11-20", "account_id": "checking", "amount": 612.48, "name": "VERIZON WIRELESS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx105", "date": "2026-11-19", "account_id": "checking", "amount": -4600.0, "name": "ACH CREDIT AKRON TOOL AND DIE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx106", "date": "2026-11-19", "account_id": "checking", "amount": -3300.0, "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx107", "date": "2026-11-19", "account_id": "checking", "amount": -2400.0, "name": "ACH CREDIT FAIRLAWN HEIGHTS HOA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx108", "date": "2026-11-19", "account_id": "checking", "amount": -1150.0, "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx103", "date": "2026-11-18", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT TWINSBURG COMMERCE CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx104", "date": "2026-11-18", "account_id": "checking", "amount": 34889.45, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx100", "date": "2026-11-17", "account_id": "checking", "amount": -2900.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx101", "date": "2026-11-17", "account_id": "checking", "amount": -2650.0, "name": "ACH CREDIT CASCADE INSURANCE PARTNERS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx102", "date": "2026-11-17", "account_id": "checking", "amount": -850.0, "name": "ACH CREDIT BARBERTON TITLE AGENCY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx097", "date": "2026-11-15", "account_id": "checking", "amount": -2100.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx098", "date": "2026-11-15", "account_id": "checking", "amount": 1120.0, "name": "OHIO BWC PREMIUM INSTALLMENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx099", "date": "2026-11-15", "account_id": "checking", "amount": 2944.17, "name": "RAPID FUEL CARD AUTOPAY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx096", "date": "2026-11-14", "account_id": "checking", "amount": -12600.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx094", "date": "2026-11-13", "account_id": "checking", "amount": -3750.0, "name": "ACH CREDIT COPLEY ROAD CREDIT UNION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx095", "date": "2026-11-13", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx092", "date": "2026-11-12", "account_id": "checking", "amount": 2940.0, "name": "LAKEFRONT MUTUAL INS PREM", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx093", "date": "2026-11-12", "account_id": "checking", "amount": 3860.0, "name": "SUMMIT FLEET LEASING ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx089", "date": "2026-11-11", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx090", "date": "2026-11-11", "account_id": "checking", "amount": -2450.0, "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx091", "date": "2026-11-11", "account_id": "checking", "amount": -1900.0, "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx084", "date": "2026-11-10", "account_id": "checking", "amount": -9850.0, "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx085", "date": "2026-11-10", "account_id": "checking", "amount": -4750.0, "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx086", "date": "2026-11-10", "account_id": "checking", "amount": -4200.0, "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx087", "date": "2026-11-10", "account_id": "checking", "amount": -2050.0, "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx088", "date": "2026-11-10", "account_id": "checking", "amount": -1800.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx081", "date": "2026-11-09", "account_id": "checking", "amount": -2150.0, "name": "ACH CREDIT SUMMIT MORTGAGE CO", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx082", "date": "2026-11-09", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx083", "date": "2026-11-09", "account_id": "checking", "amount": 61.4, "name": "SPEEDWAY 4412", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx080", "date": "2026-11-08", "account_id": "checking", "amount": -5400.0, "name": "ACH CREDIT MONTROSE AUTO GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx079", "date": "2026-11-06", "account_id": "checking", "amount": 89.99, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx078", "date": "2026-11-05", "account_id": "checking", "amount": 142.5, "name": "PAYCIRCLE SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx077", "date": "2026-11-04", "account_id": "checking", "amount": 35126.9, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx076", "date": "2026-11-03", "account_id": "checking", "amount": 689.84, "name": "CLEARWEAVE LINEN ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx075", "date": "2026-11-01", "account_id": "checking", "amount": 2750.0, "name": "GILCHRIST RD PROPERTIES RENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx073", "date": "2026-10-30", "account_id": "checking", "amount": 18.0, "name": "MONTHLY SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx074", "date": "2026-10-30", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx072", "date": "2026-10-27", "account_id": "checking", "amount": 1408.75, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx071", "date": "2026-10-25", "account_id": "checking", "amount": 60.0, "name": "QUICKBOOKS ONLINE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx070", "date": "2026-10-24", "account_id": "checking", "amount": -2650.0, "name": "ACH CREDIT CASCADE INSURANCE PARTNERS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx069", "date": "2026-10-23", "account_id": "checking", "amount": -9850.0, "name": "MOBILE DEPOSIT STOW KENT ORTHOPEDICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx066", "date": "2026-10-22", "account_id": "checking", "amount": -3300.0, "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx067", "date": "2026-10-22", "account_id": "checking", "amount": -2150.0, "name": "ACH CREDIT SUMMIT MORTGAGE CO", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx068", "date": "2026-10-22", "account_id": "checking", "amount": 2290.0, "name": "ZEP-LINE EQUIPMENT FINANCE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx063", "date": "2026-10-21", "account_id": "checking", "amount": -2400.0, "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx064", "date": "2026-10-21", "account_id": "checking", "amount": -1400.0, "name": "ACH CREDIT MERRIMAN VALLEY LAW GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx065", "date": "2026-10-21", "account_id": "checking", "amount": 33780.1, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx059", "date": "2026-10-20", "account_id": "checking", "amount": -8400.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx060", "date": "2026-10-20", "account_id": "checking", "amount": -4750.0, "name": "ACH CREDIT BATH TOWNSHIP MONTESSORI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx061", "date": "2026-10-20", "account_id": "checking", "amount": -4200.0, "name": "MOBILE DEPOSIT GREEN VALLEY PEDIATRICS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx062", "date": "2026-10-20", "account_id": "checking", "amount": 612.48, "name": "VERIZON WIRELESS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx058", "date": "2026-10-19", "account_id": "checking", "amount": 4875.0, "name": "NORTHFIELD TRUCK & TRAILER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx057", "date": "2026-10-17", "account_id": "checking", "amount": -6800.0, "name": "ACH CREDIT WALLHAVEN COWORKING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx055", "date": "2026-10-16", "account_id": "checking", "amount": -7900.0, "name": "MOBILE DEPOSIT NORTH HILL SENIOR CENTER", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx056", "date": "2026-10-16", "account_id": "checking", "amount": 371.9, "name": "OHIO EDISON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx052", "date": "2026-10-15", "account_id": "checking", "amount": 1120.0, "name": "OHIO BWC PREMIUM INSTALLMENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx053", "date": "2026-10-15", "account_id": "checking", "amount": 2381.44, "name": "RAPID FUEL CARD AUTOPAY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx054", "date": "2026-10-15", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx049", "date": "2026-10-14", "account_id": "checking", "amount": -2450.0, "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx050", "date": "2026-10-14", "account_id": "checking", "amount": -1600.0, "name": "ACH CREDIT FIRESTONE PARK PHARMACY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx051", "date": "2026-10-14", "account_id": "checking", "amount": 432.18, "name": "HOME DEPOT 3807 AKRON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx047", "date": "2026-10-13", "account_id": "checking", "amount": -4600.0, "name": "ACH CREDIT AKRON TOOL AND DIE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx048", "date": "2026-10-13", "account_id": "checking", "amount": -2250.0, "name": "MOBILE DEPOSIT CUYAHOGA FALLS EYE CARE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx042", "date": "2026-10-12", "account_id": "checking", "amount": -12600.0, "name": "ACH CREDIT CHAPEL HILL MEDICAL SUITES", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx043", "date": "2026-10-12", "account_id": "checking", "amount": -3750.0, "name": "ACH CREDIT COPLEY ROAD CREDIT UNION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx044", "date": "2026-10-12", "account_id": "checking", "amount": -2900.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx045", "date": "2026-10-12", "account_id": "checking", "amount": 2940.0, "name": "LAKEFRONT MUTUAL INS PREM", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx046", "date": "2026-10-12", "account_id": "checking", "amount": 3860.0, "name": "SUMMIT FLEET LEASING ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx040", "date": "2026-10-11", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx041", "date": "2026-10-11", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT ST BRENDAN LUTHERAN CHURCH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx038", "date": "2026-10-10", "account_id": "checking", "amount": -5400.0, "name": "ACH CREDIT MONTROSE AUTO GROUP", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx039", "date": "2026-10-10", "account_id": "checking", "amount": -1900.0, "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx037", "date": "2026-10-09", "account_id": "checking", "amount": 1655.2, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx036", "date": "2026-10-08", "account_id": "checking", "amount": -1150.0, "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx033", "date": "2026-10-07", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx034", "date": "2026-10-07", "account_id": "checking", "amount": -850.0, "name": "ACH CREDIT BARBERTON TITLE AGENCY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx035", "date": "2026-10-07", "account_id": "checking", "amount": 34402.75, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx031", "date": "2026-10-06", "account_id": "checking", "amount": -2050.0, "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx032", "date": "2026-10-06", "account_id": "checking", "amount": 89.99, "name": "JOBBER SUBSCRIPTION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx030", "date": "2026-10-05", "account_id": "checking", "amount": 142.5, "name": "PAYCIRCLE SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx029", "date": "2026-10-03", "account_id": "checking", "amount": 689.84, "name": "CLEARWEAVE LINEN ACH", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx028", "date": "2026-10-01", "account_id": "checking", "amount": 2750.0, "name": "GILCHRIST RD PROPERTIES RENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx026", "date": "2026-09-30", "account_id": "checking", "amount": 18.0, "name": "MONTHLY SERVICE FEE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx027", "date": "2026-09-30", "account_id": "checking", "amount": 6500.0, "name": "ONLINE TRANSFER TO KOWALSKI D PERSONAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx024", "date": "2026-09-25", "account_id": "checking", "amount": -1150.0, "name": "ACH CREDIT GOODYEAR HEIGHTS DENTAL LA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx025", "date": "2026-09-25", "account_id": "checking", "amount": 60.0, "name": "QUICKBOOKS ONLINE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx023", "date": "2026-09-24", "account_id": "checking", "amount": 1730.05, "name": "AKRON JANITORIAL SUPPLY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx020", "date": "2026-09-23", "account_id": "checking", "amount": -4600.0, "name": "ACH CREDIT AKRON TOOL AND DIE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx021", "date": "2026-09-23", "account_id": "checking", "amount": -1600.0, "name": "ACH CREDIT FIRESTONE PARK PHARMACY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx022", "date": "2026-09-23", "account_id": "checking", "amount": 33914.2, "name": "PAYCIRCLE PAYROLL FUNDING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx015", "date": "2026-09-22", "account_id": "checking", "amount": -8400.0, "name": "ACH CREDIT ELLET DISTRIBUTION WAREHOU", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx016", "date": "2026-09-22", "account_id": "checking", "amount": -2400.0, "name": "MOBILE DEPOSIT KENMORE BLVD ANIMAL HOSPIT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx017", "date": "2026-09-22", "account_id": "checking", "amount": -2150.0, "name": "ACH CREDIT SUMMIT MORTGAGE CO", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx018", "date": "2026-09-22", "account_id": "checking", "amount": -1350.0, "name": "ACH CREDIT SILVER LAKE FINANCIAL ADVI", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx019", "date": "2026-09-22", "account_id": "checking", "amount": 2290.0, "name": "ZEP-LINE EQUIPMENT FINANCE", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx014", "date": "2026-09-21", "account_id": "checking", "amount": -1900.0, "name": "ACH CREDIT TALLMADGE PHYSICAL THERAPY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx012", "date": "2026-09-20", "account_id": "checking", "amount": -850.0, "name": "ACH CREDIT BARBERTON TITLE AGENCY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx013", "date": "2026-09-20", "account_id": "checking", "amount": 612.48, "name": "VERIZON WIRELESS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx011", "date": "2026-09-19", "account_id": "checking", "amount": -3200.0, "name": "ACH CREDIT HIGHLAND SQUARE PLAZA", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx008", "date": "2026-09-18", "account_id": "checking", "amount": -3750.0, "name": "ACH CREDIT COPLEY ROAD CREDIT UNION", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx009", "date": "2026-09-18", "account_id": "checking", "amount": -2050.0, "name": "MOBILE DEPOSIT LAKEMORE ENGINEERING", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx010", "date": "2026-09-18", "account_id": "checking", "amount": 214.66, "name": "HOME DEPOT 3807 AKRON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx007", "date": "2026-09-17", "account_id": "checking", "amount": -2900.0, "name": "MOBILE DEPOSIT HUDSON VILLAGE COMMONS", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx006", "date": "2026-09-16", "account_id": "checking", "amount": 366.12, "name": "OHIO EDISON", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx003", "date": "2026-09-15", "account_id": "checking", "amount": -3300.0, "name": "MOBILE DEPOSIT PORTAGE LAKES VETERINARY C", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx004", "date": "2026-09-15", "account_id": "checking", "amount": 1120.0, "name": "OHIO BWC PREMIUM INSTALLMENT", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx005", "date": "2026-09-15", "account_id": "checking", "amount": 2210.63, "name": "RAPID FUEL CARD AUTOPAY", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx001", "date": "2026-09-13", "account_id": "checking", "amount": -2450.0, "name": "ACH CREDIT FAIRLAWN FAMILY DENTAL", "iso_currency_code": "USD", "pending": false},
+{"transaction_id": "tx002", "date": "2026-09-13", "account_id": "checking", "amount": -1400.0, "name": "ACH CREDIT MERRIMAN VALLEY LAW GROUP", "iso_currency_code": "USD", "pending": false}
 ]
