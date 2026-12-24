@@ -5,13 +5,16 @@
   quote.py build REQUEST.json PRICE_LIST  write quote.json, .html and, with Chrome, .pdf beside REQUEST
   quote.py verify quote.json PRICE_LIST   check the saved request against today's list and rules
 
-REQUEST.json (percentages are out of 100, use both tax fields even for "Exempt" at 0):
-  {"customer":"Maple Bakery", "tax_name":"HST", "tax_rate":13,
-   "lines":[{"row":4,"qty":2.5,"unit":"hour"}, {"item":"Permits","ask":true}],
+REQUEST.json (percentages out of 100, tax_name and tax_rate still work for one tax):
+  {"customer":"Maple Bakery", "taxes":[{"name":"GST","rate":5},{"name":"PST","rate":7}],
+   "lines":[{"row":4,"qty":2.5,"unit":"hour","taxes":["GST"]}, {"item":"Permits","ask":true}],
    "discount_percent":0, "deposit_percent":20, "valid_for_days":14, "notes":"Site visit included."}
-Use the row printed by lines (CSV line number or "Sheet name!4"). Use one currency per list,
-columns Item, Unit, Price and optionally Minimum and Valid until (YYYY-MM-DD).
-Use literal cell values. Mark currency in text or the price heading (default $).
+Use CSV row numbers or "Sheet name!4", one currency, literal Item, Unit and Price.
+Optional: Minimum, Valid from/until (YYYY-MM-DD), Taxable and Notes. QUOTE_DATE is for practice only.
+Line taxes default to all, [] means none. Credits take qty 1. For a percent row use
+{"row":5,"of":[1,2]} (request positions) or "of":"all" for all positive charges.
+Only for written agreements: {"item":"Plum","qty":15,"unit":"case","price":69,"agreed":"Jo email Nov 3"}.
+Instead of deposit_percent use e.g. "schedule":[["Signing",25],["Completion",75]].
 Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local PNG or JPEG):
   {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png"}
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
@@ -25,7 +28,6 @@ from html import escape
 from pathlib import Path
 
 
-# QUOTE_DATE is only for practice companies, which have a pretend date.
 TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
 
 
@@ -82,15 +84,19 @@ def rows(path):
             start = reader.line_num + 1
 
 
+TAX_COLUMNS = ("gst", "pst", "hst", "qst")
 HEADERS = {
-    "item": ("item|item name|name|item description|description|service|product|product name|work|task|service description|"
+    "item": ("item|label|item name|name|item description|description|service|product|product name|work|task|service description|"
              "product service|item service|service item|product description|service name|product item|description of work"),
     "unit": "unit|units|uom|u m|unit of measure|measure|per|priced per|sold by|billing unit|billing basis|basis|u o m|sold per",
-    "price": ("price|rate|unit price|list price|unit cost|cost|unit rate|sell price|selling price|price per unit|"
-              "retail price|price unit|price each|price ea|sales price|base price|rate per unit|per unit"),
+    "price": ("usd|cad|eur|gbp|price|rate|unit price|list price|unit cost|cost|unit rate|sell price|selling price|price per unit|"
+              "per pack|retail price|price unit|price each|price ea|sales price|base price|rate per unit|per unit"),
     "minimum": ("minimum|min|minimum charge|min charge|minimum fee|min fee|minimum price|minimum cost|"
                 "min price|minimum bill|minimum amount|min cost|min bill"),
-    "expiry": ("valid until|valid thru|valid through|valid to|expires|expiry|expiry date|expiration|expiration date|"
+    "start": "valid from|from|effective|effective date|effective from|start date|valid from date",
+    "notes": "note|notes|desk note|rule|terms",
+    "taxable": "taxable|tax status",
+    "expiry": ("through|through inclusive|until|valid until|valid thru|valid through|valid to|expires|expiry|expiry date|expiration|expiration date|"
                "expires on|good until|valid until date|end date|price expires|price valid until")
 }
 
@@ -99,20 +105,20 @@ def key(s):
     return " ".join(re.findall(r"[^\W_]+", s.casefold().replace("²", "2")))
 
 
-def expiry(value, epoch):
+def list_date(value, epoch):
     if not value:
         return ""
     if epoch and re.fullmatch(r"\d{1,6}(?:\.0+)?", value):
         return (epoch + timedelta(days=int(Decimal(value)))).isoformat()
     parts = re.fullmatch(r"(\d{1,2})/(\d{1,2})/\d{4}", value)
     require(not parts or parts[1] == parts[2] or max(int(parts[1]), int(parts[2])) > 12,
-            f"{value} could be two different days. Ask the owner for the expiry as YYYY-MM-DD.")
+            f"{value} could be two different days. Ask the owner for the date as YYYY-MM-DD.")
     for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%Y/%m/%d", "%d-%b-%Y", "%b %d, %Y", "%B %d, %Y"):
         try:
             return datetime.strptime(value, fmt).date().isoformat()
         except ValueError:
             pass
-    raise ValueError("Ask the owner for the expiry as YYYY-MM-DD.")
+    raise ValueError("Ask the owner for the date as YYYY-MM-DD.")
 
 
 def currency(text):
@@ -120,49 +126,55 @@ def currency(text):
     return {"CA$": "CAD", "US$": "USD", "€": "EUR", "£": "GBP"}.get(codes[0], codes[0]) if codes else ""
 
 
-def money(value):
-    prefix = r"(?i)(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€])?\s*"
-    match = re.fullmatch(prefix + r"((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value)
-    require(match, f"Ask the owner for a single clear price or minimum in place of {value!r}.")
-    return match[1].replace(",", "")
+def money(value, signed=False):
+    prefix = r"(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€])?\s*"
+    match = re.fullmatch(r"-?" + prefix + r"-?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value, re.I)
+    require(match and ("-" not in value or signed and value.count("-") == 1),
+            f"Ask the owner for a single clear price or minimum in place of {value!r}.")
+    return ("-" if "-" in value else "") + match[1].replace(",", "")
 
 
 def prices(path):
-    result, sheet, columns = {}, None, {}
-    currencies = set()
+    result, currencies, sheet = {}, set(), None
     aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
-    for prefix, number, cells, epoch in rows(path):
+    for prefix, index, cells, epoch in rows(path):
         if sheet != prefix:
             sheet, columns = prefix, {}
         names, unclear = {}, []
         for col, text in cells.items():
-            label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip()
+            label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip() or key(text)
             label = re.sub(r" (yyyy mm dd|mm dd yyyy|before tax|pre tax)$", "", label)
-            if label in aliases:
-                names.setdefault(aliases[label], []).append(col)
+            if label in aliases or label in TAX_COLUMNS:
+                names.setdefault(aliases.get(label, label), []).append(col)
             elif re.search(r"\b(min|minimum|expir\w*|valid|until)\b", label):
                 unclear.append(text)
         if {"item", "price", "unit"} <= names.keys():
-            require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{number}. Use Minimum or Valid until.")
-            require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{number}.")
+            require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{index}. Use Minimum, Valid from or Valid until.")
+            require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{index}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
             currencies.add(currency(cells[columns["price"]]))
             continue
-        if not columns:
+        entry = {k: cells.get(col, "") for k, col in columns.items()}
+        if not entry.get("item"):
             continue
-        item, unit, price, minimum, until = (cells.get(columns.get(k), "") for k in HEADERS)
-        if not item:
-            continue
-        row = prefix + number
+        row = prefix + index
         require(row not in result, f"Ask the owner to fix duplicate row {row}.")
+        result[row] = entry
+        price, minimum = entry["price"], entry.get("minimum", "")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
-            require(unit and "#Formula or error" not in (item, unit), "Ask the owner for a plain item and unit.")
-            result[row] = dict(item=item, unit=unit, price=money(price), minimum=money(minimum or "0"),
-                               expiry=expiry(until, epoch))
+            entry["start"] = list_date(entry.get("start"), epoch)
+            entry["expiry"] = list_date(entry.get("expiry"), epoch)
+            require((entry["unit"] or price.endswith("%")) and "#Formula or error" not in (entry["item"], entry["unit"]),
+                    "Ask the owner for a plain item and unit.")
+            if price.endswith("%") or re.search(r"%|\bpercent(?:age)?\b", entry["unit"], re.I):
+                entry["price"] = str(number(price.removesuffix("%").strip(), "the fee percent")) + "%"
+            else:
+                entry["price"] = money(price, signed=True)
+            entry["minimum"] = money(minimum or "0")
             currencies.update((currency(price), currency(minimum)))
         except ValueError as error:
-            result[row] = f"{item}: {error}"
+            entry["error"] = str(error)
     require(result, "Ask the owner for a list with Item, Unit and Price headings.")
     currencies.discard("")
     if currencies & {"USD", "CAD"}:
@@ -171,17 +183,25 @@ def prices(path):
     return result, {"GBP": "£", "EUR": "€", "CAD": "CA$", "USD": "US$"}.get(next(iter(currencies), ""), "$")
 
 
+def status(entry, issued=TODAY):
+    if "error" in entry:
+        return entry["error"]
+    if entry["start"] > issued:
+        return "not valid until " + entry["start"]
+    return "expired on " + entry["expiry"] if "" < entry["expiry"] < max(issued, TODAY) else ""
+
+
 def search(table, symbol, words):
+    print("Match\tRow\tItem\tUnit\tPrice\tFrom\tUntil\tMinimum\tNotes\tStatus")
     for row, entry in table.items():
-        if isinstance(entry, str):
-            print(f"Skipped row {row}: {entry}", file=sys.stderr)
-            continue
-        fields = [entry[k] for k in ("item", "unit", "price", "expiry", "minimum")]
-        fields[2] = symbol + fields[2]
-        tokens = key(" ".join(fields[:2])).split()
+        tokens = key(entry["item"] + " " + entry["unit"]).split()
         missing = set(key(words).split()) - set(tokens)
         if all(difflib.get_close_matches(word, tokens, cutoff=0.68) for word in missing):
-            print("maybe" if missing else "match", row, *fields, sep="\t")
+            price = entry["price"]
+            if "error" not in entry and not price.endswith("%"):
+                price = "-" + symbol + price[1:] if price.startswith("-") else symbol + price
+            print("maybe" if missing else "match", row, entry["item"], entry["unit"], price, entry.get("start", ""),
+                  entry.get("expiry", ""), entry.get("minimum", ""), entry.get("notes", ""), status(entry) or "current", sep="\t")
 
 
 def unit(s):
@@ -195,10 +215,8 @@ def unit(s):
 def number(value, label, percent=True):
     require(re.fullmatch(r"\d+(?:\.\d+)?", str(value)), f"Ask the owner for {label} as a non-negative number.")
     n = Decimal(value)
-    if percent:
-        require(n <= 100, f"Ask the owner for {label} between 0 and 100.")
-    else:
-        require(n > 0, f"Ask the owner for a positive {label}.")
+    require(not percent or n <= 100, f"Ask the owner for {label} between 0 and 100.")
+    require(percent or n > 0, f"Ask the owner for a positive {label}.")
     return n
 
 
@@ -206,13 +224,97 @@ def cents(amount):
     return amount.quantize(Decimal(".01"), rounding=ROUND_HALF_UP)
 
 
+def tax_rates(request):
+    taxes = request.get("taxes", [dict(name=request.get("tax_name"), rate=request.get("tax_rate"))])
+    require(isinstance(taxes, list) and not ("taxes" in request and request.keys() & {"tax_name", "tax_rate"}),
+            "Ask the owner for one list of taxes or a single tax name and rate.")
+    rates = {}
+    for tax in taxes:
+        require(isinstance(tax, dict) and set(tax) == {"name", "rate"} and isinstance(tax["name"], str)
+                and key(tax["name"]) and key(tax["name"]) not in map(key, rates),
+                "Ask the owner for a distinct name and rate for each tax, even if exempt at 0%.")
+        rates[tax["name"]] = number(tax["rate"], "the tax rate")
+    return rates
+
+
+def line_taxes(line, entry, rates):
+    names = line.get("taxes", list(rates))
+    require(isinstance(names, list) and all(name in rates for name in names) and len(set(names)) == len(names),
+            "Ask the owner which listed taxes apply. Use each name once, or [] for none.")
+    flag = key(entry.get("taxable", ""))
+    listed = {k: number(entry[k].removesuffix("%"), k) for k in TAX_COLUMNS if entry.get(k)}
+    applied = any(rates[name] for name in names)
+    if flag or listed:
+        taxable = flag in ("yes", "y", "true", "1", "taxable") if flag else any(listed.values())
+        require(taxable or flag in ("", "no", "n", "false", "0", "exempt", "non taxable", "nontaxable"),
+                f"Ask the owner whether {entry['item']} is taxable or exempt.")
+        require(applied == taxable, f"{entry['item']} is {'taxable' if taxable else 'exempt'}. Ask the owner to check the taxes.")
+    for name, rate in rates.items():
+        require(key(name) not in listed or listed[key(name)] == (rate if name in names else 0),
+                f"Ask the owner to check {name} on {entry['item']}. It disagrees with the price list.")
+    return names
+
+
+def price_line(line, table, issued, rates, credits):
+    require(isinstance(line, dict), "Check each line against the example in quote.py.")
+    if line.get("ask") is True:
+        require(set(line) == {"ask", "item"} and isinstance(line["item"], str) and line["item"].strip(),
+                "For an unpriced line give only item and ask: true.")
+        return dict(row=None, item=line["item"], status="to be confirmed")
+    fields = line.keys() - {"taxes"}
+    if "row" in line:
+        row = str(line["row"])
+        entry = table.get(row)
+        require(entry, f"Unknown row {row}. Ask the owner which price list row to use.")
+        if problem := status(entry, issued):
+            current = [r for r, e in table.items() if key(e["item"]) == key(entry["item"]) and not status(e)]
+            hint = "current row " + " or row ".join(current) if current else "a current price"
+            message = problem if "error" in entry else f"{problem}. Ask the owner about {hint}."
+            raise ValueError(f"Row {row} ({entry['item']}): {message}")
+        result = dict(row=row, **{k: entry[k] for k in ("item", "unit", "price", "minimum", "start", "expiry")})
+        if entry["price"].endswith("%"):
+            require(fields == {"row", "of"}, f"Ask the owner which lines row {row} is a percentage of.")
+        else:
+            require(line.get("ask", False) is False and fields - {"ask"} == {"row", "qty", "unit"},
+                    "Give row, qty and unit. Prices come from the list.")
+            require(isinstance(line["unit"], str) and unit(entry["unit"]) and unit(line["unit"]) == unit(entry["unit"]),
+                    f"Row {row} is priced per {entry['unit']}. Ask the owner for the quantity in that unit.")
+    else:
+        require(fields == {"item", "unit", "qty", "price", "agreed"} and isinstance(line["agreed"], str)
+                and sum(bool(key(word)) for word in line["agreed"].split()) >= 2,
+                "Ask the owner for a specific written source for the agreed price, such as an email with name and date.")
+        require(all(isinstance(line[k], str) and line[k].strip() for k in ("item", "unit")),
+                "Ask the owner for the agreed item and unit.")
+        require(not currency(str(line["price"])), "Give the agreed price as a number in the list currency.")
+        entry = result = dict(line, row=None, price=money(str(line["price"])), minimum="0")
+    result["taxes"] = line_taxes(line, entry, rates)
+    if "of" not in line:
+        qty = number(line["qty"], f"quantity for {entry['item']}", percent=False)
+        price = Decimal(result["price"])
+        if price < 0:
+            require(qty == 1 and result["row"] not in credits, "Ask the owner to confirm the credit. Use it only once, with quantity 1.")
+            credits.add(result["row"])
+        amount = price if price < 0 else max(price * qty, Decimal(result["minimum"]))
+        result.update(qty=str(qty), total=str(cents(amount)))
+    return result
+
+
+def payments(schedule, total):
+    require(isinstance(schedule, list) and all(isinstance(p, list) and len(p) == 2 and isinstance(p[0], str)
+            and p[0].strip() for p in schedule), "Ask the owner for payment names and percentages.")
+    parts = [(label, number(rate, "the payment percent")) for label, rate in schedule]
+    require(sum(rate for _, rate in parts) == 100, "Ask the owner for a payment schedule adding up to 100%.")
+    amounts = [cents(total * rate / 100) for _, rate in parts[:-1]]
+    amounts.append(total - sum(amounts))
+    require(amounts[-1] >= 0, "Ask the owner for fewer payments to avoid rounding above the total.")
+    return [dict(name=label, percent=str(rate), amount=str(a)) for (label, rate), a in zip(parts, amounts)]
+
+
 def calculate(request, table, rules, issued):
-    allowed = "customer lines discount_percent deposit_percent tax_name tax_rate valid_for_days notes".split()
+    allowed = "customer lines discount_percent deposit_percent schedule taxes tax_name tax_rate valid_for_days notes".split()
     require(isinstance(request, dict) and not request.keys() - set(allowed), "Check the request fields against the example in quote.py.")
     require(all(isinstance(request.get(k, ""), str) for k in ("customer", "notes")), "Use plain text for customer and notes.")
-    require(isinstance(request.get("tax_name"), str) and request["tax_name"].strip() and "tax_rate" in request,
-            "Ask the owner for the tax name and rate, even if exempt at 0%.")
-    tax_rate = number(request["tax_rate"], "the tax rate")
+    rates = tax_rates(request)
     discount = number(request.get("discount_percent", 0), "the discount percent")
     cap = number(rules.get("max_discount_percent", 0), "the discount limit in rules.json")
     require(discount <= cap, f"Ask the owner for a discount within the {cap}% limit.")
@@ -221,35 +323,36 @@ def calculate(request, table, rules, issued):
     require(type(days) is int and days > 0, "Ask the owner how many whole days the quote is valid.")
     until = (date.fromisoformat(issued) + timedelta(days=days)).isoformat()
     require(isinstance(request.get("lines"), list) and request["lines"], "Ask the owner which lines to quote.")
-    lines, subtotal = [], Decimal("0.00")
-    for line in request["lines"]:
-        require(isinstance(line, dict), "Check each line against the example in quote.py.")
-        if line.get("ask") is True:
-            require(set(line) == {"ask", "item"} and isinstance(line["item"], str) and line["item"].strip(),
-                    "For an unpriced line give only item and ask: true.")
-            lines.append(dict(row=None, item=line["item"], status="to be confirmed"))
-            continue
-        require(line.get("ask", False) is False and line.keys() - {"ask"} == {"row", "qty", "unit"},
-                "Give only row, qty and unit. Prices come from the list.")
-        row = str(line["row"])
-        entry = table.get(row)
-        require(entry, f"Unknown row {row}. Ask the owner which price list row to use.")
-        require(isinstance(entry, dict), f"Row {row}: {entry}")
-        require(not entry["expiry"] or entry["expiry"] >= max(issued, TODAY),
-                f"Row {row} expired on {entry['expiry']}. Ask the owner for a current price.")
-        require(isinstance(line["unit"], str) and unit(entry["unit"]) and unit(line["unit"]) == unit(entry["unit"]),
-                f"Row {row} is priced per {entry['unit']}. Ask the owner for the quantity in that unit.")
-        qty = number(line["qty"], f"quantity on row {row}", percent=False)
-        total = cents(max(Decimal(entry["price"]) * qty, Decimal(entry["minimum"])))
-        subtotal += total
-        until = min(until, entry["expiry"] or until)
-        lines.append(dict(entry, row=row, qty=str(qty), total=str(total)))
+    credits = set()
+    lines = [price_line(line, table, issued, rates, credits) for line in request["lines"]]
+    # Resolve fees only against ordinary charges, regardless of their order in the request.
+    charges = {i: Decimal(x["total"]) for i, x in enumerate(lines, 1) if Decimal(x.get("total", 0)) > 0}
+    for line, spec in zip(lines, request["lines"]):
+        until = min(until, line.get("expiry") or until)
+        if "of" in spec:
+            refs = list(charges) if spec["of"] == "all" else spec["of"]
+            require(isinstance(refs, list) and refs and all(type(i) is int and i in charges for i in refs)
+                    and len(set(refs)) == len(refs), f"Ask the owner which positive lines {line['item']} applies to, once each.")
+            fee = sum(charges[i] for i in refs) * Decimal(line["price"][:-1]) / 100
+            line.update(of=refs, total=str(cents(max(fee, Decimal(line["minimum"])))))
+    q = dict(request=request, issued=issued, valid_until=until, lines=lines)
+    priced = [x for x in lines if "total" in x]
+    subtotal = sum((Decimal(x["total"]) for x in priced), Decimal("0.00"))
     reduction = cents(subtotal * discount / 100)
-    tax = cents((subtotal - reduction) * tax_rate / 100)
+    taxes = {}
+    for name, rate in rates.items():
+        base = sum(Decimal(x["total"]) for x in priced if name in x["taxes"])
+        taxes[name] = str(cents((base - cents(base * discount / 100)) * rate / 100))
+    tax = sum(map(Decimal, taxes.values()), Decimal("0.00"))
     total = subtotal - reduction + tax
-    amounts = dict(subtotal=str(subtotal), discount=str(reduction), tax=str(tax), total=str(total),
-                   deposit=str(cents(total * deposit / 100))) if any(x["row"] for x in lines) else {}
-    return dict(request=request, issued=issued, valid_until=until, lines=lines, **amounts)
+    require(min(subtotal, total) >= 0, "The credit exceeds the charges. Ask the owner for a smaller credit.")
+    if "schedule" in request:
+        require(not deposit and priced, "Ask the owner for a schedule on priced items, with any deposit included in it.")
+        q["schedule"] = payments(request["schedule"], total)
+    if priced:
+        q.update(subtotal=str(subtotal), discount=str(reduction), taxes=taxes, tax=str(tax), total=str(total),
+                 deposit=str(cents(total * deposit / 100)))
+    return q
 
 
 def differences(saved, expected, label="quote"):
@@ -279,28 +382,39 @@ def page(q, rules, folder):
 
     def amount(value):
         n = Decimal(value)
-        return q["currency"] + (f"{n:,.2f}" if n == cents(n) else f"{n:,f}")
+        return ("-" if n < 0 else "") + q["currency"] + (f"{abs(n):,.2f}" if n == cents(n) else f"{abs(n):,f}")
 
     body, summary, pending = "", "", False
+    rates = tax_rates(request)
     for line in q["lines"]:
         title = escape(line["item"])
-        if line["row"] is None:
+        if "status" in line:
             body += f'<tr><td>{title}</td><td colspan="4"><i>to be confirmed</i></td></tr>'
             pending = True
             continue
-        if Decimal(line["minimum"]) > Decimal(line["price"]) * Decimal(line["qty"]):
-            title += "<small>Minimum charge applied</small>"
-        body += f"""<tr><td>{title}</td><td>{line['qty']}</td><td>{escape(line['unit'])}</td>
-<td>{amount(line['price'])}</td><td>{amount(line['total'])}</td></tr>"""
+        applied = ", ".join(line["taxes"]) or "No tax"
+        tax_note = "" if set(line["taxes"]) == rates.keys() else f"<small>{escape(applied)}</small>"
+        if "of" in line:
+            targets = ", ".join(escape(q["lines"][i-1]["item"]) for i in line["of"])
+            title += "" if title.lower().endswith("fee") else " fee"
+            cells = f'<td colspan="4">{title}, {line["price"]} of {targets}{tax_note}</td>'
+        else:
+            if Decimal(line["price"]) >= 0 and Decimal(line["minimum"]) > Decimal(line["price"]) * Decimal(line["qty"]):
+                title += "<small>Minimum charge applied</small>"
+            cells = f'<td>{title}{tax_note}</td><td>{line["qty"]}</td><td>{escape(line["unit"])}</td><td>{amount(line["price"])}</td>'
+        body += f'<tr>{cells}<td>{amount(line["total"])}</td></tr>'
     if "total" in q:
-        labels = {"subtotal": "Subtotal", "discount": f"Discount ({request.get('discount_percent', 0)}%)",
-                  "tax": f"{escape(request['tax_name'])} ({request['tax_rate']}%)",
-                  "total": "Priced items total" if pending else "Total", "deposit": f"Deposit ({request.get('deposit_percent', 0)}%)"}
-        for field, label in labels.items():
-            if field in ("discount", "deposit") and not Decimal(q[field]):
-                continue
-            sign = "−" if field == "discount" else ""
-            summary += f'<tr class="{field}"><td>{label}</td><td>{sign}{amount(q[field])}</td></tr>'
+        totals = [("Subtotal", q["subtotal"])]
+        if Decimal(q["discount"]):
+            totals.append((f"Discount ({request['discount_percent']}%)", -Decimal(q["discount"])))
+        totals.extend((f"{name} ({rate}%)", q["taxes"][name]) for name, rate in rates.items())
+        totals.append(("Priced items total" if pending else "Total", q["total"]))
+        if Decimal(q["deposit"]):
+            totals.append((f"Deposit ({request['deposit_percent']}%)", q["deposit"]))
+        totals.extend((f"{p['name']} ({p['percent']}%)", p["amount"]) for p in q.get("schedule", []))
+        for label, value in totals:
+            style = "total" if label in ("Total", "Priced items total") else ""
+            summary += f'<tr class="{style}"><td>{escape(label)}</td><td>{amount(value)}</td></tr>'
     note = "Items to be confirmed are excluded from all amounts." if pending else ""
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><title>Quote</title>
 <style>
@@ -369,7 +483,6 @@ def read(path):
 
 def main(command, first, second):
     if command == "lines":
-        print("Match\tRow\tItem\tUnit\tPrice\tExpiry\tMinimum")
         return search(*prices(Path(first)), second)
     source, path = Path(first), Path(second)
     table, symbol = prices(path)
@@ -381,13 +494,16 @@ def main(command, first, second):
     require(isinstance(issued, str) and date.fromisoformat(issued).isoformat() == issued, "Check the issue date.")
     q = calculate(request, table, rules, issued)
     q["currency"] = symbol
+    checks = [line for line in q["lines"] if "agreed" in line]
     if command == "build":
+        for line in checks:
+            print(f"CHECK: not from the price list: {line['item']} at {symbol}{line['price']} ({line['agreed']})")
         return write(q, rules, path.parent, source.parent)
     errors = list(differences(saved, q))
     if q["valid_until"] < today or issued > today:
         errors.append("This quote is outside its valid dates. Ask the owner for a new quote.")
     require(not errors, "\n".join(errors))
-    print("OK")
+    print(f"OK, except for {len(checks)} prices to check with the owner" if checks else "OK")
 
 
 if __name__ == "__main__":
