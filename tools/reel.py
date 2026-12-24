@@ -17,9 +17,10 @@ Needs ffmpeg. Hearing words needs faster-whisper, installed with:
 To correct a caption, edit the word in FOOTAGE.words.json. Set it to "" to leave it out.
 It never uploads or posts anything. The first transcription downloads a speech model.
 """
-import difflib, json, os, re, shutil, subprocess, sys
+import difflib, json, os, re, shutil, subprocess, sys, tempfile
 
 W, H, FPS = 1080, 1920, 30
+MARK = "made by reel.py"
 VENV = os.path.expanduser("~/.reel/bin/python")
 MODEL = os.environ.get("REEL_MODEL", "small")
 
@@ -75,6 +76,7 @@ def ready():
 
 
 def words(source):
+    source = os.path.abspath(source)
     _, _, audio = probe(source)
     if not audio:
         sys.exit("This footage has no sound, so there are no words to find.")
@@ -97,6 +99,8 @@ def load(path):
         plan[k] = os.path.join(base, os.path.expanduser(plan[k]))
     if os.path.realpath(plan["source"]) == os.path.realpath(plan["out"]):
         sys.exit("The reel would overwrite the original footage. Choose another name for out.")
+    if os.path.exists(plan["out"]) and MARK not in run("ffprobe", "-v", "error", "-show_entries", "format_tags=comment", plan["out"]):
+        sys.exit(f"{plan['out']} already exists and isn't a reel this program made. Choose another name for out.")
     length, video, audio = probe(plan["source"])
     if not plan["keep"]:
         sys.exit("The plan keeps nothing.")
@@ -156,21 +160,26 @@ def cut(path):
     plan, video, audio = load(path)
     if not audio:
         sys.exit("This footage has no sound.")
-    sub = plan["out"] + ".ass"
-    ass(plan, sub)
+    n = len(plan["keep"])
+    sound = "".join(f"[0:a:0]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=d=0.02,afade=t=out:st={max(b - a - 0.02, 0):.3f}:d=0.02[a{i}];"
+                    for i, (a, b) in enumerate(plan["keep"])) + "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1,"
+    level = "loudnorm=I=-14:TP=-1.5:LRA=11"
+    log = run("ffmpeg", "-hide_banner", "-i", plan["source"], "-filter_complex", sound + level + ":print_format=json[ao]", "-map", "[ao]", "-f", "null", "-")
+    was = json.loads(log[log.rindex("{"):log.rindex("}") + 1])
+    if was["input_i"] == "-inf":
+        sys.exit("The parts you kept are silent.")
+    level += f":measured_I={was['input_i']}:measured_TP={was['input_tp']}:measured_LRA={was['input_lra']}:measured_thresh={was['input_thresh']}:offset={was['target_offset']}"
     hdr = video.get("color_transfer") in ("arib-std-b67", "smpte2084")
     tone = "zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable,zscale=t=bt709:m=bt709:r=tv," if hdr else ""
-    parts, n = [], len(plan["keep"])
-    for i, (a, b) in enumerate(plan["keep"]):
-        parts.append(f"[0:v:0]trim={a}:{b},setpts=PTS-STARTPTS,fps={FPS}[v{i}];"
-                     f"[0:a:0]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=d=0.02,afade=t=out:st={max(b - a - 0.02, 0):.3f}:d=0.02[a{i}]")
-    name = re.sub(r"([\\':,\[\];])", r"\\\1", os.path.basename(sub))
-    graph = (";".join(parts) + ";" + "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a];"
-             f"[v]{tone}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{float(plan.get('crop', 0.5))}:(ih-oh)/2,"
-             f"setsar=1,ass={name},format=yuv420p[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
-    r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", plan["source"], "-filter_complex", graph, "-map", "[vo]", "-map", "[ao]",
-                        "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-                        "-map_metadata", "-1", plan["out"]], capture_output=True, text=True, cwd=os.path.dirname(sub))
+    picture = "".join(f"[0:v:0]trim={a}:{b},setpts=PTS-STARTPTS,fps={FPS}[v{i}];" for i, (a, b) in enumerate(plan["keep"]))
+    graph = (picture + "".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0,{tone}"
+             f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}:(iw-ow)*{min(max(float(plan.get('crop', 0.5)), 0), 1)}:(ih-oh)/2,"
+             f"setsar=1,ass=captions.ass,format=yuv420p[vo];{sound}{level},aresample=48000[ao]")
+    with tempfile.TemporaryDirectory() as work:       # captions get a plain name, whatever the footage is called
+        ass(plan, os.path.join(work, "captions.ass"))
+        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", plan["source"], "-filter_complex", graph, "-map", "[vo]", "-map", "[ao]",
+                            "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
+                            "-map_metadata", "-1", "-metadata", "comment=" + MARK, "-f", "mp4", plan["out"]], capture_output=True, text=True, cwd=work)
     if r.returncode:
         sys.exit(r.stderr[-2000:])
     print("Made", plan["out"])
@@ -189,6 +198,7 @@ def check(path):
     same = difflib.SequenceMatcher(None, norm(said), norm(heard)).ratio()
     results = [
         ("vertical 1080 x 1920", (video["width"], video["height"]) == (W, H), f"{video['width']} x {video['height']}"),
+        ("captions on screen", bool(said), f"{len(said)} words"),
         ("length matches the plan", abs(length - planned) < 0.3, f"{length:.1f}s, planned {planned:.1f}s"),
         ("90 seconds or less", length <= 90, f"{length:.1f}s"),
         ("loudness near -14", abs(loud + 14) <= 2, f"{loud} LUFS"),
@@ -196,8 +206,8 @@ def check(path):
         ("no black frames", "black_start" not in log, ""),
         ("words heard match the captions", same >= 0.9, f"{same:.0%}"),
     ]
-    sheet = os.path.splitext(out)[0] + ".jpg"
-    run("ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"fps=12/{length:.3f},scale=270:-1,tile=6x2:padding=6", "-frames:v", "1", sheet)
+    sheet = out + ".jpg"
+    run("ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"fps=12/{length:.3f},scale=270:-1,tile=6x2:padding=6", "-frames:v", "1", "-update", "1", sheet)
     for name, ok, note in results:
         print(("PASS " if ok else "FAIL ") + name + (f" ({note})" if note else ""))
     print("Contact sheet:", sheet)
