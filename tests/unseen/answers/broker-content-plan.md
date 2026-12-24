@@ -32,7 +32,7 @@ Yes, bring back the stall paperwork question on Friday. That post brought in 7 c
 Tuesday, May 18: save the date  
 Selling at your first market this season? Save the date for a free online Q&A for Nova Scotia makers.  
 Bring your questions about what to ask about insurance before your first market.  
-- [125] AXStaticText = "Thursday, May 27, 6:30 PM Atlantic  
+Thursday, May 27, 6:30 PM Atlantic  
 Put it in your calendar now. We'll share the booking link here once it's ready.  
 Friday, May 21: if Mae's new link is ready  
 Does your stall application ask for proof of insurance?  

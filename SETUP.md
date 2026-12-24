@@ -65,13 +65,13 @@ The rules do nothing when review is off. Ask the owner to check that **Review mo
 
 ## 6. Connect the first app
 
-Suggest one or two apps: the ones that would have caught their answer to question 2. Before they sign in, tell them that a connected app is available to **every** bot on their account, and that their main bot may look at it when it checks in on its own. If the app offers read-only access, suggest that. If they'd rather not connect anything, ask for one export or file and carry on.
+Suggest one or two apps: the ones that would have caught their answer to question 2. Before they sign in, tell them that a connected app is available to **every** bot on their account, and that their main bot may look at it when it checks in on its own. If the app offers read-only access, suggest that. If they hold client or patient files, ask them to check the **Improve Grok Bot and more** switch in Settings, Permissions first. If they'd rather not connect anything, ask for one export or file and carry on.
 
 ## 7. Do something useful now
 
 The limit on opening accounts ends here, and only for apps they connected for this team or files they gave you. The house rules still apply.
 
-Run **one** skill, the one that best fits answer 2, on their real information and show the result. Then ask: "What did I get wrong?" Fix the skill or the profile, not only the answer.
+Run **one** skill, the one that best fits answer 2, on their real information and show the result. If it belongs to a bot you just created, pass it to that bot once. Then ask: "What did I get wrong?" Fix the skill or the profile, not only the answer.
 
 ## 8. Offer one routine
 

@@ -50,7 +50,7 @@ The long code in the link pins the version we reviewed. A later change here can'
 
 **Which apps can it use?** The ones Grok Bot connects to. Look under **Connect apps** in the sidebar: Gmail, Outlook, Google Calendar, Drive, Slack, Notion and Stripe are there, with many more. If yours isn't, give it an export or a file.
 
-**Reels:** you film on your phone. It cuts the false starts and dead air, adds captions, levels the sound and leaves out customers' names and paperwork. About one caption word in eight needed fixing in our tests, so read them and watch the reel once before you post.
+**Reels:** you film on your phone. It cuts the false starts and dead air, adds captions, levels the sound, and is told to leave out customers' names and paperwork. About one caption word in eight needed fixing in our tests, so read them and watch the reel once before you post.
 
 **Builder:** it writes the brief, runs Claude Code or Codex on the bots' computer, and tests the result. You need Claude Pro or ChatGPT Plus, or higher. You sign in yourself, from a computer or the phone app. Without either plan, it can make a private page in Grok Bot. You can also [use the skills in Claude Code without Grok Bot](docs/claude-code-and-codex.md).
 
@@ -77,7 +77,7 @@ A little. We made up four companies the pack had never seen and asked 28 questio
 | Claude Code | 36 | 19 | 1 |
 | Codex | 23 | 32 | 1 |
 
-In Grok Bot, both got every key fact equally often: 44 of 55. The pack did best at comparing quotes, sorting email, weekly numbers and contracts. It did worse than plain Grok Bot at planning posts and cash forecasts.
+In Grok Bot, both got every key fact equally often: 44 of 55. Across all three programs, the pack did best at comparing quotes, sorting email, weekly numbers and contracts, and worse at planning posts and cash forecasts.
 
 So don't install it for smarter answers. Install it for a team that's set up in minutes, knows your rules, asks before it acts, and comes with the reel cutter and Builder. [Every question, answer and score](tests/RESULTS.md).
 
@@ -91,7 +91,7 @@ Every run uses your plan's allowance. Setup offers one routine and creates it on
 
 ## Undo it
 
-Tell the bot: "List the skills and files that came from the founder pack, then delete the ones I approve." To remove a bot, right-click it on a computer, or press and hold it on a phone, and choose **Delete**. The rules are under **Settings, Permissions, Exceptions**.
+Tell the bot: "List the skills and files that came from the founder pack, then delete the ones I approve." To remove a bot, right-click it on a computer, or press and hold it on a phone, and choose **Delete**. The rules are under **Settings, Permissions, Exceptions**, or on a phone **Settings, Bot, Custom rules**.
 
 ## Improve it
 

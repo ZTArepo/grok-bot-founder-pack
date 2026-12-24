@@ -21,7 +21,7 @@ the date and place of your next fair or market
 what you make and sell  
 any insurance requirements the organizer gave you  
 I'll use that to look at options from our insurers. Our quote help is free, and we'll keep everything to email.  
-- [122] AXStaticText = "Micah  
+Micah  
 2. Fern Osei: email before noon today.  
 She asked about renters insurance on Friday at 4:31 PM, and she moves June 1. BX and UV are the same request, so send one email and keep BX.  
 To:  
@@ -35,7 +35,7 @@ who will be living there
 a rough value for your belongings  
 any insurance requirements from your landlord  
 Our quote help is free, and we'll keep everything to email.  
-- [142] AXStaticText = "Micah  
+Micah  
 No reply needed  
 Oren Bak, Loft Loom:  
 Micah spoke to him Friday at 11:36 AM and booked a quote meeting. The queue still says New, and the notes don't give the meeting time, so Micah should check it's on his calendar. He's at 902-555-0137, extension 47. That's the same switchboard as Suki's, but he's a separate lead and can't take messages for her.  

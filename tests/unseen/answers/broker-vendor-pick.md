@@ -80,7 +80,7 @@ everything will be shredded at our address while we watch, in one visit
 you'll give me the destruction certificate before you leave that day  
 you'll be finished by 5 PM  
 $352.50 is the full price, with nothing to add  
-- [261] AXStaticText = "Thanks,  
+Thanks,  
 I haven't contacted or booked anyone. If Dockfold can't finish by 5, Fernbank at $399.25 is the backup.
 
 ## Plain Grok Bot
@@ -124,5 +124,5 @@ Hello,
 Please book us for Thursday, May 20 at 1 PM, at your flat price of $352.50 with no tax to add.  
 We have 43 standard sealed cartons in our loft, one flight up with no lift. Your crew will need to carry them all down, shred them at our address while we watch, and give me the destruction certificate that day, all in one visit.  
 Please confirm the booking and those details in writing.  
-- [194] AXStaticText = "Thanks,  
+Thanks,  
 I haven't booked or sent anything.

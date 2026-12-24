@@ -56,7 +56,7 @@ def hear(path):
     segments, _ = WhisperModel(MODEL, device="cpu", compute_type="int8").transcribe(sound, word_timestamps=True, condition_on_previous_text=False)
     out = []
     for w in (w for s in segments for w in s.words):
-        if out and not w.word.startswith(" "):      # "no" + "-heat" is one word
+        if out and w.word[:1].isascii() and not w.word.startswith(" ") and w.start - out[-1]["end"] < 0.1:      # "no" + "-heat" is one word
             out[-1].update(end=round(w.end, 2), word=out[-1]["word"] + w.word)
         else:
             out.append({"t": round(w.start, 2), "end": round(w.end, 2), "word": w.word.strip()})

@@ -154,30 +154,30 @@ reopen INV-1175 as unpaid and void INV-1190.
 Here are the three to send. Nothing has gone out.  
 Gail Pemberton  
 To:  
-- [187] AXStaticText  
+ 
 gailpem@mailbox.example  
-- [190] AXStaticText  
+ 
 Subject:  
 Your 60th - quick check question  
 Hi Gail,  
 Merry Christmas! I'm so glad you're still hearing about the shrimp and grits, and I'd love to help with your sister's anniversary.  
 One small thing: the bank returned your check for the party (no. 2217, $4,120), and I should have told you sooner. Could you send a new check or pay by card this week? If it's easier to talk, just call me.  
-- [196] AXStaticText = "Love to you all,  
+Love to you all,  
 Ashford Legal  
 To:  
-- [199] AXStaticText  
+ 
 mdelgado@ashfordlegal.example  
-- [202] AXStaticText  
+ 
 Subject:  
 Invoice INV-1182 - December 10 partner lunch  
 Hi Marcy,  
 Quick nudge on INV-1182 for the December 10 partner lunch. It's $2,304 and was due on the 25th, so it may have got lost in the holidays. Could you check when it's set to go out? I'm happy to resend it if that helps.  
-- [207] AXStaticText = "Thanks!  
+Thanks!  
 Marlowe Realty  
 (I don't have a contact name or email)  
 Subject:  
 Invoice INV-1186 - client appreciation event  
 Hi [name],  
 Quick nudge on INV-1186 from your December 5 client appreciation event. It's $1,123.20 for the 18 guests over the final count, and it was due on the 21st. Could you send it this week? Card or check both work.  
-- [214] AXStaticText = "Thanks!  
+Thanks!  
 If Greenway hasn't paid by Wednesday, I can write that one too.

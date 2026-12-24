@@ -34,7 +34,7 @@ Everything is here: [companies and keys](unseen), [both Grok Bot answers to ever
 
 | What | Result |
 |---|---|
-| Demo setup in Grok Bot, on a clean account | 3 minutes 40 seconds to seven bots, 22 matching skills and a morning brief. Four helpers started working before they were asked, so the setup now tells them to wait first. RETEST |
+| Demo setup in Grok Bot, on a clean account | 3 minutes 40 seconds to seven bots, 22 matching skills and a morning brief. Four helpers started working before they were asked, so the setup now tells them to wait first. On a second new setup, all six waited |
 | Remove it | One request listed everything, said what each deletion would break, and removed all of it after a yes |
 | "Ask first" rules | Stopped a bot from deleting its own temporary files until we tapped Allow, even after a yes in chat |
 | Builder with Claude Code, inside Grok Bot | Asked how the price should work, had Claude Code build a calculator, then tested every price from 1 to 200 units itself. We rechecked six of them, and they were right |

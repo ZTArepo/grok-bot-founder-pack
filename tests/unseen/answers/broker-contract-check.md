@@ -29,7 +29,7 @@ Total charges are capped at $680, tax included. Capture stops automatically befo
 All audio, transcripts and extracts, including backups and disaster recovery copies, are permanently deleted within 21 days of capture.  
 None of our audio, transcripts or extracts are used for model training or kept for it, even with names removed. Please list this under Special exclusions in the order.  
 Please also add the trial's start and end dates to the order. If you can't do any of these, tell me which ones and why.  
-- [157] AXStaticText = "Thanks,  
+Thanks,  
 The six-week term is fine, since it ends without renewing. The agreement makes you responsible for getting consent, so settle what callers will be told before you record anyone. This isn't legal advice, and I haven't sent or signed anything.
 
 ## Plain Grok Bot

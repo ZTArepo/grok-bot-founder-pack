@@ -18,14 +18,14 @@ Send this to Sal only once the page is uploaded, and also before 10:45:
 Hi Sal,  
 The signed kiln inspection page for Spindle Kiln is in the underwriting portal. The upload reference is [reference from Paz].  
 Please confirm you have it and that the exception is staying in this round.  
-- [103] AXStaticText = "Thanks,  
+Thanks,  
 Reply  
 2. Lark Hall Bookings, about Salt Finch Press.  
 They want to be added as additional insured, with a certificate by 2 PM today. Salt Finch told Jo at 9:08 that they approve certificate holder only, so don't send proof until the hall accepts that.  
 Hi Mo,  
 We can't add Lark Hall Society as an additional insured ourselves, and we can't issue a certificate showing that. Our client has approved proof of insurance listing Lark Hall Society as certificate holder only. That shows the policy is in place, but it doesn't give the hall coverage under it.  
 Will you accept that for tomorrow's load-in? If so, reply as soon as you can, since you need it by 2 PM, and we'll send it to this address through our secure portal. If you need anything more, let us know and we'll go back to our client.  
-- [111] AXStaticText = "Thanks,  
+Thanks,  
 If they say yes, Jo sends the holder-only certificate through the portal. If they insist on more, Jo calls Salt Finch back.  
 FYI  
 3. Wen, Blue Hutch.  
@@ -43,14 +43,14 @@ The signed inspection page came in at 8:56 and has been checked, but it still is
 Hi Sal,  
 The signed kiln inspection page for Spindle Kiln is now in your underwriting portal. The upload reference is [REFERENCE FROM PORTAL].  
 Please confirm you have it and that the exception stays in this round.  
-- [64] AXStaticText = "Thanks,  
+Thanks,  
 2. Mo at Lark Hall, Salt Finch Press: next, due by 2 PM  
 Salt Finch approved Lark Hall as certificate holder only, and only if the hall accepts that. Send this now, but hold the certificate until Mo says yes:  
 Hi Mo,  
 We can't issue a certificate showing Lark Hall Society as additional insured. There's no endorsement in place for that, and we can't add one ourselves.  
 With our client's approval, we can send a certificate naming Lark Hall Society as certificate holder only. That's proof of our client's insurance, and it doesn't give the hall any coverage under the policy.  
 Will that work for tomorrow's load-in? If so, please reply as soon as you can so we can send it through our secure portal before 2 PM. If you need more than that, let us know and we'll speak with our client.  
-- [71] AXStaticText = "Thanks,  
+Thanks,  
 If Mo says yes, Jo sends the certificate through the portal. If Mo insists on more, Jo calls Salt Finch back.  
 3. Wen at Blue Hutch: close it, no reply needed  
 Wen has the corrected copy, and the carrier confirmed the suite change on Friday. Jo can close the file.  
