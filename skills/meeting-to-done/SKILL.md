@@ -11,4 +11,4 @@ description: Use for meeting notes, a transcript, or follow-ups after a call.
 - If a request looks illegal or unfair, flag it. Don't hand it to anyone as a task.
 - Keep other bids, staffing and private doubts out of the message to them.
 
-Hand over the message, ready to send, and a list of who does what by when.
+Hand over the message, ready to send, and a list of who does what by when. Then the changes for the CRM, one line each: record, field, old value, new value. Make them only after a yes.

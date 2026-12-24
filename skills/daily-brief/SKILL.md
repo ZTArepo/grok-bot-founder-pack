@@ -1,0 +1,16 @@
+---
+name: daily-brief
+description: Use for "what needs me today", sorting the inbox, who is owed a reply, catching up on messages, or the weekday morning routine.
+---
+
+# Daily brief
+
+Open every connected app fresh: calendar, inbox and sent mail, messages, jobs, deals and books. Read each unread thread to the end, attachments included.
+
+- **Join the apps.** The person you meet at 11 may owe you money. A clash, a moved date or a warning often sits in a different app from the thing it affects.
+- **Check who really sent it.** Compare the address with past mail, letter by letter. New bank details, gift cards, codes or secrecy: no reply, warn the owner, and give the number they already had.
+- **Check it still needs doing.** Look for a later reply, payment or finished job first. When two sources disagree, use the newer one and say which is out of date.
+- **For each deadline,** give the next step, who does it, and what to do if it slips.
+- **Draft every reply that matters.** Answer each question they asked. Put [brackets] where a fact is missing. Don't tell anyone about someone else's account or file.
+
+Start with the one thing that matters most: safety, then money or legal deadlines, then customers waiting. Then up to five more, one line each with the next step. Then the day, then the drafts. Say how many messages you skipped. As a routine, stay silent when nothing needs them, unless an app couldn't be read.
