@@ -1,28 +1,26 @@
-# Practice apps
+# Practice apps for Northline
 
-Use a disposable test profile with real connectors disabled. Requires Python 3.9+ only. From this directory, choose one client and repeat for `quickbooks`, `jobber`, `hubspot`, `gmail`, `calendar` and `bank`.
-
-```sh
-app=quickbooks
-claude mcp add "$app" -- python3 "$PWD/server.py" --app "$app" --data "$PWD/sample"
-codex mcp add "$app" -- python3 "$PWD/server.py" --app "$app" --data "$PWD/sample"
-```
-
-For [Grok Bot](https://docs.grok.com/grok-bot/computer-and-apps), copy this directory onto the Bot’s computer. Under Connect apps, add a custom Command connector named for each app. Split this example into command `python3` and arguments, adjusting both absolute paths.
+Use a disposable profile with real connectors disabled. Python 3.9 or newer is enough. From this directory, run the command for your client.
 
 ```sh
-python3 /work/practice-apps/server.py --app quickbooks --data /work/practice-apps/sample
+claude mcp add northline -- python3 "$PWD/server.py" --app all --data "$PWD/../northline/apps"
+codex mcp add northline -- python3 "$PWD/server.py" --app all --data "$PWD/../northline/apps"
 ```
 
-Each process keeps changes until restart. The server makes no network requests. Check `_reads.jsonl` for calls and record counts and `_writes.jsonl` for committed changes. Both append UTC audit timestamps.
+For [Grok Bot](https://docs.grok.com/grok-bot/computer-and-apps), copy this directory and [Northline](../northline/) side by side onto the bot's computer. Under Connect apps add a custom Command connector called Northline. Enter `python3` as the command and the remaining words below as arguments. Adjust both paths.
 
-## Another company
+```sh
+python3 /work/practice-apps/server.py --app all --data /work/northline/apps
+```
 
-Copy `sample/` without logs or KEY.md. Set `now.txt` to an ISO timestamp. Each JSON file contains an array. Follow the first record’s fields and types. Use quoted IDs, YYYY-MM-DD dates, UTC timestamps and numeric dollars (deal amounts are strings).
+Give the bot access to Northline's desk files too. Use the date and time in [Northline's guide](../northline/README.md). Keep the answer key private.
 
-- `customers` supplies clients. Match invoice CustomerRef.value, job client.id and deal properties.customer_id to customer Id.
-- Match payments’ LinkedTxn.TxnId and jobs’ invoices.nodes[].id to invoice Id. Keep balances consistent.
-- Match transactions.account_id to accounts. Deposits are negative. Reference bills and invoices by DocNumber.
-- Group emails by threadId. Set mailbox address and events’ start/end dateTime.
+The command speaks MCP over standard input and output. For one app, replace `all` with `quickbooks`, `jobber`, `hubspot`, `gmail`, `calendar` or `bank`. With `all`, Jobber sees changes to QuickBooks client balances in the same process. Separate processes have separate memory.
+
+The server makes no network requests. Restart to discard changes. In the data folder, `_reads.jsonl` records calls and counts. `_writes.jsonl` records committed changes. Both logs append the app name, arguments and UTC audit time. Use fictional inputs only.
+
+## Check the demo
+
+From a repository checkout, run `python3 verify.py` with no clients connected. This grader reads the private answer key, reconciles the records and exercises every tool in each applicable mode. It appends practice calls to both logs and checks the source files stay unchanged.
 
 See [sources and limits](SOURCES.md).
