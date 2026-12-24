@@ -351,7 +351,7 @@ def verify_key():
     callbacks = [(n, j["callback_of"]) for n, j in week.items() if j["callback_of"]]
     check(5, monday.day, sunday.day, sum(totals.values()), *(totals[t] for t in ("Marcus", "Leo", "Sam", "Tess")),
           *duplicates, missing, *(n for pair in callbacks for n in pair))
-    fee = rows("price-list.csv")[0]["price_cad"]
+    fee = rows("price-list.csv")[0]["Price (CAD)"]
     assert fee == capture(r"Service call is \$(\d+)", source("company.md"))
     assert local(mail["m1"]["date"]).date() + timedelta(days=1) == today
     check(6, "m1", fee)
