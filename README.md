@@ -10,7 +10,7 @@ It takes about four minutes and needs none of your accounts. Open Grok Bot, make
 
 ```text
 Set up my business team (demo) from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/80c3e3496b75769f70a8980e945263c2ce6fad2a
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/fe33bdb4ca5b21a81320f5b6c22a07a3f28b9295
 Read SETUP.md there and follow it. While installing, don't open my
 accounts, run any code, or contact anyone.
 ```
@@ -29,7 +29,7 @@ It makes new bots and leaves the demo ones alone:
 
 ```text
 Set up my business team from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/80c3e3496b75769f70a8980e945263c2ce6fad2a
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/fe33bdb4ca5b21a81320f5b6c22a07a3f28b9295
 Read SETUP.md there and follow it. While installing, don't open my
 accounts, run any code, or contact anyone.
 ```
