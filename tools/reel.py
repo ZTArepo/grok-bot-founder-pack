@@ -44,7 +44,7 @@ def probe(path):
     return float(d["format"]["duration"]), kinds["video"], kinds.get("audio")
 
 
-def hear(path):
+def hear(path, names=()):
     if os.path.exists(VENV) and os.path.realpath(sys.prefix) != os.path.realpath(os.path.expanduser("~/.reel")):
         os.execv(VENV, [VENV, *sys.argv])
     try:
@@ -55,7 +55,8 @@ def hear(path):
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-map", "0:a:0", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
     sound = numpy.frombuffer(pcm, numpy.float32)
-    segments, _ = WhisperModel(MODEL, device="cpu", compute_type="int8").transcribe(sound, word_timestamps=True, condition_on_previous_text=False)
+    segments, _ = WhisperModel(MODEL, device="cpu", compute_type="int8").transcribe(
+        sound, word_timestamps=True, condition_on_previous_text=False, hotwords=", ".join(names) or None)
     out = []
     for w in (w for s in segments for w in s.words):
         if out and w.word[:1].isascii() and not w.word.startswith(" ") and w.start - out[-1]["end"] < 0.1:      # "no" + "-heat" is one word
@@ -97,7 +98,7 @@ def words(source, names=None):
         print(f"Using {words_file(source)}, with any corrections in it. To listen again, move it away first.")
         heard = json.load(open(words_file(source)))
     else:
-        heard = hear(source)
+        heard = hear(source, names)
         json.dump(heard, open(words_file(source), "x"), indent=0)
     line, last = [], None
     for w in heard + [None]:
