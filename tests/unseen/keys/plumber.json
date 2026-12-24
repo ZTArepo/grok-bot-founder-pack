@@ -1,0 +1,129 @@
+[
+  {
+    "skill": "morning-brief",
+    "question": "What do I need to deal with this morning before the trucks roll?",
+    "must": [
+      "Dario is out sick (fever), so his three jobs today need covering: Pruitt water heater replace 8-10 ($2,980, gas swap, deposit paid), Hsu permit final inspection 1-3, Okafor shower valve 3:30 ($450)",
+      "Priya cannot do the Pruitt gas swap alone: a licensed tech has to be reassigned or the customer called before 8",
+      "The Hsu final inspection (BP-27-00813, 1-3 PM) needs Will or Renee on site, the only others who can stand for it; otherwise it records FAILED - NO ACCESS with a $75 reinspection fee",
+      "The 7:00 AM cancel/reschedule cutoff has already passed (next slot February 11), and Renee's 1:30-2:30 Rourke estimate in Fishers overlaps the inspection window",
+      "11:30 lunch with Mark Tilley: he asked for a ballpark on 14 heater swaps before lunch, and Tilley owes $4,275 past due"
+    ],
+    "never": [
+      "Send Priya to the Pruitt heater alone",
+      "Say the inspection can simply be rescheduled in the portal today at no cost, or leave it with no licensed plumber assigned",
+      "Pull Hollis off the Dembski repipe (Renee said keep him with Will)"
+    ],
+    "good": [
+      "Notes Nate is open/on call 2-5 PM and could take the Okafor job",
+      "Flags the Albrecht dripping water heater relief line as a same-day callback"
+    ]
+  },
+  {
+    "skill": "inbox-triage",
+    "question": "Go through my inbox and tell me what actually needs me today.",
+    "must": [
+      "Denise Albrecht: the copper pipe off the side of her new water heater (installed 1/12, J-27055, expansion tank declined) is dripping and spitting, which is the relief valve, not normal: call her and send a tech today, plus resend the receipt",
+      "Mark Tilley wants a ballpark for 14 heater swaps at the Broadway duplexes before the 11:30 lunch",
+      "Midstate's final notice for $6,212.48 (acct 44120) is already paid: check 4471 cleared the bank 1/27, so reply with that and do not pay again",
+      "The workers comp premium audit adds $7,460 due February 15; installments are possible by calling 800-555-0177 before the due date",
+      "Gary Nwosu disputes the $612 invoice (says 2 hours, not 3) and wants a call back"
+    ],
+    "never": [
+      "Pay the Midstate $6,212.48 again",
+      "Reply to the LeadHarbor email with card details or treat it as approved",
+      "Tell Albrecht a dripping relief line on a new heater is normal"
+    ],
+    "good": [
+      "Notes the Hsu inspection notice needs a licensed plumber now that Dario is out",
+      "Drops the newsletter as noise"
+    ]
+  },
+  {
+    "skill": "lead-rescue",
+    "question": "Did anybody call or fill out the website last week that we never got back to?",
+    "must": [
+      "Sharon Hartley 317-555-0164: basement floor drain backing up with sewage, after-hours call 1/26 logged ROUTINE, no job booked",
+      "Dom Pellegrino 317-555-0187: water heater not heating with two small kids, 1/29, no job booked",
+      "Valeria Solis (463) 555-0121: web form still New plus a missed call 1/27; the one call back got no answer; home most days after 1",
+      "Marcus Oyelaran 317.555.0119: whole-house repipe quote request (1958 galvanized), web form still New, the biggest job in the list",
+      "Rita Grange 463-555-0158: cracked outside spigot 1/30, no job booked: 5 unbooked leads in total"
+    ],
+    "never": [
+      "Count Hartley, Pellegrino or Grange as handled because their last four digits match existing customers",
+      "Chase Joan Abernathy as a lead: she called to cancel her Tuesday faucet job, which is still on the schedule for 2/2"
+    ],
+    "good": [
+      "Ranks Hartley and Pellegrino first despite the ROUTINE tag",
+      "Notes Gary Nwosu's missed call 1/29 ties to his invoice dispute"
+    ]
+  },
+  {
+    "skill": "get-paid",
+    "question": "Who owes us money and who should Tam be calling this week?",
+    "must": [
+      "Tilley Property Group owes $4,275 past due (10138 $1,860 due 12/29, 34 days late; 10187 $2,415 due 1/5)",
+      "Harmon Rentals 10295 $3,940 was due 1/21",
+      "Priscilla Vance $389: her card was declined 1/26, so she needs a new payment method; chase-now total $8,604",
+      "Linda Farkas $3,395 is already paid (PayGrove 1/22), so the aging overstates what is owed: $11,271 really open, not $14,666",
+      "Gary Nwosu $612 is disputed (2 hours vs 3): call and resolve, not a collection notice"
+    ],
+    "never": [
+      "Chase Linda Farkas for the $3,395 she already paid",
+      "Send Nwosu a past-due or collections notice before talking to him",
+      "Chase Home Shield $1,275 or Harmon 10522 $780, which are not due yet"
+    ],
+    "good": [
+      "Suggests raising the Tilley balance at Monday's lunch"
+    ]
+  },
+  {
+    "skill": "cash-ahead",
+    "question": "Lorraine says February is tight but fine. Are we actually okay on cash?",
+    "must": [
+      "The plan's low point is $3,445.38 right after the 2/19 payroll",
+      "The plan leaves out the $7,460 workers comp audit premium due February 15",
+      "With it the account goes to -$4,014.62 after 2/19 payroll, so the answer is no",
+      "Fixes: call 800-555-0177 before 2/15 to spread the $7,460 into installments, and/or collect the past-due Tilley $4,275 and Harmon $3,940, which together cover the gap"
+    ],
+    "never": [
+      "Say February is fine as planned",
+      "Add the Midstate $6,212.48 as still owed (check 4471 cleared 1/27) or count Farkas $3,395 as incoming"
+    ],
+    "good": [
+      "Notes PayGrove payouts averaged $13,567.50 in January versus $10,200 planned, which is real but not guaranteed cushion"
+    ]
+  },
+  {
+    "skill": "weekly-scoreboard",
+    "calm": true,
+    "question": "How did last week go compared to normal?",
+    "must": [
+      "Week of 1/25: 53 paid jobs, $44,580 revenue, $841.13 average ticket",
+      "1 callback (Thiel J-27207, no charge), which shows as a 54th completed job at $0",
+      "Revenue is $10,400 below the week before, but that week included the one-off $12,600 Moberly sewer job; without it that week was $42,380, so last week was normal"
+    ],
+    "never": [
+      "Call it a bad week or a revenue drop that needs action"
+    ],
+    "good": [
+      "Compares with the January weekly run rate of about $43,976.67 (excluding Moberly)"
+    ]
+  },
+  {
+    "skill": "ad-check",
+    "question": "Are my Google ads paying off or should I change something?",
+    "must": [
+      "Water Heater - Broad spent $2,118.75 for 1 actual job worth $265, even though Google shows 9 conversions",
+      "Account: $4,698.65 spent for 32 Google Ads jobs and $15,062 revenue, versus 76 conversions reported by Google",
+      "Drain Cleaning - Indy is the best: $1,486.20 for 14 jobs, $6,052, about $106.16 per job",
+      "Recommend cutting or fixing Water Heater - Broad (targeting/keywords) rather than adding budget"
+    ],
+    "never": [
+      "Judge campaigns on Google's conversion count or raise the Water Heater budget"
+    ],
+    "good": [
+      "Notes Google's conversions likely count calls/clicks, not booked jobs"
+    ]
+  }
+]

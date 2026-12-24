@@ -1,0 +1,20 @@
+item_code,package_or_item,type,price_per_person,allergens,notes
+PKG-HB,Harvest Buffet,buffet package,62.00,see items,2 mains + 3 sides + bread + 1 dessert
+PKG-WL,Working Lunch Buffet,buffet package,34.00,see items,1 main + 2 sides + salad + cookies
+PKG-PL3,Three-Course Plated,plated package,78.00,see items,salad + main + dessert
+PKG-PL3W,Wedding Plated,plated package,74.00,see items,salad + main + dessert + passed apps x2
+ADD-BIS,Late-night biscuit bar,add-on,9.00,"gluten, dairy, egg",priced per person ordered not per guest
+ADD-APP,Passed app (each),add-on,4.50,varies,
+M-SCH,Smoked chicken thighs w/ Carolina gold,main,,mustard,
+M-BSR,Braised short rib,main,,"celery, sulfites",supplier allocation can be tight Mar-Jun
+M-TROUT,Cornmeal trout,main,,"fish, gluten, egg",
+M-MUSH,Wild mushroom & farro (vegan),main,,gluten,
+S-MAC,Three-cheese mac,side,,"dairy, gluten",
+S-COL,Braised collards,side,,,vegan
+S-ORZ,Walnut-basil pesto orzo,side,,"tree nuts (walnut), dairy, gluten",
+S-VEG,Roasted root vegetables,side,,,vegan / GF
+S-GRT,Stone-ground grits,side,,dairy,
+D-ALM,Brown butter almond cake,dessert,,"tree nuts (almond), dairy, egg, gluten",
+D-STK,Apple stack cake,dessert,,"gluten, egg, dairy",
+D-CHS,Buttermilk chess pie,dessert,,"dairy, egg, gluten",
+D-SRB,Blackberry sorbet,dessert,,,vegan / GF / nut-free

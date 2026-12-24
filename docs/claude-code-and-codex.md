@@ -12,35 +12,19 @@ Tell your chief of staff: "Add Builder." Then tell Builder what you want built, 
 
 To undo it, tell Builder: "Sign out of Claude Code and Codex and remove them."
 
-## Use the skills without Grok Bot
+## Use the skills in Claude Code, without Grok Bot
 
-The same 22 skills work in Claude Code and Codex on your own computer.
-
-**Claude Code.** The code at the end pins the version we reviewed:
+The same 22 skills work in Claude Code on your own computer. The code at the end pins the version we reviewed:
 
 ```text
-/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#8af36f4dbc817085dce9e910afc4383194792ad2
+/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#PINNED
 /plugin install founder-pack@zero-to-agent
-```
-
-**Codex**, in a terminal. This takes the newest version:
-
-```text
-codex plugin marketplace add ZTArepo/grok-bot-founder-pack
-codex plugin add founder-pack@zero-to-agent
 ```
 
 Check the address before you install. A plugin can run programs on your computer, and a copy under another name may not be ours. This one has no `hooks` folder. If you see one, stop.
 
-Then ask in plain words: "Who owes us money? The files are in this folder." Paste [RULES.md](../RULES.md) into your `CLAUDE.md` or `AGENTS.md` so the house rules apply too.
+Then ask in plain words: "Who owes us money? The files are in this folder." Paste [RULES.md](../RULES.md) into your `CLAUDE.md` so the house rules apply too.
 
-**To remove it:**
+To remove it, run `/plugin uninstall founder-pack@zero-to-agent` and take the house rules back out of `CLAUDE.md`. Claude Code may keep an unused copy in its cache.
 
-```text
-/plugin uninstall founder-pack@zero-to-agent
-codex plugin remove founder-pack@zero-to-agent
-```
-
-Then take the house rules back out of `CLAUDE.md` or `AGENTS.md`. Claude Code may keep an unused copy in its cache.
-
-Another assistant that reads skill files? Give it the [`skills`](../skills) folder.
+**Codex:** we don't suggest installing the skills there. In our test, plain Codex gave the better answer more often. It works well as the builder behind the Builder bot.

@@ -1,0 +1,14 @@
+Kettle Creek Plumbing & Drain
+A/R Aging Detail
+"As of February 1, 2027"
+
+Transaction Type,Num,Date,Customer,Terms,Due Date,Amount,Open Balance,Memo/Description
+Invoice,10138,12/14/2026,Tilley Property Group,Net 15,12/29/2026,"1,860.00","1,860.00","Unit 3 & 7 shutoffs, 1418 Broadway"
+Invoice,10187,12/21/2026,Tilley PG,Net 15,01/05/2027,"2,415.00","2,415.00","Sewer clear + camera, 1422 Broadway"
+Invoice,10295,01/06/2027,Harmon Rentals LLC,Net 15,01/21/2027,"3,940.00","3,940.00",WH replace unit 2B
+Invoice,10429,01/19/2027,Gary Nwosu,Due on receipt,01/19/2027,612.00,612.00,leak repair
+Invoice,10453,01/21/2027,Linda Farkas,Due on receipt,01/21/2027,"4,850.00","3,395.00","bath rough-in, dep applied"
+Invoice,10464,01/22/2027,Home Shield Warranty,Net 30,02/21/2027,"1,275.00","1,275.00",Claim HS-558213 Kimball
+Invoice,10493,01/26/2027,Priscilla Vance,Due on receipt,01/26/2027,389.00,389.00,
+Invoice,10522,01/29/2027,Harmon Rentals LLC,Net 15,02/13/2027,780.00,780.00,toilet unit 4A
+TOTAL,,,,,,,"14,666.00",

@@ -1,0 +1,6 @@
+period_start,period_end,invoice,supplier,line,qty,unit_cad,net_cad
+2027-05-01,2027-05-31,PE-405,PenEcho,dictation seats,13,17.50,227.50
+2027-05-01,2027-05-31,SR-641,ShiftRaft,rota,1,164.00,164.00
+2027-05-01,2027-05-31,SR-641,ShiftRaft,swap board,1,26.00,26.00
+2027-05-01,2027-05-31,SR-641,ShiftRaft,paired plan credit,1,-39.00,-39.00
+2027-05-01,2027-05-31,DM-219,Door Moth,door console,2,48.00,96.00

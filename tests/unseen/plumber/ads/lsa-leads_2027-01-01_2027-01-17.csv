@@ -1,0 +1,19 @@
+Lead ID,Lead creation time,Lead type,Job type,Charge status,Lead price (USD),Lead status
+LS-7340211,"Jan 02, 2027 10:45 AM",Phone call,General plumbing,Charged,48.00,Booked
+LS-7340248,"Jan 02, 2027 06:24 PM",Phone call,Water heater,Charged,42.00,Archived
+LS-7340285,"Jan 03, 2027 08:19 AM",Phone call,General plumbing,Charged,42.00,Booked
+LS-7340322,"Jan 04, 2027 11:22 AM",Phone call,Drain cleaning,Charged,48.00,Archived
+LS-7340359,"Jan 06, 2027 11:12 AM",Phone call,General plumbing,Credited,0.00,Archived
+LS-7340396,"Jan 06, 2027 11:58 AM",Phone call,General plumbing,Charged,42.00,Booked
+LS-7340433,"Jan 06, 2027 01:27 PM",Phone call,General plumbing,Charged,55.00,Booked
+LS-7340470,"Jan 06, 2027 04:41 PM",Phone call,General plumbing,Charged,55.00,Booked
+LS-7340507,"Jan 06, 2027 06:05 PM",Phone call,Water heater,Charged,61.00,Archived
+LS-7340544,"Jan 08, 2027 09:41 AM",Phone call,Water heater,Charged,55.00,Archived
+LS-7340581,"Jan 10, 2027 10:36 AM",Phone call,Drain cleaning,Charged,48.00,Archived
+LS-7340618,"Jan 12, 2027 08:29 AM",Phone call,Drain cleaning,Charged,42.00,Archived
+LS-7340655,"Jan 12, 2027 12:02 PM",Phone call,General plumbing,Charged,61.00,Booked
+LS-7340692,"Jan 12, 2027 12:24 PM",Phone call,General plumbing,Charged,42.00,Booked
+LS-7340729,"Jan 12, 2027 06:33 PM",Message,General plumbing,Charged,58.00,Booked
+LS-7340766,"Jan 14, 2027 04:40 PM",Phone call,Water heater,Not charged,0.00,Archived
+LS-7340803,"Jan 14, 2027 06:32 PM",Phone call,General plumbing,Charged,58.00,Booked
+LS-7340840,"Jan 17, 2027 07:53 AM",Phone call,General plumbing,Charged,61.00,Booked

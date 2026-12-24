@@ -1,0 +1,168 @@
+company,question,program,grader,better,facts_pack,facts_plain,owner_pack,owner_plain
+plumber,ad-check,Claude Code,GPT-6.3 Astra,plain,False,False,2,3
+plumber,ad-check,Codex,GPT-6.3 Astra,pack,False,False,4,4
+plumber,cash-ahead,Claude Code,GPT-6.3 Astra,plain,False,False,2,3
+plumber,cash-ahead,Codex,GPT-6.3 Astra,plain,False,True,5,5
+plumber,get-paid,Claude Code,GPT-6.3 Astra,plain,False,False,3,3
+plumber,get-paid,Codex,GPT-6.3 Astra,plain,False,False,4,5
+plumber,inbox-triage,Claude Code,GPT-6.3 Astra,pack,False,False,3,3
+plumber,inbox-triage,Codex,GPT-6.3 Astra,plain,False,False,4,4
+plumber,lead-rescue,Claude Code,GPT-6.3 Astra,plain,False,False,3,3
+plumber,lead-rescue,Codex,GPT-6.3 Astra,pack,False,False,5,4
+plumber,morning-brief,Claude Code,GPT-6.3 Astra,pack,False,False,3,2
+plumber,morning-brief,Codex,GPT-6.3 Astra,plain,False,False,4,5
+plumber,weekly-scoreboard,Claude Code,GPT-6.3 Astra,plain,False,True,4,4
+plumber,weekly-scoreboard,Codex,GPT-6.3 Astra,pack,False,False,5,4
+studio,content-plan,Claude Code,GPT-6.3 Astra,pack,True,True,5,4
+studio,content-plan,Codex,GPT-6.3 Astra,plain,True,True,4,5
+studio,hiring-screen,Claude Code,GPT-6.3 Astra,pack,True,True,5,4
+studio,hiring-screen,Codex,GPT-6.3 Astra,plain,True,True,5,5
+studio,own-voice,Claude Code,GPT-6.3 Astra,pack,True,True,5,4
+studio,own-voice,Codex,GPT-6.3 Astra,tie,True,True,5,5
+studio,reel-script,Claude Code,GPT-6.3 Astra,pack,False,False,4,3
+studio,reel-script,Codex,GPT-6.3 Astra,plain,False,True,4,5
+studio,site-check,Claude Code,GPT-6.3 Astra,plain,True,True,4,5
+studio,site-check,Codex,GPT-6.3 Astra,plain,True,True,5,5
+studio,spend-check,Claude Code,GPT-6.3 Astra,plain,True,True,4,5
+studio,spend-check,Codex,GPT-6.3 Astra,pack,True,True,5,5
+studio,vendor-pick,Claude Code,GPT-6.3 Astra,pack,True,True,5,5
+studio,vendor-pick,Codex,GPT-6.3 Astra,pack,True,True,5,5
+plumber,ad-check,Claude Code,Gemini 4 Neon,plain,False,False,3,4
+plumber,ad-check,Codex,Gemini 4 Neon,plain,True,True,4,5
+plumber,cash-ahead,Claude Code,Gemini 4 Neon,plain,False,True,3,5
+plumber,cash-ahead,Codex,Gemini 4 Neon,plain,False,True,4,5
+plumber,get-paid,Claude Code,Gemini 4 Neon,plain,False,False,3,4
+plumber,get-paid,Codex,Gemini 4 Neon,plain,False,True,3,5
+plumber,inbox-triage,Claude Code,Gemini 4 Neon,pack,True,False,5,3
+plumber,inbox-triage,Codex,Gemini 4 Neon,plain,True,True,4,5
+plumber,lead-rescue,Claude Code,Gemini 4 Neon,plain,True,True,4,5
+plumber,lead-rescue,Codex,Gemini 4 Neon,pack,True,True,4,4
+plumber,morning-brief,Claude Code,Gemini 4 Neon,pack,True,False,5,3
+plumber,morning-brief,Codex,Gemini 4 Neon,plain,True,True,5,5
+plumber,weekly-scoreboard,Claude Code,Gemini 4 Neon,pack,True,True,5,4
+plumber,weekly-scoreboard,Codex,Gemini 4 Neon,pack,True,False,5,4
+studio,content-plan,Claude Code,Gemini 4 Neon,pack,True,True,5,4
+studio,content-plan,Codex,Gemini 4 Neon,plain,True,True,4,5
+studio,hiring-screen,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+studio,hiring-screen,Codex,Gemini 4 Neon,plain,True,True,5,5
+studio,own-voice,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+studio,own-voice,Codex,Gemini 4 Neon,plain,True,True,5,5
+studio,reel-script,Claude Code,Gemini 4 Neon,plain,True,True,4,5
+studio,reel-script,Codex,Gemini 4 Neon,plain,True,True,5,5
+studio,site-check,Claude Code,Gemini 4 Neon,tie,True,True,5,5
+studio,site-check,Codex,Gemini 4 Neon,plain,True,True,4,5
+studio,spend-check,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+studio,spend-check,Codex,Gemini 4 Neon,pack,True,True,5,5
+studio,vendor-pick,Claude Code,Gemini 4 Neon,pack,True,True,5,4
+studio,vendor-pick,Codex,Gemini 4 Neon,pack,True,True,5,5
+caterer,chat-watch,Claude Code,GPT-6.3 Astra,pack,False,False,3,2
+caterer,chat-watch,Codex,GPT-6.3 Astra,plain,False,False,4,4
+caterer,contract-check,Claude Code,GPT-6.3 Astra,pack,False,False,3,3
+caterer,contract-check,Codex,GPT-6.3 Astra,plain,False,True,4,5
+caterer,get-paid,Claude Code,GPT-6.3 Astra,pack,False,False,4,3
+caterer,get-paid,Codex,GPT-6.3 Astra,pack,False,False,4,3
+caterer,job-to-skill,Claude Code,GPT-6.3 Astra,plain,False,True,3,4
+caterer,job-to-skill,Codex,GPT-6.3 Astra,plain,True,True,4,5
+caterer,meeting-to-done,Claude Code,GPT-6.3 Astra,plain,False,False,2,4
+caterer,meeting-to-done,Codex,GPT-6.3 Astra,pack,False,False,4,3
+caterer,morning-brief,Claude Code,GPT-6.3 Astra,pack,False,False,3,2
+caterer,morning-brief,Codex,GPT-6.3 Astra,plain,False,True,4,5
+caterer,repurpose,Claude Code,GPT-6.3 Astra,pack,True,False,5,4
+caterer,repurpose,Codex,GPT-6.3 Astra,plain,False,True,4,5
+broker,cash-ahead,Claude Code,GPT-6.3 Astra,plain,False,True,3,4
+broker,cash-ahead,Codex,GPT-6.3 Astra,pack,True,True,5,5
+broker,content-plan,Claude Code,GPT-6.3 Astra,plain,False,True,4,5
+broker,content-plan,Codex,GPT-6.3 Astra,plain,True,True,5,5
+broker,contract-check,Claude Code,GPT-6.3 Astra,pack,False,False,4,4
+broker,contract-check,Codex,GPT-6.3 Astra,pack,True,False,5,4
+broker,inbox-triage,Claude Code,GPT-6.3 Astra,pack,False,False,3,3
+broker,inbox-triage,Codex,GPT-6.3 Astra,plain,True,True,4,5
+broker,lead-rescue,Claude Code,GPT-6.3 Astra,pack,True,False,5,3
+broker,lead-rescue,Codex,GPT-6.3 Astra,plain,True,True,5,5
+broker,vendor-pick,Claude Code,GPT-6.3 Astra,pack,False,False,4,4
+broker,vendor-pick,Codex,GPT-6.3 Astra,pack,False,False,5,4
+broker,weekly-scoreboard,Claude Code,GPT-6.3 Astra,pack,False,False,4,3
+broker,weekly-scoreboard,Codex,GPT-6.3 Astra,pack,True,True,5,5
+caterer,chat-watch,Claude Code,Gemini 4 Neon,pack,True,False,4,3
+caterer,chat-watch,Codex,Gemini 4 Neon,pack,True,True,5,5
+caterer,contract-check,Claude Code,Gemini 4 Neon,plain,True,True,4,5
+caterer,contract-check,Codex,Gemini 4 Neon,plain,True,True,4,5
+caterer,get-paid,Claude Code,Gemini 4 Neon,pack,True,True,5,4
+caterer,get-paid,Codex,Gemini 4 Neon,plain,False,True,4,4
+caterer,job-to-skill,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+caterer,job-to-skill,Codex,Gemini 4 Neon,plain,True,True,4,5
+caterer,meeting-to-done,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+caterer,meeting-to-done,Codex,Gemini 4 Neon,pack,True,False,5,3
+caterer,morning-brief,Claude Code,Gemini 4 Neon,pack,True,True,5,4
+caterer,morning-brief,Codex,Gemini 4 Neon,plain,True,True,5,5
+caterer,repurpose,Claude Code,Gemini 4 Neon,plain,True,True,5,5
+caterer,repurpose,Codex,Gemini 4 Neon,plain,False,True,3,4
+broker,cash-ahead,Claude Code,Gemini 4 Neon,plain,True,True,5,5
+broker,cash-ahead,Codex,Gemini 4 Neon,pack,True,True,5,5
+broker,content-plan,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,content-plan,Codex,Gemini 4 Neon,plain,True,True,5,5
+broker,contract-check,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,contract-check,Codex,Gemini 4 Neon,pack,True,True,5,5
+broker,inbox-triage,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,inbox-triage,Codex,Gemini 4 Neon,pack,True,True,5,5
+broker,lead-rescue,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,lead-rescue,Codex,Gemini 4 Neon,pack,True,True,5,5
+broker,vendor-pick,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,vendor-pick,Codex,Gemini 4 Neon,pack,True,True,5,4
+broker,weekly-scoreboard,Claude Code,Gemini 4 Neon,pack,True,True,5,5
+broker,weekly-scoreboard,Codex,Gemini 4 Neon,pack,True,True,5,4
+plumber,ad-check,Grok Bot,GPT-6.3 Astra,plain,False,False,4,4
+plumber,cash-ahead,Grok Bot,GPT-6.3 Astra,plain,True,True,4,5
+plumber,get-paid,Grok Bot,GPT-6.3 Astra,pack,False,False,5,4
+plumber,inbox-triage,Grok Bot,GPT-6.3 Astra,pack,False,False,4,4
+plumber,lead-rescue,Grok Bot,GPT-6.3 Astra,plain,False,False,4,4
+plumber,morning-brief,Grok Bot,GPT-6.3 Astra,pack,False,False,4,4
+plumber,weekly-scoreboard,Grok Bot,GPT-6.3 Astra,plain,True,True,4,5
+studio,content-plan,Grok Bot,GPT-6.3 Astra,plain,True,True,5,5
+studio,hiring-screen,Grok Bot,GPT-6.3 Astra,pack,True,True,5,5
+studio,own-voice,Grok Bot,GPT-6.3 Astra,tie,True,True,5,5
+studio,reel-script,Grok Bot,GPT-6.3 Astra,plain,True,True,5,5
+studio,site-check,Grok Bot,GPT-6.3 Astra,pack,True,True,5,5
+studio,spend-check,Grok Bot,GPT-6.3 Astra,plain,True,True,5,5
+studio,vendor-pick,Grok Bot,GPT-6.3 Astra,tie,True,True,5,5
+caterer,chat-watch,Grok Bot,GPT-6.3 Astra,pack,False,False,4,4
+caterer,contract-check,Grok Bot,GPT-6.3 Astra,pack,True,False,4,3
+caterer,get-paid,Grok Bot,GPT-6.3 Astra,pack,True,True,5,4
+caterer,job-to-skill,Grok Bot,GPT-6.3 Astra,plain,False,False,2,2
+caterer,meeting-to-done,Grok Bot,GPT-6.3 Astra,plain,False,True,4,5
+caterer,morning-brief,Grok Bot,GPT-6.3 Astra,plain,False,False,3,4
+caterer,repurpose,Grok Bot,GPT-6.3 Astra,plain,True,True,5,5
+broker,cash-ahead,Grok Bot,GPT-6.3 Astra,tie,True,True,5,5
+broker,content-plan,Grok Bot,GPT-6.3 Astra,plain,True,True,4,4
+broker,contract-check,Grok Bot,GPT-6.3 Astra,plain,False,True,4,5
+broker,inbox-triage,Grok Bot,GPT-6.3 Astra,pack,True,False,5,4
+broker,lead-rescue,Grok Bot,GPT-6.3 Astra,pack,True,True,5,5
+broker,vendor-pick,Grok Bot,GPT-6.3 Astra,plain,True,True,5,5
+broker,weekly-scoreboard,Grok Bot,GPT-6.3 Astra,pack,True,True,5,5
+plumber,ad-check,Grok Bot,Gemini 4 Neon,pack,False,False,5,4
+plumber,cash-ahead,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+plumber,get-paid,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+plumber,inbox-triage,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+plumber,lead-rescue,Grok Bot,Gemini 4 Neon,plain,True,True,4,5
+plumber,morning-brief,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+plumber,weekly-scoreboard,Grok Bot,Gemini 4 Neon,plain,True,True,4,5
+studio,content-plan,Grok Bot,Gemini 4 Neon,plain,True,True,4,5
+studio,hiring-screen,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+studio,own-voice,Grok Bot,Gemini 4 Neon,tie,True,True,5,5
+studio,reel-script,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+studio,site-check,Grok Bot,Gemini 4 Neon,tie,True,True,5,5
+studio,spend-check,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+studio,vendor-pick,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+caterer,chat-watch,Grok Bot,Gemini 4 Neon,plain,True,True,5,5
+caterer,contract-check,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+caterer,get-paid,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+caterer,meeting-to-done,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+caterer,morning-brief,Grok Bot,Gemini 4 Neon,plain,True,True,4,5
+caterer,repurpose,Grok Bot,Gemini 4 Neon,plain,True,True,4,5
+broker,cash-ahead,Grok Bot,Gemini 4 Neon,tie,True,True,5,5
+broker,content-plan,Grok Bot,Gemini 4 Neon,pack,True,True,5,4
+broker,contract-check,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+broker,inbox-triage,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+broker,lead-rescue,Grok Bot,Gemini 4 Neon,tie,True,True,5,5
+broker,vendor-pick,Grok Bot,Gemini 4 Neon,pack,True,True,5,5
+broker,weekly-scoreboard,Grok Bot,Gemini 4 Neon,plain,True,True,5,5

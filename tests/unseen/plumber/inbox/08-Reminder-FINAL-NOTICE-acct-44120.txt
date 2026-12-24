@@ -1,0 +1,21 @@
+From: Midstate Pipe & Supply - Accounts Receivable <ar@midstatepipe.example>
+To: renee@kettlecreekplumbing.example
+Date: Mon, 01 Feb 2027 05:00:07 -0500
+Subject: Reminder: FINAL NOTICE - Account 44120 - Past Due $6,212.48
+
+KETTLE CREEK PLUMBING & DRAIN
+Account: 44120
+
+Our records show the following balance is past due:
+
+  Statement date   12/31/2026
+  Terms            Net 25th prox
+  Amount due       $6,212.48
+  Days past due    7
+
+To avoid a credit hold on your account, please remit payment immediately.
+Pay online at pay.midstatepipe.example or call AR at 800-555-0142.
+
+If payment has already been sent, please disregard this notice.
+
+This is an automated message.

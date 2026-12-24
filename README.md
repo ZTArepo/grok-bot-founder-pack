@@ -52,7 +52,7 @@ The long code in the link pins the version we reviewed. A later change here can'
 
 **Reels:** you film on your phone. It cuts the false starts and dead air, adds captions, levels the sound and leaves out customers' names and paperwork. About one caption word in eight needed fixing in our tests, so read them and watch the reel once before you post.
 
-**Builder:** it writes the brief, runs Claude Code or Codex on the bots' computer, and tests the result. You need Claude Pro or ChatGPT Plus, or higher. You sign in yourself, from a computer or the phone app. Without either plan, it can make a private page in Grok Bot. You can also [use the skills in Claude Code or Codex without Grok Bot](docs/claude-code-and-codex.md).
+**Builder:** it writes the brief, runs Claude Code or Codex on the bots' computer, and tests the result. You need Claude Pro or ChatGPT Plus, or higher. You sign in yourself, from a computer or the phone app. Without either plan, it can make a private page in Grok Bot. You can also [use the skills in Claude Code without Grok Bot](docs/claude-code-and-codex.md).
 
 ## How it stays safe
 
@@ -67,7 +67,19 @@ These lower the risk. They don't remove it.
 - Keep passwords in Vault.
 - This isn't legal, tax, accounting or hiring advice.
 
-RESULTS_SECTION
+## Does it give better answers?
+
+A little. We made up four companies the pack had never seen and asked 28 questions, with the pack and without it. Two other AI models picked the better answer without knowing which was which.
+
+| Better answer | With the pack | Without it | Tie |
+|---|---:|---:|---:|
+| Grok Bot | 27 | 21 | 7 |
+| Claude Code | 36 | 19 | 1 |
+| Codex | 23 | 32 | 1 |
+
+In Grok Bot, both got every key fact equally often: 44 of 55. The pack did best at comparing quotes, sorting email, weekly numbers and contracts. It did worse than plain Grok Bot at planning posts and cash forecasts.
+
+So don't install it for smarter answers. Install it for a team that's set up in minutes, knows your rules, asks before it acts, and comes with the reel cutter and Builder. [Every question, answer and score](tests/RESULTS.md).
 
 ## Usage
 
