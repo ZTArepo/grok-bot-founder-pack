@@ -5,7 +5,7 @@ description: Use to price a request, or write a quote, estimate or proposal.
 
 # Quote draft
 
-Never invent prices. Run `/workspace/founder-pack/tools/quote.py` in Grok Bot or `../../tools/quote.py` from this skill’s folder in a plugin. Run it alone for examples.
+Never invent prices. Run `/workspace/founder-pack/tools/quote.py` in Grok Bot or `../../tools/quote.py` from this skill's folder in a plugin. Run it alone for examples.
 
 1. Read the request and attachments. List quantities, location and deadline. Check the inbox, account and similar quotes for newer prices, promises, stock, delivery, setup and permits.
 2. Search the original list with `quote.py lines`. Check dates, units and notes. Confirm close matches. Use each credit once. For percent fees use `"of":[1,2]` for the first two request lines or `"of":"all"` for all positive charges.
