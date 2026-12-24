@@ -235,8 +235,8 @@ def fill(tpl, ctx):
         return fill(body, ctx) if val else ""
     tpl = re.sub(r"{{([#^])([\w-]+)}}(.*?){{/\2}}", section, tpl, flags=re.S)
     tpl = re.sub(r"{{{([\w.-]+)}}}", lambda m: str(ctx.get(m.group(1), "")), tpl)
-    # a one-letter word (a, à, y, o) never ends a line: it stays with the next word, as French and Spanish typesetters do
-    glue = lambda t: re.sub(r"(?<!\S)(\w) ", "\\1\u00a0", t)
+    # a one-letter word (a, à, y, o) never ends a line, nor does "in" in "in 5 minutes", and a hyphenated word in a sentence never splits
+    glue = lambda t: re.sub(r"(?<=\w)-(?=\w)", "-\u2060" if " " in t else "-", re.sub(r"(?<!\S)(\w|\w{2,3}(?= \d)) ", "\\1\u00a0", t))
     return re.sub(r"{{([\w.-]+)}}", lambda m: html.escape(glue(str(ctx.get(m.group(1), "")))), tpl)
 
 
