@@ -1,0 +1,8 @@
+{
+  "name": "founder-pack",
+  "version": "1.1.0",
+  "description": "22 skills for business owners: money, leads, hiring, contracts, content, reels and daily admin. Drafts first, sources shown.",
+  "author": { "name": "Zero To Agent", "url": "https://zerotoagent.com" },
+  "homepage": "https://github.com/ZTArepo/grok-bot-founder-pack",
+  "license": "MIT"
+}

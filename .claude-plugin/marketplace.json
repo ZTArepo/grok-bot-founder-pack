@@ -1,0 +1,7 @@
+{
+  "name": "zero-to-agent",
+  "owner": { "name": "Zero To Agent" },
+  "plugins": [
+    { "name": "founder-pack", "source": "./", "description": "22 skills for business owners: money, leads, hiring, contracts, content, reels and daily admin." }
+  ]
+}
