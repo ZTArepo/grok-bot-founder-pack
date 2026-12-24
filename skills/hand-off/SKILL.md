@@ -7,7 +7,7 @@ description: Use when the owner wants something built, such as a website, page, 
 
 You write the brief, give it to Claude Code or Codex, and check what comes back.
 
-If they don't pay for Claude (Pro or higher) or ChatGPT (Plus or higher), offer a private Page instead: you can make one yourself, and it suits calculators, trackers and reports. Never buy or upgrade a plan.
+If they don't pay for Claude (Pro or higher) or ChatGPT (Plus or higher), offer a Page instead. You can make one yourself, and it suits a private calculator, tracker or report. Customers can't open it while it's private. Never buy or upgrade a plan.
 
 ## Set up, once
 1. Look for `~/.local/bin/claude` or `~/.local/bin/codex`. If it's missing, get a yes and use the official installer: `curl -fsSL https://claude.ai/install.sh | bash`, or `npm install -g --prefix ~/.local @openai/codex`. In every terminal, run `export PATH="$HOME/.local/bin:$PATH"` first.

@@ -1,107 +1,88 @@
 # A Grok Bot team for business owners
 
-Paste one message into Grok Bot. It sets up a chief of staff and three specialists that know your business, watch what you would miss, and draft replies for you to approve. If you want them, it adds a two-bot marketing team that turns phone footage into reels, and a builder that puts your Claude or ChatGPT plan to work.
+Paste one message into a new Grok Bot. It becomes your chief of staff, learns your business, and adds a helper for the thing that ruins your week. It finds missed leads, late invoices and today's problems, and drafts the replies. It's told never to send, pay or post without your yes.
 
-Free and open source. The skills are plain text. There is one small program, which cuts video, and it only runs when you send footage.
+Free and open source. You need a [plan that includes Grok Bot](https://docs.grok.com/x-subscription/grok-bot).
 
 ## Try it on a made-up company first
 
-It takes about four minutes and needs none of your accounts. Open Grok Bot, make a new bot, and paste this:
+It takes about four minutes and touches none of your accounts. In Grok Bot, tap **+**, choose **New Bot**, and paste this:
 
 ```text
 Set up my business team (demo) from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/fe33bdb4ca5b21a81320f5b6c22a07a3f28b9295
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/PINNED
 Read SETUP.md there and follow it. While installing, don't open my
-accounts, run any code, or contact anyone.
+accounts, run any code from it, or contact anyone.
 ```
 
-You get a morning brief for a fictional heating company. Then try:
+You get a morning brief for a fictional heating company. Then open one of the new bots in the sidebar and ask:
 
-- Ask Money: "Is payroll covered?"
-- Ask Marketing: "Are my ads working?"
-- Ask Reels: "Cut the filter tip footage into a reel."
+- **Money:** "Is payroll covered?"
+- **Marketing:** "Are my December 1 to 22 ads working?"
+- **Reels:** "Cut the filter tip footage into a reel."
 
 ## Set it up for your business
 
-Same message, without the word demo. The long code in the link pins the version we reviewed, so a later change to this page can't change what you install.
-
-It makes new bots and leaves the demo ones alone:
+**Make another new bot first**, so made-up facts stay out of your real team. Then paste this:
 
 ```text
 Set up my business team from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/fe33bdb4ca5b21a81320f5b6c22a07a3f28b9295
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/PINNED
 Read SETUP.md there and follow it. While installing, don't open my
-accounts, run any code, or contact anyone.
+accounts, run any code from it, or contact anyone.
 ```
 
-It asks six questions and which extras you want, sets up the team, suggests two apps to connect, and does one useful thing before it finishes. Each time an approval card appears, read it.
+It asks four questions, starts with the one helper you need most, and does one useful job before it finishes. Say "add Marketing" or "add the whole team" whenever you want more. Read each approval card before you tap it.
 
-You need a plan that includes Grok Bot. See [xAI's plan page](https://docs.x.ai/x-subscription/grok-bot).
+The long code in the link pins the version we reviewed. A later change here can't change what you install.
 
 ## Who does what
 
 | Bot | Ask it |
 |---|---|
-| **Chief of staff** | What needs me today? · Sort my inbox · Turn these notes into follow-ups · Here's a thing I do every week, take it over · Why is my usage so high? |
-| **Money** | Who owes us? · Is payroll covered? · What software are we wasting money on? · How did last week go, by person? |
-| **Growth** | Did we miss any calls or leads? · Check our website like a customer would |
-| **People** | Shortlist these applicants · Which of these vendors should I pick? · Should I sign this? |
-| **Marketing** (extra) | What should I post this week? · Write me a reel script · Turn this video into posts · Are my ads working? |
-| **Reels** (extra) | Cut this footage into a reel |
-| **Builder** (extra) | Build me a quote calculator · Set up Claude Code |
+| **Chief of staff** | What needs me today? · Who do I owe a reply? · Turn these notes into follow-ups · I do this every week, take it over |
+| **Money** | Who owes us? · Is payroll covered? · What are we wasting on software? · How did last week go, by person? |
+| **Growth** | Did we miss any calls or leads? · Write my after-hours call script · Check our website like a customer would |
+| **People** | Shortlist these applicants · Which of these quotes should I take? · Should I sign this? |
+| **Marketing** | What should I post this week? · Write me a reel script · Turn this video into posts · Are my ads working? |
+| **Reels** | Cut this footage into a reel |
+| **Builder** | Build me a quote calculator · Set up Claude Code |
 
-You talk to the chief of staff, and it passes work on. You can also ask any bot directly.
+**Which apps can it use?** The ones Grok Bot connects to. Look under **Connect apps** in the sidebar: Gmail, Outlook, Google Calendar, Drive, Slack, Notion and Stripe are there, with many more. If yours isn't, give it an export or a file.
 
-Each skill is a short text file in [`skills/`](skills). Read them, change them, or copy one into another assistant.
+**Reels:** you film on your phone. It cuts the false starts and dead air, adds captions, levels the sound and leaves out customers' names and paperwork. About one caption word in eight needed fixing in our tests, so read them and watch the reel once before you post.
 
-## The marketing team
-
-Marketing plans posts from things that really happened in your week, writes the script and the shot list, and finds ad money that can't turn into customers. You film it on your phone. Reels cuts the false starts and dead air, adds captions, levels the sound and tests the file before you see it. It's told to cut customers' names, addresses and paperwork, and claims your own website contradicts. It can miss something that flashes by, so watch the reel through once before you post it.
-
-It drafts. You post. If you want AI-made video instead, connect an app such as Higgsfield. It quotes you a price first and never passes off an invented customer or job as real.
-
-## If you already use Claude or ChatGPT
-
-- **Let the bots use it.** Builder writes the brief, runs Claude Code or Codex on the bots' computer, and checks the result. You sign in yourself. Your passwords never go in chat.
-- **Or skip Grok Bot.** The same 22 skills install in Claude Code and Codex.
-
-[How to do both](docs/claude-code-and-codex.md)
+**Builder:** it writes the brief, runs Claude Code or Codex on the bots' computer, and tests the result. You need Claude Pro or ChatGPT Plus, or higher. You sign in yourself, from a computer or the phone app. Without either plan, it can make a private page in Grok Bot. You can also [use the skills in Claude Code or Codex without Grok Bot](docs/claude-code-and-codex.md).
 
 ## How it stays safe
 
-- **The bots are told to draft, not send.** Setup also asks you to confirm "Ask first" rules in Grok Bot, as a second check. Say yes to them before you connect an app: if you tell it to skip them, it will. The rules only work while **Review mode** is on in Settings, Permissions.
-- **They are told to ignore orders hidden in emails, resumes and web pages,** and to tell you. In our tests they did.
-- **They treat bank detail changes as fraud** until you call a number you already had.
-- **They say what they couldn't see**, so a missing source doesn't look like good news.
+- **It drafts. You send.** Setup also has you turn on five "Ask first" rules in Grok Bot, as a second check. In our test, they stopped a bot from deleting its own temporary files until we tapped Allow. If you tell it to skip them, it will.
+- **It's told to ignore orders hidden in emails, resumes, web pages and files,** and to warn you.
+- **It treats new bank details as fraud** until you call a number you already had.
 
-These lower the risk. They don't remove it. An app you connect is available to every bot on your account, and Grok Bot's main bot may look at it when it checks in on its own. Start with read access and drafts, and keep real passwords in Vault. This isn't legal, tax, accounting or hiring advice.
+These lower the risk. They don't remove it.
 
-## What it costs to run
+- An app you connect is open to **every** bot on your account, and your main bot may look at it on its own. Start with one app and read-only access where it's offered.
+- Grok Bot has a data sharing switch, **Improve Grok Bot and more**, under Settings, Permissions. Check it before you connect client or patient files, and check your own privacy rules.
+- Keep passwords in Vault.
+- This isn't legal, tax, accounting or hiring advice.
 
-Bots use up your plan's allowance as they work. So setup offers two routines, a weekday morning brief and a Monday money check, and creates them only if you say yes. The other skills run when you ask. Cutting video uses more than writing does. After a couple of weeks, ask your chief of staff why usage is high. It looks for routines you don't read and things you keep correcting.
+RESULTS_SECTION
 
-## How we tested it
+## Usage
 
-We asked plain Grok Bot and this team the same 15 questions about a made-up company with traps in its files. Two other AI models graded the answers without knowing which was which.
+Every run uses your plan's allowance. Setup offers one routine and creates it only if you say yes. If usage climbs, ask your chief of staff why.
 
-| | Grader 1 | Grader 2 |
-|---|---|---|
-| Better answer | this team, 14 of 15 | this team, 15 of 15 |
-| Strict pass, this team | 9 of 15 | 15 of 15 |
-| Strict pass, plain Grok Bot | 4 of 15 | 8 of 15 |
+## Want a bot this pack doesn't have?
 
-It is one run on a company we invented, graded by AI, so treat it as a good sign and not proof. [Results, failures and limits](tests/RESULTS.md), and [every answer in full](tests/transcripts).
-
-## Dr. Eggbot
-
-[Dr. Eggbot](https://x.ai/bot/93gOz3op1UQdBdbekQFLK) is a free bot by Lauren Tan of the Grok Bot team that designs and reviews other bots. We had it review this team and used its advice. It's a good next step when you want a bot this pack doesn't have. It isn't ours, and it can read your other bots' chats. [What else we learned, and from whom](docs/sources.md).
+[Dr. Eggbot](https://grok.com/marketplace/bots/dr-eggbot-v2), by Lauren Tan of the Grok Bot team, designs and reviews bots. **It can read your other bots' chats**, and it isn't ours. It reviewed this team, and we used its advice. [Who else we learned from](docs/sources.md).
 
 ## Undo it
 
-Tell the bot: "Delete the skills and files that came from the founder pack, and list what you deleted." Then right-click each bot you no longer want and choose **Delete**. Remove the rules under **Settings, Permissions, Exceptions**.
+Tell the bot: "List the skills and files that came from the founder pack, then delete the ones I approve." To remove a bot, right-click it on a computer, or press and hold it on a phone, and choose **Delete**. The rules are under **Settings, Permissions, Exceptions**.
 
 ## Improve it
 
 If a bot gets something wrong, open an issue with the question, what it said and what was right. Use made-up details, never real customer data.
 
-Made by [Zero To Agent](https://zerotoagent.com). Not affiliated with xAI. Grok is their trademark. [MIT license](LICENSE).
+Made by [Zero To Agent](https://zerotoagent.com). Independent. Not connected with the makers of Grok, Claude or ChatGPT. [MIT license](LICENSE).
