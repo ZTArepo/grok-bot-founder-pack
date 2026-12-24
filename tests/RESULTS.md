@@ -54,7 +54,7 @@ We asked each one a question an owner would ask, once, on Grok Bot, and compared
 | [reel-edit](newer/reel-edit.md) | Turned 49 seconds of raw footage into a captioned 19 second vertical reel in about three minutes, including installing the speech tool. Cut the customer's name, street and work order, the false start, the filming talk, and an "open 24-7" line the website contradicts. All seven file checks passed. |
 | [ad-check](newer/ad-check.md) | Added up $1,158.95 and found all $879.35 of certain waste. Didn't mention that the platform's 21 leads include 9 people who searched the company's own name as a total, but did flag those 9. |
 | [content-plan](newer/content-plan.md) | Put a filter post that brought 6 callers ahead of a dog post with 41,200 views and none. |
-| [reel-script](newer/reel-script.md) | Good script with a gas and carbon monoxide warning. Ran longer than we ask for, at about 43 seconds. |
+| [reel-script](newer/reel-script.md) | A 43 second script with five shots, two spare openings, and a gas and carbon monoxide warning. Left out the hours, price and phone number because the website and the company profile disagree. |
 | [repurpose](newer/repurpose.md) | Three different posts. Left out the customer, the hours claim, and a claim it couldn't back up. |
 | [hand-off](newer/hand-off.md) | Noticed the prices could be read two ways and asked. Didn't pretend to be signed in. Opened Claude's own sign-in page on its screen and waited for the owner. **We haven't yet run a whole job from Grok Bot through a signed-in agent.** |
 | [team-checkup](newer/team-checkup.md) | Used the account's real usage numbers, said what it couldn't see, and suggested one change. |
@@ -63,7 +63,7 @@ We also ran:
 
 - **The hand-off commands** on our own computer, with the same kind of brief. Claude Code and Codex each built the page. Codex hung the first time, waiting for typing that never came, so we fixed the command.
 - **The skills inside Claude Code and Codex.** Both found the same $879.35 in the ads.
-- **`reel.py`** with HDR footage, sideways footage, no sound, silence, awkward file names and bad plans. Two faults turned up, with file names and loudness. Both are fixed. It refuses to replace a file it didn't make.
+- **`reel.py`** with HDR footage, sideways footage, no sound, silence, awkward file names and bad plans. Two faults turned up, with file names and loudness. Both are fixed. It never replaces a file.
 
 The test footage is drawn shapes and a computer voice. We haven't tried real phone footage of a person, AI video apps, or live ad and social accounts.
 

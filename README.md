@@ -56,7 +56,7 @@ Each skill is a short text file in [`skills/`](skills). Read them, change them, 
 
 ## The marketing team
 
-Marketing plans posts from things that really happened in your week, writes the script and the shot list, and finds ad money that can't turn into customers. You film it on your phone. Reels cuts the false starts and dead air, adds captions, levels the sound and tests the file before you see it. It also cuts customers' names, addresses and paperwork, and claims your own website contradicts.
+Marketing plans posts from things that really happened in your week, writes the script and the shot list, and finds ad money that can't turn into customers. You film it on your phone. Reels cuts the false starts and dead air, adds captions, levels the sound and tests the file before you see it. It's told to cut customers' names, addresses and paperwork, and claims your own website contradicts. It can miss something that flashes by, so watch the reel through once before you post it.
 
 It drafts. You post. If you want AI-made video instead, connect an app such as Higgsfield. It quotes you a price first and never passes off an invented customer or job as real.
 

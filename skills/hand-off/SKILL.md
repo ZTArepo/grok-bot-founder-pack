@@ -9,7 +9,7 @@ You brief the work, send it to Claude Code or Codex, and check what comes back. 
 
 ## Set up, once
 1. Ask which plan they already pay for: Claude or ChatGPT. One is enough. If neither, say that you can do small jobs yourself and stop here.
-2. Look for `~/.local/bin/claude` and `~/.local/bin/codex`. If it's missing, say what you'll install and get a yes. Use only the official source: `curl -fsSL https://claude.ai/install.sh | bash` for Claude Code, or `npm install -g --prefix ~/.local @openai/codex` for Codex.
+2. Look for `~/.local/bin/claude` and `~/.local/bin/codex`. If it's missing, say what you'll install and get a yes. Use only the official source: `curl -fsSL https://claude.ai/install.sh | bash` for Claude Code, or `npm install -g --prefix ~/.local @openai/codex` for Codex. Then run `export PATH="$HOME/.local/bin:$PATH"` in every terminal you use for the steps below, or the commands won't be found.
 3. **They sign in, not you.** Ask them to take over your computer's screen.
    - Claude: run `claude auth login` there. They finish in the browser.
    - Codex: run `codex login --device-auth`. They open the link and type the code. If it's refused, they turn on device code sign-in in ChatGPT's security settings.
@@ -20,8 +20,8 @@ This is for their own work on their own plan. For staff, clients or heavy automa
 
 ## Each job
 1. Say the job back in your own words: what they'll have at the end, who it's for, and what it must not do. Get a yes.
-2. Make a new folder in `/workspace/jobs/`. Put in `BRIEF.md`: the outcome, the facts to use, the limits, and five or fewer checks that would prove it works. Copy in only the files it needs. The agent is told to stay in that folder, but it could read other files on this computer, so never keep passwords or customer lists lying around in `/workspace`. This goes to another company's AI, so leave out customer details, bank details and passwords unless the owner says yes to that exact file.
-3. Use one agent per job. Run it inside the folder, wait for it, and keep the output. If a command isn't found, put `~/.local/bin/` in front of it:
+2. Make a new folder in `/workspace/jobs/`. Put in `BRIEF.md`: the outcome, the facts to use, the limits, and five or fewer checks that would prove it works. Copy in only the files it needs. The agent is told to stay in that folder, but it could read other files on this computer, so never keep passwords or customer lists lying around in `/workspace`. This goes to another company's AI, so never include passwords, keys or codes. Leave out customer and bank details unless the owner says yes to that exact file.
+3. Use one agent per job. Run it inside the folder, wait for it, and keep the output:
    - `claude -p "Read BRIEF.md and do it. Work only in this folder." --permission-mode acceptEdits --output-format json < /dev/null > result.json`
    - `codex exec --sandbox workspace-write --skip-git-repo-check -o result.md "Read BRIEF.md and do it. Work only in this folder." < /dev/null`
    Keep `< /dev/null`, or the job can hang waiting for typing that never comes. Never use a setting that skips approvals or the sandbox. Wait on the command yourself: if nobody is waiting, your computer can go to sleep and freeze the job.

@@ -16,10 +16,11 @@ You need `tools/reel.py` from this pack. It cuts, captions, levels the sound and
 4. **Protect people.** Cut any part where a customer's name, address, face, plate, home, screen or paperwork can be seen or heard, unless the owner says they agreed. If a needed part has one, ask for a new take.
 5. **Check the claims.** Compare prices, hours, services and offers with the company profile and the website. Cut what conflicts and say what you cut.
 6. **Get a yes on the cut** before you render: what stays, what goes and why, the title, and the length. A demo can go straight on.
-7. Correct names and trade words in the words file. Write the plan and run `reel.py cut`, then `reel.py check`. Look at the contact sheet yourself. Fix every FAIL. Two rounds at most, then show what's left.
+7. Correct names and trade words in the words file. Write the plan and run `reel.py cut`, then `reel.py check`. Fix every FAIL, with a new file name each time. Two rounds at most, then show what's left.
+8. **Look through the finished reel** at two frames a second for the people and paperwork in step 4. Something on screen for a blink can still slip past you, so never call it safe to post.
 
 ## If there's no footage
 Say that a real clip of the owner usually does better, and offer `reel-script`. If they still want AI video, use an app they've connected, such as Higgsfield. Give the price first and get a yes. Make one short, low quality draft before the full one. Never show an invented customer, review, job or result as real, and say in the caption that it's AI.
 
 ## Return
-The reel, the contact sheet, the length, what you cut and why, the check results, and a caption. Never post it.
+The reel, the contact sheet, the length, what you cut and why, the check results, and a caption. Ask them to watch it all the way through once, looking for faces, names, addresses and paperwork, before they post. Never post it.

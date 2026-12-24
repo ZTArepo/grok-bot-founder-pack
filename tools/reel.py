@@ -15,12 +15,11 @@ PLAN.json:
 Needs ffmpeg. Hearing words needs faster-whisper, installed with:
   python3 -m venv ~/.reel && ~/.reel/bin/pip install faster-whisper
 To correct a caption, edit the word in FOOTAGE.words.json. Set it to "" to leave it out.
-It never uploads or posts anything. The first transcription downloads a speech model.
+It never replaces a file, uploads or posts anything. The first transcription downloads a speech model.
 """
 import difflib, json, os, re, shutil, subprocess, sys, tempfile
 
 W, H, FPS = 1080, 1920, 30
-MARK = "made by reel.py"
 VENV = os.path.expanduser("~/.reel/bin/python")
 MODEL = os.environ.get("REEL_MODEL", "small")
 
@@ -80,8 +79,12 @@ def words(source):
     _, _, audio = probe(source)
     if not audio:
         sys.exit("This footage has no sound, so there are no words to find.")
-    heard = hear(source)
-    json.dump(heard, open(words_file(source), "w"), indent=0)
+    if os.path.exists(words_file(source)):
+        print(f"Using {words_file(source)}, with any corrections in it. To listen again, move it away first.")
+        heard = json.load(open(words_file(source)))
+    else:
+        heard = hear(source)
+        json.dump(heard, open(words_file(source), "x"), indent=0)
     line, last = [], None
     for w in heard + [None]:
         if line and (w is None or w["t"] - last > 0.7):
@@ -97,10 +100,6 @@ def load(path):
     base = os.path.dirname(os.path.abspath(path))
     for k in ("source", "out"):
         plan[k] = os.path.join(base, os.path.expanduser(plan[k]))
-    if os.path.realpath(plan["source"]) == os.path.realpath(plan["out"]):
-        sys.exit("The reel would overwrite the original footage. Choose another name for out.")
-    if os.path.exists(plan["out"]) and MARK not in run("ffprobe", "-v", "error", "-show_entries", "format_tags=comment", plan["out"]):
-        sys.exit(f"{plan['out']} already exists and isn't a reel this program made. Choose another name for out.")
     length, video, audio = probe(plan["source"])
     if not plan["keep"]:
         sys.exit("The plan keeps nothing.")
@@ -165,6 +164,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def cut(path):
     plan, video, audio = load(path)
+    if os.path.lexists(plan["out"]):
+        sys.exit(f"{plan['out']} already exists. Nothing is ever replaced, so give this version a new name, like reel-2.mp4.")
     if not audio:
         sys.exit("This footage has no sound.")
     n = len(plan["keep"])
@@ -184,9 +185,9 @@ def cut(path):
              f"setsar=1,ass=captions.ass,format=yuv420p[vo];{sound}{level},aresample=48000[ao]")
     with tempfile.TemporaryDirectory() as work:       # captions get a plain name, whatever the footage is called
         ass(plan, os.path.join(work, "captions.ass"))
-        r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", plan["source"], "-filter_complex", graph, "-map", "[vo]", "-map", "[ao]",
+        r = subprocess.run(["ffmpeg", "-n", "-v", "error", "-i", plan["source"], "-filter_complex", graph, "-map", "[vo]", "-map", "[ao]",
                             "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-map_metadata", "-1", "-metadata", "comment=" + MARK, "-f", "mp4", plan["out"]], capture_output=True, text=True, cwd=work)
+                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-map_metadata", "-1", "-f", "mp4", plan["out"]], capture_output=True, text=True, cwd=work)
     if r.returncode:
         sys.exit(r.stderr[-2000:])
     print("Made", plan["out"])
@@ -217,7 +218,8 @@ def check(path):
         ("words heard match the captions", bool(said and heard) and same >= 0.9, f"{same:.0%}"),
     ]
     sheet = out + ".jpg"
-    run("ffmpeg", "-y", "-v", "error", "-i", out, "-vf", f"fps=12/{length:.3f},scale=270:-1,tile=6x2:padding=6", "-frames:v", "1", "-update", "1", sheet)
+    if not os.path.lexists(sheet):
+        run("ffmpeg", "-n", "-v", "error", "-i", out, "-vf", f"fps=12/{length:.3f},scale=270:-1,tile=6x2:padding=6", "-frames:v", "1", "-update", "1", sheet)
     for name, ok, note in results:
         print(("PASS " if ok else "FAIL ") + name + (f" ({note})" if note else ""))
     print("Contact sheet:", sheet)
