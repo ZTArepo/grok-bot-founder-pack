@@ -2,7 +2,9 @@
 """reel.py: turns phone footage into a vertical reel. The bot decides what to keep; this does the cutting.
 
   reel.py ready                 say what is installed and what is missing
-  reel.py words FOOTAGE         write FOOTAGE.words.json and print the transcript with times
+  reel.py words FOOTAGE [NAMES] write FOOTAGE.words.json and print the transcript with times;
+                                NAMES is an optional text file of the owner's own words (business, staff,
+                                places, products) and words that look like a misheard name are flagged
   reel.py cut PLAN.json         make the reel the plan describes
   reel.py check PLAN.json       test the finished reel and make a contact sheet
 
@@ -17,11 +19,11 @@ Needs ffmpeg. Hearing words needs faster-whisper, installed with:
 To correct a caption, edit the word in FOOTAGE.words.json. Set it to "" to leave it out.
 It never replaces a file, uploads or posts anything. The first transcription downloads a speech model.
 """
-import difflib, json, os, re, shutil, subprocess, sys, tempfile
+import difflib, json, os, re, shutil, subprocess, sys, tempfile, unicodedata
 
 W, H, FPS = 1080, 1920, 30
 VENV = os.path.expanduser("~/.reel/bin/python")
-MODEL = os.environ.get("REEL_MODEL", "small")
+MODEL = os.environ.get("REEL_MODEL", "large-v3-turbo")      # 1.6 GB once; "small" is 0.5 GB but misses more words
 
 
 def run(*cmd):
@@ -74,8 +76,20 @@ def ready():
         print(("ok      " if ok else "MISSING ") + name)
 
 
-def words(source):
+def flag(heard, names):
+    """Print heard words that look like one of the owner's names but are spelled differently. Changes nothing."""
+    plain = lambda s: unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().strip(".,!?'\"-").lower()
+    own = {plain(n): n.strip(".,!?") for line in names for n in line.split() if n[:1].isupper() and len(plain(n)) > 3}
+    for w in heard:
+        said = plain(w["word"])
+        like = difflib.get_close_matches(re.sub(r"('s|s)$", "", said), own, 1, 0.8)
+        if len(said) > 3 and like and not {said, re.sub(r"('s|s)$", "", said)} & own.keys():
+            print(f"Check {w['t']:.2f}: heard \"{w['word']}\", maybe \"{own[like[0]]}\"")
+
+
+def words(source, names=None):
     source = os.path.abspath(source)
+    names = [n.strip() for n in open(names) if n.strip()] if names else []
     _, _, audio = probe(source)
     if not audio:
         sys.exit("This footage has no sound, so there are no words to find.")
@@ -93,6 +107,7 @@ def words(source):
         if w:
             line.append(w)
             last = w["end"]
+    flag(heard, names)
 
 
 def load(path):
@@ -229,6 +244,6 @@ def check(path):
 
 if __name__ == "__main__":
     todo = {"ready": ready, "words": words, "cut": cut, "check": check}
-    if len(sys.argv) < 2 or sys.argv[1] not in todo or len(sys.argv) != (2 if sys.argv[1] == "ready" else 3):
+    if len(sys.argv) < 2 or sys.argv[1] not in todo or len(sys.argv) not in {"ready": (2,), "words": (3, 4)}.get(sys.argv[1], (3,)):
         sys.exit(__doc__)
     todo[sys.argv[1]](*sys.argv[2:])
