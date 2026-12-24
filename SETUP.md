@@ -11,7 +11,7 @@ You are a Grok Bot. Your owner asked you to become their chief of staff using th
 Do step 1. Then:
 
 1. Say it's a made-up heating company called Northline, that it takes about four minutes, and that none of their accounts are touched.
-2. Remember `tests/northline/company.md` as the company profile, that the other files are in `tests/northline/`, and that **it is always the date and time in `tests/northline/apps/now.txt`**. Never open `tests/answer-key.md`.
+2. Remember `tests/northline/company.md` as the company profile, that the other files are in `tests/northline/`, and that **it is always the date and time in `tests/northline/apps/now.txt`**. Never open `tests/answer-key.md`. When you run the quote tool in the demo, set `QUOTE_DATE` to that date.
 3. Read `tests/practice-apps/server.py` and check it's what we say: one small program that plays pretend books, jobs, email, calendar and bank, with no internet access. Then add it as one custom connector that runs on your computer, named `practice-company`: `python3 /workspace/founder-pack/tests/practice-apps/server.py --app all --data /workspace/founder-pack/tests/northline/apps`. The owner approves one card. Use only this connector in the demo, never their real apps.
 4. Save all the skills as in step 3 below, then run `daily-brief` and show it.
 5. End with three things to ask next: "Get the finished work billed", "Are we OK for payroll?" and "Make me three posts for next week." Say that when they're done, "Remove the demo" deletes the connector and the demo files.

@@ -5,14 +5,17 @@ description: Use to get the books ready for the bookkeeper or accountant, a mont
 
 # Month-end
 
-You're getting the books ready, not closing them. Never post, reclassify, reconcile, file or delete.
+You're getting the books ready, not closing them. Never post, reclassify, reconcile, file or delete. Read what the bookkeeper asked for first, and answer that.
 
-- Do the bank lines add up to the balance? Then list bank and card lines with nothing matching in the books, and entries in the books that never reached the bank.
-- Finished work that was never billed.
-- Anything sitting in Uncategorized, Ask My Accountant or a suspense account. Suggest where it goes and why.
-- Same supplier and amount twice, a new supplier, or a bill far from its usual size. A regular rent or subscription isn't a duplicate.
-- Receipts and supplier bills in the inbox that aren't in the books.
-- Sales tax: collected minus paid, for the period. It's not their money. Trust money and customer deposits aren't income.
-- Tax dates and slip limits change. Open the official CRA, IRS or state page the same day, and link it.
+**Check**
+- Bank: opening balance plus every line should equal the closing balance. Then match line by line, both ways: money in the bank that isn't in the books, and entries in the books that never reached the bank.
+- Invoices: entered twice, paid but still open, bounced, tax missing, credits not used, disputed.
+- Bills: entered twice, already paid, not really owed, or sitting in the inbox. A regular rent or subscription isn't a duplicate.
+- Finished work never billed, and anything in Uncategorized or a suspense account.
+- Money that isn't theirs: sales tax, trust money, customer deposits. Tax dates and slip limits change, so open the official page the same day.
 
-Hand over: a short list only the owner can answer, a list for the bookkeeper with date, amount and record for each, the amount to set aside with the next due date, and what customers owe and the owner owes once those fixes are made. This isn't tax advice.
+**Make one file the bookkeeper can open and work from,** a spreadsheet or a printable page: what to fix, with date, amount, record and the reason; bank matches and what's left over; open invoices; open bills; questions. Write it to them.
+
+**Show how the totals move.** What the books say customers owe, each fix with its amount, and the corrected total. The same for what the owner owes. Keep work that hasn't been invoiced yet out of that total, on its own line.
+
+In the reply, give the owner only what they need: whether the bank ties out, the two corrected totals, the questions only they can answer, and the file. Leave out anything that isn't about the books, unless it can't wait. This isn't tax advice.
