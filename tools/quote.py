@@ -10,19 +10,23 @@ REQUEST.json (percentages are out of 100, use both tax fields even for "Exempt" 
    "lines":[{"row":4,"qty":2.5,"unit":"hour"}, {"item":"Permits","ask":true}],
    "discount_percent":0, "deposit_percent":20, "valid_for_days":14, "notes":"Site visit included."}
 Use the row printed by lines (CSV line number or "Sheet name!4"). Use one currency per list,
-columns Item, Unit, Price and optionally Minimum and Valid until (YYYY-MM-DD or M/D/YYYY).
+columns Item, Unit, Price and optionally Minimum and Valid until (YYYY-MM-DD).
 Use literal cell values. Mark currency in text or the price heading (default $).
 Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local PNG or JPEG):
   {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png"}
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
 the total, each to cents, halves up. Validity ends at the earliest included price expiry.
 """
-import base64, csv, difflib, json, posixpath, re, shutil, subprocess, sys, tempfile, zipfile
+import base64, csv, difflib, json, os, posixpath, re, shutil, subprocess, sys, tempfile, zipfile
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 from decimal import Decimal, DecimalException, ROUND_HALF_UP
 from html import escape
 from pathlib import Path
+
+
+# QUOTE_DATE is only for practice companies, which have a pretend date.
+TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
 
 
 def require(ok, message):
@@ -100,6 +104,9 @@ def expiry(value, epoch):
         return ""
     if epoch and re.fullmatch(r"\d{1,6}(?:\.0+)?", value):
         return (epoch + timedelta(days=int(Decimal(value)))).isoformat()
+    parts = re.fullmatch(r"(\d{1,2})/(\d{1,2})/\d{4}", value)
+    require(not parts or parts[1] == parts[2] or max(int(parts[1]), int(parts[2])) > 12,
+            f"{value} could be two different days. Ask the owner for the expiry as YYYY-MM-DD.")
     for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%d/%m/%Y", "%Y/%m/%d", "%d-%b-%Y", "%b %d, %Y", "%B %d, %Y"):
         try:
             return datetime.strptime(value, fmt).date().isoformat()
@@ -228,7 +235,7 @@ def calculate(request, table, rules, issued):
         entry = table.get(row)
         require(entry, f"Unknown row {row}. Ask the owner which price list row to use.")
         require(isinstance(entry, dict), f"Row {row}: {entry}")
-        require(not entry["expiry"] or entry["expiry"] >= max(issued, date.today().isoformat()),
+        require(not entry["expiry"] or entry["expiry"] >= max(issued, TODAY),
                 f"Row {row} expired on {entry['expiry']}. Ask the owner for a current price.")
         require(isinstance(line["unit"], str) and unit(entry["unit"]) and unit(line["unit"]) == unit(entry["unit"]),
                 f"Row {row} is priced per {entry['unit']}. Ask the owner for the quantity in that unit.")
@@ -369,7 +376,7 @@ def main(command, first, second):
     settings = path.with_name("rules.json")
     rules = read(settings) if settings.exists() else {}
     saved = read(source)
-    today = date.today().isoformat()
+    today = date.fromisoformat(TODAY).isoformat()
     request, issued = (saved["request"], saved["issued"]) if command == "verify" else (saved, today)
     require(isinstance(issued, str) and date.fromisoformat(issued).isoformat() == issued, "Check the issue date.")
     q = calculate(request, table, rules, issued)

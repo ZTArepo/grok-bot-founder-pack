@@ -1,4 +1,4 @@
-service,price_cad,terms
-Service call,149,Credited to the repair
-Full replacement quote,0,Free for furnaces and heat pumps
-Repair,,Price after inspection only
+Item,Unit,Price (CAD),Terms
+Service call,visit,149,Credited to the repair
+Furnace or heat pump replacement quote,visit,0,Free
+Repair,job,,Price after inspection only
