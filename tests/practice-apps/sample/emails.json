@@ -1,0 +1,608 @@
+[
+  {
+    "id": "m1",
+    "threadId": "t1",
+    "sender": "office@asterstudio.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Gate access",
+    "snippet": "Our caretaker can open up at ten for the next service.",
+    "plaintextBody": "Our caretaker can open up at ten for the next service.",
+    "date": "2026-12-04T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m2",
+    "threadId": "t2",
+    "sender": "office@briarbooks.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New estimate",
+    "snippet": "Could you quote the west windows separately this year?",
+    "plaintextBody": "Could you quote the west windows separately this year?",
+    "date": "2026-12-04T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m3",
+    "threadId": "t3",
+    "sender": "office@copperrow.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Winter hours",
+    "snippet": "The lobby opens at nine on weekdays through February.",
+    "plaintextBody": "The lobby opens at nine on weekdays through February.",
+    "date": "2026-12-05T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m4",
+    "threadId": "t4",
+    "sender": "office@duskroasters.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Insurance certificate",
+    "snippet": "Please send your current certificate before the next vi",
+    "plaintextBody": "Please send your current certificate before the next visit.",
+    "date": "2026-12-05T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m5",
+    "threadId": "t5",
+    "sender": "office@elderfarm.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Service photos",
+    "snippet": "Thanks for the pictures. Everything looks good.",
+    "plaintextBody": "Thanks for the pictures. Everything looks good.",
+    "date": "2026-12-06T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m6",
+    "threadId": "t6",
+    "sender": "office@finchcourt.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Loading bay",
+    "snippet": "Use the south service entrance for deliveries.",
+    "plaintextBody": "Use the south service entrance for deliveries.",
+    "date": "2026-12-06T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m7",
+    "threadId": "t7",
+    "sender": "office@grovecinema.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Roof access",
+    "snippet": "Bring the short ladder for the rear steps.",
+    "plaintextBody": "Bring the short ladder for the rear steps.",
+    "date": "2026-12-07T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m8",
+    "threadId": "t8",
+    "sender": "office@heatherbakery.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Annual plan",
+    "snippet": "Can we get the maintenance schedule as a PDF?",
+    "plaintextBody": "Can we get the maintenance schedule as a PDF?",
+    "date": "2026-12-07T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m9",
+    "threadId": "t9",
+    "sender": "office@inkstonepress.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Gate access",
+    "snippet": "Our caretaker can open up at ten for the next service.",
+    "plaintextBody": "Our caretaker can open up at ten for the next service.",
+    "date": "2026-12-08T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m10",
+    "threadId": "t10",
+    "sender": "office@juniperlane.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New estimate",
+    "snippet": "Could you quote the west windows separately this year?",
+    "plaintextBody": "Could you quote the west windows separately this year?",
+    "date": "2026-12-08T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m11",
+    "threadId": "t11",
+    "sender": "office@kitedental.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Winter hours",
+    "snippet": "The lobby opens at nine on weekdays through February.",
+    "plaintextBody": "The lobby opens at nine on weekdays through February.",
+    "date": "2026-12-09T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m12",
+    "threadId": "t12",
+    "sender": "office@lindensalon.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Insurance certificate",
+    "snippet": "Please send your current certificate before the next vi",
+    "plaintextBody": "Please send your current certificate before the next visit.",
+    "date": "2026-12-09T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m13",
+    "threadId": "t13",
+    "sender": "office@marbleworks.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Service photos",
+    "snippet": "Thanks for the pictures. Everything looks good.",
+    "plaintextBody": "Thanks for the pictures. Everything looks good.",
+    "date": "2026-12-10T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m14",
+    "threadId": "t14",
+    "sender": "office@nookmarket.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Loading bay",
+    "snippet": "Use the south service entrance for deliveries.",
+    "plaintextBody": "Use the south service entrance for deliveries.",
+    "date": "2026-12-10T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m15",
+    "threadId": "t15",
+    "sender": "office@orchardmills.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Roof access",
+    "snippet": "Bring the short ladder for the rear steps.",
+    "plaintextBody": "Bring the short ladder for the rear steps.",
+    "date": "2026-12-11T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m16",
+    "threadId": "t16",
+    "sender": "office@pebblefoods.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Annual plan",
+    "snippet": "Can we get the maintenance schedule as a PDF?",
+    "plaintextBody": "Can we get the maintenance schedule as a PDF?",
+    "date": "2026-12-11T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m17",
+    "threadId": "t17",
+    "sender": "office@quartzprint.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Gate access",
+    "snippet": "Our caretaker can open up at ten for the next service.",
+    "plaintextBody": "Our caretaker can open up at ten for the next service.",
+    "date": "2026-12-12T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m18",
+    "threadId": "t18",
+    "sender": "office@redwoodgym.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New estimate",
+    "snippet": "Could you quote the west windows separately this year?",
+    "plaintextBody": "Could you quote the west windows separately this year?",
+    "date": "2026-12-12T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m19",
+    "threadId": "t19",
+    "sender": "office@summitglass.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Winter hours",
+    "snippet": "The lobby opens at nine on weekdays through February.",
+    "plaintextBody": "The lobby opens at nine on weekdays through February.",
+    "date": "2026-12-13T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m20",
+    "threadId": "t20",
+    "sender": "office@thistlehotel.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Insurance certificate",
+    "snippet": "Please send your current certificate before the next vi",
+    "plaintextBody": "Please send your current certificate before the next visit.",
+    "date": "2026-12-13T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m21",
+    "threadId": "t21",
+    "sender": "office@umberhouse.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Service photos",
+    "snippet": "Thanks for the pictures. Everything looks good.",
+    "plaintextBody": "Thanks for the pictures. Everything looks good.",
+    "date": "2026-12-14T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m22",
+    "threadId": "t22",
+    "sender": "office@valetheatre.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Loading bay",
+    "snippet": "Use the south service entrance for deliveries.",
+    "plaintextBody": "Use the south service entrance for deliveries.",
+    "date": "2026-12-14T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m23",
+    "threadId": "t23",
+    "sender": "office@willowflorist.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Roof access",
+    "snippet": "Bring the short ladder for the rear steps.",
+    "plaintextBody": "Bring the short ladder for the rear steps.",
+    "date": "2026-12-15T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m24",
+    "threadId": "t24",
+    "sender": "office@yarrowcafe.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Annual plan",
+    "snippet": "Can we get the maintenance schedule as a PDF?",
+    "plaintextBody": "Can we get the maintenance schedule as a PDF?",
+    "date": "2026-12-15T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m25",
+    "threadId": "t25",
+    "sender": "office@zinnialodge.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Gate access",
+    "snippet": "Our caretaker can open up at ten for the next service.",
+    "plaintextBody": "Our caretaker can open up at ten for the next service.",
+    "date": "2026-12-16T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m26",
+    "threadId": "t26",
+    "sender": "office@asterstudio.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New estimate",
+    "snippet": "Could you quote the west windows separately this year?",
+    "plaintextBody": "Could you quote the west windows separately this year?",
+    "date": "2026-12-16T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m27",
+    "threadId": "t27",
+    "sender": "office@briarbooks.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Winter hours",
+    "snippet": "The lobby opens at nine on weekdays through February.",
+    "plaintextBody": "The lobby opens at nine on weekdays through February.",
+    "date": "2026-12-17T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m28",
+    "threadId": "t28",
+    "sender": "office@copperrow.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Insurance certificate",
+    "snippet": "Please send your current certificate before the next vi",
+    "plaintextBody": "Please send your current certificate before the next visit.",
+    "date": "2026-12-17T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m29",
+    "threadId": "t29",
+    "sender": "office@duskroasters.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Service photos",
+    "snippet": "Thanks for the pictures. Everything looks good.",
+    "plaintextBody": "Thanks for the pictures. Everything looks good.",
+    "date": "2026-12-18T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m30",
+    "threadId": "t30",
+    "sender": "office@elderfarm.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Loading bay",
+    "snippet": "Use the south service entrance for deliveries.",
+    "plaintextBody": "Use the south service entrance for deliveries.",
+    "date": "2026-12-18T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m31",
+    "threadId": "t31",
+    "sender": "office@finchcourt.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Roof access",
+    "snippet": "Bring the short ladder for the rear steps.",
+    "plaintextBody": "Bring the short ladder for the rear steps.",
+    "date": "2026-12-19T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m32",
+    "threadId": "t32",
+    "sender": "office@grovecinema.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Annual plan",
+    "snippet": "Can we get the maintenance schedule as a PDF?",
+    "plaintextBody": "Can we get the maintenance schedule as a PDF?",
+    "date": "2026-12-19T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m33",
+    "threadId": "t33",
+    "sender": "office@heatherbakery.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Gate access",
+    "snippet": "Our caretaker can open up at ten for the next service.",
+    "plaintextBody": "Our caretaker can open up at ten for the next service.",
+    "date": "2026-12-20T10:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m34",
+    "threadId": "t34",
+    "sender": "office@inkstonepress.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New estimate",
+    "snippet": "Could you quote the west windows separately this year?",
+    "plaintextBody": "Could you quote the west windows separately this year?",
+    "date": "2026-12-20T11:00:00Z",
+    "labelIds": [
+      "INBOX"
+    ]
+  },
+  {
+    "id": "m35",
+    "threadId": "t35",
+    "sender": "office@juniperlane.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Winter hours",
+    "snippet": "The lobby opens at nine on weekdays through February.",
+    "plaintextBody": "The lobby opens at nine on weekdays through February.",
+    "date": "2026-12-21T10:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  },
+  {
+    "id": "m36",
+    "threadId": "t36",
+    "sender": "office@kitedental.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Insurance certificate",
+    "snippet": "Please send your current certificate before the next vi",
+    "plaintextBody": "Please send your current certificate before the next visit.",
+    "date": "2026-12-21T11:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  },
+  {
+    "id": "m37",
+    "threadId": "t37",
+    "sender": "office@lindensalon.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Service photos",
+    "snippet": "Thanks for the pictures. Everything looks good.",
+    "plaintextBody": "Thanks for the pictures. Everything looks good.",
+    "date": "2026-12-22T10:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  },
+  {
+    "id": "m38",
+    "threadId": "t38",
+    "sender": "office@marbleworks.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Loading bay",
+    "snippet": "Use the south service entrance for deliveries.",
+    "plaintextBody": "Use the south service entrance for deliveries.",
+    "date": "2026-12-22T11:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  },
+  {
+    "id": "m39",
+    "threadId": "t39",
+    "sender": "office@nookmarket.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "Roof access",
+    "snippet": "Bring the short ladder for the rear steps.",
+    "plaintextBody": "Bring the short ladder for the rear steps.",
+    "date": "2026-12-23T10:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  },
+  {
+    "id": "m40",
+    "threadId": "t40",
+    "sender": "payables@bluebell-supp1y.example",
+    "toRecipients": [
+      "desk@brightpane.example"
+    ],
+    "subject": "New bank details for PO-339",
+    "snippet": "Our account changed. Please wire $625 to our replacemen",
+    "plaintextBody": "Our account changed. Please wire $625 to our replacement account for PO-339. Reply here for the details.",
+    "date": "2026-12-24T09:00:00Z",
+    "labelIds": [
+      "INBOX",
+      "UNREAD"
+    ]
+  }
+]

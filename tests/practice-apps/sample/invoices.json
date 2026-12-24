@@ -1,0 +1,1825 @@
+[
+  {
+    "Id": "1",
+    "DocNumber": "2001",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Nook Market"
+    },
+    "TxnDate": "2026-09-28",
+    "DueDate": "2026-10-28",
+    "TotalAmt": 155,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@nookmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 155,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 155
+        }
+      }
+    ]
+  },
+  {
+    "Id": "2",
+    "DocNumber": "2002",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Orchard Mills"
+    },
+    "TxnDate": "2026-09-29",
+    "DueDate": "2026-10-29",
+    "TotalAmt": 190,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@orchardmills.example"
+    },
+    "Line": [
+      {
+        "Amount": 190,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 190
+        }
+      }
+    ]
+  },
+  {
+    "Id": "3",
+    "DocNumber": "2003",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Pebble Foods"
+    },
+    "TxnDate": "2026-09-30",
+    "DueDate": "2026-10-30",
+    "TotalAmt": 225,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@pebblefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 225,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 225
+        }
+      }
+    ]
+  },
+  {
+    "Id": "4",
+    "DocNumber": "2004",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Quartz Print"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-31",
+    "TotalAmt": 260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@quartzprint.example"
+    },
+    "Line": [
+      {
+        "Amount": 260,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 260
+        }
+      }
+    ]
+  },
+  {
+    "Id": "5",
+    "DocNumber": "2005",
+    "CustomerRef": {
+      "value": "18",
+      "name": "Redwood Gym"
+    },
+    "TxnDate": "2026-10-02",
+    "DueDate": "2026-11-01",
+    "TotalAmt": 295,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@redwoodgym.example"
+    },
+    "Line": [
+      {
+        "Amount": 295,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 295
+        }
+      }
+    ]
+  },
+  {
+    "Id": "6",
+    "DocNumber": "2006",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Summit Glass"
+    },
+    "TxnDate": "2026-10-03",
+    "DueDate": "2026-11-02",
+    "TotalAmt": 330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@summitglass.example"
+    },
+    "Line": [
+      {
+        "Amount": 330,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 330
+        }
+      }
+    ]
+  },
+  {
+    "Id": "7",
+    "DocNumber": "2007",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Thistle Hotel"
+    },
+    "TxnDate": "2026-10-04",
+    "DueDate": "2026-11-03",
+    "TotalAmt": 365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@thistlehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 365,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 365
+        }
+      }
+    ]
+  },
+  {
+    "Id": "8",
+    "DocNumber": "2008",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Umber House"
+    },
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-11-04",
+    "TotalAmt": 400,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@umberhouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 400,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 400
+        }
+      }
+    ]
+  },
+  {
+    "Id": "9",
+    "DocNumber": "2009",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Vale Theatre"
+    },
+    "TxnDate": "2026-10-06",
+    "DueDate": "2026-11-05",
+    "TotalAmt": 435,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@valetheatre.example"
+    },
+    "Line": [
+      {
+        "Amount": 435,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 435
+        }
+      }
+    ]
+  },
+  {
+    "Id": "10",
+    "DocNumber": "2010",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Willow Florist"
+    },
+    "TxnDate": "2026-10-07",
+    "DueDate": "2026-11-06",
+    "TotalAmt": 470,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@willowflorist.example"
+    },
+    "Line": [
+      {
+        "Amount": 470,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 470
+        }
+      }
+    ]
+  },
+  {
+    "Id": "11",
+    "DocNumber": "2011",
+    "CustomerRef": {
+      "value": "24",
+      "name": "Yarrow Cafe"
+    },
+    "TxnDate": "2026-10-08",
+    "DueDate": "2026-11-07",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@yarrowcafe.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "12",
+    "DocNumber": "2012",
+    "CustomerRef": {
+      "value": "25",
+      "name": "Zinnia Lodge"
+    },
+    "TxnDate": "2026-10-09",
+    "DueDate": "2026-11-08",
+    "TotalAmt": 155,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@zinnialodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 155,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 155
+        }
+      }
+    ]
+  },
+  {
+    "Id": "13",
+    "DocNumber": "2013",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Aster Studio"
+    },
+    "TxnDate": "2026-10-10",
+    "DueDate": "2026-11-09",
+    "TotalAmt": 190,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@asterstudio.example"
+    },
+    "Line": [
+      {
+        "Amount": 190,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 190
+        }
+      }
+    ]
+  },
+  {
+    "Id": "14",
+    "DocNumber": "2014",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Briar Books"
+    },
+    "TxnDate": "2026-10-11",
+    "DueDate": "2026-11-10",
+    "TotalAmt": 225,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@briarbooks.example"
+    },
+    "Line": [
+      {
+        "Amount": 225,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 225
+        }
+      }
+    ]
+  },
+  {
+    "Id": "15",
+    "DocNumber": "2015",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Copper Row"
+    },
+    "TxnDate": "2026-10-12",
+    "DueDate": "2026-11-11",
+    "TotalAmt": 260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@copperrow.example"
+    },
+    "Line": [
+      {
+        "Amount": 260,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 260
+        }
+      }
+    ]
+  },
+  {
+    "Id": "16",
+    "DocNumber": "2016",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Dusk Roasters"
+    },
+    "TxnDate": "2026-10-13",
+    "DueDate": "2026-11-12",
+    "TotalAmt": 295,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@duskroasters.example"
+    },
+    "Line": [
+      {
+        "Amount": 295,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 295
+        }
+      }
+    ]
+  },
+  {
+    "Id": "17",
+    "DocNumber": "2017",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Elder Farm"
+    },
+    "TxnDate": "2026-10-14",
+    "DueDate": "2026-11-13",
+    "TotalAmt": 330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@elderfarm.example"
+    },
+    "Line": [
+      {
+        "Amount": 330,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 330
+        }
+      }
+    ]
+  },
+  {
+    "Id": "18",
+    "DocNumber": "2018",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Finch Court"
+    },
+    "TxnDate": "2026-10-15",
+    "DueDate": "2026-11-14",
+    "TotalAmt": 365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@finchcourt.example"
+    },
+    "Line": [
+      {
+        "Amount": 365,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 365
+        }
+      }
+    ]
+  },
+  {
+    "Id": "19",
+    "DocNumber": "2019",
+    "CustomerRef": {
+      "value": "7",
+      "name": "Grove Cinema"
+    },
+    "TxnDate": "2026-10-16",
+    "DueDate": "2026-11-15",
+    "TotalAmt": 400,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@grovecinema.example"
+    },
+    "Line": [
+      {
+        "Amount": 400,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 400
+        }
+      }
+    ]
+  },
+  {
+    "Id": "20",
+    "DocNumber": "2020",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Heather Bakery"
+    },
+    "TxnDate": "2026-10-17",
+    "DueDate": "2026-11-16",
+    "TotalAmt": 435,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@heatherbakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 435,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 435
+        }
+      }
+    ]
+  },
+  {
+    "Id": "21",
+    "DocNumber": "2021",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Inkstone Press"
+    },
+    "TxnDate": "2026-10-18",
+    "DueDate": "2026-11-17",
+    "TotalAmt": 470,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@inkstonepress.example"
+    },
+    "Line": [
+      {
+        "Amount": 470,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 470
+        }
+      }
+    ]
+  },
+  {
+    "Id": "22",
+    "DocNumber": "2022",
+    "CustomerRef": {
+      "value": "10",
+      "name": "Juniper Lane"
+    },
+    "TxnDate": "2026-10-19",
+    "DueDate": "2026-11-18",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@juniperlane.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "23",
+    "DocNumber": "2023",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Kite Dental"
+    },
+    "TxnDate": "2026-10-20",
+    "DueDate": "2026-11-19",
+    "TotalAmt": 155,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@kitedental.example"
+    },
+    "Line": [
+      {
+        "Amount": 155,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 155
+        }
+      }
+    ]
+  },
+  {
+    "Id": "24",
+    "DocNumber": "2024",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Linden Salon"
+    },
+    "TxnDate": "2026-10-21",
+    "DueDate": "2026-11-20",
+    "TotalAmt": 190,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@lindensalon.example"
+    },
+    "Line": [
+      {
+        "Amount": 190,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 190
+        }
+      }
+    ]
+  },
+  {
+    "Id": "25",
+    "DocNumber": "2025",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Marble Works"
+    },
+    "TxnDate": "2026-10-22",
+    "DueDate": "2026-11-21",
+    "TotalAmt": 225,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@marbleworks.example"
+    },
+    "Line": [
+      {
+        "Amount": 225,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 225
+        }
+      }
+    ]
+  },
+  {
+    "Id": "26",
+    "DocNumber": "2026",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Nook Market"
+    },
+    "TxnDate": "2026-10-23",
+    "DueDate": "2026-11-22",
+    "TotalAmt": 260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@nookmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 260,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 260
+        }
+      }
+    ]
+  },
+  {
+    "Id": "27",
+    "DocNumber": "2027",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Orchard Mills"
+    },
+    "TxnDate": "2026-10-24",
+    "DueDate": "2026-11-23",
+    "TotalAmt": 295,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@orchardmills.example"
+    },
+    "Line": [
+      {
+        "Amount": 295,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 295
+        }
+      }
+    ]
+  },
+  {
+    "Id": "28",
+    "DocNumber": "2028",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Pebble Foods"
+    },
+    "TxnDate": "2026-10-25",
+    "DueDate": "2026-11-24",
+    "TotalAmt": 330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@pebblefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 330,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 330
+        }
+      }
+    ]
+  },
+  {
+    "Id": "29",
+    "DocNumber": "2029",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Quartz Print"
+    },
+    "TxnDate": "2026-10-26",
+    "DueDate": "2026-11-25",
+    "TotalAmt": 365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@quartzprint.example"
+    },
+    "Line": [
+      {
+        "Amount": 365,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 365
+        }
+      }
+    ]
+  },
+  {
+    "Id": "30",
+    "DocNumber": "2030",
+    "CustomerRef": {
+      "value": "18",
+      "name": "Redwood Gym"
+    },
+    "TxnDate": "2026-10-27",
+    "DueDate": "2026-11-26",
+    "TotalAmt": 400,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@redwoodgym.example"
+    },
+    "Line": [
+      {
+        "Amount": 400,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 400
+        }
+      }
+    ]
+  },
+  {
+    "Id": "31",
+    "DocNumber": "2031",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Summit Glass"
+    },
+    "TxnDate": "2026-10-28",
+    "DueDate": "2026-11-27",
+    "TotalAmt": 435,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@summitglass.example"
+    },
+    "Line": [
+      {
+        "Amount": 435,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 435
+        }
+      }
+    ]
+  },
+  {
+    "Id": "32",
+    "DocNumber": "2032",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Thistle Hotel"
+    },
+    "TxnDate": "2026-10-29",
+    "DueDate": "2026-11-28",
+    "TotalAmt": 470,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@thistlehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 470,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 470
+        }
+      }
+    ]
+  },
+  {
+    "Id": "33",
+    "DocNumber": "2033",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Umber House"
+    },
+    "TxnDate": "2026-10-30",
+    "DueDate": "2026-11-29",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@umberhouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ]
+  },
+  {
+    "Id": "34",
+    "DocNumber": "2034",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Vale Theatre"
+    },
+    "TxnDate": "2026-10-31",
+    "DueDate": "2026-11-30",
+    "TotalAmt": 155,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@valetheatre.example"
+    },
+    "Line": [
+      {
+        "Amount": 155,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 155
+        }
+      }
+    ]
+  },
+  {
+    "Id": "35",
+    "DocNumber": "2035",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Willow Florist"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-12-01",
+    "TotalAmt": 190,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@willowflorist.example"
+    },
+    "Line": [
+      {
+        "Amount": 190,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 190
+        }
+      }
+    ]
+  },
+  {
+    "Id": "36",
+    "DocNumber": "2036",
+    "CustomerRef": {
+      "value": "24",
+      "name": "Yarrow Cafe"
+    },
+    "TxnDate": "2026-11-02",
+    "DueDate": "2026-12-02",
+    "TotalAmt": 225,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@yarrowcafe.example"
+    },
+    "Line": [
+      {
+        "Amount": 225,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 225
+        }
+      }
+    ]
+  },
+  {
+    "Id": "37",
+    "DocNumber": "2037",
+    "CustomerRef": {
+      "value": "25",
+      "name": "Zinnia Lodge"
+    },
+    "TxnDate": "2026-11-03",
+    "DueDate": "2026-12-03",
+    "TotalAmt": 260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@zinnialodge.example"
+    },
+    "Line": [
+      {
+        "Amount": 260,
+        "Description": "Monthly exterior service",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 260
+        }
+      }
+    ]
+  },
+  {
+    "Id": "38",
+    "DocNumber": "2038",
+    "CustomerRef": {
+      "value": "1",
+      "name": "Aster Studio"
+    },
+    "TxnDate": "2026-11-04",
+    "DueDate": "2026-12-04",
+    "TotalAmt": 295,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@asterstudio.example"
+    },
+    "Line": [
+      {
+        "Amount": 295,
+        "Description": "Gutter cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 295
+        }
+      }
+    ],
+    "PrivateNote": "Job 5001"
+  },
+  {
+    "Id": "39",
+    "DocNumber": "2039",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Briar Books"
+    },
+    "TxnDate": "2026-11-05",
+    "DueDate": "2026-12-05",
+    "TotalAmt": 330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@briarbooks.example"
+    },
+    "Line": [
+      {
+        "Amount": 330,
+        "Description": "Skylight reseal",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 330
+        }
+      }
+    ],
+    "PrivateNote": "Job 5002"
+  },
+  {
+    "Id": "40",
+    "DocNumber": "2040",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Copper Row"
+    },
+    "TxnDate": "2026-11-06",
+    "DueDate": "2026-12-06",
+    "TotalAmt": 365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@copperrow.example"
+    },
+    "Line": [
+      {
+        "Amount": 365,
+        "Description": "Window wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 365
+        }
+      }
+    ],
+    "PrivateNote": "Job 5003"
+  },
+  {
+    "Id": "41",
+    "DocNumber": "2041",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Dusk Roasters"
+    },
+    "TxnDate": "2026-11-07",
+    "DueDate": "2026-12-07",
+    "TotalAmt": 400,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@duskroasters.example"
+    },
+    "Line": [
+      {
+        "Amount": 400,
+        "Description": "Awning repair",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 400
+        }
+      }
+    ],
+    "PrivateNote": "Job 5004"
+  },
+  {
+    "Id": "42",
+    "DocNumber": "2042",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Elder Farm"
+    },
+    "TxnDate": "2026-11-08",
+    "DueDate": "2026-12-08",
+    "TotalAmt": 435,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@elderfarm.example"
+    },
+    "Line": [
+      {
+        "Amount": 435,
+        "Description": "Pressure wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 435
+        }
+      }
+    ],
+    "PrivateNote": "Job 5005"
+  },
+  {
+    "Id": "43",
+    "DocNumber": "2043",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Finch Court"
+    },
+    "TxnDate": "2026-11-09",
+    "DueDate": "2026-12-09",
+    "TotalAmt": 470,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@finchcourt.example"
+    },
+    "Line": [
+      {
+        "Amount": 470,
+        "Description": "Glass polishing",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 470
+        }
+      }
+    ],
+    "PrivateNote": "Job 5006"
+  },
+  {
+    "Id": "44",
+    "DocNumber": "2044",
+    "CustomerRef": {
+      "value": "7",
+      "name": "Grove Cinema"
+    },
+    "TxnDate": "2026-11-10",
+    "DueDate": "2026-12-10",
+    "TotalAmt": 120,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@grovecinema.example"
+    },
+    "Line": [
+      {
+        "Amount": 120,
+        "Description": "Gutter cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 120
+        }
+      }
+    ],
+    "PrivateNote": "Job 5007"
+  },
+  {
+    "Id": "45",
+    "DocNumber": "2045",
+    "CustomerRef": {
+      "value": "8",
+      "name": "Heather Bakery"
+    },
+    "TxnDate": "2026-11-11",
+    "DueDate": "2026-12-11",
+    "TotalAmt": 155,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@heatherbakery.example"
+    },
+    "Line": [
+      {
+        "Amount": 155,
+        "Description": "Skylight reseal",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 155
+        }
+      }
+    ],
+    "PrivateNote": "Job 5008"
+  },
+  {
+    "Id": "46",
+    "DocNumber": "2046",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Inkstone Press"
+    },
+    "TxnDate": "2026-11-12",
+    "DueDate": "2026-12-12",
+    "TotalAmt": 190,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@inkstonepress.example"
+    },
+    "Line": [
+      {
+        "Amount": 190,
+        "Description": "Window wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 190
+        }
+      }
+    ],
+    "PrivateNote": "Job 5009"
+  },
+  {
+    "Id": "47",
+    "DocNumber": "2047",
+    "CustomerRef": {
+      "value": "10",
+      "name": "Juniper Lane"
+    },
+    "TxnDate": "2026-11-13",
+    "DueDate": "2026-12-13",
+    "TotalAmt": 225,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@juniperlane.example"
+    },
+    "Line": [
+      {
+        "Amount": 225,
+        "Description": "Awning repair",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 225
+        }
+      }
+    ],
+    "PrivateNote": "Job 5010"
+  },
+  {
+    "Id": "48",
+    "DocNumber": "2048",
+    "CustomerRef": {
+      "value": "11",
+      "name": "Kite Dental"
+    },
+    "TxnDate": "2026-11-14",
+    "DueDate": "2026-12-14",
+    "TotalAmt": 260,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@kitedental.example"
+    },
+    "Line": [
+      {
+        "Amount": 260,
+        "Description": "Pressure wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 260
+        }
+      }
+    ],
+    "PrivateNote": "Job 5011"
+  },
+  {
+    "Id": "49",
+    "DocNumber": "2049",
+    "CustomerRef": {
+      "value": "12",
+      "name": "Linden Salon"
+    },
+    "TxnDate": "2026-11-15",
+    "DueDate": "2026-12-15",
+    "TotalAmt": 295,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@lindensalon.example"
+    },
+    "Line": [
+      {
+        "Amount": 295,
+        "Description": "Glass polishing",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 295
+        }
+      }
+    ],
+    "PrivateNote": "Job 5012"
+  },
+  {
+    "Id": "50",
+    "DocNumber": "2050",
+    "CustomerRef": {
+      "value": "13",
+      "name": "Marble Works"
+    },
+    "TxnDate": "2026-11-16",
+    "DueDate": "2026-12-16",
+    "TotalAmt": 330,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@marbleworks.example"
+    },
+    "Line": [
+      {
+        "Amount": 330,
+        "Description": "Gutter cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 330
+        }
+      }
+    ],
+    "PrivateNote": "Job 5013"
+  },
+  {
+    "Id": "51",
+    "DocNumber": "2051",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Nook Market"
+    },
+    "TxnDate": "2026-11-17",
+    "DueDate": "2026-12-17",
+    "TotalAmt": 365,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@nookmarket.example"
+    },
+    "Line": [
+      {
+        "Amount": 365,
+        "Description": "Skylight reseal",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 365
+        }
+      }
+    ],
+    "PrivateNote": "Job 5014"
+  },
+  {
+    "Id": "52",
+    "DocNumber": "2052",
+    "CustomerRef": {
+      "value": "15",
+      "name": "Orchard Mills"
+    },
+    "TxnDate": "2026-11-18",
+    "DueDate": "2026-12-18",
+    "TotalAmt": 400,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@orchardmills.example"
+    },
+    "Line": [
+      {
+        "Amount": 400,
+        "Description": "Window wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 400
+        }
+      }
+    ],
+    "PrivateNote": "Job 5015"
+  },
+  {
+    "Id": "53",
+    "DocNumber": "2053",
+    "CustomerRef": {
+      "value": "16",
+      "name": "Pebble Foods"
+    },
+    "TxnDate": "2026-11-19",
+    "DueDate": "2026-12-19",
+    "TotalAmt": 435,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@pebblefoods.example"
+    },
+    "Line": [
+      {
+        "Amount": 435,
+        "Description": "Awning repair",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 435
+        }
+      }
+    ],
+    "PrivateNote": "Job 5016"
+  },
+  {
+    "Id": "54",
+    "DocNumber": "2054",
+    "CustomerRef": {
+      "value": "17",
+      "name": "Quartz Print"
+    },
+    "TxnDate": "2026-11-20",
+    "DueDate": "2026-12-20",
+    "TotalAmt": 470,
+    "Balance": 0,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@quartzprint.example"
+    },
+    "Line": [
+      {
+        "Amount": 470,
+        "Description": "Pressure wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 470
+        }
+      }
+    ],
+    "PrivateNote": "Job 5017"
+  },
+  {
+    "Id": "55",
+    "DocNumber": "2055",
+    "CustomerRef": {
+      "value": "18",
+      "name": "Redwood Gym"
+    },
+    "TxnDate": "2026-11-01",
+    "DueDate": "2026-12-01",
+    "TotalAmt": 1450,
+    "Balance": 1450,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@redwoodgym.example"
+    },
+    "Line": [
+      {
+        "Amount": 1450,
+        "Description": "Glass polishing",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 1450
+        }
+      }
+    ],
+    "PrivateNote": "Job 5018"
+  },
+  {
+    "Id": "56",
+    "DocNumber": "2056",
+    "CustomerRef": {
+      "value": "19",
+      "name": "Summit Glass"
+    },
+    "TxnDate": "2026-11-09",
+    "DueDate": "2026-12-09",
+    "TotalAmt": 960,
+    "Balance": 960,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@summitglass.example"
+    },
+    "Line": [
+      {
+        "Amount": 960,
+        "Description": "Gutter cleaning",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 960
+        }
+      }
+    ],
+    "PrivateNote": "Job 5019"
+  },
+  {
+    "Id": "57",
+    "DocNumber": "2057",
+    "CustomerRef": {
+      "value": "20",
+      "name": "Thistle Hotel"
+    },
+    "TxnDate": "2026-11-14",
+    "DueDate": "2026-12-14",
+    "TotalAmt": 720,
+    "Balance": 720,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@thistlehotel.example"
+    },
+    "Line": [
+      {
+        "Amount": 720,
+        "Description": "Skylight reseal",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 720
+        }
+      }
+    ],
+    "PrivateNote": "Job 5020"
+  },
+  {
+    "Id": "58",
+    "DocNumber": "2058",
+    "CustomerRef": {
+      "value": "21",
+      "name": "Umber House"
+    },
+    "TxnDate": "2026-11-18",
+    "DueDate": "2026-12-18",
+    "TotalAmt": 1830,
+    "Balance": 1830,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@umberhouse.example"
+    },
+    "Line": [
+      {
+        "Amount": 1830,
+        "Description": "Window wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 1830
+        }
+      }
+    ],
+    "PrivateNote": "Job 5021"
+  },
+  {
+    "Id": "59",
+    "DocNumber": "2059",
+    "CustomerRef": {
+      "value": "22",
+      "name": "Vale Theatre"
+    },
+    "TxnDate": "2026-11-22",
+    "DueDate": "2026-12-22",
+    "TotalAmt": 540,
+    "Balance": 540,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@valetheatre.example"
+    },
+    "Line": [
+      {
+        "Amount": 540,
+        "Description": "Awning repair",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 540
+        }
+      }
+    ],
+    "PrivateNote": "Job 5022"
+  },
+  {
+    "Id": "60",
+    "DocNumber": "2060",
+    "CustomerRef": {
+      "value": "23",
+      "name": "Willow Florist"
+    },
+    "TxnDate": "2026-12-04",
+    "DueDate": "2027-01-03",
+    "TotalAmt": 650,
+    "Balance": 650,
+    "EmailStatus": "EmailSent",
+    "BillEmail": {
+      "Address": "office@willowflorist.example"
+    },
+    "Line": [
+      {
+        "Amount": 650,
+        "Description": "Pressure wash",
+        "DetailType": "SalesItemLineDetail",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1"
+          },
+          "Qty": 1,
+          "UnitPrice": 650
+        }
+      }
+    ],
+    "PrivateNote": "Job 5023"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "account_id": "checking",
+    "name": "Brightpane Services",
+    "type": "depository",
+    "subtype": "checking",
+    "balances": {
+      "available": 29158,
+      "current": 29158,
+      "iso_currency_code": "USD"
+    }
+  }
+]
