@@ -263,12 +263,12 @@ def page(q, rules, folder):
     for line in q["lines"]:
         title = escape(line["item"])
         if line["row"] is None:
-            body += f'<tr><td>{title}</td><td colspan="3"><i>to be confirmed</i></td></tr>'
+            body += f'<tr><td>{title}</td><td colspan="4"><i>to be confirmed</i></td></tr>'
             pending = True
             continue
         if Decimal(line["minimum"]) > Decimal(line["price"]) * Decimal(line["qty"]):
             title += "<small>Minimum charge applied</small>"
-        body += f"""<tr><td>{title}</td><td>{line['qty']} {escape(line['unit'])}</td>
+        body += f"""<tr><td>{title}</td><td>{line['qty']}</td><td>{escape(line['unit'])}</td>
 <td>{amount(line['price'])}</td><td>{amount(line['total'])}</td></tr>"""
     if "total" in q:
         labels = {"subtotal": "Subtotal", "discount": f"Discount ({request.get('discount_percent', 0)}%)",
@@ -289,11 +289,12 @@ header {{border-top:5px solid {color};padding:20px 0;font-size:21px;font-weight:
 img {{max-height:48px;max-width:120px;vertical-align:middle;margin-right:12px}}
 h1 {{margin:0;font-size:32px;letter-spacing:-1px;color:{color}}}
 section {{margin:16px 0 32px}} section div:last-child {{text-align:right;font-size:14px}}
-small,th {{display:block;color:#546674;font-size:12px;font-weight:normal}}
+small {{display:block}} small,th {{color:#546674;font-size:12px;font-weight:normal}}
 table {{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}}
-tr {{break-inside:avoid}} td,th {{display:table-cell;padding:11px 6px;border-bottom:1px solid #d9e2e5;text-align:right}}
+tr {{break-inside:avoid}} td,th {{padding:11px 6px;border-bottom:1px solid #d9e2e5;text-align:right}}
 th {{text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid {color}}}
 td:first-child,th:first-child {{text-align:left;padding-left:0}} td:last-child {{font-weight:bold}}
+td:not(:first-child) {{white-space:nowrap}}
 .summary {{width:52%;margin:20px 0 24px auto}} .summary td {{padding:6px 0}}
 .total {{font-weight:bold;font-size:19px;color:{color};border-top:2px solid}}
 footer {{border-top:1px solid #bacbd0;padding-top:16px;white-space:pre-line;font-size:14px}}
@@ -302,7 +303,7 @@ footer {{border-top:1px solid #bacbd0;padding-top:16px;white-space:pre-line;font
 <header><div>{logo}{escape(rules.get('business',''))}</div><h1>Quote</h1></header>
 <section><div><small>Prepared for</small><strong>{escape(request.get('customer',''))}</strong></div>
 <div>Issued {q['issued']}<br>Valid through {q['valid_until']}</div></section>
-<table><thead><tr><th>Item</th><th>Quantity</th><th>Rate</th><th>Amount</th></tr></thead><tbody>{body}</tbody></table>
+<table><thead><tr><th>Item</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>{body}</tbody></table>
 <table class="summary">{summary}</table>
 <footer><b>{note}</b>
 {escape(request.get('notes',''))}</footer></main>
@@ -323,14 +324,16 @@ def write(q, rules, folder, out):
     data.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     html.write_text(document, encoding="utf-8")
     print("Made", data, "and", html)
-    chrome = next((shutil.which(c) for c in ("chromium", "chromium-browser", "google-chrome") if shutil.which(c)), None)
-    if chrome:
-        with tempfile.TemporaryDirectory() as profile:
-            result = subprocess.run([chrome, "--headless", "--disable-background-networking", "--no-pdf-header-footer",
-                                     "--user-data-dir=" + profile, "--print-to-pdf=" + str(pdf.resolve()), html.resolve().as_uri()],
-                                    capture_output=True, timeout=45)
-            require(not result.returncode and pdf.is_file(), "Chrome could not print the PDF. Print quote.html from a browser.")
-        print("Made", pdf)
+    chrome = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
+    if not chrome:
+        print("To make a PDF, print quote.html from a browser.")
+        return
+    with tempfile.TemporaryDirectory() as profile:
+        result = subprocess.run([chrome, "--headless", "--disable-background-networking", "--no-pdf-header-footer",
+                                 "--user-data-dir=" + profile, "--print-to-pdf=" + str(pdf.resolve()), html.resolve().as_uri()],
+                                capture_output=True, timeout=45)
+        require(not result.returncode and pdf.is_file(), "Chrome could not print the PDF. Print quote.html from a browser.")
+    print("Made", pdf)
 
 
 def read(path):
