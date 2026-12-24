@@ -28,7 +28,11 @@ This is how a good developer works, cut down to what an owner needs.
    - `claude -p "Read BRIEF.md and do it. Work only in this folder. Before you finish, run every check yourself and fix what fails." --permission-mode acceptEdits --output-format json < /dev/null > ../NAME-1.json`
    - `codex exec --sandbox workspace-write --skip-git-repo-check -o ../NAME-1.md "Read BRIEF.md and do it. Work only in this folder. Before you finish, run every check yourself and fix what fails." < /dev/null`
    Never use a setting that skips approvals or the sandbox.
-5. **Prove it yourself.** "Done" isn't proof, and an empty log means it didn't finish. Open the real thing and do each check, at phone size and computer size. Then try to break it: empty boxes, a wrong date, a huge number, the back button. Compare facts, sums and exceptions with the source.
+5. **Prove it yourself.** "Done" isn't proof, and an empty log means it didn't finish. Open the real thing and do each check, at phone size and computer size. Compare facts, sums and exceptions with the source. Then try to break it:
+   - Nothing filled in, a wrong date, a huge number, the back button, closing and reopening.
+   - **Does it say when it skipped or couldn't read something?** A total that quietly leaves out a line is worse than an error.
+   - **If more than one person uses it,** can one of them see, change or cancel what belongs to someone else?
+   - **Did it make up a rule, promise or fact** the owner never gave, such as a waiting list or "first come, first served"?
 6. **Fix the cause, not the symptom.** Send back what you did, what you saw and what you expected. Twice at most, then show what's left:
    - `claude -p --continue "..." --permission-mode acceptEdits --output-format json < /dev/null > ../NAME-2.json`
    - `codex exec --sandbox workspace-write --skip-git-repo-check -o ../NAME-2.md resume --last "..." < /dev/null`
