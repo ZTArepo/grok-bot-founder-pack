@@ -2,6 +2,6 @@
   "name": "zero-to-agent",
   "owner": { "name": "Zero To Agent" },
   "plugins": [
-    { "name": "founder-pack", "source": "./", "description": "17 skills and three tools for business owners: daily brief, cash, billing, follow-up, quotes, posts, reels and more. Drafts first, sources shown." }
+    { "name": "founder-pack", "source": "./", "description": "15 skills and three tools for business owners: daily brief, cash, billing, follow-up, quotes, posts, reels and more. Drafts first, sources shown." }
   ]
 }
