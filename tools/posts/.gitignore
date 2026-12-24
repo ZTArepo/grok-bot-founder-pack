@@ -1,0 +1,4 @@
+posts-examples*/
+*-posts/
+*-posts-*/
+__pycache__/

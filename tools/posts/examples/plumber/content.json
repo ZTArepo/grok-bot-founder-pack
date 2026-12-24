@@ -1,0 +1,20 @@
+{
+  "brand": "brand.json",
+  "posts": [
+    {"kind": "offer", "format": ["square", "story", "landscape"], "label": "Winter offer", "headline": "Boiler service before the cold snap",
+     "detail": "Full safety check, clean and pressure test. Booked in 30 minutes.", "price": "£79", "until": "31 January"},
+    {"kind": "tip", "format": "carousel", "label": "How to", "title": "Bleed a radiator in 5 minutes",
+     "points": [{"head": "Heating off", "text": "Let the radiators cool down first so the water is not hot."},
+                {"head": "Find the valve", "text": "It is the small square nut at the top corner. Use a radiator key."},
+                {"head": "Quarter turn", "text": "Hold a cloth under it and turn until you hear a hiss. Close it when water drips."},
+                {"head": "Check the pressure", "text": "Look at the boiler gauge. Between 1 and 1.5 bar is right."}],
+     "end": "Still cold? We can help."},
+    {"kind": "review", "format": "portrait", "quote": "Came out the same evening, found the leak in ten minutes and left the place spotless.", "who": "Maria T.", "source": "Google review, Leith", "stars": 5},
+    {"kind": "hiring", "format": "portrait", "role": "Qualified gas engineer", "points": ["Van and tools provided", "No weekend call-outs", "Four-day week after one year"], "apply": "Email jobs@harbourplumbing.example with your CV"},
+    {"kind": "hours", "format": "square", "headline": "Christmas hours", "hours": [["Mon 22 - Tue 23 Dec", "8am - 6pm"], ["Wed 24 Dec", "8am - 1pm"], ["Thu 25 - Fri 26 Dec", "Closed"], ["Sat 27 Dec onwards", "Usual hours"]], "note": "Emergency line open every day."},
+    {"kind": "number", "format": "square", "number": "2,400", "caption": "boilers serviced across Edinburgh since 2016", "note": "Count from our job records, December 2025."},
+    {"kind": "faq", "format": "portrait", "question": "Why is my boiler pressure dropping?", "answer": "Usually a small leak or a valve that needs bleeding. Check under radiators for damp. If it drops more than once a week, call us."},
+    {"kind": "team", "format": "portrait", "name": "Davie Robertson", "role": "Lead engineer, 18 years", "text": "Davie trains our apprentices and still takes the hardest call-outs himself."},
+    {"kind": "event", "format": "square", "label": "Open day", "headline": "Heat pump open day", "when": "Saturday 14 March, 10am to 2pm", "where": "12 Harbour Road, Leith", "detail": "See one running, ask anything, no sales pitch."}
+  ]
+}

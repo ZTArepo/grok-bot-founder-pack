@@ -1,0 +1,10 @@
+{
+  "brand": "brand.json",
+  "posts": [
+    {"kind": "offer", "format": ["portrait", "story"], "label": "Cette semaine", "headline": "La galette des rois est de retour", "detail": "Frangipane maison, beurre AOP. À commander la veille avant 18 h.", "price": "24 €", "until": "31 janvier", "photo": "pains.jpg"},
+    {"kind": "before_after", "format": "square", "headline": "Du four à votre table", "before": "pains.jpg", "after": "tartines.jpg", "detail": "Le pain de campagne du matin, en tartines à midi."},
+    {"kind": "hours", "format": "story", "headline": "Horaires des fêtes", "hours": [["Mar - Sam", "6 h 30 - 19 h 30"], ["Dimanche", "7 h - 13 h"], ["Lundi", "Fermé"], ["25 décembre", "Fermé"]], "note": "Commandes de bûches jusqu'au 22 décembre."},
+    {"kind": "faq", "format": "square", "question": "Votre pain est-il fait sur place ?", "answer": "Oui. Pétri, façonné et cuit ici chaque nuit à partir de 3 h, avec un levain qui a douze ans."},
+    {"kind": "hiring", "format": "landscape", "role": "Apprenti boulanger", "points": ["CAP en alternance", "Horaires de nuit, week-end libre un sur deux"], "apply": "Passez nous voir avec votre CV"}
+  ]
+}

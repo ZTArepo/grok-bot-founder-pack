@@ -1,0 +1,12 @@
+<main class="post team {{photo-class}}"><div class="main">
+  {{#photo}}<div class="photo"><img data-photo data-focus="{{focus}}" data-turn="{{turn}}" src="{{{photo}}}" alt=""></div>{{/photo}}
+  {{^photo}}<section class="B box mono"><span class="initials" data-fit="42 18" data-field="name">{{initials}}</span></section>{{/photo}}
+  <div class="stack">
+    <section class="A pad col box hero">
+      {{#label}}<span class="label">{{label}}</span>{{/label}}
+      <h1 class="h headline" data-fit="12 6" data-field="name">{{name}}</h1>
+      <div class="role" data-fit="4.8 3.2" data-field="role">{{role}}</div>
+    </section>
+    {{#text}}<section class="P pad col box lower"><p class="body" data-fit="4.2 3.2" data-field="text">{{text}}</p></section>{{/text}}
+  </div>
+</div>{{{footer}}}</main>
