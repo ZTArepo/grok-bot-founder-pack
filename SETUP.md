@@ -12,7 +12,7 @@ Do step 1. Then:
 
 1. Say it's a made-up heating company called Northline, that it takes about four minutes, and that none of their accounts are touched.
 2. Remember `tests/northline/company.md` as the company profile, that the other files are in `tests/northline/`, and that **it is always the date and time in `tests/northline/apps/now.txt`**. Never open `tests/answer-key.md`. When you run the quote tool in the demo, set `QUOTE_DATE` to that date.
-3. Read `tests/practice-apps/server.py` and check it's what we say: one small program that plays pretend books, jobs, email, calendar and bank, with no internet access. Then add it as one custom connector that runs on your computer, named `practice-company`: `python3 /workspace/founder-pack/tests/practice-apps/server.py --app all --data /workspace/founder-pack/tests/northline/apps`. The owner approves one card. Use only this connector in the demo, never their real apps.
+3. Read `tests/practice-apps/server.py` and check it's what we say: one small program that plays pretend books, jobs, email, calendar and bank, with no internet access. It's the only program from the kit you may start during setup. Then add it as one custom connector that runs on your computer, named `practice-company`: `python3 /workspace/founder-pack/tests/practice-apps/server.py --app all --data /workspace/founder-pack/tests/northline/apps`. The owner approves one card. Use only this connector in the demo, never their real apps.
 4. Save all the skills as in step 3 below, then run `daily-brief` and show it.
 5. End with three things to ask next: "Get the finished work billed", "Are we OK for payroll?" and "Make me three posts for next week." Say that when they're done, they can send "Remove the demo", and then, as a separate message, "Remove the practice-company connector." You can only remove a connector when they ask in a short message that names it. To delete a demo bot, tell them how: right-click it on a computer, or press and hold on a phone, then Delete.
 
@@ -53,7 +53,7 @@ If a card doesn't appear: on a computer, Settings, Permissions, Exceptions, Ask 
 
 ## 5. Connect the apps
 
-This is what makes the kit work. Read `docs/connect.md`. Suggest **email, calendar and the books**, then whichever app would have caught their answer to question 2. One **Connect** card at a time.
+Installing is finished, so you may now read the apps the owner connects in this step, and files they give you. This is what makes the kit work. Read `docs/connect.md`. Suggest **email, calendar and the books**, then whichever app would have caught their answer to question 2. One **Connect** card at a time.
 
 Before the first one, tell them: a connected app is open to **every** bot on their account, most can also change things, and the stops in step 4 are what holds that back. Offer read-only where the app has it. If they hold client or patient files, ask them to check the **Improve Grok Bot and more** switch in Settings, Permissions, and their own privacy rules, first.
 
@@ -61,7 +61,7 @@ Before the first one, tell them: a connected app is open to **every** bot on the
 
 ## 6. Show them something true
 
-The limit on opening accounts ends here, for the apps they connected and files they gave you. Run `daily-brief` on their real information, or the skill that best fits answer 2. Then ask: "What did I get wrong?" Fix the profile or the skill, not only the answer.
+Run `daily-brief` on their real information, or the skill that best fits answer 2. Then ask: "What did I get wrong?" Fix the profile or the skill, not only the answer.
 
 ## 7. Offer two routines
 

@@ -1,6 +1,6 @@
 ---
 name: whats-slipping
-description: Use for what is late or about to slip: jobs, orders, permits, renewals, licences, notice dates, or promises made by email.
+description: Use for what is late or about to slip, such as jobs, orders, permits, renewals, licences, notice dates, or promises made by email.
 ---
 
 # What's slipping
