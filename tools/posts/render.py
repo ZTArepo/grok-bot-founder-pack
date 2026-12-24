@@ -14,6 +14,7 @@ It only prints what it was given: it never adds a phone number, price, review, s
 Text never sits on a photo. It never replaces a file: each run writes a new folder.
 """
 import base64, colorsys, glob, html, json, os, re, shutil, subprocess, sys, tempfile
+from contextlib import ExitStack
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SIZES = {"square": (1080, 1080), "portrait": (1080, 1350), "story": (1080, 1920), "landscape": (1200, 628), "carousel": (1080, 1350)}
@@ -69,18 +70,29 @@ class Chrome:
         exe = find_chrome()
         if not exe:
             fail("Chromium is not installed. Run: python3 tools/posts/render.py check")
-        self.profile = tempfile.mkdtemp(prefix="posts-chrome-")
+        with ExitStack() as cleanup:
+            self.start(exe, cleanup)
+            self.cleanup = cleanup.pop_all()
+
+    def start(self, exe, cleanup):
+        tmp = cleanup.enter_context(tempfile.TemporaryDirectory(prefix="posts-chrome-"))
         to_chrome, self.out = os.pipe()
-        self.inp, from_chrome = os.pipe()
+        cleanup.callback(os.close, self.out)
         args = [exe, "--headless", "--remote-debugging-pipe", "--no-first-run", "--no-default-browser-check", "--disable-gpu",
                 "--hide-scrollbars", "--mute-audio", "--disable-extensions", "--disable-dev-shm-usage", "--force-color-profile=srgb",
-                "--font-render-hinting=none", f"--user-data-dir={self.profile}", "about:blank"]
+                "--font-render-hinting=none", f"--user-data-dir={tmp}/profile", "about:blank"]
         if os.geteuid() == 0:
             args.insert(1, "--no-sandbox")
-        self.p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                                  close_fds=False, preexec_fn=lambda: (os.dup2(to_chrome, 3), os.dup2(from_chrome, 4),
-                                                      os.set_inheritable(3, True), os.set_inheritable(4, True)))
-        os.close(to_chrome), os.close(from_chrome)
+        with ExitStack() as child:
+            child.callback(os.close, to_chrome)
+            self.inp, from_chrome = os.pipe()
+            child.callback(os.close, from_chrome)
+            cleanup.callback(os.close, self.inp)
+            self.p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                                      env={**os.environ, "TMPDIR": tmp}, close_fds=False,
+                                      preexec_fn=lambda: (os.dup2(to_chrome, 3), os.dup2(from_chrome, 4),
+                                                          os.set_inheritable(3, True), os.set_inheritable(4, True)))
+            cleanup.callback(self.stop)
         self.n, self.buf, self.events = 0, b"", []
         target = self.send("Target.createTarget", url="about:blank")["targetId"]
         self.session = self.send("Target.attachToTarget", targetId=target, flatten=True)["sessionId"]
@@ -98,7 +110,10 @@ class Chrome:
     def send(self, method, s=False, **params):
         self.n += 1
         msg = {"id": self.n, "method": method, "params": params, **({"sessionId": self.session} if s else {})}
-        os.write(self.out, json.dumps(msg).encode() + b"\0")
+        try:
+            os.write(self.out, json.dumps(msg).encode() + b"\0")
+        except BrokenPipeError:
+            fail("Chromium stopped unexpectedly. Run: python3 tools/posts/render.py check")
         while True:
             m = self.read()
             if m.get("id") == self.n:
@@ -125,10 +140,20 @@ class Chrome:
         with open(path, "xb") as f:
             f.write(base64.b64decode(data))
 
+    def stop(self):
+        # Chrome may close its debugging pipe before replying to Browser.close.
+        try:
+            os.write(self.out, b'{"id":0,"method":"Browser.close"}\0')
+        except BrokenPipeError:
+            pass
+        try:
+            self.p.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            self.p.kill()
+            self.p.wait()
+
     def close(self):
-        self.p.kill()
-        self.p.wait()
-        shutil.rmtree(self.profile, ignore_errors=True)
+        self.cleanup.close()
 
 
 def png_size(path):
