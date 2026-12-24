@@ -254,12 +254,26 @@ def data_uri(path, what):
     return f"data:{mime};base64," + base64.b64encode(open(path, "rb").read()).decode()
 
 
+def local_path(base, name, what, allow_parent=False):
+    requested = os.path.join(base, os.path.expanduser(name))
+    path = os.path.realpath(requested)
+    folder = os.path.dirname(path)
+    common = os.path.commonpath([base, folder])
+    if common == base or (allow_parent and common == folder and folder == os.path.dirname(os.path.abspath(requested))):
+        return path
+    fail(f"{what} must stay inside {base}.")
+
+
 def check_post(n, post, base):
     where = f"post {n}"
     kind = post.get("kind")
     if kind not in KINDS:
         fail(f"{where} has kind '{kind}'. Use one of: {', '.join(KINDS)}.")
     where += f" ({kind})"
+    if "file" in post:
+        name = post["file"]
+        if not isinstance(name, str) or name.strip() in ("", ".", "..") or re.search(r"[/\\:\x00]", name):
+            fail(f"{where}: 'file' must be a plain name without a folder.")
     need, may = KINDS[kind]
     for k in need:
         v = post.get(k)
@@ -295,7 +309,7 @@ def check_post(n, post, base):
         fail(f"{where}: 'turn' must be 90, 180 or 270 (degrees clockwise).")
     for k in PHOTO_FIELDS:
         if post.get(k):
-            post[k] = data_uri(os.path.join(base, os.path.expanduser(post[k])), f"{where} {k}")
+            post[k] = data_uri(local_path(base, post[k], f"{where} {k}"), f"{where} {k}")
     return fmts
 
 
@@ -306,10 +320,10 @@ def load(content_path):
         content = json.load(open(content_path, encoding="utf-8"))
     except json.JSONDecodeError as e:
         fail(f"{content_path} is not valid JSON: {e}")
-    base = os.path.dirname(os.path.abspath(content_path))
+    base = os.path.dirname(os.path.realpath(content_path))
     if not content.get("brand"):
         fail(f"{content_path} is missing 'brand' (the path to the brand file).")
-    brand_path = os.path.join(base, os.path.expanduser(content["brand"]))
+    brand_path = local_path(base, content["brand"], "brand file", allow_parent=True)
     if not os.path.isfile(brand_path):
         fail(f"brand file not found: {brand_path}")
     brand = json.load(open(brand_path, encoding="utf-8"))
@@ -322,7 +336,7 @@ def load(content_path):
     if typ not in TYPES:
         fail(f"brand 'type' is '{typ}'. Use one of: {', '.join(TYPES)}.")
     if brand.get("logo"):
-        brand["logo"] = data_uri(os.path.join(os.path.dirname(brand_path), brand["logo"]), "brand logo")
+        brand["logo"] = data_uri(local_path(os.path.dirname(brand_path), brand["logo"], "brand logo"), "brand logo")
     posts = content.get("posts")
     if not posts:
         fail(f"{content_path} has no 'posts'.")
