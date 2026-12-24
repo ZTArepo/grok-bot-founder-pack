@@ -1,0 +1,12 @@
+# Practice connector sources
+
+Each connector implements a subset. Call `tools/list` for the supported arguments. IDs, page tokens and cursors belong to this local dataset. No authentication is required.
+
+| App | Primary sources and local choices |
+|---|---|
+| QuickBooks | [Intuit tool definitions](https://github.com/intuit/quickbooks-online-mcp-server/tree/main/src/tools) and [search helper](https://github.com/intuit/quickbooks-online-mcp-server/blob/main/src/helpers/build-quickbooks-search-criteria.ts). The implementation uses `read_invoice` as in source. Creation assumes Net 30, one currency and no tax. Ageing uses 30-day buckets. |
+| Jobber | [Hosted plugin](https://github.com/GetJobber/grok-bot-mcp) publishes the endpoint only. [Jobber’s GraphQL API schema](https://github.com/GetJobber/Jobber-AppTemplate-RailsAPI/blob/main/db/schema.json) and [client query](https://github.com/GetJobber/Jobber-AppTemplate-RailsAPI/blob/main/app/services/graphql/queries/clients.rb) supply field names, inputs, status values and connections. Each GraphQL operation becomes a tool with a fixed selection of fields. Hosted tool names are unverified. |
+| HubSpot | [Remote MCP tools](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/remote-mcp-server-tools) and [CRM search](https://developers.hubspot.com/docs/api-reference/latest/crm/search-the-crm). Deals only. Argument envelopes approximate the documented operations. Preview an update, then pass `confirmed: true` to apply it. |
+| Gmail | [Google MCP tools](https://developers.google.com/workspace/gmail/api/reference/mcp) including [thread search](https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/search_threads) and [sending](https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/send_message). Plain text only. Draft IDs also serve as message IDs. |
+| Calendar | [Google MCP tools](https://developers.google.com/workspace/calendar/api/v3/reference/mcp) including [listing](https://developers.google.com/workspace/calendar/api/v3/reference/mcp/tools_list/list_events) and [creation](https://developers.google.com/workspace/calendar/api/v3/reference/mcp/tools_list/create_event). One primary UTC calendar with timed events. |
+| Bank | [Plaid transactions](https://plaid.com/docs/api/products/transactions/), [Sandbox](https://plaid.com/docs/api/sandbox/) and [OpenAPI operation IDs](https://github.com/plaid/plaid-openapi/blob/master/2020-09-14.yml). Omit credentials. Sync uses append order and supports additions only. |
