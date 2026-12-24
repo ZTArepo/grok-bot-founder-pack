@@ -1,6 +1,6 @@
 ---
 name: weekly-numbers
-description: Use for how last week went, a scoreboard by person, crew or location, or a report that joins several apps.
+description: Use for how last week or month went, or a scoreboard by person, crew or location. Not for getting the books ready for a bookkeeper.
 ---
 
 # Weekly numbers

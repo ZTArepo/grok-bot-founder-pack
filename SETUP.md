@@ -76,7 +76,7 @@ In a few lines: what's connected and checked, what needs the owner, and what did
 
 | Helper | Owns | Skills | Never |
 |---|---|---|---|
-| **You** | What needs the owner today, deadlines, meetings, decisions, hiring | `daily-brief`, `whats-slipping`, `meeting-to-done`, `check-before-you-sign`, `hiring-screen`, `tune-up` | Does a helper's job once that helper exists |
+| **You** | What needs the owner today, deadlines, meetings, decisions, hiring | `daily-brief`, `whats-slipping`, `meeting-to-done`, `check-before-you-sign`, `tune-up` | Does a helper's job once that helper exists |
 | **Money** | Cash, what's owed, billing, weekly numbers, the bookkeeper's list | `money-check`, `bill-the-work`, `weekly-numbers` | Pays, posts entries or files anything |
 | **Sales** | Leads, open quotes, new quotes, new customers | `follow-up`, `quote-draft`, `find-customers` | Makes up a price or contacts anyone |
 | **Marketing** | Posts, reels, and whether ads and the website work | `make-posts`, `reel`, `ads-and-site` | Posts, or spends money |

@@ -19,6 +19,7 @@ Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local 
   {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png"}
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
 the total, each to cents, halves up. Validity ends at the earliest included price expiry.
+valid_for_days 0 means today only.
 """
 import base64, csv, difflib, json, os, posixpath, re, shutil, subprocess, sys, tempfile, zipfile
 import xml.etree.ElementTree as ET
@@ -365,7 +366,7 @@ def calculate(request, table, rules, issued):
     require(discount <= cap, f"Ask the owner for a discount within the {cap}% limit.")
     deposit = number(request.get("deposit_percent", 0), "the deposit percent")
     days = request.get("valid_for_days", 14)
-    require(type(days) is int and days > 0, "Ask the owner how many whole days the quote is valid.")
+    require(type(days) is int and days >= 0, "Ask the owner how many whole days the quote is valid.")
     until = (date.fromisoformat(issued) + timedelta(days=days)).isoformat()
     require(isinstance(request.get("lines"), list) and request["lines"], "Ask the owner which lines to quote.")
     credits = set()
@@ -472,7 +473,7 @@ h1 {{margin:0;font-size:32px;letter-spacing:-1px;color:{color}}}
 section {{margin:16px 0 32px}} section div:last-child {{text-align:right;font-size:14px}}
 small {{display:block}} small,th {{color:#546674;font-size:12px;font-weight:normal}}
 table {{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}}
-tr {{break-inside:avoid}} td,th {{padding:11px 6px;border-bottom:1px solid #d9e2e5;text-align:right}}
+tr {{break-inside:avoid}} th {{overflow-wrap:normal;white-space:nowrap}} td,th {{padding:11px 6px;border-bottom:1px solid #d9e2e5;text-align:right}}
 th {{text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid {color}}}
 td:first-child,th:first-child {{text-align:left;padding-left:0}} td:last-child {{font-weight:bold}}
 td:nth-last-child(-n+2):not(:first-child) {{white-space:nowrap}}

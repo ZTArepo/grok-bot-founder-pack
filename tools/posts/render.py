@@ -29,6 +29,7 @@ KINDS = {  # kind: (required fields, optional fields)
     "number": (["number", "caption"], ["note"]),
     "team": (["name", "role"], ["text", "photo"]),
     "faq": (["question", "answer"], []),
+    "photo": (["photo"], ["headline"]),
 }
 COMMON = ["kind", "format", "label", "file", "focus", "turn"]
 PHOTO_FIELDS = ("photo", "before", "after")
@@ -355,7 +356,11 @@ def load(content_path):
     for k in ("name", "colours"):
         if not brand.get(k):
             fail(f"brand file {brand_path} is missing '{k}'.")
-    lang, typ = brand.get("language", "en"), brand.get("type", "sturdy")
+    said = str(brand.get("language") or "en").lower()  # "US English", "Français" and "es-MX" are all fine
+    lang = next((k for k, w in (("fr", "fran|fren"), ("es", "spa|esp"), ("en", "engl")) if said[:2] == k or re.search(w, said)), said)
+    brand["language"], typ = lang, brand.get("type") or "sturdy"
+    if brand.get("website"):
+        brand["website"] = re.sub(r"^https?://(www\.)?|/$", "", str(brand["website"]).strip())
     if lang not in LABELS:
         fail(f"brand 'language' is '{lang}'. Use one of: {', '.join(LABELS)}, and write labels yourself with 'label' for others.")
     if typ not in TYPES:
@@ -396,6 +401,8 @@ def context(brand, colours, post, fmt, extra):
     ctx["has-lower"] = any(post.get(k) for k in ("detail", "price", "until"))
     keys = ("phone", "website", "handle")
     ctx["contact"] = [{"v": brand[k], "k": k} for k in keys if brand.get(k)][:3 if fmt == "story" else 2]
+    if post["kind"] == "photo":  # one short line, so the picture stays the point
+        ctx["contact"] = [{"v": brand[k], "k": k} for k in ("handle", "website", "phone") if brand.get(k)][:1]
     ctx["all-contact"] = [{"v": brand[k], "k": lab[dict(zip(keys, ("call", "web", "follow")))[k]]} for k in keys if brand.get(k)]
     ctx["photo-class"] = "has-photo" if post.get("photo") else "no-photo"
     ctx["footer"] = fill(open(os.path.join(HERE, "templates", "footer.html"), encoding="utf-8").read(), ctx)

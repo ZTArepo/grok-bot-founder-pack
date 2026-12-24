@@ -1,6 +1,6 @@
 ---
 name: money-check
-description: Use for is payroll covered, who owes us, what we owe, chasing unpaid invoices, a cash forecast, or the Monday money routine.
+description: Use for is payroll covered, who owes us, what we owe, chasing unpaid invoices, a cash forecast, or the Monday money routine. Not for getting the books ready for a bookkeeper.
 ---
 
 # Money check

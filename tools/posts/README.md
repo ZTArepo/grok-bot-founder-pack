@@ -38,11 +38,13 @@ Set `CHROME=/path/to/chrome` if Chromium is somewhere unusual. Each run writes a
 | `number` | `number`, `caption` | `note` |
 | `team` | `name`, `role` | `text`, `photo` |
 | `faq` | `question`, `answer` | |
+| `photo` | `photo` | `headline` (a few words) |
 
 Any post can also take `label` (the small tag at the top), `file` (output name), `turn` (0, 90, 180, 270 degrees) and `focus` for its photo (`top`, `bottom`, `left`, `right`, `center` or `"x,y"` from 0 to 1).
 
 ## What it does for you, and what it refuses
 
+- `photo` fills the frame with a good picture and adds only a small plate with the name and contact. Use it when the photo is the point.
 - Drawings: an SVG in `photo` is used as it is. Draw it about 1080 by 700 with no background, flat, in the brand colours, filling the frame. All of it is shown.
 - Photos: turned upright from the phone's rotation tag, brightened when dark (before and after photos get the same correction), and cropped to keep a face in view. Text never sits on a photo.
 - Text that does not fit shrinks to a readable minimum. If it still does not fit, that image is not made and the error names the field and its length.
