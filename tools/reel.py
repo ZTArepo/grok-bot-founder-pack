@@ -137,7 +137,7 @@ def captions(plan):
     heard, out, at = json.load(open(words_file(plan["source"]))), [], 0.0
     for a, b in plan["keep"]:
         for w in heard:
-            if w["word"] and a <= (w["t"] + w["end"]) / 2 <= b:
+            if w["word"] and a <= (w["t"] + w["end"]) / 2 < b:
                 out.append({"t": at + max(w["t"], a) - a, "end": at + min(w["end"], b) - a, "word": w["word"]})
         at += b - a
     return out, at
