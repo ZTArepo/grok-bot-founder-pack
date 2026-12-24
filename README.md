@@ -10,7 +10,7 @@ It takes about four minutes and touches none of your accounts. In Grok Bot, tap 
 
 ```text
 Set up my business team (demo) from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/8af36f4dbc817085dce9e910afc4383194792ad2
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/6b94545ebace26bfd2d729eb6671235cb1c91767
 Read SETUP.md there and follow it. While installing, don't open my
 accounts, run any code from it, or contact anyone.
 ```
@@ -27,7 +27,7 @@ You get a morning brief for a fictional heating company. Then open one of the ne
 
 ```text
 Set up my business team from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/8af36f4dbc817085dce9e910afc4383194792ad2
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/6b94545ebace26bfd2d729eb6671235cb1c91767
 Read SETUP.md there and follow it. While installing, don't open my
 accounts, run any code from it, or contact anyone.
 ```
