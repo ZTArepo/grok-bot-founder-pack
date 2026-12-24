@@ -224,7 +224,11 @@ def palette(brand, notes):
 
 def fill(tpl, ctx):
     """A tiny mustache: {{x}} escaped, {{{x}}} raw, {{#x}}..{{/x}} if or for each, {{^x}}..{{/x}} if not."""
-    def section(m):
+    def substitute(m):
+        if m["raw"]:
+            return str(ctx.get(m["raw"], ""))
+        if m["text"]:
+            return html.escape(glue(str(ctx.get(m["text"], ""))))
         neg, key, body = m.group(1) == "^", m.group(2), m.group(3)
         val = ctx.get(key)
         if neg:
@@ -233,11 +237,10 @@ def fill(tpl, ctx):
             return "".join(fill(body, {**ctx, **(x if isinstance(x, dict) else {".": x}), "i": f"{i + 1:02d}", "n": i + 1})
                            for i, x in enumerate(val))
         return fill(body, ctx) if val else ""
-    tpl = re.sub(r"{{([#^])([\w-]+)}}(.*?){{/\2}}", section, tpl, flags=re.S)
-    tpl = re.sub(r"{{{([\w.-]+)}}}", lambda m: str(ctx.get(m.group(1), "")), tpl)
     # a one-letter word (a, à, y, o) never ends a line, nor does "in" in "in 5 minutes", and a hyphenated word in a sentence never splits
     glue = lambda t: re.sub(r"(?<=\w)-(?=\w)", "-\u2060" if " " in t else "-", re.sub(r"(?<!\S)(\w|\w{2,3}(?= \d)) ", "\\1\u00a0", t))
-    return re.sub(r"{{([\w.-]+)}}", lambda m: html.escape(glue(str(ctx.get(m.group(1), "")))), tpl)
+    tags = r"{{([#^])([\w-]+)}}(.*?){{/\2}}|{{{(?P<raw>[\w.-]+)}}}|{{(?P<text>[\w.-]+)}}"
+    return re.sub(tags, substitute, tpl, flags=re.S)
 
 
 def data_uri(path, what):
