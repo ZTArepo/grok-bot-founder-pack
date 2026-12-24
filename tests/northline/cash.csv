@@ -1,0 +1,10 @@
+date,item,amount,certainty
+2026-12-23,Opening bank balance,38200.00,actual
+2026-12-31,Payroll,-41000.00,fixed
+2026-12-31,Bayview Co-op invoice 1068,5320.00,expected
+2027-01-01,Shop rent,-6800.00,fixed
+2027-01-03,Harbour Point invoice 1071,12200.00,expected
+2027-01-05,Furnace supplier,-14750.00,can move to 2027-01-20 if asked by 2026-12-30
+2027-01-08,Heat pump install deposits,9000.00,expected
+2027-01-15,Payroll,-41000.00,fixed
+2027-01-15,Sales tax,-11300.00,fixed

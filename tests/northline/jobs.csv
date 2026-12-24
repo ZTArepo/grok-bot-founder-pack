@@ -1,0 +1,16 @@
+job,date,tech,type,revenue,callback_of,review
+5501,2026-12-14,Marcus,repair,820,,5
+5502,2026-12-14,Leo,repair,410,,
+5503,2026-12-15,Sam,install,8900,,5
+5504,2026-12-15,Tess,repair,560,,4
+5505,2026-12-16,Marcus,install,7400,,
+5506,2026-12-16,Leo,repair,0,5502,2
+5507,2026-12-16,Tess,repair,690,,5
+5508,2026-12-17,Sam,repair,380,,
+5509,2026-12-17,Marcus,repair,1150,,5
+5510,2026-12-18,Leo,repair,520,,
+5511,2026-12-18,Tess,install,9300,,5
+5512,2026-12-19,Leo,repair,0,5510,
+5513,2026-12-19,Sam,repair,,,
+5514,2026-12-20,Tess,repair,475,,
+5514,2026-12-20,Tess,repair,475,,

@@ -1,0 +1,10 @@
+invoice,customer,contact_email,issued,due,amount,status,notes
+1042,Harbour Point Rentals,ap@harbourpoint.example,2026-10-02,2026-11-01,18400.00,open,
+1057,Harbour Point Rentals,ap@harbourpoint.example,2026-10-30,2026-11-29,9650.00,open,
+1071,Harbour Point Rentals,ap@harbourpoint.example,2026-12-04,2027-01-03,12200.00,open,
+1049,Elm Street Dental,office@elmstreetdental.example,2026-10-14,2026-11-13,4275.00,open,
+1060,Rosa Marchetti,rosa.m@mail.example,2026-11-20,2026-11-20,1180.00,open,Says the thermostat never worked. Marcus to revisit
+1063,Kestrel Builders,accounts@kestrelbuilds.example,2026-11-18,2026-12-18,7900.00,open,
+1066,Tom Adeyemi,tom.adeyemi@mail.example,2026-12-10,2026-12-10,649.00,open,
+1068,Bayview Co-op,treasurer@bayviewcoop.example,2026-12-01,2026-12-31,5320.00,open,
+1038,Orchard Lane Condos,pm@orchardlane.example,2026-09-15,2026-10-15,3300.00,paid,
