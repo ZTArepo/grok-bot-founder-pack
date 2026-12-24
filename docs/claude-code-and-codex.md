@@ -19,7 +19,7 @@ The same 22 skills work in Claude Code and Codex on your own computer.
 **Claude Code.** The code at the end pins the version we reviewed:
 
 ```text
-/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#PINNED
+/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#8af36f4dbc817085dce9e910afc4383194792ad2
 /plugin install founder-pack@zero-to-agent
 ```
 
