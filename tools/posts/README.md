@@ -43,6 +43,7 @@ Any post can also take `label` (the small tag at the top), `file` (output name),
 
 ## What it does for you, and what it refuses
 
+- Drawings: an SVG in `photo` is used as it is. Draw it about 1080 by 700 with no background, flat, in the brand colours, filling the frame. All of it is shown.
 - Photos: turned upright from the phone's rotation tag, brightened when dark (before and after photos get the same correction), and cropped to keep a face in view. Text never sits on a photo.
 - Text that does not fit shrinks to a readable minimum. If it still does not fit, that image is not made and the error names the field and its length.
 - A missing or unknown field, a bad format or a missing photo is a plain error that names it. Nothing is invented: no phone, price, review, star rating or claim that is not in the files.

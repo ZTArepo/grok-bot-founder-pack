@@ -1,10 +1,11 @@
-<main class="post tip"><div class="main">
+<main class="post tip {{photo-class}}"><div class="main">
+  {{#photo}}<div class="photo"><img data-photo data-focus="{{focus}}" data-turn="{{turn}}" src="{{{photo}}}" alt=""></div>{{/photo}}
   <section class="A pad col box hero">
     {{#label}}<span class="label">{{label}}</span>{{/label}}
     <h1 class="h headline" data-fit="12 6" data-field="title">{{title}}</h1>
   </section>
   <section class="P pad col box list">
-    {{#points}}<div class="pt"><span class="num">{{n}}</span><div class="col grow">
+    {{#points}}<div class="pt">{{#many}}<span class="num">{{n}}</span>{{/many}}<div class="col grow">
       {{#head}}<p class="pt-head" data-fit="5 3.4" data-field="points">{{head}}</p>{{/head}}
       <p class="body" data-fit="4.2 3.2" data-field="points">{{text}}</p></div></div>{{/points}}
   </section>

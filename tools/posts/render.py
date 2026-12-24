@@ -344,6 +344,7 @@ def context(brand, colours, post, fmt, extra):
         ctx["headline"], ctx["label"] = ctx["label"], ""
     ctx["end"] = post.get("end") or lab["end"]
     ctx["points"] = [p if isinstance(p, dict) else {"text": p} for p in post.get("points") or []]
+    ctx["many"] = len(ctx["points"]) > 1  # one point needs no number
     if "pt" in extra:
         pt = extra["pt"] if isinstance(extra["pt"], dict) else {"text": extra["pt"]}
         ctx.update(head=pt.get("head"), text=pt.get("text") or "", i=f"{extra['slide'] - 1:02d}")

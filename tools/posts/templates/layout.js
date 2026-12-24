@@ -45,7 +45,9 @@ function aim() {
 
 async function photos(notes) {
   const imgs = [...document.querySelectorAll('img[data-photo]')];
-  const all = imgs.map(img => ({img, ...stats(img, +img.dataset.turn || 0)}));
+  // A drawing (SVG) is shown whole, on a light tint of the main colour, and never turned, cropped or brightened.
+  for (const img of imgs.filter(i => i.src.startsWith('data:image/svg'))) { img.parentElement.classList.add('drawing'); img.removeAttribute('data-photo'); }
+  const all = imgs.filter(i => i.dataset.photo !== undefined).map(img => ({img, ...stats(img, +img.dataset.turn || 0)}));
   const pair = all.filter(p => p.img.dataset.group);
   for (const p of all) {
     // Before and after photos get the same correction, so the comparison stays honest.

@@ -51,6 +51,8 @@ body { font-family: 'Archivo'; font-stretch: 100%; font-weight: 500; font-size: 
 /* photos fill their block; text has its own block */
 .photo { position: relative; overflow: hidden; flex: 1.15 1 0; min-height: 26%; min-width: 0; background: var(--ink); }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo.drawing { background: color-mix(in srgb, var(--a) 16%, white); min-height: 42%; }
+.photo.drawing img { inset: 4%; width: 92%; height: 92%; object-fit: contain; }
 .has-photo .hero, .has-photo .stack { flex: 0 0 auto; }
 .has-photo .hero { gap: calc(var(--m) * 0.5); }
 
