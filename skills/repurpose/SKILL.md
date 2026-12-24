@@ -12,4 +12,4 @@ Read or watch the whole thing. Pick the one idea that helps their customer most.
 - For a carousel, write the words for every slide.
 - Take out customer details, and claims that no longer hold.
 
-Hand over the finished posts, ready to paste. Mention a removal only if they'd miss it. Never post.
+Put the finished words in your reply, ready to paste, not only in a file or picture. Mention a removal only if they'd miss it. Never post.
