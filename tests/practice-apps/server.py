@@ -3,6 +3,7 @@ import argparse
 import json
 import math
 import operator
+import os
 import re
 import shlex
 import sys
@@ -14,7 +15,24 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--app", required=True, choices=["all", "quickbooks", "jobber", "hubspot", "gmail", "calendar", "bank"])
 parser.add_argument("--data", required=True, type=Path)
 args = parser.parse_args()
-now = (args.data / "now.txt").read_text().strip()
+
+
+def data_file(name, mode="r"):
+    def no_links(path, flags):
+        try:
+            fd = os.open(path, flags | os.O_NOFOLLOW, 0o666)
+        except OSError as error:
+            sys.exit(f"Cannot open {name} without following links: {error.strerror}")
+        if os.fstat(fd).st_nlink > 1:
+            os.close(fd)
+            sys.exit(f"Refusing hard link for {name}")
+        return fd
+
+    return open(args.data / name, mode, encoding="utf-8", opener=no_links)
+
+
+with data_file("now.txt") as clock:
+    now = clock.read().strip()
 today = datetime.fromisoformat(now.replace("Z", "+00:00")).date()
 tables = {}
 tools = {}
@@ -23,7 +41,8 @@ tool_apps = {}
 
 def rows(table):
     if table not in tables:
-        tables[table] = json.loads((args.data / (table + ".json")).read_text())
+        with data_file(table + ".json") as source:
+            tables[table] = json.load(source)
     return tables[table]
 
 
@@ -568,8 +587,7 @@ def call(name, arguments):
     elif "error" in entry or (name == "manage_crm_objects" and not arguments.get("confirmed")):
         # Rejected writes and previews do not represent changes.
         return dict(content=content, isError="error" in entry)
-    path = args.data / ("_reads.jsonl" if read else "_writes.jsonl")
-    with path.open("a", encoding="utf-8") as log:
+    with data_file("_reads.jsonl" if read else "_writes.jsonl", "a") as log:
         log.write(json.dumps(entry) + "\n")
     return dict(content=content, isError="error" in entry)
 

@@ -45,6 +45,31 @@ def workbook(path):
         def rich(node):
             return "".join(t.text or "" for t in node.iterfind(".//{*}t"))
 
+        formats, xfs = {}, []
+        if "xl/styles.xml" in book.namelist():
+            styles = xml("styles.xml")
+            formats = {f.get("numFmtId"): f.get("formatCode") for f in styles.findall("{*}numFmts/{*}numFmt")}
+            xfs = styles.findall("{*}cellXfs/{*}xf")
+
+        def percentage(cell):
+            if not xfs and "s" not in cell.attrib:
+                return False
+            message = f"Cannot read the number format at {cell.get('r')}. Ask the owner to check the spreadsheet."
+            style = cell.get("s", "0")
+            require(style.isdecimal() and int(style) < len(xfs), message)
+            fmt = xfs[int(style)].get("numFmtId", "")
+            require(fmt.isdecimal(), message)
+            if fmt not in formats:
+                require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
+                return int(fmt) in (9, 10)
+            # A quoted or escaped percent sign is literal. Don't guess between conflicting formats.
+            code = formats[fmt]
+            require(code, message)
+            code = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^]]*\]', "", code)
+            sections = code.split(";")[:2]
+            require('"' not in code and all(("%" in s) == ("%" in sections[0]) for s in sections if s), message)
+            return "%" in sections[0]
+
         strings = [rich(s) for s in xml("sharedStrings.xml")] if "xl/sharedStrings.xml" in book.namelist() else []
         targets = {r.get("Id"): r.get("Target") for r in xml("_rels/workbook.xml.rels")}
         root = xml("workbook.xml")
@@ -52,20 +77,33 @@ def workbook(path):
         epoch = date(1904, 1, 1) if props is not None and props.get("date1904") in ("1", "true") else date(1899, 12, 30)
         for sheet in root.findall(".//{*}sheet"):
             ref = next(v for k, v in sheet.items() if k.endswith("}id"))
-            target = posixpath.normpath("/xl/" + targets[ref]).lstrip("/")
+            target = posixpath.normpath(posixpath.join("/xl", targets[ref])).lstrip("/")
             page = ET.fromstring(book.read(target))
+            ranges = []
+            for merge in page.findall("{*}mergeCells/{*}mergeCell"):
+                match = re.fullmatch(r"([A-Z]+)(\d+):([A-Z]+)(\d+)", merge.get("ref", ""))
+                require(match, "Ask the owner to unmerge the spreadsheet cells.")
+                left, top, right, bottom = match.groups()
+                # Sort columns by length first so Z precedes AA. Do not expand whole ranges.
+                ranges.append((int(top), int(bottom), (len(left), left), (len(right), right)))
             for row in page.findall(".//{*}row"):
-                cells = {}
+                index = row.get("r")
+                merged = [(left, right) for top, bottom, left, right in ranges if top <= int(index) <= bottom]
+                cells, has_formula = {}, False
                 for c in row.findall("{*}c"):
                     kind, value = c.get("t"), c.findtext("{*}v", "")
-                    if c.find("{*}f") is not None or kind in ("e", "b"):
+                    formula = c.find("{*}f") is not None
+                    has_formula |= formula
+                    if formula or kind in ("e", "b"):
                         value = "#Formula or error"
                     elif kind == "s":
                         value = strings[int(value)]
                     elif kind == "inlineStr":
                         value = rich(c)
+                    elif kind in (None, "n") and value and percentage(c):
+                        value = format(Decimal(value) * 100, "f")
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
-                yield sheet.get("name") + "!", row.get("r"), cells, epoch
+                yield sheet.get("name") + "!", index, cells, epoch, merged, has_formula
 
 
 def rows(path):
@@ -80,7 +118,7 @@ def rows(path):
         reader = csv.reader(f, delimiter=sep, skipinitialspace=True, strict=True)
         start = 1
         for row in reader:
-            yield "", str(start), dict(enumerate(x.strip() for x in row)), None
+            yield "", str(start), dict(enumerate(x.strip() for x in row)), None, [], False
             start = reader.line_num + 1
 
 
@@ -137,7 +175,7 @@ def money(value, signed=False):
 def prices(path):
     result, currencies, sheet = {}, set(), None
     aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
-    for prefix, index, cells, epoch in rows(path):
+    for prefix, index, cells, epoch, merged, has_formula in rows(path):
         if sheet != prefix:
             sheet, columns = prefix, {}
         names, unclear = {}, []
@@ -148,7 +186,10 @@ def prices(path):
                 names.setdefault(aliases.get(label, label), []).append(col)
             elif re.search(r"\b(min|minimum|expir\w*|valid|until)\b", label):
                 unclear.append(text)
-        if {"item", "price", "unit"} <= names.keys():
+        headings = {"item", "price", "unit"} & names.keys()
+        if has_formula and len(headings) >= 2:
+            raise ValueError(f"Use plain text instead of a formula in the heading row at {prefix}{index}.")
+        if len(headings) == 3:
             require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{index}. Use Minimum, Valid from or Valid until.")
             require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{index}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
@@ -163,6 +204,10 @@ def prices(path):
         price, minimum = entry["price"], entry.get("minimum", "")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
+            for field in ("price", "minimum", "unit", "start", "expiry"):
+                col = columns.get(field)
+                if col and any(left <= (len(col), col) <= right for left, right in merged):
+                    raise ValueError(f"Ask the owner to unmerge cell {col}{index} and enter a value for each row.")
             entry["start"] = list_date(entry.get("start"), epoch)
             entry["expiry"] = list_date(entry.get("expiry"), epoch)
             require((entry["unit"] or price.endswith("%")) and "#Formula or error" not in (entry["item"], entry["unit"]),
@@ -243,15 +288,15 @@ def line_taxes(line, entry, rates):
             "Ask the owner which listed taxes apply. Use each name once, or [] for none.")
     flag = key(entry.get("taxable", ""))
     listed = {k: number(entry[k].removesuffix("%"), k) for k in TAX_COLUMNS if entry.get(k)}
-    applied = any(rates[name] for name in names)
+    applied = {key(name): rates[name] for name in names}
+    for tax, rate in listed.items():
+        require(applied.get(tax, 0) == rate,
+                f"Ask the owner to check {tax.upper()} on {entry['item']}. It disagrees with the price list.")
     if flag or listed:
         taxable = flag in ("yes", "y", "true", "1", "taxable") if flag else any(listed.values())
         require(taxable or flag in ("", "no", "n", "false", "0", "exempt", "non taxable", "nontaxable"),
                 f"Ask the owner whether {entry['item']} is taxable or exempt.")
-        require(applied == taxable, f"{entry['item']} is {'taxable' if taxable else 'exempt'}. Ask the owner to check the taxes.")
-    for name, rate in rates.items():
-        require(key(name) not in listed or listed[key(name)] == (rate if name in names else 0),
-                f"Ask the owner to check {name} on {entry['item']}. It disagrees with the price list.")
+        require(any(applied.values()) == taxable, f"{entry['item']} is {'taxable' if taxable else 'exempt'}. Ask the owner to check the taxes.")
     return names
 
 

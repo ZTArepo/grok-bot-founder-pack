@@ -14,6 +14,7 @@ It only prints what it was given: it never adds a phone number, price, review, s
 Text never sits on a photo. It never replaces a file: each run writes a new folder.
 """
 import base64, colorsys, glob, html, json, os, re, shutil, subprocess, sys, tempfile
+from contextlib import ExitStack
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SIZES = {"square": (1080, 1080), "portrait": (1080, 1350), "story": (1080, 1920), "landscape": (1200, 628), "carousel": (1080, 1350)}
@@ -69,18 +70,29 @@ class Chrome:
         exe = find_chrome()
         if not exe:
             fail("Chromium is not installed. Run: python3 tools/posts/render.py check")
-        self.profile = tempfile.mkdtemp(prefix="posts-chrome-")
+        with ExitStack() as cleanup:
+            self.start(exe, cleanup)
+            self.cleanup = cleanup.pop_all()
+
+    def start(self, exe, cleanup):
+        tmp = cleanup.enter_context(tempfile.TemporaryDirectory(prefix="posts-chrome-"))
         to_chrome, self.out = os.pipe()
-        self.inp, from_chrome = os.pipe()
+        cleanup.callback(os.close, self.out)
         args = [exe, "--headless", "--remote-debugging-pipe", "--no-first-run", "--no-default-browser-check", "--disable-gpu",
                 "--hide-scrollbars", "--mute-audio", "--disable-extensions", "--disable-dev-shm-usage", "--force-color-profile=srgb",
-                "--font-render-hinting=none", f"--user-data-dir={self.profile}", "about:blank"]
+                "--font-render-hinting=none", f"--user-data-dir={tmp}/profile", "about:blank"]
         if os.geteuid() == 0:
             args.insert(1, "--no-sandbox")
-        self.p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-                                  close_fds=False, preexec_fn=lambda: (os.dup2(to_chrome, 3), os.dup2(from_chrome, 4),
-                                                      os.set_inheritable(3, True), os.set_inheritable(4, True)))
-        os.close(to_chrome), os.close(from_chrome)
+        with ExitStack() as child:
+            child.callback(os.close, to_chrome)
+            self.inp, from_chrome = os.pipe()
+            child.callback(os.close, from_chrome)
+            cleanup.callback(os.close, self.inp)
+            self.p = subprocess.Popen(args, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                                      env={**os.environ, "TMPDIR": tmp}, close_fds=False,
+                                      preexec_fn=lambda: (os.dup2(to_chrome, 3), os.dup2(from_chrome, 4),
+                                                          os.set_inheritable(3, True), os.set_inheritable(4, True)))
+            cleanup.callback(self.stop)
         self.n, self.buf, self.events = 0, b"", []
         target = self.send("Target.createTarget", url="about:blank")["targetId"]
         self.session = self.send("Target.attachToTarget", targetId=target, flatten=True)["sessionId"]
@@ -98,7 +110,10 @@ class Chrome:
     def send(self, method, s=False, **params):
         self.n += 1
         msg = {"id": self.n, "method": method, "params": params, **({"sessionId": self.session} if s else {})}
-        os.write(self.out, json.dumps(msg).encode() + b"\0")
+        try:
+            os.write(self.out, json.dumps(msg).encode() + b"\0")
+        except BrokenPipeError:
+            fail("Chromium stopped unexpectedly. Run: python3 tools/posts/render.py check")
         while True:
             m = self.read()
             if m.get("id") == self.n:
@@ -120,15 +135,25 @@ class Chrome:
             fail("The page script failed: " + json.dumps(r["exceptionDetails"])[:400])
         return r["result"].get("value")
 
-    def shot(self, path, w, h, replace=False):
+    def shot(self, path, w, h):
         data = self.send("Page.captureScreenshot", s=True, format="png", clip={"x": 0, "y": 0, "width": w, "height": h, "scale": 1})["data"]
-        with open(path, "wb" if replace else "xb") as f:
+        with open(path, "xb") as f:
             f.write(base64.b64decode(data))
 
+    def stop(self):
+        # Chrome may close its debugging pipe before replying to Browser.close.
+        try:
+            os.write(self.out, b'{"id":0,"method":"Browser.close"}\0')
+        except BrokenPipeError:
+            pass
+        try:
+            self.p.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            self.p.kill()
+            self.p.wait()
+
     def close(self):
-        self.p.kill()
-        self.p.wait()
-        shutil.rmtree(self.profile, ignore_errors=True)
+        self.cleanup.close()
 
 
 def png_size(path):
@@ -224,7 +249,11 @@ def palette(brand, notes):
 
 def fill(tpl, ctx):
     """A tiny mustache: {{x}} escaped, {{{x}}} raw, {{#x}}..{{/x}} if or for each, {{^x}}..{{/x}} if not."""
-    def section(m):
+    def substitute(m):
+        if m["raw"]:
+            return str(ctx.get(m["raw"], ""))
+        if m["text"]:
+            return html.escape(glue(str(ctx.get(m["text"], ""))))
         neg, key, body = m.group(1) == "^", m.group(2), m.group(3)
         val = ctx.get(key)
         if neg:
@@ -233,11 +262,10 @@ def fill(tpl, ctx):
             return "".join(fill(body, {**ctx, **(x if isinstance(x, dict) else {".": x}), "i": f"{i + 1:02d}", "n": i + 1})
                            for i, x in enumerate(val))
         return fill(body, ctx) if val else ""
-    tpl = re.sub(r"{{([#^])([\w-]+)}}(.*?){{/\2}}", section, tpl, flags=re.S)
-    tpl = re.sub(r"{{{([\w.-]+)}}}", lambda m: str(ctx.get(m.group(1), "")), tpl)
     # a one-letter word (a, à, y, o) never ends a line, nor does "in" in "in 5 minutes", and a hyphenated word in a sentence never splits
     glue = lambda t: re.sub(r"(?<=\w)-(?=\w)", "-\u2060" if " " in t else "-", re.sub(r"(?<!\S)(\w|\w{2,3}(?= \d)) ", "\\1\u00a0", t))
-    return re.sub(r"{{([\w.-]+)}}", lambda m: html.escape(glue(str(ctx.get(m.group(1), "")))), tpl)
+    tags = r"{{([#^])([\w-]+)}}(.*?){{/\2}}|{{{(?P<raw>[\w.-]+)}}}|{{(?P<text>[\w.-]+)}}"
+    return re.sub(tags, substitute, tpl, flags=re.S)
 
 
 def data_uri(path, what):
@@ -251,12 +279,26 @@ def data_uri(path, what):
     return f"data:{mime};base64," + base64.b64encode(open(path, "rb").read()).decode()
 
 
+def local_path(base, name, what, allow_parent=False):
+    requested = os.path.join(base, os.path.expanduser(name))
+    path = os.path.realpath(requested)
+    folder = os.path.dirname(path)
+    common = os.path.commonpath([base, folder])
+    if common == base or (allow_parent and common == folder and folder == os.path.dirname(os.path.abspath(requested))):
+        return path
+    fail(f"{what} must stay inside {base}.")
+
+
 def check_post(n, post, base):
     where = f"post {n}"
     kind = post.get("kind")
     if kind not in KINDS:
         fail(f"{where} has kind '{kind}'. Use one of: {', '.join(KINDS)}.")
     where += f" ({kind})"
+    if "file" in post:
+        name = post["file"]
+        if not isinstance(name, str) or name.strip() in ("", ".", "..") or re.search(r"[/\\:\x00]", name):
+            fail(f"{where}: 'file' must be a plain name without a folder.")
     need, may = KINDS[kind]
     for k in need:
         v = post.get(k)
@@ -292,7 +334,7 @@ def check_post(n, post, base):
         fail(f"{where}: 'turn' must be 90, 180 or 270 (degrees clockwise).")
     for k in PHOTO_FIELDS:
         if post.get(k):
-            post[k] = data_uri(os.path.join(base, os.path.expanduser(post[k])), f"{where} {k}")
+            post[k] = data_uri(local_path(base, post[k], f"{where} {k}"), f"{where} {k}")
     return fmts
 
 
@@ -303,10 +345,10 @@ def load(content_path):
         content = json.load(open(content_path, encoding="utf-8"))
     except json.JSONDecodeError as e:
         fail(f"{content_path} is not valid JSON: {e}")
-    base = os.path.dirname(os.path.abspath(content_path))
+    base = os.path.dirname(os.path.realpath(content_path))
     if not content.get("brand"):
         fail(f"{content_path} is missing 'brand' (the path to the brand file).")
-    brand_path = os.path.join(base, os.path.expanduser(content["brand"]))
+    brand_path = local_path(base, content["brand"], "brand file", allow_parent=True)
     if not os.path.isfile(brand_path):
         fail(f"brand file not found: {brand_path}")
     brand = json.load(open(brand_path, encoding="utf-8"))
@@ -319,7 +361,7 @@ def load(content_path):
     if typ not in TYPES:
         fail(f"brand 'type' is '{typ}'. Use one of: {', '.join(TYPES)}.")
     if brand.get("logo"):
-        brand["logo"] = data_uri(os.path.join(os.path.dirname(brand_path), brand["logo"]), "brand logo")
+        brand["logo"] = data_uri(local_path(os.path.dirname(brand_path), brand["logo"], "brand logo"), "brand logo")
     posts = content.get("posts")
     if not posts:
         fail(f"{content_path} has no 'posts'.")
@@ -443,7 +485,10 @@ def sheet(folder):
             "display:grid;grid-template-columns:repeat(5,300px);gap:28px 20px;align-items:start;width:1628px;box-sizing:border-box}"
             "figure{margin:0}img{width:300px;display:block;box-shadow:0 1px 3px #0003}figcaption{margin-top:6px;color:#333;"
             f"word-break:break-all}}</style><body>{cells}</body>")
-    out = os.path.join(folder, "sheet.png")  # made from the PNGs beside it, so it is safe to replace
+    out, n = os.path.join(folder, "sheet.png"), 1
+    while os.path.lexists(out):
+        n += 1
+        out = os.path.join(folder, f"sheet-{n}.png")
     chrome, tmp = Chrome(), tempfile.mkdtemp(prefix="posts-")
     try:
         path = os.path.join(tmp, "sheet.html")
@@ -452,7 +497,7 @@ def sheet(folder):
         hgt = chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0))).then(() => document.body.scrollHeight)")
         chrome.load(path, 1628, hgt)
         chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0)))")
-        chrome.shot(out, 1628, hgt, replace=True)
+        chrome.shot(out, 1628, hgt)
     finally:
         chrome.close()
         shutil.rmtree(tmp, ignore_errors=True)
