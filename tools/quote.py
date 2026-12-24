@@ -79,11 +79,22 @@ def workbook(path):
             ref = next(v for k, v in sheet.items() if k.endswith("}id"))
             target = posixpath.normpath(posixpath.join("/xl", targets[ref])).lstrip("/")
             page = ET.fromstring(book.read(target))
+            ranges = []
+            for merge in page.findall("{*}mergeCells/{*}mergeCell"):
+                match = re.fullmatch(r"([A-Z]+)(\d+):([A-Z]+)(\d+)", merge.get("ref", ""))
+                require(match, "Ask the owner to unmerge the spreadsheet cells.")
+                left, top, right, bottom = match.groups()
+                # Sort columns by length first so Z precedes AA. Do not expand whole ranges.
+                ranges.append((int(top), int(bottom), (len(left), left), (len(right), right)))
             for row in page.findall(".//{*}row"):
-                cells = {}
+                index = row.get("r")
+                merged = [(left, right) for top, bottom, left, right in ranges if top <= int(index) <= bottom]
+                cells, has_formula = {}, False
                 for c in row.findall("{*}c"):
                     kind, value = c.get("t"), c.findtext("{*}v", "")
-                    if c.find("{*}f") is not None or kind in ("e", "b"):
+                    formula = c.find("{*}f") is not None
+                    has_formula |= formula
+                    if formula or kind in ("e", "b"):
                         value = "#Formula or error"
                     elif kind == "s":
                         value = strings[int(value)]
@@ -92,7 +103,7 @@ def workbook(path):
                     elif kind in (None, "n") and value and percentage(c):
                         value = format(Decimal(value) * 100, "f")
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
-                yield sheet.get("name") + "!", row.get("r"), cells, epoch
+                yield sheet.get("name") + "!", index, cells, epoch, merged, has_formula
 
 
 def rows(path):
@@ -107,7 +118,7 @@ def rows(path):
         reader = csv.reader(f, delimiter=sep, skipinitialspace=True, strict=True)
         start = 1
         for row in reader:
-            yield "", str(start), dict(enumerate(x.strip() for x in row)), None
+            yield "", str(start), dict(enumerate(x.strip() for x in row)), None, [], False
             start = reader.line_num + 1
 
 
@@ -164,7 +175,7 @@ def money(value, signed=False):
 def prices(path):
     result, currencies, sheet = {}, set(), None
     aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
-    for prefix, index, cells, epoch in rows(path):
+    for prefix, index, cells, epoch, merged, has_formula in rows(path):
         if sheet != prefix:
             sheet, columns = prefix, {}
         names, unclear = {}, []
@@ -175,7 +186,10 @@ def prices(path):
                 names.setdefault(aliases.get(label, label), []).append(col)
             elif re.search(r"\b(min|minimum|expir\w*|valid|until)\b", label):
                 unclear.append(text)
-        if {"item", "price", "unit"} <= names.keys():
+        headings = {"item", "price", "unit"} & names.keys()
+        if has_formula and len(headings) >= 2:
+            raise ValueError(f"Use plain text instead of a formula in the heading row at {prefix}{index}.")
+        if len(headings) == 3:
             require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{index}. Use Minimum, Valid from or Valid until.")
             require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{index}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
@@ -190,6 +204,10 @@ def prices(path):
         price, minimum = entry["price"], entry.get("minimum", "")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
+            for field in ("price", "minimum", "unit", "start", "expiry"):
+                col = columns.get(field)
+                if col and any(left <= (len(col), col) <= right for left, right in merged):
+                    raise ValueError(f"Ask the owner to unmerge cell {col}{index} and enter a value for each row.")
             entry["start"] = list_date(entry.get("start"), epoch)
             entry["expiry"] = list_date(entry.get("expiry"), epoch)
             require((entry["unit"] or price.endswith("%")) and "#Formula or error" not in (entry["item"], entry["unit"]),
