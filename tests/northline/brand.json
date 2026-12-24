@@ -7,5 +7,6 @@
   },
   "phone": "905-555-0119",
   "website": "https://northline.example",
+  "reel_length_seconds": {"min": 15, "max": 25},
   "tagline": "Heating and cooling for Hamilton, Burlington and Oakville."
 }

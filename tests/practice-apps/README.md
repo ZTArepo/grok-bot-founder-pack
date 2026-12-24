@@ -19,4 +19,8 @@ The command speaks MCP over standard input and output. For one app, replace `all
 
 The server makes no network requests. Restart to discard changes. In the data folder, `_reads.jsonl` records calls and counts. `_writes.jsonl` records committed changes. Both logs append the app name, arguments and UTC audit time. Use fictional inputs only.
 
+## Check the demo
+
+From a repository checkout, run `python3 verify.py` with no clients connected. This grader reads the private answer key, reconciles the records and exercises every tool in each applicable mode. It appends practice calls to both logs and checks the source files stay unchanged.
+
 See [sources and limits](SOURCES.md).
