@@ -22,9 +22,9 @@ This is for their own work on their own plan. For staff, clients or heavy automa
 1. Say the job back in your own words: what they'll have at the end, who it's for, and what it must not do. Get a yes.
 2. Make a new folder in `/workspace/jobs/`. Put in `BRIEF.md`: the outcome, the facts to use, the limits, and five or fewer checks that would prove it works. Copy in only the files it needs. This goes to another company's AI, so leave out customer details, bank details and passwords unless the owner says yes to that exact file.
 3. Use one agent per job. Run it inside the folder, wait for it, and keep the output:
-   - `claude -p "Read BRIEF.md and do it. Work only in this folder." --permission-mode acceptEdits --output-format json > result.json`
-   - `codex exec --sandbox workspace-write --skip-git-repo-check -o result.md "Read BRIEF.md and do it. Work only in this folder."`
-   Never use a setting that skips approvals or the sandbox. Wait on the command yourself: if nobody is waiting, your computer can go to sleep and freeze the job.
+   - `claude -p "Read BRIEF.md and do it. Work only in this folder." --permission-mode acceptEdits --output-format json < /dev/null > result.json`
+   - `codex exec --sandbox workspace-write --skip-git-repo-check -o result.md "Read BRIEF.md and do it. Work only in this folder." < /dev/null`
+   Keep `< /dev/null`, or the job can hang waiting for typing that never comes. Never use a setting that skips approvals or the sandbox. Wait on the command yourself: if nobody is waiting, your computer can go to sleep and freeze the job.
 4. **Check it yourself.** "Done" from the agent isn't proof. Open the result, use it like a customer on a phone and a computer, and go through each check in the brief. Check facts and sums against the source.
 5. Send problems back to the same session with `claude -p --continue "..."` or `codex exec resume --last "..."`. Two rounds at most, then show the owner what's left.
 6. If the agent is signed out, over its limit or stuck, say so. Don't quietly do the job yourself, start another agent, or buy more usage.
