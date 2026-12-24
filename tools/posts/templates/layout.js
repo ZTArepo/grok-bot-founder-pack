@@ -22,14 +22,25 @@ function stats(img, turn) {
     sum += (0.299 * r + 0.587 * gr + 0.114 * b) / 255; n++;
     // A plain skin-tone test: where people's faces are likely to be, so the crop keeps them in.
     const cb = 128 - 0.169 * r - 0.331 * gr + 0.5 * b, cr = 128 + 0.5 * r - 0.419 * gr - 0.081 * b;
-    if (cb > 77 && cb < 127 && cr > 137 && cr < 173 && r > 60 && r > b) skin.push([x, y]);
+    // Near-white, washed-out pixels (sky, walls) are not skin even when they are warm.
+    if (cb > 77 && cb < 127 && cr > 137 && cr < 173 && r > 60 && r > b && r - Math.min(gr, b) > 25 && r < 250) skin.push([x, y]);
   }
-  // Faces sit above hands and arms, so aim at the upper part of the skin, not its middle.
+  // Faces sit above necks, hands and arms, so aim at the top third of the skin (forehead and eyes), not its middle.
   skin.sort((a, b) => a[1] - b[1]);
-  const top = skin.slice(0, Math.ceil(skin.length / 2));
+  const top = skin.slice(0, Math.ceil(skin.length / 3));
   const face = skin.length > n * 0.01 ?
-    [top.reduce((a, p) => a + p[0], 0) / top.length / s.width, skin[Math.floor(skin.length * 0.2)][1] / s.height] : null;
+    [top.reduce((a, p) => a + p[0], 0) / top.length / s.width, top.reduce((a, p) => a + p[1], 0) / top.length / s.height] : null;
   return {c, g, mean: sum / n, face};
+}
+
+// object-position lines up the same % of image and box, so turn the focus point into the % that puts it mid-width, 40% down (room above a face for the eyes).
+function aim() {
+  for (const img of document.querySelectorAll('img[data-at]')) {
+    const at = img.dataset.at.split(',').map(Number), iw = img.naturalWidth, ih = img.naturalHeight;
+    const k = Math.max(img.clientWidth / iw, img.clientHeight / ih);
+    const pos = (v, im, box, at) => { const over = im * k - box; return over < 1 ? 50 : 100 * Math.min(1, Math.max(0, (v * im * k - box * at) / over)); };
+    img.style.objectPosition = `${pos(at[0], iw, img.clientWidth, .5)}% ${pos(at[1], ih, img.clientHeight, .4)}%`;
+  }
 }
 
 async function photos(notes) {
@@ -54,7 +65,7 @@ async function photos(notes) {
     if (+p.img.dataset.turn) notes.push(`a photo was turned ${p.img.dataset.turn} degrees as asked`);
     const f = (p.img.dataset.focus || 'auto').trim(), named = {top: [.5, 0], bottom: [.5, 1], left: [0, .5], right: [1, .5], center: [.5, .5]};
     let at = named[f] || (/^[\d.]+\s*,\s*[\d.]+$/.test(f) ? f.split(',').map(Number) : null) || p.face || [.5, .4];
-    p.img.style.objectPosition = `${at[0] * 100}% ${at[1] * 100}%`;
+    p.img.dataset.at = at.join(',');
     p.img.src = p.c.toDataURL('image/jpeg', 0.92);
     await p.img.decode();
   }
@@ -134,5 +145,6 @@ async function layout() {
   if (problems.length) return {notes, problems};
   await photos(notes);
   fit(problems);
+  aim();
   return {notes, problems};
 }
