@@ -57,7 +57,9 @@ def fail(msg):
 # ---------- Chromium, driven through its debugging pipe so one browser renders every image ----------
 
 def find_chrome():
-    found = [os.environ.get("CHROME", "")] + [shutil.which(c) or "" for c in CHROMES]
+    if os.environ.get("CHROME"):  # asked for one browser: use it or say so, never quietly use another
+        return os.environ["CHROME"] if os.access(os.environ["CHROME"], os.X_OK) else fail(f"CHROME is set to {os.environ['CHROME']}, which is not a program that can run. Fix the path or unset CHROME.")
+    found = [shutil.which(c) or "" for c in CHROMES]
     found += sorted(glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium*/chrome-linux*/chrome")))
     return next((c for c in found if c and os.access(c, os.X_OK)), None)
 
