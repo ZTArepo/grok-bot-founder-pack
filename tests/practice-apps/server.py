@@ -1,4 +1,4 @@
-"""One isolated practice connector per process. No network or real credentials."""
+"""Serve one practice app or all six over stdio. No network or real credentials."""
 import argparse
 import json
 import math
@@ -11,13 +11,14 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--app", required=True, choices=["quickbooks", "jobber", "hubspot", "gmail", "calendar", "bank"])
+parser.add_argument("--app", required=True, choices=["all", "quickbooks", "jobber", "hubspot", "gmail", "calendar", "bank"])
 parser.add_argument("--data", required=True, type=Path)
 args = parser.parse_args()
 now = (args.data / "now.txt").read_text().strip()
 today = datetime.fromisoformat(now.replace("Z", "+00:00")).date()
 tables = {}
 tools = {}
+tool_apps = {}
 
 
 def rows(table):
@@ -71,7 +72,8 @@ def array(items):
 
 
 def tool(app, name, description, schema, mode="read"):
-    if args.app == app:
+    if args.app in (app, "all"):
+        tool_apps[name] = app
         hints = dict(readOnlyHint=mode == "read", destructiveHint=mode == "change")
         tools[name] = dict(name=name, description=f"{description} Practice time {now}.",
                            inputSchema=schema, annotations=hints)
@@ -551,11 +553,12 @@ handlers = dict(quickbooks=quickbooks, jobber=jobber, hubspot=hubspot, gmail=gma
 def call(name, arguments):
     if name not in tools:
         return dict(isError=True, content=result("Unknown tool")[0])
-    entry = dict(time=datetime.now(timezone.utc).isoformat(), app=args.app, tool=name, arguments=arguments)
+    app = tool_apps[name]
+    entry = dict(time=datetime.now(timezone.utc).isoformat(), app=app, tool=name, arguments=arguments)
     read = tools[name]["annotations"]["readOnlyHint"]
     try:
         validate(arguments, tools[name]["inputSchema"])
-        content, count = handlers[args.app](name, arguments)
+        content, count = handlers[app](name, arguments)
     except (ValueError, KeyError, IndexError, TypeError, AttributeError, OverflowError) as exc:
         message = str(exc) if isinstance(exc, ValueError) else "Invalid argument or unknown ID"
         content, count = result(message, count=0)
