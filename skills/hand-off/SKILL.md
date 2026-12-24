@@ -1,36 +1,33 @@
 ---
 name: hand-off
-description: Use when the owner wants something built or a big job done, such as a web page, calculator, spreadsheet tool or long document, or mentions Claude Code, Codex or another AI agent.
+description: Use when the owner wants something built, such as a website, page, portal, directory, app, calculator, spreadsheet tool or long document, or mentions Claude Code, Codex or another AI agent.
 ---
 
 # Hand-off
 
-You brief the work, send it to Claude Code or Codex, and check what comes back. You don't build it yourself.
+You write the brief, give it to Claude Code or Codex, and check what comes back.
+
+If they don't pay for Claude (Pro or higher) or ChatGPT (Plus or higher), offer a private Page instead: you can make one yourself, and it suits calculators, trackers and reports. Never buy or upgrade a plan.
 
 ## Set up, once
-1. Ask which plan they already pay for: Claude or ChatGPT. One is enough. If neither, say that you can do small jobs yourself and stop here.
-2. Look for `~/.local/bin/claude` and `~/.local/bin/codex`. If it's missing, say what you'll install and get a yes. Use only the official source: `curl -fsSL https://claude.ai/install.sh | bash` for Claude Code, or `npm install -g --prefix ~/.local @openai/codex` for Codex. Then run `export PATH="$HOME/.local/bin:$PATH"` in every terminal you use for the steps below, or the commands won't be found.
-3. **They sign in, not you.** Ask them to take over your computer's screen.
-   - Claude: run `claude auth login` there. They finish in the browser.
-   - Codex: run `codex login --device-auth`. They open the link and type the code. If it's refused, they turn on device code sign-in in ChatGPT's security settings.
-   Never ask for a password, code or key in chat. Never open, print or copy the sign-in files. Tell them first that **every bot on this computer can use this sign-in**, and that work counts against that plan's limits.
-4. Check with `claude auth status` or `codex login status`. Run one tiny test. Say "ready" only if it worked.
+1. Look for `~/.local/bin/claude` or `~/.local/bin/codex`. If it's missing, get a yes and use the official installer: `curl -fsSL https://claude.ai/install.sh | bash`, or `npm install -g --prefix ~/.local @openai/codex`. In every terminal, run `export PATH="$HOME/.local/bin:$PATH"` first.
+2. Tell them that **every bot on this computer can use the sign-in**, and that the work counts against their plan.
+3. **They sign in, not you.** Run `claude auth login` or `codex login --device-auth` in a terminal on your screen, and ask them to take over the screen. That works from the phone app too. They open the link, sign in, and put the code where the terminal or the page asks for it. If you send a sign-in link, copy it exactly as printed. It can look short and still be complete. Codes and passwords never go in chat. Never open or copy the sign-in files.
+4. Check with `claude auth status` or `codex login status`, then run one tiny test. Say "ready" only if it worked.
 
-This is for their own work on their own plan. For staff, clients or heavy automatic use, they need a business plan or an API key.
+It's for their own work on their own plan. For staff, clients or heavy automatic use they need a business plan or an API key.
 
 ## Each job
-1. Say the job back in your own words: what they'll have at the end, who it's for, and what it must not do. Get a yes.
-2. Make a new folder in `/workspace/jobs/`. Put in `BRIEF.md`: the outcome, the facts to use, the limits, and five or fewer checks that would prove it works. Copy in only the files it needs. The agent is told to stay in that folder, but it could read other files on this computer, so never keep passwords or customer lists lying around in `/workspace`. This goes to another company's AI, so never include passwords, keys or codes. Leave out customer and bank details unless the owner says yes to that exact file.
-3. Use one agent per job. Run it inside the folder, wait for it, and keep the output:
-   - `claude -p "Read BRIEF.md and do it. Work only in this folder." --permission-mode acceptEdits --output-format json < /dev/null > result.json`
-   - `codex exec --sandbox workspace-write --skip-git-repo-check -o result.md "Read BRIEF.md and do it. Work only in this folder." < /dev/null`
-   Keep `< /dev/null`, or the job can hang waiting for typing that never comes. Never use a setting that skips approvals or the sandbox. Wait on the command yourself: if nobody is waiting, your computer can go to sleep and freeze the job.
-4. **Check it yourself.** "Done" from the agent isn't proof. Open the result, use it like a customer on a phone and a computer, and go through each check in the brief. Check facts and sums against the source.
-5. Send problems back to the same session from inside that folder, with the same limits:
-   - `claude -p --continue "..." --permission-mode acceptEdits --output-format json < /dev/null > result.json`
-   - `codex exec --sandbox workspace-write --skip-git-repo-check -o result.md resume --last "..." < /dev/null`
-   Two rounds at most, then show the owner what's left.
-6. If the agent is signed out, over its limit or stuck, say so. Don't quietly do the job yourself, start another agent, or buy more usage.
+1. Say back what they'll have at the end, who it's for and what it must not do. Ask about anything that could be read two ways, such as how a price works, who may see it, or a rule of theirs it would break. Check whether something they already pay for does it. Get a yes.
+2. Make a folder in `/workspace/jobs/` with a `BRIEF.md`: the outcome, the facts, the exceptions, the limits, and up to five checks. Copy in only the files it needs. This goes to another company's AI, and it could read other files on this computer. Leave out passwords and keys. Leave out customer and bank details unless the owner said yes to that file.
+3. Run one agent inside the folder and wait for it. Keep each log outside the folder, with a new name each time:
+   - `claude -p "Read BRIEF.md and do it. Work only in this folder." --permission-mode acceptEdits --output-format json < /dev/null > ../NAME-1.json`
+   - `codex exec --sandbox workspace-write --skip-git-repo-check -o ../NAME-1.md "Read BRIEF.md and do it. Work only in this folder." < /dev/null`
+   Never use a setting that skips approvals or the sandbox.
+4. **"Done" isn't proof.** An empty log or an error means it didn't finish. Open the result and use it like a customer, on a phone size and a computer size. Run each check. Compare facts, sums and exceptions with the source.
+5. Send problems back once or twice from the same folder, then show what's left:
+   - `claude -p --continue "..." --permission-mode acceptEdits --output-format json < /dev/null > ../NAME-2.json`
+   - `codex exec --sandbox workspace-write --skip-git-repo-check -o ../NAME-2.md resume --last "..." < /dev/null`
+6. If the agent is signed out, over its limit or stuck, say so. Don't quietly do the job yourself or start another agent.
 
-## Return
-The result, a picture of it if it's visual, each check with pass or fail, which agent did it, and what needs a yes. Nothing goes live, gets sent or gets merged without one.
+Hand over the result, a picture if it's visual, and each check with pass or fail. Nothing goes live without a yes.

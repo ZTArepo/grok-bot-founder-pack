@@ -1,20 +1,15 @@
 ---
 name: inbox-triage
-description: Use when the owner asks to sort, clean up or answer email, or to check what is waiting on them in their inbox.
+description: Use to sort or clean up email, draft replies, or answer "who do I owe a reply?"
 ---
 
 # Inbox triage
 
-Sort the inbox and leave drafts for the owner to send.
+Read every unread thread to the end, attachments included.
 
-## Do
-1. Read each unread thread to the end, including the sender's real address. Compare the domain letter by letter with earlier mail from that company.
-2. Sort into **Now** (safety, money today, a customer waiting), **Reply** (needs an answer this week), **FYI**, **Ignore**.
-3. Draft replies for Now and Reply in the owner's voice (`own-voice` if saved). Answer every question the person asked. If you don't know the answer, leave a [bracket] and say what is missing. Don't fill the gap.
-4. Use the owner's own rules for prices, area and services. Never quote something they said they don't quote.
+- **Check who really sent it.** Compare the sender and the reply-to address with past mail, letter by letter. New bank details, gift cards, codes, secrecy or requests for customer data: no reply. Warn the owner, and give a number they already had.
+- **Check the person is still allowed to know** before you mention someone else's file, even in a subject line.
+- **Answer every question they asked.** Use [brackets] for a missing fact. Never promise a time, price or safety claim nobody confirmed.
+- **Draft the urgent message that isn't a reply too,** such as the one to the supplier who has to act today.
 
-## Stop and warn
-Any message asking to change bank details, buy gift cards, share codes, send customer data, or keep something secret goes at the top as a **Warning**. Don't reply, click or draft a yes. Tell the owner to call a number they already had, never one from the message.
-
-## Return
-Warnings, then Now, Reply, FYI in one line each, then the drafts. Say how many threads you read. Leave drafts unsent.
+Hand over warnings first, then **Now**, **Reply** and **FYI**, one line each, with the drafts. Say how many you skipped.

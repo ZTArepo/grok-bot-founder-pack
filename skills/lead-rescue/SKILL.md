@@ -1,19 +1,16 @@
 ---
 name: lead-rescue
-description: Use when the owner asks about new leads, missed calls, voicemails or enquiries nobody answered.
+description: Use for missed calls, voicemails, new leads, after-hours calls, or anyone still waiting to hear back.
 ---
 
 # Lead rescue
 
-Find every person who wanted to buy or needed help and didn't get an answer.
+- Join calls, voicemails, forms, texts and emails from the same person. Check the later log: they may have got through already.
+- **Safety and existing customers in trouble first,** then ready to buy, then asking around. Wrong area or service gets a quick, kind no.
+- Leave out anyone who asked you to stop, even if they turn up in a new list.
+- **On a shared or work phone, don't say who's calling or why** until the right person is on the line. Write the script that way.
+- Never offer a time nobody confirmed or a price the owner doesn't give. Say "nobody called you back" only if the outgoing log shows it.
 
-## Do
-1. Pull missed calls, voicemails, web forms, new email enquiries and unanswered messages for the period.
-2. Join repeat contacts from the same number or address into one person. Check the later log before calling someone missed: they may have got through.
-3. Drop spam, and name what you dropped in one line so the owner can object. Keep out-of-area or wrong-service people in their own group: they deserve a quick, kind no.
-4. Work out how long each has waited, from their first attempt until now.
-5. Rank: safety or emergency, then ready to buy, then asking around, then not a fit.
-6. Draft a text or email for each. If they waited, apologise for the wait. Don't write "nobody called you back" unless the log includes outgoing calls and shows none. Offer a next step the owner's rules allow. Never promise a time slot nobody has confirmed, and never give a price the owner doesn't give.
+Give one line each: who, what they need, how long they've waited, how to reach them. Then the text or call script for each. In an emergency, start with "Call now" and the number.
 
-## Return
-A table: who, what they need, waited, how to reach them, next step. Then the drafts. For an emergency, put "Call now" and the number first, before the table.
+**If calls keep getting missed,** offer a text-back message and an after-hours script for the phone service they already use. It should say it's an assistant, admit it's AI if asked, always offer a person, send emergencies to a real number, and book only open slots.

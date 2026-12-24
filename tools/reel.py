@@ -141,7 +141,7 @@ def ass(plan, path):
         room = 26 if nxt and nxt["word"][-1:] in ".?!" else 20      # don't leave one last word on its own
         if not nxt or len(text) + len(nxt["word"]) > room or nxt["t"] - w["end"] > 0.5 or w["word"][-1:] in ".?!":
             until = min(w["end"] + 0.35, nxt["t"] if nxt else length)
-            lines.append(f"Dialogue: 0,{stamp(group[0]['t'])},{stamp(max(until, w['end']))},Say,,0,0,0,,{clean(text)}")
+            lines.append(f"Dialogue: 0,{stamp(group[0]['t'])},{stamp(until)},Say,,0,0,0,,{clean(text)}")
             group = []
     if plan.get("title"):
         lines.append(f"Dialogue: 1,{stamp(0)},{stamp(min(3, length))},Title,,0,0,0,,{clean(plan['title'])}")
@@ -204,18 +204,18 @@ def check(path):
     log = run("ffmpeg", "-hide_banner", "-i", out, "-vf", "blackdetect=d=0.4", "-af", "ebur128=peak=true", "-f", "null", "-")
     loud = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
     ends = [0.0] + [w["end"] for w in heard]          # gaps between words, because a noisy room is never silent
-    quiet = [(round(b - a, 1), round(a, 1)) for a, b in zip(ends, [w["t"] for w in heard] + [length]) if b - a > 0.9]
+    quiet = [(round(b - a, 2), round(a, 1)) for a, b in zip(ends, [w["t"] for w in heard] + [length]) if round(b - a, 6) > 0.9]
     norm = lambda ws: re.findall(r"[\w']+", " ".join(w["word"] for w in ws).lower())
     same = difflib.SequenceMatcher(None, norm(said), norm(heard)).ratio()
     results = [
         ("vertical 1080 x 1920", (video["width"], video["height"]) == (W, H), f"{video['width']} x {video['height']}"),
-        ("captions on screen", bool(said), f"{len(said)} words"),
+        ("caption words in the plan (check them on screen)", bool(said), f"{len(said)} words"),
         ("length matches the plan", abs(length - planned) < 0.3, f"{length:.1f}s, planned {planned:.1f}s"),
         ("90 seconds or less", length <= 90, f"{length:.1f}s"),
         ("loudness near -14", abs(loud + 14) <= 2, f"{loud} LUFS"),
-        ("no pause over 0.9 seconds", not quiet, ", ".join(f"{d:.1f}s at {t}s" for d, t in quiet) or "none"),
-        ("no black frames", "black_start" not in log, ""),
-        ("words heard match the captions", bool(said and heard) and same >= 0.9, f"{same:.0%}"),
+        ("no estimated speech gap over 0.9 seconds", not quiet, ", ".join(f"{d:.2f}s at {t}s" for d, t in quiet) or "none"),
+        ("no black screen lasting 0.4 seconds", "black_start" not in log, ""),
+        ("speech recognition agrees with planned captions (at least 90%)", bool(said and heard) and same >= 0.9, f"{same:.0%}"),
     ]
     sheet = out + ".jpg"
     if not os.path.lexists(sheet):

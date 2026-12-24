@@ -1,21 +1,15 @@
 ---
 name: own-voice
-description: Use when writing anything that will go out under the owner's name, or when asked for posts, captions, newsletters or content ideas.
+description: Use for writing that sounds like the owner: posts, captions, emails and replies.
 ---
 
 # Own voice
 
-Write like the owner, from things that really happened.
+Before the first draft, read about 20 things they wrote themselves. Note the length, greeting, sign-off, words they use and never use, and how they say no. Old marketing copy and things other people wrote for them don't count.
 
-## Learn the voice once
-Read 20 or more things they wrote themselves: sent mail, posts, messages. Save short notes: usual length, greeting, sign-off, words they use, words they never use, how they say no, how they handle a mistake. Show the notes and let them correct you. When they edit a draft, compare it with what they sent and update the notes.
+- Use only facts from their files. Never invent a story, customer, quote or number.
+- One idea, useful part first.
+- Cut what sounds like AI: grand openings, neat lists of three, "it's not X, it's Y", hashtags, and questions fishing for comments.
+- If the news is bad, say it straight, with the evidence and one next step.
 
-## Write
-1. Start from a real event in their week: a job, a question a customer asked, a mistake, a decision. If you have none, ask for one. Never make up a story, number, customer or quote.
-2. One idea per post. Put the useful part first.
-3. Leave out customer names, addresses and anything that identifies them unless the owner says they agreed.
-4. Take out what makes writing sound like AI: big openings, three-part lists, "it's not X, it's Y", hashtags, emoji they don't use, a question at the end to get comments.
-5. Read it next to three real samples. If a friend could tell which is yours, rewrite it.
-
-## Return
-The draft, the real event behind each piece, and anything to confirm first. Never post.
+Hand over the draft. When they change it, learn from the change.

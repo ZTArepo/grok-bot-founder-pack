@@ -1,24 +1,14 @@
 ---
 name: cash-ahead
-description: Use when the owner asks if payroll is covered, for a cash forecast, or how much money they will have on a date.
+description: Use for "is payroll covered?", a cash forecast, or how much money there will be on a date.
 ---
 
 # Cash ahead
 
-Show the first day money gets tight, and what can still be done about it.
+- Start from the real bank balance and its date. Use the latest payroll figure, not an estimate from before the hours were in.
+- Take off every bill due by then, and money set aside for tax. If money comes in and goes out the same day, the bill clears first.
+- Don't count overdue invoices or expected payments as cash.
 
-## Do
-1. Start from the actual bank balance and its date.
-2. List money in and out by date. Label each: **certain**, **expected**, or **can move**.
-3. Run two balances day by day. **Certain only:** all bills, no expected income. **If it all lands:** everything on time. When money comes in and goes out on the same day, assume the bill clears first.
-4. Find the first day each one goes below zero and the lowest point.
-5. List moves in order of speed and safety: collect what is overdue, move a bill the supplier will let you move (with the deadline for asking), delay optional spending. Show what each is worth. Don't count overdue invoices as income in the forecast; list them as a way out.
+Answer first: covered or not, and by how much, with the sum. If it's covered, stop there, unless something they don't know about could change it.
 
-## Return
-Even when the question is a yes or no about one date, give all four:
-- One sentence: "Payroll on [date] is / is not covered. You are short by $X unless Y."
-- The two balances by date in one table, with the lowest point of each named.
-- Every move, with its amount and the last day to act. Check each bill for one the supplier will let you shift. Call software unused only with proof, such as a last login.
-- What you assumed.
-
-This is a forecast from the owner's own numbers, not accounting or tax advice. Never move money.
+If it's short, or they asked for a forecast, give the day it runs short, the lowest point with only certain money, and the lowest if everything lands. Then the ways out, fastest first, with the amount and the last day to act. Never move money.
