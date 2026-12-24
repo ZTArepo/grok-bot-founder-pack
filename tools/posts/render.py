@@ -120,9 +120,9 @@ class Chrome:
             fail("The page script failed: " + json.dumps(r["exceptionDetails"])[:400])
         return r["result"].get("value")
 
-    def shot(self, path, w, h, replace=False):
+    def shot(self, path, w, h):
         data = self.send("Page.captureScreenshot", s=True, format="png", clip={"x": 0, "y": 0, "width": w, "height": h, "scale": 1})["data"]
-        with open(path, "wb" if replace else "xb") as f:
+        with open(path, "xb") as f:
             f.write(base64.b64decode(data))
 
     def close(self):
@@ -460,7 +460,10 @@ def sheet(folder):
             "display:grid;grid-template-columns:repeat(5,300px);gap:28px 20px;align-items:start;width:1628px;box-sizing:border-box}"
             "figure{margin:0}img{width:300px;display:block;box-shadow:0 1px 3px #0003}figcaption{margin-top:6px;color:#333;"
             f"word-break:break-all}}</style><body>{cells}</body>")
-    out = os.path.join(folder, "sheet.png")  # made from the PNGs beside it, so it is safe to replace
+    out, n = os.path.join(folder, "sheet.png"), 1
+    while os.path.lexists(out):
+        n += 1
+        out = os.path.join(folder, f"sheet-{n}.png")
     chrome, tmp = Chrome(), tempfile.mkdtemp(prefix="posts-")
     try:
         path = os.path.join(tmp, "sheet.html")
@@ -469,7 +472,7 @@ def sheet(folder):
         hgt = chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0))).then(() => document.body.scrollHeight)")
         chrome.load(path, 1628, hgt)
         chrome.run("Promise.all([...document.images].map(i => i.decode().catch(() => 0)))")
-        chrome.shot(out, 1628, hgt, replace=True)
+        chrome.shot(out, 1628, hgt)
     finally:
         chrome.close()
         shutil.rmtree(tmp, ignore_errors=True)
