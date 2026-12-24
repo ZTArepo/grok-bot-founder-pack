@@ -356,11 +356,11 @@ def load(content_path):
     for k in ("name", "colours"):
         if not brand.get(k):
             fail(f"brand file {brand_path} is missing '{k}'.")
-    said = str(brand.get("language") or "en").lower()  # "US English", "Français" and "es-MX" are all fine
-    lang = next((k for k, w in (("fr", "fran|fren"), ("es", "spa|esp"), ("en", "engl")) if said[:2] == k or re.search(w, said)), said)
+    said = str(brand.get("language") or "en").strip().lower()  # "US English", "Français" and "es-MX" are all fine
+    lang = next((k for k, w in (("fr", "fran|fren"), ("es", "spa|esp"), ("en", "engl")) if re.match(k + r"\b", said) or re.search(w, said)), said)
     brand["language"], typ = lang, brand.get("type") or "sturdy"
     if brand.get("website"):
-        brand["website"] = re.sub(r"^https?://(www\.)?|/$", "", str(brand["website"]).strip())
+        brand["website"] = re.sub(r"^https?://(www\.)?|/$", "", str(brand["website"]).strip(), flags=re.I)
     if lang not in LABELS:
         fail(f"brand 'language' is '{lang}'. Use one of: {', '.join(LABELS)}, and write labels yourself with 'label' for others.")
     if typ not in TYPES:

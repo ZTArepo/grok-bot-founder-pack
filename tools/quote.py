@@ -102,7 +102,7 @@ def workbook(path):
                     elif kind == "inlineStr":
                         value = rich(c)
                     elif kind in (None, "n") and value and percentage(c):
-                        value = format(Decimal(value) * 100, "f")
+                        value = format(Decimal(value) * 100, "f") + "%"
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
                 yield sheet.get("name") + "!", index, cells, epoch, merged, has_formula
 
@@ -205,7 +205,7 @@ def prices(path):
         price, minimum = entry["price"], entry.get("minimum", "")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
-            for field in ("price", "minimum", "unit", "start", "expiry"):
+            for field in ("price", "minimum", "unit", "start", "expiry", "taxable", *TAX_COLUMNS):
                 col = columns.get(field)
                 if col and any(left <= (len(col), col) <= right for left, right in merged):
                     raise ValueError(f"Ask the owner to unmerge cell {col}{index} and enter a value for each row.")

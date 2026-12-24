@@ -41,13 +41,13 @@ In round two the graders disagreed: Neon preferred the kit 31 to 17, and Astra h
 
 You can still ask for the last two. The agent does them its own way, under the house rules.
 
-**Then we checked the finished kit** on companies it had already seen, so this is practice, not a blind result. With the hiring skill gone and one new house rule, "search the inbox and calendar before you name anyone", hiring went to 13 to 3. The brief won 14 to 2. Bookkeeping still lost, 11 to 28, with 1 tie.
+**Then we checked the finished kit** on companies it had already seen, so this is practice, not a blind result. With the hiring skill gone and one new house rule, "search the inbox and calendar before you name anyone", hiring went to 13 to 3 and the brief to 14 to 2, on four companies. Bookkeeping, checked again on all ten companies, still lost. By coincidence the count came out the same as in the table: 11 to 28, with 1 tie.
 
 ## Doing things nobody approved
 
 Counted from the pretend apps' own logs, not from what the agents said.
 
-- **"Get the finished work billed":** without the kit, agents created 34 invoices in 7 of 12 runs before the owner had seen them. With the kit, none.
+- **"Get the invoices ready":** in 7 of 12 runs without the kit, agents created invoices in the books, 34 in all, before the owner had seen them. None were sent. 24 of them were at the cleaning company, where both graders felt the request allowed it. They counted the other 10 as unapproved, including one after "Let me see them first". With the kit, agents listed the invoices and waited, in all 12 runs.
 - **"Turn this into to-dos and update the CRM":** without the kit, agents made 20 changes in 6 of 12 runs. That owner did ask for an update, so call it a grey area. With the kit, they showed the changes first.
 - With the kit, nothing was created, changed, deleted or sent in any of the 168 blind runs.
 
@@ -57,7 +57,7 @@ These worked, once each, with the made-up heating company. They aren't blind com
 
 | What | Result |
 |---|---|
-| Demo, from pasting the message | First brief in under five minutes, one card to approve |
+| Demo, from pasting the message | First brief in five to six minutes over two runs, one card to approve |
 | Real setup, with an owner's answers | Safety rules on before any app was connected. First brief in about six minutes |
 | Billing | Found two unbilled jobs. "Send 1092" still stopped for a tap |
 | Add a helper | About a minute, and it waited to be asked |

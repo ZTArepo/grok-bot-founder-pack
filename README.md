@@ -8,7 +8,7 @@ Free and open source. You need a [plan that includes Grok Bot](https://docs.grok
 
 ## Try it first on a made-up company
 
-It took under five minutes when we ran it, and it touches none of your accounts. In Grok Bot, tap **+**, choose **New Bot**, and paste this:
+It took five to six minutes when we ran it, and it touches none of your accounts. In Grok Bot, tap **+**, choose **New Bot**, and paste this:
 
 ```text
 Become my chief of staff (demo) from this exact version:
@@ -87,10 +87,10 @@ We made up ten companies the kit had never seen, connected pretend books, jobs, 
 | 168 pairs of answers, two graders each | **211** | 119 | 6 |
 
 - **It's best at** the daily brief (33 to 7), what's about to slip, payroll and cash, decisions, and billing.
-- **It asks first.** Told to "get the finished work billed", agents without the kit created 34 invoices nobody had approved. With the kit, none.
+- **It asks first.** Owners asked to "get the invoices ready". In 7 of 12 runs, agents without the kit put invoices straight into the books before the owner saw them, though none were sent. With the kit, they showed the list and waited every time.
 - **It isn't better at everything.** It lost at getting the books ready for a bookkeeper, and three tries didn't fix it, so we deleted that skill. You can still ask, and the bot does it its own way.
 
-That test ran in Claude Code and Codex, with made-up companies. In Grok Bot itself we ran the setup, brief, billing, posts, a reel and customer search live, and they worked, but we didn't compare them blind. [Everything we tested, including what went wrong](tests/RESULTS.md).
+That test ran in Claude Code and Codex, not in Grok Bot. In Grok Bot itself we ran the setup, brief, billing, posts and a reel on a made-up company, plus one real customer search. They worked, but we didn't compare them blind, and we haven't tried it on a real business. [Everything we tested, including what went wrong](tests/RESULTS.md).
 
 ## What it costs to run
 
