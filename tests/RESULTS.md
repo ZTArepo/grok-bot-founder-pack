@@ -77,6 +77,8 @@ The test footage is drawn shapes and a computer voice. We haven't tried real pho
 
 ## Setup checks
 
+- This version, December 24: the demo team went from four bots to seven in about three minutes, and all 22 skills matched the originals. Then a new bot ran the real setup for a made-up dog groomer who wanted Marketing but not Reels or Builder. It asked before updating five shared skills, warned that the demo bots share them, created only the bots that were asked for, got all five safety rules confirmed, and did one useful job. It said that no skill covers customers who don't rebook, so it did that by hand.
+- Two other AI models reviewed this version for faults. We fixed what they found. They haven't seen the last fixes.
 - The first version: one pasted message installed 15 skills and three bots in about three minutes, on three separate clean installs. Each time the bot compared every skill with the original.
 - Without demo mode, it interviewed the owner, saved the profile, and ran one useful job.
 - On an account with an older copy, it found the six skills that had changed and updated them.
