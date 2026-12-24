@@ -102,7 +102,8 @@ def workbook(path):
                     elif kind == "inlineStr":
                         value = rich(c)
                     elif kind in (None, "n") and value and percentage(c):
-                        value = format(Decimal(value) * 100, "f")
+                        # Keep the % so a percentage fee is never read as a fixed price.
+                        value = format(Decimal(value) * 100, "f") + "%"
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
                 yield sheet.get("name") + "!", index, cells, epoch, merged, has_formula
 

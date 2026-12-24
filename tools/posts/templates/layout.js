@@ -49,17 +49,29 @@ async function photos(notes) {
   for (const img of imgs.filter(i => i.src.startsWith('data:image/svg'))) { img.parentElement.classList.add('drawing'); img.removeAttribute('data-photo'); }
   const all = imgs.filter(i => i.dataset.photo !== undefined).map(img => ({img, ...stats(img, +img.dataset.turn || 0)}));
   const pair = all.filter(p => p.img.dataset.group);
-  for (const p of all) {
-    // Before and after photos get the same correction, so the comparison stays honest.
-    const mean = p.img.dataset.group ? pair.reduce((a, q) => a + q.mean, 0) / pair.length : p.mean;
-    if (mean < 0.36) {
-      // Stretch levels first (the brightest 0.5% become white), then lift the mid-tones, so a dark photo gets brighter without going flat and grey.
-      const id = p.g.getImageData(0, 0, p.c.width, p.c.height), d = id.data, hist = new Array(256).fill(0);
+  // Stretch levels first (the brightest 0.5% become white), then lift the mid-tones, so a dark photo gets brighter without going flat and grey.
+  const curve = (ps, mean) => {
+    const hist = new Array(256).fill(0);
+    let px = 0;
+    for (const q of ps) {
+      const d = q.g.getImageData(0, 0, q.c.width, q.c.height).data;
       for (let i = 0; i < d.length; i += 4) hist[Math.max(d[i], d[i + 1], d[i + 2])]++;
-      let top = 255, seen = 0;
-      while (top > 64 && (seen += hist[top]) < d.length / 4 * 0.005) top--;
-      const m = Math.min(0.9, mean * 255 / top), e = Math.log(0.45) / Math.log(m), lut = new Uint8ClampedArray(256);
-      for (let v = 0; v < 256; v++) lut[v] = 255 * Math.pow(Math.min(1, v / top), e);
+      px += d.length / 4;
+    }
+    let top = 255, seen = 0;
+    while (top > 64 && (seen += hist[top]) < px * 0.005) top--;
+    const m = Math.min(0.9, mean * 255 / top), e = Math.log(0.45) / Math.log(m), lut = new Uint8ClampedArray(256);
+    for (let v = 0; v < 256; v++) lut[v] = 255 * Math.pow(Math.min(1, v / top), e);
+    return lut;
+  };
+  // Before and after photos get the same correction (one mean, one white point, one curve), so the comparison stays honest.
+  const pairMean = pair.length ? pair.reduce((a, q) => a + q.mean, 0) / pair.length : 0;
+  const pairLut = pairMean < 0.36 && pair.length ? curve(pair, pairMean) : null;
+  for (const p of all) {
+    const mean = p.img.dataset.group ? pairMean : p.mean;
+    if (mean < 0.36) {
+      const lut = p.img.dataset.group ? pairLut : curve([p], mean);
+      const id = p.g.getImageData(0, 0, p.c.width, p.c.height), d = id.data;
       for (let i = 0; i < d.length; i += 4) { d[i] = lut[d[i]]; d[i + 1] = lut[d[i + 1]]; d[i + 2] = lut[d[i + 2]]; }
       p.g.putImageData(id, 0, 0);
       notes.push(`a dark photo was brightened (average ${Math.round(mean * 100)}% to about 45%)`);
