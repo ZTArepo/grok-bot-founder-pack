@@ -11,6 +11,6 @@ Open every connected app fresh: calendar, inbox and sent mail, messages, jobs, d
 - **Check who really sent it.** Compare the address with past mail, letter by letter. New bank details, gift cards, codes or secrecy: no reply, warn the owner, and give the number they already had.
 - **Check it still needs doing.** Look for a later reply, payment or finished job first. When two sources disagree, use the newer one and say which is out of date.
 - **For each deadline,** give the next step, who does it, and what to do if it slips.
-- **Draft every reply that matters.** Answer each question they asked. Put [brackets] where a fact is missing. Don't tell anyone about someone else's account or file.
+- **Draft the replies that matter most, five at most.** Show them here. Save them in the owner's Drafts only if they asked for that. Answer each question the person asked. Put [brackets] where a fact is missing. Don't tell anyone about someone else's account or file.
 
 Start with the one thing that matters most: safety, then money or legal deadlines, then customers waiting. Then up to five more, one line each with the next step. Then the day, then the drafts. Say how many messages you skipped. As a routine, stay silent when nothing needs them, unless an app couldn't be read.
