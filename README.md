@@ -12,7 +12,7 @@ It took five to six minutes when we ran it, and it touches none of your accounts
 
 ```text
 Become my chief of staff (demo) from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/9cd1e8fec52956ca1c3ad0db96d73f29a5062c04
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/d12deefd7b135be63c662c4c167a063550a38fe1
 Read SETUP.md there and follow it. While installing, don't open my
 accounts or contact anyone.
 ```
@@ -29,7 +29,7 @@ You approve one card. It connects to pretend books, jobs, email, calendar and ba
 
 ```text
 Become my chief of staff from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/9cd1e8fec52956ca1c3ad0db96d73f29a5062c04
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/d12deefd7b135be63c662c4c167a063550a38fe1
 Read SETUP.md there and follow it. While installing, don't open my
 accounts or contact anyone.
 ```
