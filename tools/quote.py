@@ -70,10 +70,8 @@ def workbook(path):
             require(fmt.isdecimal(), message)
             if fmt not in formats:
                 require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
-                # Built-in currency formats show the viewer's local currency, so the file doesn't say which one.
-                require(int(fmt) not in (5, 6, 7, 8, 42, 44),
-                        f"Cannot tell the currency at {cell.get('r')}. Ask the owner to pick a format that names it, like £ or USD.")
-                return percent(value) if int(fmt) in (9, 10) else value
+                # The built-in currency styles show whoever opens the file their own sign, so the file doesn't say which it is.
+                return percent(value) if int(fmt) in (9, 10) else ("¤" if int(fmt) in (5, 6, 7, 8, 42, 44) else "") + value
             code = formats[fmt]
             require(code, message)
             # Read it as Excel does: "words", \\x and [$£-809] are shown, [Red], _x and *x are not, the rest places digits.
@@ -184,12 +182,12 @@ def list_date(value, epoch):
 
 
 def currency(text):
-    codes = re.findall(r"CAD|USD|EUR|GBP|CA\$|US\$|[$£€]", text.upper())
+    codes = re.findall(r"CAD|USD|EUR|GBP|CA\$|US\$|[$£€¤]", text.upper())
     return {"CA$": "CAD", "US$": "USD", "€": "EUR", "£": "GBP"}.get(codes[0], codes[0]) if codes else ""
 
 
 def money(value, signed=False):
-    prefix = r"(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€])?\s*"
+    prefix = r"(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€¤])?\s*"
     match = re.fullmatch(r"-?" + prefix + r"-?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value, re.I)
     require(match and ("-" not in value or signed and value.count("-") == 1),
             f"Ask the owner for a single clear price or minimum in place of {value!r}.")
