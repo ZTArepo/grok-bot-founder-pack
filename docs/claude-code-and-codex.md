@@ -17,7 +17,7 @@ To undo it, tell Builder: "Sign out of Claude Code and Codex and remove them."
 The skills work in Claude Code on your own computer, and use whatever apps you've connected there. Two of the 15, `tune-up` and `hand-off`, are mostly for Grok Bot. The code at the end pins the version we reviewed:
 
 ```text
-/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#7a60b5e3856087573ed4733ce50ce35ebfb8d45c
+/plugin marketplace add https://github.com/ZTArepo/grok-bot-founder-pack.git#7b06a9f3fbf46122f8678d5f49396fbb37631acd
 /plugin install founder-pack@zero-to-agent
 ```
 
