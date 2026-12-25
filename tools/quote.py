@@ -526,10 +526,13 @@ def write(q, rules, folder, out):
         if hasattr(os, "geteuid") and os.geteuid() == 0:
             command.insert(1, "--no-sandbox")  # Chrome won't run as root without it, and some cloud computers are root.
         try:
-            subprocess.run(command, capture_output=True, timeout=45)
+            printed = subprocess.run(command, capture_output=True, timeout=45).returncode == 0
         except (OSError, subprocess.TimeoutExpired):
-            pass
-    print(f"Made {pdf}" if pdf.is_file() else "Chrome could not print the PDF. Print quote.html from a browser.")
+            printed = False
+    if printed and pdf.is_file() and pdf.stat().st_size:
+        return print("Made", pdf)
+    pdf.unlink(missing_ok=True)  # half a PDF must never look like a finished one
+    print("Chrome could not print the PDF. Print quote.html from a browser.")
 
 
 def read(path):
