@@ -17,7 +17,7 @@ Only for written agreements: {"item":"Plum","qty":15,"unit":"case","price":69,"a
 Instead of deposit_percent use e.g. "schedule":[["Signing",25],["Completion",75]].
 Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local PNG or JPEG):
   {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png", "currency":"CA$"}
-Currency comes from the list. Set it in rules.json ($, CA$, US$, £ or €) only when the list shows none.
+Currency comes from the list. Set it in rules.json ($, CA$, US$, A$, NZ$, £ or €) only when the list shows none.
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
 the total, each to cents, halves up. Validity ends at the earliest included price expiry.
 valid_for_days 0 means today only.
@@ -34,7 +34,10 @@ TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
 SIGNS = "".join(c for c in map(chr, range(0x20, 0xFFFF)) if unicodedata.category(c) == "Sc")  # every currency sign there is
 BESIDE = set("per each ea hr hrs hour hours min day days week month year yr unit units item person job visit "
              "h pc pcs pair set roll sheet bag sq ft sf yd m km mi l g lb lbs kg gal ton box case pack".split())  # harmless words a sheet may show beside a price
-MARK = r"[A-Z]{0,3}[" + SIGNS + r"]|(?<![^\W\d_])(?:CAD|USD|EUR|GBP)(?![^\W\d_])"
+SYMBOLS = {"CAD": "CA$", "USD": "US$", "AUD": "A$", "NZD": "NZ$", "GBP": "£", "EUR": "€", "$": "$"}  # what quotes can be made in
+CODES = ("CAD|USD|AUD|NZD|GBP|EUR|CHF|JPY|CNY|MXN|BRL|ZAR|SEK|NOK|DKK|PLN|CZK|HUF|ILS|AED|SAR|QAR|SGD|HKD|KRW|THB|IDR|MYR|TWD|"
+         "NGN|KES|GHS|EGP|CLP|UAH|VND|PKR|JMD|TTD")  # the rest are here to be noticed, not used
+MARK = rf"(?<![^\W\d_])[A-Z]{{1,3}}[{SIGNS}]|[{SIGNS}]|(?<![^\W\d_])(?:{CODES})(?![^\W\d_])"
 
 
 def require(ok, message):
@@ -88,7 +91,7 @@ def workbook(path):
                 return percent(value)
             # Silence is only for a bare number. A currency goes with it, and a word we don't know makes the price unclear.
             marks = set(re.findall(MARK, text.upper()))
-            marks -= {"$"} if marks & {"CAD", "USD"} else set()  # "$100.00 CAD" is one currency
+            marks -= {"$"} if marks & {"CAD", "USD", "AUD", "NZD"} else set()  # "$100.00 CAD" is one currency
             words += [w for w in re.findall(r"[^\W\d_]+", re.sub(MARK, " ", text.upper())) if w.lower() not in BESIDE]
             return " ".join(["".join(sorted(marks)) + value] + words)
 
@@ -183,18 +186,23 @@ def list_date(value, epoch):
 
 
 def currency(text):
-    """The one currency a text shows: CAD, USD, GBP, EUR, a plain $, ¤ if the file leaves it to the viewer, or nothing. Stops at any other."""
-    names = {"CA$": "CAD", "CAD$": "CAD", "US$": "USD", "USD$": "USD", "£": "GBP", "GBP£": "GBP", "€": "EUR", "EUR€": "EUR"}
+    """The one currency a text shows: a code, a plain $, ¤ if the file leaves it to the viewer, or nothing. Stops at any other."""
+    names = {"CA$": "CAD", "CAD$": "CAD", "US$": "USD", "USD$": "USD", "A$": "AUD", "AU$": "AUD", "AUD$": "AUD", "NZ$": "NZD", "NZD$": "NZD",
+             "£": "GBP", "GBP£": "GBP", "€": "EUR", "EUR€": "EUR"}
     marks = {names.get(m, m) for m in re.findall(MARK, text.upper())}
-    marks -= {"$"} if marks & {"CAD", "USD"} else set()
+    return one(marks)
+
+
+def one(marks):
+    marks = marks - {""} - ({"$"} if marks & {"CAD", "USD", "AUD", "NZD"} else set())
     require(len(marks) < 2, "Ask the owner for a list in one currency.")
     mark = "".join(marks)
-    require(mark in ("", "$", "¤", "CAD", "USD", "GBP", "EUR"), f"Quotes work in CAD, USD, GBP and EUR. The list shows {mark}.")
+    require(mark in SYMBOLS or mark in ("", "¤"), f"Quotes work in CAD, USD, AUD, NZD, GBP and EUR. The list shows {mark}.")
     return mark
 
 
 def money(value, signed=False):
-    prefix = r"(?:CAD\s*\$?|USD\s*\$?|GBP\s*£?|EUR\s*€?|CA\$|US\$|[$£€¤])?\s*"
+    prefix = r"(?:(?:CAD|USD|AUD|NZD)\s*\$?|GBP\s*£?|EUR\s*€?|(?:CA|US|AU|A|NZ)\$|[$£€¤])?\s*"
     match = re.fullmatch(r"-?" + prefix + r"-?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)", value, re.I)
     require(match and ("-" not in value or signed and value.count("-") == 1),
             f"Ask the owner for a single clear price or minimum in place of {value!r}.")
@@ -202,11 +210,11 @@ def money(value, signed=False):
 
 
 def prices(path):
-    result, currencies, sheet = {}, set(), None
+    result, named, shown, sheet = {}, set(), set(), None
     aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
     for prefix, index, cells, epoch, merged, has_formula in rows(path):
         if sheet != prefix:
-            sheet, columns, above = prefix, {}, []
+            sheet, columns = prefix, {}
         names, unclear = {}, []
         for col, text in cells.items():
             label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip() or key(text)
@@ -222,10 +230,11 @@ def prices(path):
             require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{index}. Use Minimum, Valid from or Valid until.")
             require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{index}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
-            currencies.update((currency(cells[columns["price"]]), currency(" ".join(above))))
+            named.add(currency(cells[columns["price"]]))
             continue
-        if not columns:
-            above.append(" ".join(cells.values()))  # "All prices in CAD" is often written over the table
+        filled = [text for text in cells.values() if text]
+        if not columns or len(filled) == 1:
+            named.add(currency(" ".join(filled)))  # a title or a note, such as "All prices in CAD"
         entry = {k: cells.get(col, "") for k, col in columns.items()}
         if not entry.get("item"):
             continue
@@ -248,19 +257,16 @@ def prices(path):
             else:
                 entry["price"] = money(price, signed=True)
             entry["minimum"] = money(minimum or "0")
-            currencies.update((currency(price), currency(minimum)))
+            shown.update((currency(price), currency(minimum)))
             if said := entry.get("currency"):
-                currencies.add(currency(said))
+                named.add(currency(said))
                 require(currency(said) and not re.search(r"[^\W\d_]", re.sub(MARK, "", said.upper())),
-                        f"Quotes work in CAD, USD, GBP and EUR. The list says {said}.")
+                        f"Quotes work in CAD, USD, AUD, NZD, GBP and EUR. The list says {said}.")
         except ValueError as error:
             entry["error"] = str(error)
     require(result, "Ask the owner for a list with Item, Unit and Price headings.")
-    currencies.discard("")
-    if currencies & {"USD", "CAD"}:
-        currencies.discard("$")
-    require(len(currencies) <= 1, "Ask the owner for a list in one currency.")
-    return result, {"GBP": "£", "EUR": "€", "CAD": "CA$", "USD": "US$", "$": "$"}.get(next(iter(currencies), ""), "")
+    mark = one(named | shown - ({"¤"} if named - {""} else set()))  # a named currency settles cells that leave it open
+    return result, SYMBOLS.get(mark, "")
 
 
 def status(entry, issued=TODAY):
@@ -581,8 +587,8 @@ def main(command, first, second):
     require(isinstance(issued, str) and date.fromisoformat(issued).isoformat() == issued, "Check the issue date.")
     q = calculate(request, table, rules, issued)
     said = rules.get("currency", symbol)
-    require(said in ("", "$", "CA$", "US$", "£", "€"), "Use $, CA$, US$, £ or € for the currency in rules.json.")
-    require(symbol in ("", said) or symbol + said in ("$CA$", "$US$"),
+    require(said in ("", *SYMBOLS.values()), "Use $, CA$, US$, A$, NZ$, £ or € for the currency in rules.json.")
+    require(symbol in ("", said) or symbol == "$" and said.endswith("$"),
             f"The price list is in {symbol} but rules.json says {said}. Ask the owner which is right.")
     q["currency"] = said or "$"
     checks = [line for line in q["lines"] if "agreed" in line]
