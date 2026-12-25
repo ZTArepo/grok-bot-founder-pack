@@ -31,6 +31,8 @@ from pathlib import Path
 
 
 TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
+# Quotes work in the first four. The others are here so a list that shows them is refused, never read as dollars.
+CODES = "CAD|USD|EUR|GBP|AUD|NZD|CHF|JPY|CNY|INR|MXN|BRL|ZAR|SEK|NOK|DKK|PLN|SGD|HKD|AED|ILS"
 
 
 def require(ok, message):
@@ -73,7 +75,7 @@ def workbook(path):
             require(code, message)
             # Currency can be written as "£", \\£ or [$£-809]. Keep the sign, drop colours, spacing and quotes.
             sign = re.sub(r'\[\$([^]-]*)[^]]*\]|\[[^]]*\]|_.|\*.|["\\]', r"\1", code.split(";")[0]).upper()
-            sign = re.findall(r"[A-Z]{0,3}[$£€¥₹₩₽₺₪₫₦₱฿]|\b(?:CAD|USD|EUR|GBP)\b", sign)
+            sign = re.findall(rf"[A-Z]{{0,3}}[$£€¥₹₩₽₺₪₫₦₱฿]|(?<![A-Z])(?:{CODES})(?![A-Z])", sign)
             code = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^]]*\]', "", code)
             sections = code.split(";")[:2]
             require('"' not in code and all(("%" in s) == ("%" in sections[0]) for s in sections if s), message)
