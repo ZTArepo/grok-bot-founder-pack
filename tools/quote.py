@@ -317,7 +317,7 @@ def settle(said):
     kinds = {tax: {k for k, t, _ in said if t == tax} for _, tax, _ in said}
     rates = {tax: {r for _, t, r in said if t == tax and r} for tax in kinds}
     require(all(len(kinds[t]) == 1 and len(rates[t]) < 2 for t in kinds), "The list says two things about tax. Say which goes with each table with \"tax\" in rules.json." + HOW)
-    return [(*kinds[t], t, *(rates[t] or [None])) for t in kinds]
+    return [(*kinds[t], t, *(rates[t] or [None])) for t in sorted(kinds)]  # sorted, so a quote verifies under any hash seed
 
 
 def amount(cell):
@@ -417,7 +417,9 @@ def prices(path, rules, commas=False):
         priced = {text: plain(cells.get(col, "")) for text, (col, _) in table["prices"].items()} if table else {}
         if not any(priced.values()):
             try:
-                marks.add(currency(" ".join(m[0] for m in SAID.finditer(" ".join(cells.values())))))  # a title or a note, such as "All prices in CAD"
+                filled = [cell.strip() for cell in cells.values() if cell.strip()]
+                alone = filled if len(filled) == 1 and re.fullmatch(CODES, filled[0], re.I) else []  # a title row of only "GBP"
+                marks.add(currency(" ".join([*alone, *(m[0] for m in SAID.finditer(" ".join(cells.values())))])))  # a title or a note, such as "All prices in CAD"
             except ValueError as error:
                 mixed = mixed or error  # unknown headings come first
         if not table:
@@ -627,6 +629,8 @@ def right_tier(row, entries, entry, qty):
     best = max(fits, key=lambda c: tier(c)[0], default=None)
     if best or tier(entry.get("column", "")):
         require(entry["column"] == best, f"Row {row}: for {qty} the list's price is under {best or 'another column'}, not {entry['column']}. Set \"column\" on the line.")
+    if (only := tier(entry.get("heading", ""))) and not (only[0] <= qty and (not only[1] or qty <= only[1])):
+        raise ValueError(f"Row {row}: the list's price under {entry['heading']} isn't for {qty}. Ask the owner for the price.")
 
 
 def closer(line, table):
