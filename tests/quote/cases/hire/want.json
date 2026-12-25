@@ -160,6 +160,44 @@
       },
       "total": "409.50",
       "currency": "CA$"
+    },
+    {
+      "why": "a title row that is only a currency",
+      "rules": false,
+      "list": "GBP\nItem,Unit,Price\nPressure washer,day,45\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "day",
+            "price": "45"
+          }
+        ]
+      },
+      "total": "90.00",
+      "currency": "£"
+    },
+    {
+      "why": "two included taxes, named in a note",
+      "rules": false,
+      "list": "All prices include GST and PST\nItem,Unit,Price\nLadder,day,$20\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "day",
+            "price": "20"
+          }
+        ]
+      },
+      "total": "40.00",
+      "currency": "$"
     }
   ]
 }

@@ -503,6 +503,33 @@
       "says": [
         "needs at least 25"
       ]
+    },
+    {
+      "why": "one widget at the only price, which is for 10 or more",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "price": {
+            "Qty 10+": "each"
+          }
+        }
+      },
+      "list": "Item,Qty 10+\nWidget,$8\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "8"
+          }
+        ]
+      },
+      "says": [
+        "isn't for 1"
+      ]
     }
   ]
 }
