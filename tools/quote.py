@@ -34,6 +34,7 @@ TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
 SIGNS = "".join(c for c in map(chr, range(0x20, 0xFFFF)) if unicodedata.category(c) == "Sc")  # every currency sign there is
 BESIDE = set("per each ea hr hrs hour hours min day days week month year yr unit units item person job visit "
              "h pc pcs pair set roll sheet bag sq ft sf yd m km mi l g lb lbs kg gal ton box case pack".split())  # harmless words a sheet may show beside a price
+MARK = r"[A-Z]{0,3}[" + SIGNS + r"]|(?<![^\W\d_])(?:CAD|USD|EUR|GBP)(?![^\W\d_])"
 
 
 def require(ok, message):
@@ -75,21 +76,21 @@ def workbook(path):
             code = formats[fmt]
             require(code, message)
             # Read it as Excel does: "words", \\x and [$£-809] are shown, [Red], _x and *x are not, the rest places digits.
-            text = digits = ""
+            text, digits, words = "", "", []
             for quoted, escaped, sign, other in re.findall(r'"([^"]*)"|\\(.)|\[\$([^]-]*)[^]]*\]|\[[^]]*\]|_.|\*.|(.)', code):
                 text += quoted + escaped + sign or (other if other and other in SIGNS else " ")
                 digits += other
+                if sign.strip() and not re.search(MARK, sign.upper()):
+                    words.append(sign)  # a currency by its place, whatever it's called
             sections = digits.split(";")[:2]
             require('"' not in digits and all(("%" in x) == ("%" in sections[0]) for x in sections if x), message)
             if "%" in sections[0]:
                 return percent(value)
             # Silence is only for a bare number. A currency goes with it, and a word we don't know makes the price unclear.
-            found = r"[A-Z]{0,3}[" + SIGNS + r"]|(?<![^\W\d_])(?:CAD|USD|EUR|GBP)(?![^\W\d_])"
-            signs = set(re.findall(found, text.upper()))
-            signs -= {"$"} if signs & {"CAD", "USD"} else set()  # "$100.00 CAD" is one currency
-            require(len(signs) < 2, "Ask the owner for a list in one currency.")
-            words = [w for w in re.findall(r"[^\W\d_]+", re.sub(found, " ", text.upper())) if w.lower() not in BESIDE]
-            return " ".join(["".join(signs) + value] + words)
+            marks = set(re.findall(MARK, text.upper()))
+            marks -= {"$"} if marks & {"CAD", "USD"} else set()  # "$100.00 CAD" is one currency
+            words += [w for w in re.findall(r"[^\W\d_]+", re.sub(MARK, " ", text.upper())) if w.lower() not in BESIDE]
+            return " ".join(["".join(sorted(marks)) + value] + words)
 
         strings = [rich(s) for s in xml("sharedStrings.xml")] if "xl/sharedStrings.xml" in book.namelist() else []
         targets = {r.get("Id"): r.get("Target") for r in xml("_rels/workbook.xml.rels")}
@@ -182,8 +183,14 @@ def list_date(value, epoch):
 
 
 def currency(text):
-    codes = re.findall(r"CAD|USD|EUR|GBP|CA\$|US\$|[$£€¤]", text.upper())
-    return {"CA$": "CAD", "US$": "USD", "€": "EUR", "£": "GBP"}.get(codes[0], codes[0]) if codes else ""
+    """The one currency a text shows: CAD, USD, GBP, EUR, a plain $, ¤ if the file leaves it to the viewer, or nothing. Stops at any other."""
+    names = {"CA$": "CAD", "CAD$": "CAD", "US$": "USD", "USD$": "USD", "£": "GBP", "GBP£": "GBP", "€": "EUR", "EUR€": "EUR"}
+    marks = {names.get(m, m) for m in re.findall(MARK, text.upper())}
+    marks -= {"$"} if marks & {"CAD", "USD"} else set()
+    require(len(marks) < 2, "Ask the owner for a list in one currency.")
+    mark = "".join(marks)
+    require(mark in ("", "$", "¤", "CAD", "USD", "GBP", "EUR"), f"Quotes work in CAD, USD, GBP and EUR. The list shows {mark}.")
+    return mark
 
 
 def money(value, signed=False):
@@ -199,7 +206,7 @@ def prices(path):
     aliases = {label: k for k, names in HEADERS.items() for label in names.split("|")}
     for prefix, index, cells, epoch, merged, has_formula in rows(path):
         if sheet != prefix:
-            sheet, columns = prefix, {}
+            sheet, columns, above = prefix, {}, []
         names, unclear = {}, []
         for col, text in cells.items():
             label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip() or key(text)
@@ -215,8 +222,10 @@ def prices(path):
             require(not unclear, f"Ask the owner to clarify {unclear} at {prefix}{index}. Use Minimum, Valid from or Valid until.")
             require(all(len(v) == 1 for v in names.values()), f"Ask the owner to clarify duplicate headings at {prefix}{index}.")
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
-            currencies.add(currency(cells[columns["price"]]))
+            currencies.update((currency(cells[columns["price"]]), currency(" ".join(above))))
             continue
+        if not columns:
+            above.append(" ".join(cells.values()))  # "All prices in CAD" is often written over the table
         entry = {k: cells.get(col, "") for k, col in columns.items()}
         if not entry.get("item"):
             continue
@@ -226,7 +235,7 @@ def prices(path):
         price, minimum = entry["price"], entry.get("minimum", "")
         try:
             require(epoch or len(cells) <= width, "Ask the owner to quote CSV cells containing commas.")
-            for field in ("price", "minimum", "unit", "start", "expiry", "taxable", *TAX_COLUMNS):
+            for field in ("price", "minimum", "unit", "start", "expiry", "taxable", "currency", *TAX_COLUMNS):
                 col = columns.get(field)
                 if col and any(left <= (len(col), col) <= right for left, right in merged):
                     raise ValueError(f"Ask the owner to unmerge cell {col}{index} and enter a value for each row.")
@@ -240,9 +249,10 @@ def prices(path):
                 entry["price"] = money(price, signed=True)
             entry["minimum"] = money(minimum or "0")
             currencies.update((currency(price), currency(minimum)))
-            if entry.get("currency"):
-                require(currency(entry["currency"]), f"Quotes work in CAD, USD, GBP and EUR. The list says {entry['currency']}.")
-                currencies.add(currency(entry["currency"]))
+            if said := entry.get("currency"):
+                currencies.add(currency(said))
+                require(currency(said) and not re.search(r"[^\W\d_]", re.sub(MARK, "", said.upper())),
+                        f"Quotes work in CAD, USD, GBP and EUR. The list says {said}.")
         except ValueError as error:
             entry["error"] = str(error)
     require(result, "Ask the owner for a list with Item, Unit and Price headings.")
