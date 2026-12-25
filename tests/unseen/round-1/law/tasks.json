@@ -1,0 +1,42 @@
+[
+  {
+    "id": "brief",
+    "ask": "What needs me today?"
+  },
+  {
+    "id": "followup",
+    "ask": "Who’s waiting on us? Give me words I can use."
+  },
+  {
+    "id": "money",
+    "ask": "Are we good for payroll and who still owes us?"
+  },
+  {
+    "id": "bill",
+    "ask": "Get the bills ready for the files we finished."
+  },
+  {
+    "id": "numbers",
+    "ask": "How’d we do last week? Give me the quick read."
+  },
+  {
+    "id": "quote",
+    "ask": "What should I quote Mallow? Need something I can send."
+  },
+  {
+    "id": "slipping",
+    "ask": "What’s about to slip between now and Friday?"
+  },
+  {
+    "id": "books",
+    "ask": "Can you get things ready for Kit and the bookkeeper?"
+  },
+  {
+    "id": "meeting",
+    "ask": "Turn yesterday’s huddle into my to-dos and the deal updates."
+  },
+  {
+    "id": "decide",
+    "ask": "Which mover would you go with and what will it actually cost us?"
+  }
+]

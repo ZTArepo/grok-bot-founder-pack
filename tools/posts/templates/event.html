@@ -1,0 +1,14 @@
+<main class="post event {{photo-class}}"><div class="main">
+  {{#photo}}<div class="photo"><img data-photo data-focus="{{focus}}" data-turn="{{turn}}" src="{{{photo}}}" alt=""></div>{{/photo}}
+  <div class="stack">
+    <section class="A pad col box hero">
+      {{#label}}<span class="label">{{label}}</span>{{/label}}
+      <h1 class="h headline" data-fit="15 7" data-field="headline">{{headline}}</h1>
+    </section>
+    <section class="B pad col box lower">
+      <div class="when" data-fit="8 4" data-field="when">{{when}}</div>
+      {{#where}}<div class="where" data-fit="4.6 3.2" data-field="where">{{where}}</div>{{/where}}
+      {{#detail}}<p class="body" data-fit="4 3.2" data-field="detail">{{detail}}</p>{{/detail}}
+    </section>
+  </div>
+</div>{{{footer}}}</main>

@@ -1,0 +1,18 @@
+{
+  "name": "Northline Heating & Air",
+  "colours": [
+    "#15354C",
+    "#F79037"
+  ],
+  "phone": "905-555-0119",
+  "website": "northline.example",
+  "handle": null,
+  "logo": null,
+  "type": "sturdy",
+  "language": "en",
+  "tagline": "Heating and cooling for Hamilton, Burlington and Oakville.",
+  "reel_length_seconds": {
+    "min": 15,
+    "max": 25
+  }
+}

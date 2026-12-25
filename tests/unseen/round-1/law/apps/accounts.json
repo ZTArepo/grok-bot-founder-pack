@@ -1,0 +1,4 @@
+[
+{"account_id": "op", "name": "Portage Legal | Operating", "type": "depository", "subtype": "checking", "balances": {"available": 20590.65, "current": 20590.65, "iso_currency_code": "CAD"}},
+{"account_id": "tr", "name": "Portage Legal | Mixed trust", "type": "depository", "subtype": "checking", "balances": {"available": 20580.0, "current": 20580.0, "iso_currency_code": "CAD"}}
+]

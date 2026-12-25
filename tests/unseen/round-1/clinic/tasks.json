@@ -1,0 +1,12 @@
+[
+  {"id":"brief","ask":"What needs me today? Give me the calls to make first."},
+  {"id":"followup","ask":"Who's waiting on us? Put a few replies in my voice together for me."},
+  {"id":"money","ask":"Are we good for payroll, and who actually owes us?"},
+  {"id":"bill","ask":"Get the invoices ready for the finished visits, will you? Let me see them first."},
+  {"id":"numbers","ask":"How'd we do last week? Break it down by office for me."},
+  {"id":"quote","ask":"Can you price Polly's team day and give me something I can send her?"},
+  {"id":"slipping","ask":"What might slip through Friday? Who needs to pick it up and when?"},
+  {"id":"books","ask":"Get things lined up for Dev to hand to the bookkeeper. Show me what ties."},
+  {"id":"meeting","ask":"Can you turn yesterday's huddle into a to-do list and show me what to change on the board?"},
+  {"id":"decide","ask":"Which counters should I go with? Give me the real cost and when to say yes."}
+]

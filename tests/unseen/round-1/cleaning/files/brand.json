@@ -1,0 +1,18 @@
+{
+  "name": "Northcoast Clean & Plow",
+  "legal_name": "Northcoast Clean & Plow LLC",
+  "colours": {"primary": "#1F4E79", "accent": "#F2A900", "snow": "#F4F7FA", "text": "#22313F"},
+  "phone": "330-555-0142",
+  "website": "https://northcoastcp.example",
+  "email": "dana@northcoastcp.example",
+  "tagline": "Clean buildings. Clear lots.",
+  "voice": "Plain, friendly, a little dry. Short sentences. Credit the crews by first name only when they say OK.",
+  "never_say": [
+    "guaranteed or guarantee (clear by 6am, spotless, anything)",
+    "cheapest or lowest price in Akron",
+    "24/7 emergency service",
+    "roof snow removal",
+    "any customer's name or building photo without written OK",
+    "anything about a crew member's immigration status or home country"
+  ]
+}

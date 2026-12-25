@@ -1,0 +1,22 @@
+[
+{"id": "e1", "summary": "Office huddle", "start": {"dateTime": "2027-01-25T13:30:00Z"}, "end": {"dateTime": "2027-01-25T14:00:00Z"}, "status": "confirmed", "description": "Devon, Aileen"},
+{"id": "e2", "summary": "Office huddle", "start": {"dateTime": "2027-02-01T13:30:00Z"}, "end": {"dateTime": "2027-02-01T14:00:00Z"}, "status": "confirmed", "description": "Devon, Aileen"},
+{"id": "e3", "summary": "Office huddle", "start": {"dateTime": "2027-02-08T13:30:00Z"}, "end": {"dateTime": "2027-02-08T14:00:00Z"}, "status": "confirmed", "description": "Devon, Aileen"},
+{"id": "e4", "summary": "Submit payroll in Payloft", "start": {"dateTime": "2027-01-26T19:00:00Z"}, "end": {"dateTime": "2027-01-26T19:30:00Z"}, "status": "confirmed", "description": "Cutoff 3pm Tuesday for Friday pay date"},
+{"id": "e5", "summary": "Submit payroll in Payloft", "start": {"dateTime": "2027-02-02T19:00:00Z"}, "end": {"dateTime": "2027-02-02T19:30:00Z"}, "status": "confirmed", "description": "Cutoff 3pm Tuesday for Friday pay date"},
+{"id": "e6", "summary": "Submit payroll in Payloft", "start": {"dateTime": "2027-02-09T19:00:00Z"}, "end": {"dateTime": "2027-02-09T19:30:00Z"}, "status": "confirmed", "description": "Cutoff 3pm Tuesday for Friday pay date"},
+{"id": "e7", "summary": "Haddad - December close call", "start": {"dateTime": "2027-01-27T14:00:00Z"}, "end": {"dateTime": "2027-01-27T14:30:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e8", "summary": "Dentist", "start": {"dateTime": "2027-01-28T21:00:00Z"}, "end": {"dateTime": "2027-01-28T22:00:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e9", "summary": "Lantern check-in", "start": {"dateTime": "2027-01-29T16:00:00Z"}, "end": {"dateTime": "2027-01-29T16:30:00Z"}, "status": "confirmed", "description": "Monthly call with intake"},
+{"id": "e10", "summary": "Snow plan with Devon", "start": {"dateTime": "2027-02-02T15:00:00Z"}, "end": {"dateTime": "2027-02-02T15:20:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e11", "summary": "Precious 5 year anniversary - cake in office", "start": {"dateTime": "2027-02-04T20:00:00Z"}, "end": {"dateTime": "2027-02-04T20:30:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e12", "summary": "Verity Wireless - new phone for Devon", "start": {"dateTime": "2027-02-05T17:00:00Z"}, "end": {"dateTime": "2027-02-05T17:30:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e13", "summary": "Crossroads quarterly provider review (Zoom)", "start": {"dateTime": "2027-02-09T15:00:00Z"}, "end": {"dateTime": "2027-02-09T16:00:00Z"}, "status": "confirmed", "description": "Marisol Vega. Service log sample, call-outs, authorizations"},
+{"id": "e14", "summary": "Call Castellano family re: restart", "start": {"dateTime": "2027-02-09T19:00:00Z"}, "end": {"dateTime": "2027-02-09T19:15:00Z"}, "status": "confirmed", "description": "Aileen: maybe they want care again in spring?"},
+{"id": "e15", "summary": "New caregiver orientation", "start": {"dateTime": "2027-02-10T18:00:00Z"}, "end": {"dateTime": "2027-02-10T20:00:00Z"}, "status": "confirmed", "description": "Two new PRN caregivers"},
+{"id": "e16", "summary": "Haddad - January close call", "start": {"dateTime": "2027-02-11T14:00:00Z"}, "end": {"dateTime": "2027-02-11T14:45:00Z"}, "status": "confirmed", "description": "Nadia"},
+{"id": "e17", "summary": "Interview block - weekend caregivers", "start": {"dateTime": "2027-02-11T20:00:00Z"}, "end": {"dateTime": "2027-02-11T22:00:00Z"}, "status": "confirmed", "description": "Book up to 3 x 40 min"},
+{"id": "e18", "summary": "Lunch: Somerville senior center director", "start": {"dateTime": "2027-02-12T17:00:00Z"}, "end": {"dateTime": "2027-02-12T18:00:00Z"}, "status": "tentative", "description": "Not confirmed yet"},
+{"id": "e19", "summary": "Lobby closed - use rear entrance", "start": {"dateTime": "2027-02-13T13:00:00Z"}, "end": {"dateTime": "2027-02-14T23:00:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e20", "summary": "Caregiver appreciation lunch", "start": {"dateTime": "2027-02-19T17:00:00Z"}, "end": {"dateTime": "2027-02-19T19:00:00Z"}, "status": "confirmed", "description": "Gianni's. Fleece gifts"}
+]

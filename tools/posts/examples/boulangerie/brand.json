@@ -1,0 +1,10 @@
+{
+  "name": "Boulangerie Dupré",
+  "colours": ["#7A1F1F", "#F6E7C8"],
+  "phone": "04 78 00 00 00",
+  "website": "boulangerie-dupre.example",
+  "handle": "@boulangeriedupre",
+  "logo": "logo.svg",
+  "type": "classic",
+  "language": "fr"
+}

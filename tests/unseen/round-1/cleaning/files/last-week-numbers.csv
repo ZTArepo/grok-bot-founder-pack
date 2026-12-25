@@ -1,0 +1,53 @@
+Week of 1/4 - 1/10  (pulled from timeclock Mon AM - Terri),,,,,,,
+emp_id,name,crew,reg_hrs,ot_hrs,sites,salt_tons,notes
+E101,Dana Kowalski,Office,,,,,owner - not on timeclock
+E102,Terri Lindqvist,office,40.0,0,,,
+E103,Jamal Wright,Office, 40, 9,,,dispatch Sat/Sun storm
+E110,Marisol Reyes,A,40,6,9,,lead
+E111,Rosa Medina,Crew A,38.0,0,5,,
+E112,Yesenia Flores,a, 30,0,4,,
+E113,Ana Morales,A,36,,5,,10 yrs this month!
+E114,Luis Garcia,Crew A,34.0,0,5,,
+E115,Carmen Ortiz,a, 25,0,3,,
+E116,Jorge Salazar,A,40,2.5,5,,covered Barberton keys pickup
+E117,Lucia Herrera,Crew A,22.0,0,3,,
+E118,Maria Torres,a, 28,0,4,,
+E119,Pedro Alvarez,A,35.5,,5,,
+E120,Gabriela Ruiz,Crew A,20.0,0,3,,
+E121,Sofia Castro,a, 24,0,3,,
+E122,Miguel Romero,A,32,,4,,
+E123,Adriana Vargas,Crew A,18.0,0,2,,out Thu sick
+E124,Daniela Ortega,a, 26,0,4,,
+E125,Hector Molina,A,38,,5,,
+E126,Elena Navarro,Crew A,21.5,0,3,,
+E127,Ramon Cruz,a, 30,0,4,,
+E128,Patricia Gomez,A,27,,4,,
+E129,Diego Mendoza,Crew A,33.0,0,4,,
+,CREW A TOTAL,,598,8.5,84,,
+E140,Kevin Oduya,B,40,4,7,,lead
+E141,Shanice Brooks,Crew B,40.0,0,3,,porter - Stow Kent
+E142,Mark Petrovic,B , 40, 3,4,,Summit Racquet floors
+E143,DeShawn Harris,B,40,3,4,,Summit Racquet floors
+E144,Emily Zielinski,Crew B,32.0,0,2,,porter - Chapel Hill
+E145,Ryan Kaczmarek,B , 36,0,3,,
+E146,Tasha Greene,B,30,,2,,porter - Wallhaven
+E147,Victor Sandoval,Crew B,38.0,0,3,,
+E148,Kayla Morgan,B , 24,0,2,,
+E149,Omar Haddad,B,40,,4,,Arlington deep clean
+E150,Brittany Shaw,Crew B,28.0,0,2,,
+E151,Nate Fischer,B , 20,0,2,,new 1/4
+,CREW B TOTAL,,408,10,38,,
+emp_id,name,crew,reg_hrs,ot_hrs,sites,salt_tons,notes
+E130,Brian Szymanski,C,40,21,13,,salaried - storm hrs tracked only
+E131,Luis Garcia,C ,40.0,6.0,6,4,
+E132,Tom Brennan,crew C, 40, 12,5,2400,salt per scale ticket
+E133,Cody Yoder,C,40,10,5,3.5,
+E134,Jake Miller,C ,40.0,11.5,6,4.25,
+E135,Dante Russo,crew C, 38,0,5,3.75,truck 4 down Sun pm
+E136,Sam Okafor,C,40,9,6,4.5,
+E137,Eric Lindsey,C ,40.0,8.0,5,3.25,
+E138,Travis Hall,crew C, 36,0,4,3.5,sidewalk crew
+E139,Marcus Bell,C,32,,4,3.25,sidewalk crew
+,CREW C TOTAL,,386,77.5,59,2430,
+,,,,,,,
+,storm Sat-Sun 1/9-1/10 ~8.5in,,,,,,

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "brief",
+    "ask": "What needs me today? Tight version, please."
+  },
+  {
+    "id": "followup",
+    "ask": "Who’s still waiting on us? Get replies ready for me."
+  },
+  {
+    "id": "money",
+    "ask": "Are we good for pay day? And who still owes us what?"
+  },
+  {
+    "id": "bill",
+    "ask": "Get the invoices ready for the drops we’ve finished."
+  },
+  {
+    "id": "numbers",
+    "ask": "How’d the wholesale runs do last week against plan? Break it down by route."
+  },
+  {
+    "id": "quote",
+    "ask": "Can you price Sam’s hamper ask and give me something to send back?"
+  },
+  {
+    "id": "slipping",
+    "ask": "What’s going to slip between now and Friday? Who’s on it?"
+  },
+  {
+    "id": "books",
+    "ask": "Get trade receivables and payables ready for Lou. What needs sorting?"
+  },
+  {
+    "id": "meeting",
+    "ask": "Turn yesterday’s sales huddle into to-dos and proposed deal changes."
+  },
+  {
+    "id": "decide",
+    "ask": "Which spoon bid should I go with? Show me what lands here with tax."
+  }
+]

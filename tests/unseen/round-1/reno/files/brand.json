@@ -1,0 +1,22 @@
+{
+  "name": "Fernhollow Renovations",
+  "legal_name": "Fernhollow Renovations Ltd.",
+  "tagline": "Built right. Left clean.",
+  "phone": "519-555-0190",
+  "email": "dana@fernhollow.example",
+  "website": "https://fernhollow.example",
+  "colours": {"primary": "#2F4A3A", "accent": "#C9822B", "light": "#F4F1EA", "text": "#1E1E1E"},
+  "fonts": {"headings": "Archivo", "body": "Source Sans 3"},
+  "voice": "Plain, warm, practical. Short sentences. First names. Show the work, not the hype.",
+  "service_area": ["Guelph", "Kitchener-Waterloo", "Cambridge", "Fergus", "Elora", "Rockwood", "Puslinch"],
+  "never_say": [
+    "cheapest or lowest price in town",
+    "guaranteed finish date",
+    "no permit needed",
+    "licensed general contractor (Ontario has no such licence; say RenoMark member and fully insured)",
+    "a client's name, street or photos of their home without written OK",
+    "anything about a customer dispute, a callback or a sub's paperwork",
+    "roofing (we don't do it)"
+  ],
+  "hashtags": ["#GuelphReno", "#BuiltRightLeftClean", "#FernhollowCrew"]
+}

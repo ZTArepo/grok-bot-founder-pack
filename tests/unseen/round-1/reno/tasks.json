@@ -1,0 +1,12 @@
+[
+  {"id": "brief", "ask": "whats on fire today? what needs me"},
+  {"id": "followup", "ask": "who's waiting to hear back from us and what do I tell them"},
+  {"id": "money", "ask": "are we ok for payroll this week? and who still owes us"},
+  {"id": "bill", "ask": "can you get the invoices ready for the jobs we finished"},
+  {"id": "numbers", "ask": "how did last week go for the crews"},
+  {"id": "quote", "ask": "theres a quote request in my email from the basement lady, can you price it"},
+  {"id": "slipping", "ask": "what's about to slip in the next couple weeks"},
+  {"id": "books", "ask": "maria needs the december stuff, can you get it ready for her"},
+  {"id": "meeting", "ask": "turn mondays production meeting into a to do list and update hubspot"},
+  {"id": "decide", "ask": "which window quote should we go with for the Ward job"}
+]

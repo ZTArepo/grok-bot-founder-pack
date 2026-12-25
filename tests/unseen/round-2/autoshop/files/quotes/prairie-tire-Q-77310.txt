@@ -1,0 +1,21 @@
+PRAIRIE TIRE DISTRIBUTORS                                   QUOTATION
+4410 76 Ave SE, Calgary AB   403-555-0170   quotes@prairietire.example
+
+Quote #: Q-77310          Date: 2027-01-06          Valid: 30 days
+Customer: Ironbark Auto & Tire Ltd  (acct 20417)    Attn: Marek
+
+ LINE  PART#        DESCRIPTION                         QTY   UNIT     EXT
+ ----  -----------  ----------------------------------  ---  -------  -------
+  1    NPW3-2256517 NordPeak W3 225/65R17 103T XL        4    148.00   592.00
+                    winter, 3PMSF
+ ----------------------------------------------------------------------------
+                                              SUBTOTAL            592.00
+
+Notes:
+- Prices in CAD. Applicable taxes extra.
+- Stock: Calgary DC, 22 available.
+- Freight not included. Prepaid freight on orders of 8+ tires; orders under
+  8 tires ship at $96.00 flat per shipment.
+- Spring early order program: ask your rep.
+
+Thank you!  Amir Haddadi, Inside Sales

@@ -1,0 +1,19 @@
+{
+  "name": "Bluestem Home Care",
+  "colours": ["#2E5E8C", "#E3A73B"],
+  "phone": "908-555-0100",
+  "website": "https://bluestemcare.example",
+  "handle": "@bluestemhomecare",
+  "language": "en-US",
+  "tagline": "Good company at home.",
+  "voice": "Warm, plain and neighbourly. Short sentences. Talk about our caregivers by first name (with their OK). Thank people. No exclamation-mark pile-ups, max one emoji.",
+  "never_say": [
+    "nursing, medical care, skilled care or anything clinical",
+    "24/7, round-the-clock, overnight or live-in care",
+    "licensed, certified or accredited agency (we are not claiming any of that in ads)",
+    "cheapest, best in NJ, #1",
+    "any client's name, initials, town or photo without written permission",
+    "anything about a client's condition or health"
+  ],
+  "hashtags": ["#SomersetCounty", "#HomeCare", "#Caregivers"]
+}

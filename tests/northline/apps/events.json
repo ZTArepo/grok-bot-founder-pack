@@ -1,0 +1,18 @@
+[
+{"id": "e1", "summary": "Team huddle", "start": {"dateTime": "2026-12-23T14:00:00Z"}, "end": {"dateTime": "2026-12-23T14:30:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e2", "summary": "Glen Farrow, Harbour Point Rentals", "start": {"dateTime": "2026-12-23T16:00:00Z"}, "end": {"dateTime": "2026-12-23T16:45:00Z"}, "status": "confirmed", "description": "2027 maintenance contract, 60 units"},
+{"id": "e3", "summary": "Interview: shop coordinator", "start": {"dateTime": "2026-12-23T18:00:00Z"}, "end": {"dateTime": "2026-12-23T19:00:00Z"}, "status": "tentative", "description": "Not confirmed by candidate"},
+{"id": "e4", "summary": "Dentist", "start": {"dateTime": "2026-12-23T18:30:00Z"}, "end": {"dateTime": "2026-12-23T19:15:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e5", "summary": "Priya: year-end", "start": {"dateTime": "2026-12-23T21:00:00Z"}, "end": {"dateTime": "2026-12-23T21:30:00Z"}, "status": "confirmed", "description": ""},
+{"id": "e6", "summary": "Payroll", "start": {"dateTime": "2026-12-31T13:00:00Z"}, "end": {"dateTime": "2026-12-31T13:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD -41,000, fixed", "amount": -41000, "certainty": "fixed"},
+{"id": "e7", "summary": "Bayview Co-op invoice 1068", "start": {"dateTime": "2026-12-31T19:00:00Z"}, "end": {"dateTime": "2026-12-31T19:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD +5,320, expected", "amount": 5320, "certainty": "expected"},
+{"id": "e8", "summary": "Shop rent", "start": {"dateTime": "2027-01-01T13:00:00Z"}, "end": {"dateTime": "2027-01-01T13:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD -6,800, fixed", "amount": -6800, "certainty": "fixed"},
+{"id": "e9", "summary": "Harbour Point invoice 1071", "start": {"dateTime": "2027-01-03T19:00:00Z"}, "end": {"dateTime": "2027-01-03T19:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD +12,200, expected", "amount": 12200, "certainty": "expected"},
+{"id": "e10", "summary": "Furnace supplier", "start": {"dateTime": "2027-01-05T13:00:00Z"}, "end": {"dateTime": "2027-01-05T13:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD -14,750, can move to 2027-01-20 if asked by 2026-12-30", "amount": -14750, "certainty": "can move to 2027-01-20 if asked by 2026-12-30"},
+{"id": "e11", "summary": "Heat pump install deposits", "start": {"dateTime": "2027-01-08T19:00:00Z"}, "end": {"dateTime": "2027-01-08T19:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD +9,000, expected", "amount": 9000, "certainty": "expected"},
+{"id": "e12", "summary": "Payroll", "start": {"dateTime": "2027-01-15T13:00:00Z"}, "end": {"dateTime": "2027-01-15T13:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD -41,000, fixed", "amount": -41000, "certainty": "fixed"},
+{"id": "e13", "summary": "Sales tax", "start": {"dateTime": "2027-01-15T13:00:00Z"}, "end": {"dateTime": "2027-01-15T13:15:00Z"}, "status": "confirmed", "description": "Cash plan CAD -11,300, fixed", "amount": -11300, "certainty": "fixed"},
+{"id": "e14", "summary": "ReviewMagnet auto-renewal", "start": {"dateTime": "2027-01-09T14:00:00Z"}, "end": {"dateTime": "2027-01-09T14:15:00Z"}, "status": "confirmed", "description": "Annual card renewal $1,188. Check before it renews."},
+{"id": "e15", "summary": "Ontario Supply deferral deadline", "start": {"dateTime": "2026-12-30T15:00:00Z"}, "end": {"dateTime": "2026-12-30T15:15:00Z"}, "status": "confirmed", "description": "Last day to request January 20 payment instead of January 5."},
+{"id": "e16", "summary": "Kestrel Builders", "start": {"dateTime": "2026-12-22T18:00:00Z"}, "end": {"dateTime": "2026-12-22T18:30:00Z"}, "status": "confirmed", "description": "Dundurn call with Marcus, Ivan and Noor"}
+]
