@@ -217,7 +217,7 @@ def prices(path):
             sheet, columns = prefix, {}
         names, unclear = {}, []
         for col, text in cells.items():
-            label = re.sub(r"\b(cad|usd|eur|gbp)\b", "", key(text)).strip() or key(text)
+            label = key(re.sub(MARK, " ", text.upper())) or key(text)  # "Price (US$)" is a price heading
             label = re.sub(r" (yyyy mm dd|mm dd yyyy|before tax|pre tax)$", "", label)
             if label in aliases or label in TAX_COLUMNS:
                 names.setdefault(aliases.get(label, label), []).append(col)
@@ -232,9 +232,8 @@ def prices(path):
             columns, width = {k: v[0] for k, v in names.items()}, len(cells)
             named.add(currency(cells[columns["price"]]))
             continue
-        filled = [text for text in cells.values() if text]
-        if not columns or len(filled) == 1:
-            named.add(currency(" ".join(filled)))  # a title or a note, such as "All prices in CAD"
+        if not columns or not cells.get(columns["price"]):
+            named.add(currency(" ".join(cells.values())))  # a title or a note, such as "All prices in CAD"
         entry = {k: cells.get(col, "") for k, col in columns.items()}
         if not entry.get("item"):
             continue
