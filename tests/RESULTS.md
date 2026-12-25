@@ -74,7 +74,7 @@ Our first try lost, 71 to 83 with 2 ties. On three questions, such as "who's wai
 
 | What | Result |
 |---|---|
-| Demo, from pasting the message | Being run again on the final version |
+| Demo, from pasting the message | From the GitHub link, in a new bot: one card to approve, and the first brief in just over four minutes |
 | Switch off one tool of one app, then ask a bot to use it | The app refused |
 | Rules saved as memories | One save was cut off after rule six. In another bot, after 75 newer notes, part of the company profile was out of view, and nothing said so. Setup now uses the bot's description, which held 10,000 characters |
 | A very long reply from an app | Over about 40,000 characters it comes back blank, with no error. The bot is told to ask for less |
@@ -84,7 +84,7 @@ Our first try lost, 71 to 83 with 2 ties. On three questions, such as "who's wai
 
 ## Tools
 
-- **Quotes:** 82 requests on price lists laid out the way real trades do it, with several price columns, minimums, tax included, or a fee in a note, and 93 requests that should be refused. All come out right. We gave the December 24 version the same requests, without the price the bot now adds. It gets 35 of the 82 totals right, 15 of them without a warning it should give, and turns the rest away. It also quotes a price for 41 of the 91 refusals that apply to it. Three independent reviewers kept breaking ours after we thought we were done, for example with a stock count that was read as a price. So now the bot writes down the price it sees, and the program refuses if it reads another one. At the end they wrote 60 new lists. It got 48 right, turned away 3 for a good reason and 5 for none, and got 4 wrong without a warning: three minimums and a currency sign. Those nine are fixed and in the test now. Expect it to trip on one of yours too, so read each quote before it goes out.
+- **Quotes:** 82 requests on price lists laid out the way real trades do it, with several price columns, minimums, tax included, or a fee in a note, and 93 requests that should be refused. All come out right. We gave the December 24 version the same requests, without the price the bot now adds. It gets 35 of the 82 totals right, 15 of them without a warning it should give, and turns the rest away. It also quotes a price for 40 of the 90 refusals that apply to it. Three independent reviewers kept breaking ours after we thought we were done, for example with a stock count that was read as a price. So now the bot writes down the price it sees, and the program refuses if it reads another one. At the end they wrote 60 new lists. It got 48 right, turned away 3 for a good reason and 5 for none, and got 4 wrong without a warning: three minimums and a currency sign. Those nine are fixed and in the test now. Expect it to trip on one of yours too, so read each quote before it goes out.
 - **Quote PDFs:** on Grok Bot's own computer, the December 24 version waited 45 seconds and never made one. The bots made their own or did without. Now it takes about a second.
 - **Reel captions:** on recordings of ordinary people talking, wrong words fell from 5.0% to 3.4% with a better speech model. English only, clips up to three minutes.
 
