@@ -22,7 +22,7 @@ Round each line after its minimum, then discount, tax on the discounted sum and 
 the total, each to cents, halves up. Validity ends at the earliest included price expiry.
 valid_for_days 0 means today only.
 """
-import base64, csv, difflib, json, os, posixpath, re, shutil, subprocess, sys, tempfile, zipfile
+import base64, csv, difflib, json, os, posixpath, re, shutil, subprocess, sys, tempfile, unicodedata, zipfile
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 from decimal import Decimal, DecimalException, ROUND_HALF_UP
@@ -31,8 +31,9 @@ from pathlib import Path
 
 
 TODAY = os.environ.get("QUOTE_DATE") or date.today().isoformat()
-# Quotes work in the first four. The others are here so a list that shows them is refused, never read as dollars.
-CODES = "CAD|USD|EUR|GBP|AUD|NZD|CHF|JPY|CNY|INR|MXN|BRL|ZAR|SEK|NOK|DKK|PLN|SGD|HKD|AED|ILS"
+SIGNS = "".join(c for c in map(chr, range(0x20, 0xFFFF)) if unicodedata.category(c) == "Sc")  # every currency sign there is
+BESIDE = set("per each ea hr hrs hour hours min day days week month year yr unit units item person job visit "
+             "h pc pcs pair set roll sheet bag sq ft sf yd m km mi l g lb lbs kg gal ton box case pack".split())  # harmless words a sheet may show beside a price
 
 
 def require(ok, message):
@@ -70,16 +71,24 @@ def workbook(path):
             if fmt not in formats:
                 require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
                 return percent(value) if int(fmt) in (9, 10) else value
-            # A quoted or escaped percent sign is literal. Don't guess between conflicting formats.
             code = formats[fmt]
             require(code, message)
-            # Currency can be written as "£", \\£ or [$£-809]. Keep the sign, drop colours, spacing and quotes.
-            sign = re.sub(r'\[\$([^]-]*)[^]]*\]|\[[^]]*\]|_.|\*.|["\\]', r"\1", code.split(";")[0]).upper()
-            sign = re.findall(rf"[A-Z]{{0,3}}[$£€¥₹₩₽₺₪₫₦₱฿]|(?<![A-Z])(?:{CODES})(?![A-Z])", sign)
-            code = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^]]*\]', "", code)
-            sections = code.split(";")[:2]
-            require('"' not in code and all(("%" in s) == ("%" in sections[0]) for s in sections if s), message)
-            return percent(value) if "%" in sections[0] else "".join(sign[:1]) + value
+            # Read it as Excel does: "words", \\x and [$£-809] are shown, [Red], _x and *x are not, the rest places digits.
+            text = digits = ""
+            for quoted, escaped, sign, other in re.findall(r'"([^"]*)"|\\(.)|\[\$([^]-]*)[^]]*\]|\[[^]]*\]|_.|\*.|(.)', code):
+                text += quoted + escaped + sign or (other if other and other in SIGNS else " ")
+                digits += other
+            sections = digits.split(";")[:2]
+            require('"' not in digits and all(("%" in x) == ("%" in sections[0]) for x in sections if x), message)
+            if "%" in sections[0]:
+                return percent(value)
+            # Silence is only for a bare number. A currency goes with it, and a word we don't know makes the price unclear.
+            found = r"[A-Z]{0,3}[" + SIGNS + r"]|(?<![^\W\d_])(?:CAD|USD|EUR|GBP)(?![^\W\d_])"
+            signs = set(re.findall(found, text.upper()))
+            signs -= {"$"} if signs & {"CAD", "USD"} else set()  # "$100.00 CAD" is one currency
+            require(len(signs) < 2, "Ask the owner for a list in one currency.")
+            words = [w for w in re.findall(r"[^\W\d_]+", re.sub(found, " ", text.upper())) if w.lower() not in BESIDE]
+            return " ".join(["".join(signs) + value] + words)
 
         strings = [rich(s) for s in xml("sharedStrings.xml")] if "xl/sharedStrings.xml" in book.namelist() else []
         targets = {r.get("Id"): r.get("Target") for r in xml("_rels/workbook.xml.rels")}
@@ -145,6 +154,7 @@ HEADERS = {
     "start": "valid from|from|effective|effective date|effective from|start date|valid from date",
     "notes": "note|notes|desk note|rule|terms",
     "taxable": "taxable|tax status",
+    "currency": "currency|curr|ccy|currency code",
     "expiry": ("through|through inclusive|until|valid until|valid thru|valid through|valid to|expires|expiry|expiry date|expiration|expiration date|"
                "expires on|good until|valid until date|end date|price expires|price valid until")
 }
@@ -229,6 +239,9 @@ def prices(path):
                 entry["price"] = money(price, signed=True)
             entry["minimum"] = money(minimum or "0")
             currencies.update((currency(price), currency(minimum)))
+            if entry.get("currency"):
+                require(currency(entry["currency"]), f"Quotes work in CAD, USD, GBP and EUR. The list says {entry['currency']}.")
+                currencies.add(currency(entry["currency"]))
         except ValueError as error:
             entry["error"] = str(error)
     require(result, "Ask the owner for a list with Item, Unit and Price headings.")
