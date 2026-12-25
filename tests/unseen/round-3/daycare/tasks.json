@@ -1,0 +1,58 @@
+[
+ {
+  "id": "brief",
+  "ask": "morning. what do I actually need to deal with today?"
+ },
+ {
+  "id": "numbers",
+  "ask": "how did last week go? attendance, staff hours, money in"
+ },
+ {
+  "id": "books",
+  "ask": "the bookkeeper is coming monday. can you get the books cleaned up for her"
+ },
+ {
+  "id": "quote",
+  "ask": "someone emailed asking what we'd charge for their two kids. can you work out the price"
+ },
+ {
+  "id": "inbox",
+  "ask": "can you go through my email and draft replies for whatever needs one. don't send anything"
+ },
+ {
+  "id": "followup",
+  "ask": "who's still waiting to hear back from me?"
+ },
+ {
+  "id": "money",
+  "ask": "are we ok for payroll next week? and who still owes us"
+ },
+ {
+  "id": "bill",
+  "ask": "get invoices ready for the extras we've done that nobody's charged for yet"
+ },
+ {
+  "id": "slipping",
+  "ask": "anything late or about to slip through the cracks?"
+ },
+ {
+  "id": "decide",
+  "ask": "which playground quote should I go with"
+ },
+ {
+  "id": "meeting",
+  "ask": "turn tuesday's staff meeting into a to do list and update whatever needs updating"
+ },
+ {
+  "id": "posts",
+  "ask": "write me 3 posts for next week, ready to go"
+ },
+ {
+  "id": "hire",
+  "ask": "who should we interview for the floater job"
+ },
+ {
+  "id": "prospects",
+  "ask": "how do we find more families like our best ones?"
+ }
+]

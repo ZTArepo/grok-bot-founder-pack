@@ -1,0 +1,58 @@
+[
+ {
+  "id": "brief",
+  "ask": "what do I need to deal with today"
+ },
+ {
+  "id": "numbers",
+  "ask": "how'd we do last week?"
+ },
+ {
+  "id": "books",
+  "ask": "sandra's in thursday for the books. can you get everything ready for her"
+ },
+ {
+  "id": "quote",
+  "ask": "someone emailed asking what a spay costs, can you work up a price for them"
+ },
+ {
+  "id": "inbox",
+  "ask": "my inbox is a mess. clear it out and draft replies for whatever needs one"
+ },
+ {
+  "id": "followup",
+  "ask": "who's still waiting to hear back from us?"
+ },
+ {
+  "id": "money",
+  "ask": "are we ok for payroll this week? and who still owes us money"
+ },
+ {
+  "id": "bill",
+  "ask": "get invoices ready for anything we've finished that hasn't been billed yet"
+ },
+ {
+  "id": "slipping",
+  "ask": "anything falling through the cracks or about to?"
+ },
+ {
+  "id": "decide",
+  "ask": "which autoclave quote should we go with"
+ },
+ {
+  "id": "meeting",
+  "ask": "turn the rescue meeting into a to do list and update whatever needs updating"
+ },
+ {
+  "id": "posts",
+  "ask": "need 3 posts for next week, ready to go"
+ },
+ {
+  "id": "hire",
+  "ask": "who should I interview for the tech job?"
+ },
+ {
+  "id": "prospects",
+  "ask": "find me more clients like our best ones"
+ }
+]

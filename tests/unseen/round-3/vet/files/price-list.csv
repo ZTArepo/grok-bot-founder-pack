@@ -1,0 +1,65 @@
+Code,Category,Description,Unit,2026 Fee,2027 Fee (from 1/1/27),Notes
+EXW,Exams,Wellness exam,exam,68.00,72.00,
+EXN,Exams,New patient exam,exam,75.00,78.00,Required before surgery for any pet not seen here in 12 months
+EXP,Exams,Problem exam,exam,78.00,82.00,
+RCK,Exams,"Recheck exam, same problem within 14 days",exam,0,0,No charge
+POP,Exams,Post-op recheck / suture removal within 14 days,visit,0,0,No charge
+RAB1,Vaccines,"Rabies, 1 yr",dose,28.00,30.00,
+RAB3,Vaccines,"Rabies, 3 yr",dose,38.00,40.00,
+DAPP,Vaccines,DAPP (distemper/parvo),dose,34.00,36.00,
+BORD,Vaccines,Bordetella,dose,26.00,28.00,
+BORDG,Vaccines,"Bordetella, kennel/daycare group rate (10+ dogs)",per dog,26.00,28.00,"Kennels/daycares only, min 10 dogs same day"
+LEPT,Vaccines,Leptospirosis,dose,32.00,34.00,
+FVRCP,Vaccines,FVRCP,dose,32.00,34.00,
+FELV,Vaccines,FeLV,dose,36.00,38.00,
+CSP25,Spay/neuter,"Canine spay, under 25 lb",procedure,360.00,385.00,Add PRE + IVF + pain meds + e-collar (required for every spay/neuter)
+CSP50,Spay/neuter,"Canine spay, 25-49.9 lb",procedure,410.00,440.00,"Weight on day of surgery, in lb"
+CSP80,Spay/neuter,"Canine spay, 50-80 lb",procedure,465.00,495.00,
+CSPXL,Spay/neuter,"Canine spay, over 80 lb",procedure,540.00,575.00,
+CNT50,Spay/neuter,"Canine neuter, under 50 lb",procedure,310.00,330.00,
+CNTXL,Spay/neuter,"Canine neuter, 50 lb and over",procedure,365.00,390.00,
+FSP,Spay/neuter,Feline spay,procedure,185.00,195.00,
+FNT,Spay/neuter,Feline neuter,procedure,120.00,128.00,
+RSD,Spay/neuter,"Rescue partner spay/neuter day, up to 14 animals",day,1820.00,1820.00,"Flat per day. 2027 rate per agreement, $1,820 until a new one is signed"
+PRE,Anesthesia,Pre-anesthetic bloodwork (in-house),each,118.00,124.00,Required for every anesthetic patient
+IVF,Anesthesia,IV catheter + fluids during anesthesia,each,85.00,90.00,Required for every anesthetic patient
+PM50,Pharmacy,"Take-home pain meds, under 50 lb",3-5 days,28.00,30.00,
+PMXL,Pharmacy,"Take-home pain meds, 50 lb and over",3-5 days,46.00,48.00,
+ECOL,Pharmacy,E-collar,each,18.00,19.00,
+DEN50,Dental,"Dental cleaning (COHAT) w/ anesthesia, cat or dog under 50 lb",procedure,620.00,655.00,Feb: free dental grading with any wellness exam. No discount on cleanings
+DENXL,Dental,"Dental cleaning (COHAT) w/ anesthesia, dog 50 lb and over",procedure,690.00,725.00,
+DRAD,Dental,Full-mouth dental radiographs,set,165.00,175.00,
+EXS,Dental,"Extraction, simple",per tooth,45.00,48.00,
+EXSG,Dental,"Extraction, surgical",per tooth,145.00,155.00,
+MASS,Surgery,"Mass removal, small (under 3 cm)",procedure,395.00,420.00,
+MASSL,Surgery,"Mass removal, large",procedure,690.00,735.00,
+HIST,Lab,Biopsy / histopathology (send-out),sample,210.00,225.00,
+XPL,Surgery,Exploratory abdominal surgery / foreign body,procedure,1360.00,1450.00,
+CYST,Surgery,Cystotomy (bladder stones),procedure,1150.00,1225.00,
+TPLO,Surgery,TPLO,per knee,4200.00,4450.00,"Estimate range $4,450-4,850 incl. rads + 1 night"
+RAD2,Imaging,"Radiographs, 2 views",study,210.00,225.00,
+SNR,Lab,Senior blood panel (send-out),panel,168.00,176.00,
+UA,Lab,Urinalysis,each,55.00,58.00,
+FECAL,Lab,Fecal test,each,38.00,40.00,
+HWT,Lab,Heartworm test,each,48.00,50.00,
+SQF,Treatments,SQ fluids,each,42.00,45.00,
+ANTE,Treatments,Anti-nausea injection,each,19.00,20.00,
+NSAI,Treatments,NSAID injection,each,29.00,31.00,
+UCATH,Treatments,Urinary catheter + unblock under sedation,procedure,485.00,515.00,
+HOSP,Treatments,Hospitalization,per day,95.00,100.00,
+APST,Pharmacy,"Appetite stimulant, dispensed",course,29.00,31.00,
+ABX,Pharmacy,"Antibiotics, dispensed",course,30.00,32.00,
+RXUD,Pharmacy,"Rx urinary diet, 8 lb bag",bag,45.00,48.00,
+CDF,Pharmacy,Controlled drug dispensing fee,per Rx,15.00,16.00,
+EUTH,End of life,Euthanasia,each,95.00,100.00,
+CRC,End of life,Communal cremation,each,85.00,90.00,
+CRP,End of life,Private cremation,each,185.00,195.00,
+NAIL,Tech visits,Nail trim,each,18.00,20.00,
+AGL,Tech visits,Anal gland expression,each,28.00,30.00,
+MCHP,Other,"Microchip, implanted",each,52.00,55.00,
+HC,Other,"Health certificate, domestic",each,65.00,70.00,
+K9P,Accounts,K9 care plan (up to 6 dogs),month,800.00,800.00,Unlimited problem exams + rechecks for up to 6 dogs. Vaccines + annual physicals billed separately
+CLM,Other,Insurance claim form,each,0,0,Free. Back to client within 3 business days
+REC,Other,Medical records copy,each,0,0,
+,,DEPOSITS: estimate over $500 = 50% of the HIGH end at booking. Applied to the final invoice,,,,
+,,Exam fee waived if pet is seen again for the same problem within 14 days,,,,

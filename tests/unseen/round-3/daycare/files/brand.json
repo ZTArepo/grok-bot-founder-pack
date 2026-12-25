@@ -1,0 +1,19 @@
+{
+  "name": "Pinecone Path Early Learning",
+  "colours": ["#2F5D50", "#F2B544"],
+  "phone": "919-555-0134",
+  "website": "pineconepath.example",
+  "handle": "@pineconepathraleigh",
+  "language": "en-US",
+  "tagline": "Little steps, big growing.",
+  "voice": "warm, plain, a little funny. Short sentences. Talk to parents like neighbors.",
+  "never_say": [
+    "daycare",
+    "babysitting",
+    "cheap or discount (say 'sibling savings' if needed)",
+    "best in Raleigh",
+    "guaranteed spot or no waitlist",
+    "any star rating we don't have a letter for",
+    "a child's last name, or a child's face without photo permission"
+  ]
+}

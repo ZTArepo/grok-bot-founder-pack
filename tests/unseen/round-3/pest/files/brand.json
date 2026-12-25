@@ -1,0 +1,26 @@
+{
+  "name": "Ocotillo Pest & Termite",
+  "colours": [
+    "#2F5D50",
+    "#E07A3F"
+  ],
+  "phone": "520-555-0187",
+  "website": "ocotillopest.example",
+  "handle": "@ocotillopest",
+  "logo": null,
+  "type": "friendly, plain-spoken, local",
+  "language": "en-US",
+  "tagline": "Pest and termite control for Tucson homes and kitchens.",
+  "never_say": [
+    "exterminate or exterminator",
+    "safe for kids and pets, non-toxic, chemical-free or any other safety claim about a pesticide",
+    "100% guaranteed or bug-free forever",
+    "cheapest in Tucson",
+    "the name or photo of any commercial kitchen customer without their written OK",
+    "a customer's street address"
+  ],
+  "post_length_words": {
+    "min": 30,
+    "max": 90
+  }
+}

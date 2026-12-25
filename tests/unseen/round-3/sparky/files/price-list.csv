@@ -1,0 +1,23 @@
+Code,Item,Unit,Old ex GST (to 30/09/26),Ex GST (from 01/10/26),Inc GST (from 01/10/26),Notes
+CO,"Call-out fee, business hours (includes first 30 min)",visit,95.00,99.00,108.90,Not charged on quoted jobs
+LAB,Electrician labour after first 30 min (15 min blocks),hour,105.00,110.00,121.00,Min 30 min after call-out
+APP,Apprentice labour,hour,62.00,65.00,71.50,
+AHCO,"After-hours call-out (6pm-7am, weekends, public hols; includes first 30 min)",visit,210.00,220.00,242.00,"Existing customers only, till 9pm. Storm nights Mel's call"
+AHLAB,After-hours labour,hour,160.00,165.00,181.50,
+SMK,"Smoke alarm 240V photoelectric, RF interconnect, supplied & installed",each,132.00,150.00,165.00,QLD rule: all homes interconnected photoelectric by 01/01/2027
+LED,"LED downlight, replace existing, supplied & installed",each,45.00,48.00,52.80,Spring special $39 ex til 31/10/26
+GPO,"Double power point (GPO), new, single storey, up to 5 m cable",each,135.00,145.00,159.50,
+FANI,"Ceiling fan install, customer supplied, existing light point",each,165.00,180.00,198.00,
+FANS,"Ceiling fan supply & install, standard 3 blade DC",each,395.00,420.00,462.00,
+SWB,"Switchboard upgrade, single phase, up to 12 circuits, incl. RCBOs",job,1775.00,2150.00,2365.00,Assumes no asbestos. Black/fibrous backing board = add ASB
+SPD,"Surge protection device, with switchboard upgrade",each,260.00,280.00,308.00,
+ASB,Asbestos meter panel: licensed removal & new panel (only if board backing tests positive),job,380.00,380.00,418.00,
+EV,"EV charger install 7kW single phase, charger supplied by customer, up to 15 m",job,1090.00,1150.00,1265.00,Charger not included. Extra metres at EVM
+EVM,"Extra cable run beyond 15 m (EV, oven, sub-main)",metre,28.00,28.00,30.80,
+OVEN,"Oven / cooktop circuit, new, up to 10 m",job,450.00,480.00,528.00,
+FLD,"Outdoor LED flood light, supplied & installed",each,195.00,210.00,231.00,
+RCD,Safety switch (RCD) added to existing board,each,300.00,320.00,352.00,
+TT,"Test & tag, per item (minimum $150)",item,6.50,6.50,7.15,Min charge $150 ex
+
+,"Builder work: priced per job, progress claims (rough-in / fit-off / final). See tracker",,,,,
+,Homeowners pay on completion (7 days). Card via Square OK,,,,,

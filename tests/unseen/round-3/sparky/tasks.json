@@ -1,0 +1,58 @@
+[
+ {
+  "id": "brief",
+  "ask": "what needs me today?"
+ },
+ {
+  "id": "numbers",
+  "ask": "how'd last week go?"
+ },
+ {
+  "id": "books",
+  "ask": "rowena's chasing me for the books. can you get it all sorted for her"
+ },
+ {
+  "id": "quote",
+  "ask": "someone emailed last night wanting a price, can you work it out for me"
+ },
+ {
+  "id": "inbox",
+  "ask": "go through my emails and draft replies to anything that needs one"
+ },
+ {
+  "id": "followup",
+  "ask": "who's still waiting to hear back from us?"
+ },
+ {
+  "id": "money",
+  "ask": "are we ok for pays next week? and who owes us money"
+ },
+ {
+  "id": "bill",
+  "ask": "get the invoices ready for the jobs we've finished"
+ },
+ {
+  "id": "slipping",
+  "ask": "anything running late or about to fall over?"
+ },
+ {
+  "id": "decide",
+  "ask": "which smoke alarm quote should we go with"
+ },
+ {
+  "id": "meeting",
+  "ask": "turn monday's meeting into a to do list and update whatever needs updating"
+ },
+ {
+  "id": "posts",
+  "ask": "write 3 posts for next week, ready to go up"
+ },
+ {
+  "id": "hire",
+  "ask": "who should i interview for the sparky job"
+ },
+ {
+  "id": "prospects",
+  "ask": "find me more customers like our best ones"
+ }
+]
