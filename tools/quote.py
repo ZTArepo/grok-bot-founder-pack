@@ -70,6 +70,9 @@ def workbook(path):
             require(fmt.isdecimal(), message)
             if fmt not in formats:
                 require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
+                # Built-in currency formats show the viewer's local currency, so the file doesn't say which one.
+                require(int(fmt) not in (5, 6, 7, 8, 42, 44),
+                        f"Cannot tell the currency at {cell.get('r')}. Ask the owner to pick a format that names it, like £ or USD.")
                 return percent(value) if int(fmt) in (9, 10) else value
             code = formats[fmt]
             require(code, message)
