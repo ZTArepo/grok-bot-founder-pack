@@ -12,7 +12,7 @@ It takes about five minutes and touches none of your accounts. In Grok Bot, tap 
 
 ```text
 Become my chief of staff (demo) from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/20e5941caf51dd87cf0f1c30bef2317b776a302b
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/ffa599932d51db2b88adcef8c957238cf3ccf4c4
 Read SETUP.md there and follow it. While installing, don't open my
 accounts or contact anyone.
 ```
@@ -29,7 +29,7 @@ You approve one card. It isn't a payment: it starts a practice program, with no 
 
 ```text
 Become my chief of staff from this exact version:
-https://github.com/ZTArepo/grok-bot-founder-pack/tree/20e5941caf51dd87cf0f1c30bef2317b776a302b
+https://github.com/ZTArepo/grok-bot-founder-pack/tree/ffa599932d51db2b88adcef8c957238cf3ccf4c4
 Read SETUP.md there and follow it. While installing, don't open my
 accounts or contact anyone.
 ```
