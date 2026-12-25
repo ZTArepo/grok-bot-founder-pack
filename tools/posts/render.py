@@ -356,8 +356,11 @@ def load(content_path):
     for k in ("name", "colours"):
         if not brand.get(k):
             fail(f"brand file {brand_path} is missing '{k}'.")
-    said = str(brand.get("language") or "en").strip().lower()  # "US English", "Français" and "es-MX" are all fine
-    lang = next((k for k, w in (("fr", "fran|fren"), ("es", "spa|esp"), ("en", "engl")) if re.match(k + r"\b", said) or re.search(w, said)), said)
+    # "English", "US English", "Français", "es-MX" and "en_US" are all fine. The first language named wins.
+    said = str(brand.get("language") or "en").strip().lower()
+    words = {"english": "en", "french": "fr", "français": "fr", "francais": "fr", "spanish": "es", "español": "es", "espanol": "es"}
+    named = re.findall("|".join(words), said)
+    lang = words[named[0]] if named else re.split(r"[^a-z]", said)[0]
     brand["language"], typ = lang, brand.get("type") or "sturdy"
     if brand.get("website"):
         brand["website"] = re.sub(r"^https?://(www\.)?|/$", "", str(brand["website"]).strip(), flags=re.I)

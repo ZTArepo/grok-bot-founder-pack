@@ -18,7 +18,7 @@ We ran it twice. After round one we fixed and cut things, then froze the kit aga
 | Astra's votes | 99 | 64 | 5 |
 | Neon's votes | 112 | 55 | 1 |
 
-In round two the graders disagreed: Neon preferred the kit 31 to 17, and Astra had it level at 24 to 23.
+In round two the graders disagreed: Neon preferred the kit 31 to 17, and Astra had it level at 24 to 23. Most of that round's lead came from one company. The home care agency went 20 to 4, and the other three together were level at 35 to 36, with 1 tie.
 
 **It didn't know much more.** Facts found: 84% with the kit, 82% without. Owner score: 7.8 against 7.3 out of 10. The difference is in what it puts first, what it finishes, and what it leaves alone.
 
@@ -86,6 +86,7 @@ Four small jobs, each built four ways by the same agent, then used and ranked bl
 - The quote tool used the real date instead of the pretend one in round one, which hurt some of the kit's quotes.
 - **After round two we made more changes:** we deleted the hiring skill, added a rule to search the inbox before naming anyone, and improved the posts. The blind scores are for the versions before that. The practice check above is the only comparison of the finished one.
 - One run per question. Answers change from run to run.
+- **We haven't tested the nine house rules on their own.** Three AI reviewers each suspected the rules do more of the work than the skills. That's the next test.
 - **Not tested:** real accounts of any connected app, setup on a phone or on Windows, team accounts, missed calls with a real phone number, and Composio.
 
 ## See for yourself

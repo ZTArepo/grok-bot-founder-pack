@@ -16,7 +16,8 @@ Line taxes default to all, [] means none. Credits take qty 1. For a percent row 
 Only for written agreements: {"item":"Plum","qty":15,"unit":"case","price":69,"agreed":"Jo email Nov 3"}.
 Instead of deposit_percent use e.g. "schedule":[["Signing",25],["Completion",75]].
 Optional rules.json beside PRICE_LIST (defaults to no discount, logo is a local PNG or JPEG):
-  {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png"}
+  {"max_discount_percent":5, "business":"Maple Repairs", "color":"#146459", "logo":"mark.png", "currency":"CA$"}
+Currency comes from the list. Set it in rules.json ($, CA$, US$, £ or €) only when the list shows none.
 Round each line after its minimum, then discount, tax on the discounted sum and deposit on
 the total, each to cents, halves up. Validity ends at the earliest included price expiry.
 valid_for_days 0 means today only.
@@ -52,9 +53,13 @@ def workbook(path):
             formats = {f.get("numFmtId"): f.get("formatCode") for f in styles.findall("{*}numFmts/{*}numFmt")}
             xfs = styles.findall("{*}cellXfs/{*}xf")
 
-        def percentage(cell):
+        def percent(value):
+            return format(Decimal(value) * 100, "f") + "%"
+
+        def shown(cell, value):
+            """The number as the owner sees it: 0.05 formatted as a percentage is 5%, 100 formatted in pounds is £100."""
             if not xfs and "s" not in cell.attrib:
-                return False
+                return value
             message = f"Cannot read the number format at {cell.get('r')}. Ask the owner to check the spreadsheet."
             style = cell.get("s", "0")
             require(style.isdecimal() and int(style) < len(xfs), message)
@@ -62,14 +67,17 @@ def workbook(path):
             require(fmt.isdecimal(), message)
             if fmt not in formats:
                 require(int(fmt) < 82, message)  # Built-in Excel formats, including regional dates.
-                return int(fmt) in (9, 10)
+                return percent(value) if int(fmt) in (9, 10) else value
             # A quoted or escaped percent sign is literal. Don't guess between conflicting formats.
             code = formats[fmt]
             require(code, message)
+            # Currency can be written as "£", \\£ or [$£-809]. Keep the sign, drop colours, spacing and quotes.
+            sign = re.sub(r'\[\$([^]-]*)[^]]*\]|\[[^]]*\]|_.|\*.|["\\]', r"\1", code.split(";")[0]).upper()
+            sign = re.findall(r"[A-Z]{0,3}[$£€¥₹₩₽₺₪₫₦₱฿]|\b(?:CAD|USD|EUR|GBP)\b", sign)
             code = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^]]*\]', "", code)
             sections = code.split(";")[:2]
             require('"' not in code and all(("%" in s) == ("%" in sections[0]) for s in sections if s), message)
-            return "%" in sections[0]
+            return percent(value) if "%" in sections[0] else "".join(sign[:1]) + value
 
         strings = [rich(s) for s in xml("sharedStrings.xml")] if "xl/sharedStrings.xml" in book.namelist() else []
         targets = {r.get("Id"): r.get("Target") for r in xml("_rels/workbook.xml.rels")}
@@ -101,8 +109,8 @@ def workbook(path):
                         value = strings[int(value)]
                     elif kind == "inlineStr":
                         value = rich(c)
-                    elif kind in (None, "n") and value and percentage(c):
-                        value = format(Decimal(value) * 100, "f") + "%"
+                    elif kind in (None, "n") and value:
+                        value = shown(c, value)
                     cells[c.get("r").rstrip("0123456789")] = value.strip()
                 yield sheet.get("name") + "!", index, cells, epoch, merged, has_formula
 
@@ -226,7 +234,7 @@ def prices(path):
     if currencies & {"USD", "CAD"}:
         currencies.discard("$")
     require(len(currencies) <= 1, "Ask the owner for a list in one currency.")
-    return result, {"GBP": "£", "EUR": "€", "CAD": "CA$", "USD": "US$"}.get(next(iter(currencies), ""), "$")
+    return result, {"GBP": "£", "EUR": "€", "CAD": "CA$", "USD": "US$", "$": "$"}.get(next(iter(currencies), ""), "")
 
 
 def status(entry, issued=TODAY):
@@ -506,16 +514,20 @@ def write(q, rules, folder, out):
     data.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     html.write_text(document, encoding="utf-8")
     print("Made", data, "and", html)
-    chrome = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
+    chrome = os.environ.get("CHROME") or shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
     if not chrome:
         print("To make a PDF, print quote.html from a browser.")
         return
     with tempfile.TemporaryDirectory() as profile:
-        result = subprocess.run([chrome, "--headless", "--disable-background-networking", "--no-pdf-header-footer",
-                                 "--user-data-dir=" + profile, "--print-to-pdf=" + str(pdf.resolve()), html.resolve().as_uri()],
-                                capture_output=True, timeout=45)
-        require(not result.returncode and pdf.is_file(), "Chrome could not print the PDF. Print quote.html from a browser.")
-    print("Made", pdf)
+        command = [chrome, "--headless", "--disable-background-networking", "--no-pdf-header-footer",
+                   "--user-data-dir=" + profile, "--print-to-pdf=" + str(pdf.resolve()), html.resolve().as_uri()]
+        if hasattr(os, "geteuid") and os.geteuid() == 0:
+            command.insert(1, "--no-sandbox")  # Chrome won't run as root without it, and some cloud computers are root.
+        try:
+            subprocess.run(command, capture_output=True, timeout=45)
+        except (OSError, subprocess.TimeoutExpired):
+            pass
+    print(f"Made {pdf}" if pdf.is_file() else "Chrome could not print the PDF. Print quote.html from a browser.")
 
 
 def read(path):
@@ -539,11 +551,17 @@ def main(command, first, second):
     request, issued = (saved["request"], saved["issued"]) if command == "verify" else (saved, today)
     require(isinstance(issued, str) and date.fromisoformat(issued).isoformat() == issued, "Check the issue date.")
     q = calculate(request, table, rules, issued)
-    q["currency"] = symbol
+    said = rules.get("currency", symbol)
+    require(said in ("", "$", "CA$", "US$", "£", "€"), "Use $, CA$, US$, £ or € for the currency in rules.json.")
+    require(symbol in ("", said) or symbol + said in ("$CA$", "$US$"),
+            f"The price list is in {symbol} but rules.json says {said}. Ask the owner which is right.")
+    q["currency"] = said or "$"
     checks = [line for line in q["lines"] if "agreed" in line]
     if command == "build":
+        if not said:
+            print("CHECK: the price list doesn't show a currency, so this quote says $. If that's wrong, set currency in rules.json.")
         for line in checks:
-            print(f"CHECK: not from the price list: {line['item']} at {symbol}{line['price']} ({line['agreed']})")
+            print(f"CHECK: not from the price list: {line['item']} at {q['currency']}{line['price']} ({line['agreed']})")
         return write(q, rules, path.parent, source.parent)
     errors = list(differences(saved, q))
     if q["valid_until"] < today or issued > today:
@@ -561,5 +579,3 @@ if __name__ == "__main__":
         sys.exit(str(error))
     except (KeyError, TypeError, AttributeError, IndexError, OverflowError, DecimalException, StopIteration):
         sys.exit("Check the file format, numbers and required fields against the example in quote.py.")
-    except subprocess.TimeoutExpired:
-        sys.exit("Chrome took too long. Print quote.html from a browser.")

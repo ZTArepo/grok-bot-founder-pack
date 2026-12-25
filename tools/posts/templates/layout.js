@@ -60,7 +60,7 @@ async function photos(notes) {
     }
     let top = 255, seen = 0;
     while (top > 64 && (seen += hist[top]) < px * 0.005) top--;
-    const m = Math.min(0.9, mean * 255 / top), e = Math.log(0.45) / Math.log(m), lut = new Uint8ClampedArray(256);
+    const m = Math.min(0.9, Math.max(0.02, mean * 255 / top)), e = Math.log(0.45) / Math.log(m), lut = new Uint8ClampedArray(256);
     for (let v = 0; v < 256; v++) lut[v] = 255 * Math.pow(Math.min(1, v / top), e);
     return lut;
   };

@@ -29,6 +29,6 @@ To remove it, run `/plugin uninstall founder-pack@zero-to-agent` and take the ho
 
 ## Use the skills in Codex, without Grok Bot
 
-Copy the `skills`, `tools` and `docs` folders from this repo into a folder called `.agents` inside the folder you work in, and paste [RULES.md](../RULES.md) into your `AGENTS.md`. That's how we tested it. Codex blocks the browser that the post maker needs, so posts may come out in its own style instead.
+Use a work folder that has no `.agents` folder yet, so your own skills and the kit's never mix. Copy `skills`, `tools` and `docs` from this repo into a new folder there called `.agents`, and paste [RULES.md](../RULES.md) into your `AGENTS.md`. That's how we tested it. Codex blocks the browser that the post maker needs, so posts may come out in its own style instead.
 
-To remove it, delete those three folders and take the house rules out of `AGENTS.md`.
+To remove it, delete that `.agents` folder and take the house rules out of `AGENTS.md`. If you've added skills of your own to it since, move them out first.
