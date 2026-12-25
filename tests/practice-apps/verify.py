@@ -84,6 +84,9 @@ def server(mode, catalog):
 
         if mode in ("all", "quickbooks"):
             assert call("search_customers", fetchAll=True)["Id"] in customers
+            rest = rpc("tools/call", name="search_customers", arguments=dict(fetchAll=True, offset=1))["content"]
+            assert len(rest) == len(customers)  # the header, then all but the first
+            expected[True].append((catalog["search_customers"][0], "search_customers"))
             assert call("search_bills", fetchAll=True)["Id"] in bills
             assert len(call("search_payments")) == len(payments)
             assert call("search_invoices", criteria={})["Id"] in invoices
@@ -125,9 +128,18 @@ def server(mode, catalog):
             assert call("delete_event", eventId=event["id"])["status"] == "cancelled"
         if mode in ("all", "bank"):
             assert call("accountsGet")["accounts"][0]["balances"]["current"] == cash
-            result = call("transactionsGet", start_date=first_day, end_date=str(today), options=dict(count=500))
-            assert len(result["transactions"]) == len(bank)
-            assert len(call("transactionsSync", count=500)["added"]) == len(bank)
+            got, synced, cursor, more = [], [], "0", True
+            while len(got) < len(bank):
+                result = call("transactionsGet", start_date=first_day, end_date=str(today),
+                              options=dict(count=500, offset=len(got)))
+                assert result["total_transactions"] == len(bank) and result["transactions"]
+                assert len(json.dumps(result)) < 40000
+                got += result["transactions"]
+            while more:
+                result = call("transactionsSync", count=500, cursor=cursor)
+                synced, cursor, more = synced + result["added"], result["next_cursor"], result["has_more"]
+            assert len(got) == len(synced) == len(bank)
+            assert {t["transaction_id"] for t in got} == {t["transaction_id"] for t in synced} == bank.keys()
             call("sandboxTransactionsCreate", transactions=[dict(date_transacted=str(today),
                  date_posted=str(today), amount=10, description="Practice")])
             assert call("accountsBalanceGet")["accounts"][0]["balances"]["current"] == cash - 10
