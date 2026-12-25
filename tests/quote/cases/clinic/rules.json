@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "label",
+    "unit": "per",
+    "price": "USD",
+    "from": "from",
+    "until": "through",
+    "notes": "desk note"
+  }
+}

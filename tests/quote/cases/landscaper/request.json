@@ -1,0 +1,30 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "GST",
+      "rate": 15
+    }
+  ],
+  "lines": [
+    {
+      "row": 6,
+      "qty": 13,
+      "unit": "visit",
+      "column": "Fortnightly",
+      "price": "70"
+    },
+    {
+      "row": 12,
+      "qty": 3.5,
+      "unit": "per hour",
+      "price": "62"
+    },
+    {
+      "row": 13,
+      "qty": 2,
+      "unit": "per trailer load",
+      "price": "95"
+    }
+  ]
+}

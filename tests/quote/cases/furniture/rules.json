@@ -1,0 +1,17 @@
+{
+  "columns": {
+    "item": [
+      "Description",
+      "Finish"
+    ],
+    "price": {
+      "Landed CAD": "each",
+      "RRP CAD": "each"
+    },
+    "min_qty": "MOQ",
+    "until": "Valid until",
+    "ignore": [
+      "FOB USD"
+    ]
+  }
+}

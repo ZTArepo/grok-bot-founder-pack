@@ -1,0 +1,42 @@
+{
+  "today": "2026-12-15",
+  "total": "1915.20",
+  "math": "225 + 3*110 + 5*24 + 10*95 + 85 = 1710; GST 85.50; PST 119.70",
+  "columns": [
+    "Classic",
+    "Classic",
+    "Classic",
+    "Classic",
+    "Classic"
+  ],
+  "refusals": [
+    {
+      "why": "a from price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          },
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 9,
+            "qty": 1,
+            "unit": "each",
+            "price": "150"
+          }
+        ],
+        "column": "Luxe"
+      },
+      "says": [
+        "from"
+      ]
+    }
+  ]
+}

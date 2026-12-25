@@ -1,0 +1,36 @@
+{
+  "today": "2026-11-20",
+  "total": "1098.00",
+  "math": "85 + 2*55 + 3*75 + 495 = 915; VAT 183",
+  "columns": [
+    "Mon-Fri 8am-6pm",
+    "Mon-Fri 8am-6pm",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "new powerflush price starts 1 December",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 15,
+            "qty": 1,
+            "unit": "each",
+            "price": "545"
+          }
+        ]
+      },
+      "says": [
+        "2026-12-01"
+      ]
+    }
+  ]
+}

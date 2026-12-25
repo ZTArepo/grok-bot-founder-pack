@@ -1,0 +1,36 @@
+{
+  "today": "2027-02-15",
+  "total": "1045.80",
+  "math": "5*42 + 24*15.75 + 12*34 = 996; GST 49.80",
+  "columns": [
+    "1-9 units",
+    "10+ units",
+    "10+ units"
+  ],
+  "refusals": [
+    {
+      "why": "two quantity bands and no choice",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 9,
+            "qty": 24,
+            "unit": "each",
+            "price": "18.50"
+          }
+        ]
+      },
+      "says": [
+        "1-9 units",
+        "10+ units"
+      ]
+    }
+  ]
+}

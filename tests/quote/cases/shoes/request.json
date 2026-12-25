@@ -1,0 +1,24 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "VAT",
+      "rate": 20
+    }
+  ],
+  "lines": [
+    {
+      "row": 2,
+      "qty": 50,
+      "unit": "each",
+      "price": "4.00"
+    },
+    {
+      "row": 3,
+      "qty": 2,
+      "unit": "each",
+      "taxes": [],
+      "price": "30.00"
+    }
+  ]
+}

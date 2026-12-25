@@ -1,0 +1,19 @@
+{
+  "name": "Spruce Mesa Animal Clinic",
+  "colours": ["#2F5D50", "#E9B44C"],
+  "phone": "970-555-0148",
+  "website": "sprucemesavet.example",
+  "handle": "@sprucemesavet",
+  "language": "en-US",
+  "tagline": "Unhurried care for Fort Collins dogs and cats.",
+  "voice": "warm, plain, a little funny. Short sentences. First names for staff.",
+  "never_say": [
+    "24/7, emergency, or anything that suggests we take after-hours or emergency cases",
+    "cheap, cheapest, discount, deal, sale",
+    "a diagnosis, dose or treatment advice for a specific pet",
+    "pain-free, guaranteed, or any promise about outcomes",
+    "a price that is not on the current price list",
+    "put down or put to sleep",
+    "a client's last name, or a pet's medical details, without written consent"
+  ]
+}

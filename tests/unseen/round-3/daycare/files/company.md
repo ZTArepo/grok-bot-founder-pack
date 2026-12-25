@@ -1,0 +1,12 @@
+# Pinecone Path Early Learning
+- Owner and director: Lorraine Batts, lorraine@pineconepath.example. Signs off "Lorraine".
+- Licensed child care center, 2210 Brookhaven Ridge Rd, Raleigh NC 27612. Open weekdays 6:30 AM to 6:00 PM.
+- Capacity: Acorns (6 weeks to 12 months) 9, Sprouts (12 to 24 months) 12, Saplings (twos) 14, Maples (threes) 15, Oaks (pre-K) 16.
+- Not us: school-age care, transport, nights or weekends, part-time infants, children who aren't enrolled. Parents' Night Out and drop-in days are for enrolled families only.
+- Staff (20): Tavia Greene, assistant director (schedules, ratios, tours). Hollis Pruitt, billing and subsidy, part-time. Bernie Oakes, cook. Ten classroom teachers, three floaters, two closers, and Luther Whitley (van, maintenance).
+- Ratios we never break: infants 1:5, toddlers 1:6, twos 1:10, threes 1:15, fours 1:20. Anyone counted in ratio needs current CPR and first aid.
+- Tuition is billed monthly on the 1st, due the 5th. Sibling discount: 10% off the lower tuition. Extras go on the next statement. Subsidy families pay only their parent fee; the state pays the rest a month behind. No late fees. At 30 days past due I call.
+- Withdrawal needs two weeks' written notice.
+- Waitlist order: siblings of enrolled children, then staff children, then date joined.
+- I decide offers, discounts, refunds, anything over $500 and anything we post. Tavia runs daily staffing. Hollis applies payments but voids nothing without me.
+- Payroll is every other Friday, about $23,000 to $24,000. The bank pulls it Thursday.

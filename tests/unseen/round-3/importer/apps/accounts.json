@@ -1,0 +1,3 @@
+[
+{"account_id": "checking", "name": "Corbel & Crate Imports LLC Operating", "type": "depository", "subtype": "checking", "mask": "4471", "opening_date": "2026-09-13", "opening_balance": 83561.88, "balances": {"available": 43518.27, "current": 43518.27, "iso_currency_code": "USD"}}
+]

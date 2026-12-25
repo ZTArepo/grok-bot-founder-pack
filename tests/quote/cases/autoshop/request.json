@@ -1,0 +1,29 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "HST",
+      "rate": 13
+    }
+  ],
+  "lines": [
+    {
+      "row": 8,
+      "qty": 1,
+      "unit": "each",
+      "price": "198.00"
+    },
+    {
+      "row": 10,
+      "qty": 4,
+      "unit": "tire",
+      "price": "40.00"
+    },
+    {
+      "row": 19,
+      "qty": 4,
+      "unit": "tire",
+      "price": "6.00"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "founder-pack",
-  "version": "3.0.0",
-  "description": "15 skills and three tools for business owners: daily brief, cash, billing, follow-up, quotes, posts, reels and more. Drafts first, sources shown.",
+  "version": "3.1.0",
+  "description": "14 skills and three tools for business owners: morning brief, inbox, cash, weekly numbers, quotes, posts, reels and more. Drafts first, sources shown.",
   "author": { "name": "Zero To Agent", "url": "https://zerotoagent.com" },
   "homepage": "https://github.com/ZTArepo/grok-bot-founder-pack",
   "license": "MIT"

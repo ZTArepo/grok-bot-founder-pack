@@ -1,0 +1,13 @@
+{
+  "today": "2026-12-01",
+  "total": "182.00",
+  "math": "2*55 + 1.5*48",
+  "checks": [
+    "$20 travel fee",
+    "plus $20 for green waste",
+    "Weekend jobs +25%",
+    "Minimum charge $90",
+    "Call-out fee | Price: $30"
+  ],
+  "refusals": []
+}

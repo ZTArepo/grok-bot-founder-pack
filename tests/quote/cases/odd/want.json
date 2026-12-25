@@ -1,0 +1,2281 @@
+{
+  "today": "2026-12-01",
+  "total": "349.00",
+  "math": "an item can have the same name as its column: 99 + 250",
+  "refusals": [
+    {
+      "why": "a stock count under another table's price heading",
+      "rules": false,
+      "list": "Item,Unit,Price,Notes\nLabour,hour,$90,\n\nPart,UOM,On hand,List\nPump,each,14,$210\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "the same with headings nobody knows",
+      "rules": false,
+      "list": "Item,Unit,Price,Notes\nLabour,hour,$90,\n\nThing,Each of,Left,Ours\nPump,each,14,$210\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "a lower price from 10 up, in a column nobody named",
+      "rules": false,
+      "list": "Item,Unit,Price,10+\nValve,each,$20,15\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 20,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "10+"
+      ]
+    },
+    {
+      "why": "the trade price of a table that only has retail",
+      "list": "Item,Unit,Retail,Trade\nValve,each,$20,$15\n\nItem,Unit,Retail\nPump,each,$70\n",
+      "rules": {
+        "columns": [
+          {
+            "item": "Item",
+            "unit": "Unit",
+            "price": [
+              "Retail",
+              "Trade"
+            ]
+          },
+          {
+            "item": "Item",
+            "unit": "Unit",
+            "price": "Retail"
+          }
+        ]
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "each",
+            "price": "70"
+          }
+        ],
+        "column": "Trade"
+      },
+      "says": [
+        "no price under Trade"
+      ]
+    },
+    {
+      "why": "VAT on top, when a title beside the year says it's included",
+      "rules": false,
+      "list": "2026,All prices include VAT,\nItem,Unit,Price\nLamp,each,£120\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": "120"
+          }
+        ]
+      },
+      "says": [
+        "already includes VAT"
+      ]
+    },
+    {
+      "why": "VAT on top, when the row's own note says it's included",
+      "rules": false,
+      "list": "Item,Unit,Price,Notes\nLamp,each,£120,VAT included\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "120"
+          }
+        ]
+      },
+      "says": [
+        "already includes VAT"
+      ]
+    },
+    {
+      "why": "5% VAT, when the heading says 20%",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price + 20% VAT"
+        }
+      },
+      "list": "Item,Unit,Price + 20% VAT\nLamp,each,£100\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "20%"
+      ]
+    },
+    {
+      "why": "a lead time read as a price",
+      "rules": false,
+      "list": "Item,Unit,Price\nLabour,hour,90\n\nAccessory,Packaging,Lead Time (days)\nBracket,box,14\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "box",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "a stock count under a heading with a year in it",
+      "rules": false,
+      "list": "Item,Unit,Price\nLabour,hour,90\n\nSKU,Size,2026 Stock\nW-100,each,14\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "PST forgotten, when the price is before GST and PST",
+      "rules": false,
+      "list": "Item,Unit,Price\nLamp,each,$100 + GST + PST\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "before PST"
+      ]
+    },
+    {
+      "why": "PST on top, when the heading includes both",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price (incl. GST and PST)"
+        }
+      },
+      "list": "Item,Unit,Price (incl. GST and PST)\nLamp,each,$100\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "already includes PST"
+      ]
+    },
+    {
+      "why": "a day price in the hourly column",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "price": {
+            "Hourly": "hour",
+            "Daily": "day"
+          }
+        }
+      },
+      "list": "Item,Hourly,Daily\nTech,$100/day,$500\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "day",
+            "price": "100"
+          }
+        ],
+        "column": "Hourly"
+      },
+      "says": [
+        "$100/day"
+      ]
+    },
+    {
+      "why": "a number in a column without a heading",
+      "rules": false,
+      "list": "Item,Unit,Price,\nSofa,each,900,79\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "without a heading"
+      ]
+    },
+    {
+      "why": "mirrors in stock read as their price",
+      "rules": false,
+      "list": "Item,Unit,Price\nLabour,hour,$90\n\nPart,Unit,On hand\nMirror,each,12\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 2,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "the trade price, when that row only has retail",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": [
+            "Retail",
+            "Trade"
+          ]
+        },
+        "currency": "$"
+      },
+      "list": "Item,Unit,Retail\nTulips,bunch,20\n\nItem,Unit,Trade\nRoses,bunch,18\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 5,
+            "unit": "bunch",
+            "price": "20"
+          }
+        ],
+        "column": "Trade"
+      },
+      "says": [
+        "no price under Trade"
+      ]
+    },
+    {
+      "why": "PST forgotten, when a title gives a rate for each tax",
+      "rules": false,
+      "list": "Prices exclude 5% GST and 7% PST,,\nItem,Unit,Price\nCabinet,each,$1000\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": "1000"
+          }
+        ]
+      },
+      "says": [
+        "before PST"
+      ]
+    },
+    {
+      "why": "PST on top, when a title includes both with their rates",
+      "rules": false,
+      "list": "Prices include 5% GST and 7% PST,,\nItem,Unit,Price\nBuffet,person,$40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 20,
+            "unit": "person",
+            "price": "40"
+          }
+        ]
+      },
+      "says": [
+        "already includes PST"
+      ]
+    },
+    {
+      "why": "GST on top, when a title includes it and a note adds PST",
+      "rules": false,
+      "list": "All prices include GST,,\nItem,Unit,Price,Notes\nConsult,visit,$100,PST extra\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          },
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "visit",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "GST on top, when the heading includes it and a note adds PST",
+      "rules": false,
+      "list": "Item,Unit,Price (incl. GST),Notes\nPoster,each,$100,PST extra\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          },
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "days of lead time read as a price",
+      "rules": false,
+      "list": "Item,Unit,Price\nSetup,hour,$80\n\nEquipment,Unit,Lead Time (days)\nStage,day,14\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "day",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "reams in stock read as a price",
+      "rules": false,
+      "list": "Item,Unit,Price\nPrint,each,$0.35\n\nPaper,Unit,On hand\nA4,ream,15\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "ream",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "2026 Stock read as a price",
+      "rules": false,
+      "list": "Item,Unit,Price\nLabour,hour,$80\n\nItem,Unit,2026 Stock\nPump,each,38\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 3,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "a lower price from 100 units up",
+      "rules": false,
+      "list": "Item,Unit,Price,100+ units\nGlossy A4,each,$2.50,1.50\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 200,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "100+ units"
+      ]
+    },
+    {
+      "why": "a lower price from quantity 10 up",
+      "rules": false,
+      "list": "Item,Unit,Price,Qty 10+\nFaucet,each,$120,85\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 20,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "Qty 10+"
+      ]
+    },
+    {
+      "why": "a trade price written as 65 USD",
+      "rules": false,
+      "list": "Item,Unit,Price,Trade\nTyre,each,100 USD,65 USD\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 4,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "Trade"
+      ]
+    },
+    {
+      "why": "an installation price written as .50",
+      "rules": false,
+      "list": "Item,Unit,Price,Installation\nUnderlay,sq ft,$1.25,.50\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 100,
+            "unit": "sq ft",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "Installation"
+      ]
+    },
+    {
+      "why": "VAT on top, when 20.00% is included",
+      "rules": false,
+      "list": "Spring rates. All prices include 20.00% VAT.\nItem,Unit,Price\nConsult,hour,£120\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "hour",
+            "price": "120"
+          }
+        ]
+      },
+      "says": [
+        "already includes VAT"
+      ]
+    },
+    {
+      "why": "5% VAT, when the heading says 20% and a note only says ex VAT",
+      "rules": false,
+      "list": "Item,Unit,Price + 20% VAT,Notes\nSession,visit,£100,ex VAT\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "visit",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "20%"
+      ]
+    },
+    {
+      "why": "5% QST, when a title says 9.975%",
+      "rules": false,
+      "list": "Prices exclude 9.975% QST\nItem,Unit,Price\nRoom,night,$100\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "QST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "night",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "9.975%"
+      ]
+    },
+    {
+      "why": "a bot that didn't look at the list itself",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each"
+          }
+        ]
+      },
+      "says": [
+        "the \"price\" you see there"
+      ]
+    },
+    {
+      "why": "a bot that sees another price than the program",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "90"
+          }
+        ]
+      },
+      "says": [
+        "the request says 90",
+        "reads 99"
+      ]
+    },
+    {
+      "why": "GST on top, when a title includes it and also names a delivery price",
+      "rules": false,
+      "list": "\"All prices include 10% GST. Minimum delivery charge $80.\",,\nItem,Unit,Price\nTrestle table,day,$13\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 10,
+            "unit": "day",
+            "price": 13
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "a delivery price written as 15.00 EUR",
+      "rules": false,
+      "list": "Item,Unit,Price,Delivery\nSourdough loaf,each,4.50 EUR,15.00 EUR\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 10,
+            "unit": "each",
+            "price": "4.50"
+          }
+        ]
+      },
+      "says": [
+        "Delivery"
+      ]
+    },
+    {
+      "why": "a setup price written as + $40",
+      "rules": false,
+      "list": "Item,Unit,Price,Setup\nMarquee 6x3m,day,$250,+ $40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "day",
+            "price": 250
+          }
+        ]
+      },
+      "says": [
+        "Setup"
+      ]
+    },
+    {
+      "why": "a stock count beside the word Item",
+      "rules": false,
+      "list": "Item,Unit,Price\nLabour,hour,$90\n\nSKU,Item,On hand\nV-10,Valve,5\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "Valve",
+            "price": 5
+          }
+        ]
+      },
+      "says": [
+        "headings"
+      ]
+    },
+    {
+      "why": "the trade price of a table that only has wholesale",
+      "rules": {
+        "columns": [
+          {
+            "item": "Item",
+            "unit": "Unit",
+            "price": [
+              "Retail",
+              "Trade"
+            ]
+          },
+          {
+            "item": "Item",
+            "unit": "Unit",
+            "price": "Wholesale"
+          }
+        ]
+      },
+      "list": "Item,Unit,Retail,Trade\nTape,roll,$5,$4\n\nItem,Unit,Wholesale\nPallet wrap,roll,$18\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 10,
+            "unit": "roll",
+            "price": 18
+          }
+        ],
+        "column": "Trade"
+      },
+      "says": [
+        "no price under Trade"
+      ]
+    },
+    {
+      "why": "5% VAT, when a title says 20% VAT extra",
+      "rules": false,
+      "list": "\"All fees in GBP, 20% VAT extra.\",,\nItem,Unit,Price\nAudit,job,£600\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "job",
+            "price": 600
+          }
+        ]
+      },
+      "says": [
+        "20%"
+      ]
+    },
+    {
+      "why": "GST forgotten, when the heading adds it and a note adds PST",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price (+ 5% GST)",
+          "notes": "Notes"
+        }
+      },
+      "list": "Item,Unit,Price (+ 5% GST),Notes\nPlatter,each,$60,+ 7% PST\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 60
+          }
+        ]
+      },
+      "says": [
+        "before GST"
+      ]
+    },
+    {
+      "why": "two things said about VAT",
+      "rules": false,
+      "list": "\"All prices include VAT. Delivery excludes VAT.\",,\nItem,Unit,Price\nLamp,each,£120\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": 120
+          }
+        ]
+      },
+      "says": [
+        "two things about tax",
+        "rules.json"
+      ]
+    },
+    {
+      "why": "a damage waiver of 10% in a column nobody named",
+      "rules": false,
+      "list": "Product,Unit,Price,Damage waiver\nTent,day,$200,10% mandatory\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "day",
+            "price": 200
+          }
+        ]
+      },
+      "says": [
+        "Damage waiver"
+      ]
+    },
+    {
+      "why": "12 in a Min column, which is pieces and not dollars",
+      "rules": false,
+      "list": "Item,Unit,Price,Min\nCupcakes,each,$3.00,12\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 6,
+            "unit": "each",
+            "price": 3
+          }
+        ]
+      },
+      "says": [
+        "money or a quantity",
+        "min_qty"
+      ]
+    },
+    {
+      "why": "a Min column without signs anywhere",
+      "rules": false,
+      "list": "Item,Unit,Price,Minimum\nSandwich platter,per head,12.50,20\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 15,
+            "unit": "head",
+            "price": "12.50"
+          }
+        ]
+      },
+      "says": [
+        "money or a quantity"
+      ]
+    },
+    {
+      "why": "5 pieces at the price for 50 and up",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": [
+            "Price",
+            "Qty 10+",
+            "Qty 50+"
+          ]
+        }
+      },
+      "list": "Item,Unit,Price,Qty 10+,Qty 50+\nMug,each,$12,$9.50,$5.40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 5,
+            "unit": "each",
+            "price": "5.40"
+          }
+        ],
+        "column": "Qty 50+"
+      },
+      "says": [
+        "for 5"
+      ]
+    },
+    {
+      "why": "60 pieces at the single price, when 50 and up cost less",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": [
+            "Price",
+            "Qty 10+",
+            "Qty 50+"
+          ]
+        }
+      },
+      "list": "Item,Unit,Price,Qty 10+,Qty 50+\nMug,each,$12,$9.50,$5.40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 60,
+            "unit": "each",
+            "price": 12
+          }
+        ],
+        "column": "Price"
+      },
+      "says": [
+        "Qty 50+"
+      ]
+    },
+    {
+      "why": "VAT forgotten, when a title says excl. VAT",
+      "rules": false,
+      "list": "All prices excl. VAT.,,\nItem,Unit,Price\nTap replacement,hour,£75.00\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "hour",
+            "price": 75
+          }
+        ]
+      },
+      "says": [
+        "before VAT"
+      ]
+    },
+    {
+      "why": "GST on top, when a line under the table says incl. GST",
+      "rules": false,
+      "list": "Item,Unit,Price\nPower point install,each,A$140\nAll prices incl. GST.,,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 3,
+            "unit": "each",
+            "price": 140
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "VAT forgotten, when a title says exc. VAT",
+      "rules": false,
+      "list": "All prices exc. VAT,,\nItem,Unit,Price\nSocket,each,£60\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 3,
+            "unit": "each",
+            "price": 60
+          }
+        ]
+      },
+      "says": [
+        "before VAT"
+      ]
+    },
+    {
+      "why": "VAT forgotten, when a title says subject to VAT",
+      "rules": false,
+      "list": "All prices are subject to VAT,,\nItem,Unit,Price\nHall hire,evening,£380\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "evening",
+            "price": 380
+          }
+        ]
+      },
+      "says": [
+        "before VAT"
+      ]
+    },
+    {
+      "why": "VAT forgotten, when a note under the table has a cell of its own",
+      "rules": false,
+      "list": "Item,Unit,Price\nShelf,each,£40\nNote:,All prices exclude 20% VAT,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 40
+          }
+        ]
+      },
+      "says": [
+        "before VAT"
+      ]
+    },
+    {
+      "why": "one box, when the Min column says 2",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price",
+          "min_qty": "Min"
+        }
+      },
+      "list": "Item,Unit,Price,Min\nBusiness cards (500),box,$35,2\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "box",
+            "price": 35
+          }
+        ]
+      },
+      "says": [
+        "at least 2"
+      ]
+    },
+    {
+      "why": "a rush fee of 25% in a column nobody named",
+      "rules": false,
+      "list": "Item,Unit,Price,Rush Fee\nLogo,job,$950,25%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "job",
+            "price": 950
+          }
+        ]
+      },
+      "says": [
+        "Rush Fee"
+      ]
+    },
+    {
+      "why": "the wrong rate for a sales tax column",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price",
+          "taxable": "Sales Tax"
+        }
+      },
+      "list": "Item,Unit,Price,Sales Tax\nCake,each,$40,8.25%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "Sales tax",
+            "rate": 6
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 40
+          }
+        ]
+      },
+      "says": [
+        "8.25% tax"
+      ]
+    }
+  ],
+  "also": [
+    {
+      "why": "a cold platter at 0% VAT beside a hot dish at 20%",
+      "rules": false,
+      "list": "Green Leaf Catering - GBP ex VAT,,,\nItem,Unit,Price,VAT\nSandwich platter,each,£40,0%\nHot curry,each,£10,20%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": 40,
+            "taxes": []
+          },
+          {
+            "row": 4,
+            "qty": 10,
+            "unit": "each",
+            "price": 10
+          }
+        ]
+      },
+      "total": "160.00",
+      "currency": "£"
+    },
+    {
+      "why": "a GST column that says Yes or No",
+      "rules": false,
+      "list": "Service,Unit,Price,GST\nFirst aid kit,each,$50,Yes\nBasic course,person,$100,No\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "each",
+            "price": 50
+          },
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "person",
+            "price": 100,
+            "taxes": []
+          }
+        ]
+      },
+      "total": "205.00",
+      "currency": "$"
+    },
+    {
+      "why": "a row that needs an inspection, above one with a price",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "price": {
+            "Standard": "job",
+            "Urgent": "job"
+          }
+        }
+      },
+      "list": "Item,Standard,Urgent\nChimney rebuild,Upon inspection,Upon inspection\nGutter clean,$120,$180\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "job",
+            "price": 180
+          }
+        ],
+        "column": "Urgent"
+      },
+      "total": "180.00",
+      "currency": "$"
+    },
+    {
+      "why": "AED training in a US list",
+      "rules": false,
+      "list": "AED & CPR Training,,\nItem,Unit,Price\nCPR class,person,$75\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 4,
+            "unit": "person",
+            "price": 75
+          }
+        ]
+      },
+      "total": "300.00",
+      "currency": "$"
+    },
+    {
+      "why": "a CAD service that charges pounds",
+      "rules": false,
+      "list": "Precision 3D CAD Services - All prices in GBP,,\nItem,Unit,Price\nDrawing,hour,60\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "hour",
+            "price": 60
+          }
+        ]
+      },
+      "total": "120.00",
+      "currency": "£"
+    },
+    {
+      "why": "cents after a comma, as in Quebec",
+      "rules": false,
+      "list": "Item,Unit,Price\nTourtière,each,\"24,50 $\"\nBuffet,job,\"1.250,00 $\"\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "each",
+            "price": "24.50"
+          },
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "job",
+            "price": 1250
+          }
+        ]
+      },
+      "total": "1299.00",
+      "currency": "$"
+    },
+    {
+      "why": "a unit written with per, and a comma left over at the end of a row",
+      "rules": false,
+      "list": "Item,Unit,Price\nFlyers,per 1000,$90,\nLunch,per person,$18\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 3,
+            "unit": "1000",
+            "price": 90
+          },
+          {
+            "row": 3,
+            "qty": 10,
+            "unit": "person",
+            "price": 18
+          }
+        ]
+      },
+      "total": "450.00",
+      "currency": "$"
+    },
+    {
+      "why": "two things said about VAT, settled in rules.json",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price",
+          "tax": "incl. VAT"
+        }
+      },
+      "list": "\"All prices include VAT. Delivery excludes VAT.\",,\nItem,Unit,Price\nLamp,each,£120\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": 120
+          }
+        ]
+      },
+      "total": "120.00",
+      "currency": "£"
+    },
+    {
+      "why": "a call-out fee in the title, in a cell of its own",
+      "rules": false,
+      "list": "Call-out fee on every job,$35,\nService,Unit,Price\nChip repair,job,$90\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "job",
+            "price": 90
+          }
+        ]
+      },
+      "total": "90.00",
+      "currency": "$",
+      "checks": [
+        "Call-out fee on every job"
+      ]
+    },
+    {
+      "why": "a travel fee in a row of its own",
+      "rules": false,
+      "list": "Item,Unit,Price\nPiano tuning,visit,$150\n,,\nTravel fee on all visits,,$25\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "visit",
+            "price": 150
+          }
+        ]
+      },
+      "total": "150.00",
+      "currency": "$",
+      "checks": [
+        "Travel fee on all visits"
+      ]
+    },
+    {
+      "why": "a fuel surcharge that is only in the notes",
+      "rules": false,
+      "list": "Item,Unit,Price,Notes\nParcel,each,£5,\n,,,\nFuel surcharge,,,25% on all deliveries\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 8,
+            "unit": "each",
+            "price": 5
+          }
+        ]
+      },
+      "total": "40.00",
+      "currency": "£",
+      "checks": [
+        "25% on all deliveries"
+      ]
+    },
+    {
+      "why": "a 3 hour minimum in the title",
+      "rules": false,
+      "list": "Three Pines Cleaning - 3 hour minimum per visit,,\nService,Unit,Price\nHome cleaning,hour,$45\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "hour",
+            "price": 45
+          }
+        ]
+      },
+      "total": "45.00",
+      "currency": "$",
+      "checks": [
+        "3 hour minimum per visit"
+      ]
+    },
+    {
+      "why": "a 2 hour minimum in the row's note",
+      "rules": false,
+      "list": "Service,Unit,Price,Notes\nRecording,hour,$60,2 hour minimum\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "hour",
+            "price": 60
+          }
+        ]
+      },
+      "total": "60.00",
+      "currency": "$",
+      "checks": [
+        "2 hour minimum"
+      ]
+    },
+    {
+      "why": "a setup fee under the table, without a sign",
+      "rules": false,
+      "list": "Product,Unit,Price\nInvites,pack,$75\nSetup fee 20.00 per order,,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "pack",
+            "price": 75
+          }
+        ]
+      },
+      "total": "75.00",
+      "currency": "$",
+      "checks": [
+        "Setup fee 20.00 per order"
+      ]
+    },
+    {
+      "why": "a mandatory booking fee under the table",
+      "rules": false,
+      "list": "Item,Unit,Price\nEvent,job,$500\n\nMandatory booking fee,$20,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "job",
+            "price": 500
+          }
+        ]
+      },
+      "total": "500.00",
+      "currency": "$",
+      "checks": [
+        "Mandatory booking fee"
+      ]
+    },
+    {
+      "why": "a minimum charge under the table",
+      "rules": false,
+      "list": "Service,Unit,Price\nLabour,hour,$80\n\nMinimum charge,,$100\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "hour",
+            "price": 80
+          }
+        ]
+      },
+      "total": "80.00",
+      "currency": "$",
+      "checks": [
+        "Minimum charge"
+      ]
+    },
+    {
+      "why": "a price with VAT inside, next to its VAT rate",
+      "rules": false,
+      "list": "Item,Unit,Price incl VAT,VAT\nWeb hosting,year,£120,20%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "year",
+            "price": 120,
+            "taxes": []
+          }
+        ]
+      },
+      "total": "120.00",
+      "currency": "£"
+    },
+    {
+      "why": "two VAT rates on one quote",
+      "rules": false,
+      "list": "Item,Unit,Price,VAT\nDomestic coal,bag,£25,5%\nBarbecue charcoal,box,£10,20%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT 5%",
+            "rate": 5
+          },
+          {
+            "name": "VAT 20%",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 4,
+            "unit": "bag",
+            "price": 25,
+            "taxes": [
+              "VAT 5%"
+            ]
+          },
+          {
+            "row": 3,
+            "qty": 5,
+            "unit": "box",
+            "price": 10,
+            "taxes": [
+              "VAT 20%"
+            ]
+          }
+        ]
+      },
+      "total": "165.00",
+      "currency": "£"
+    },
+    {
+      "why": "a list with two columns and semicolons",
+      "rules": {
+        "columns": {
+          "item": "Product",
+          "price": {
+            "Each": "each"
+          }
+        }
+      },
+      "list": "Product;Each\nHammer;14,00 €\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 14
+          }
+        ]
+      },
+      "total": "14.00",
+      "currency": "€"
+    },
+    {
+      "why": "a taxable service with GST inside",
+      "rules": false,
+      "list": "Service,Unit,Price incl GST,Taxable\nTutoring,session,A$90,Yes\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "session",
+            "price": 90,
+            "taxes": []
+          }
+        ]
+      },
+      "total": "90.00",
+      "currency": "A$"
+    },
+    {
+      "why": "each price with its own VAT rate",
+      "rules": false,
+      "list": "Service,Unit,Rate\nRoom,night,€100 + 10% VAT\nBike hire,day,€20 + 20% VAT\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT reduced",
+            "rate": 10
+          },
+          {
+            "name": "VAT standard",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "night",
+            "price": 100,
+            "taxes": [
+              "VAT reduced"
+            ]
+          },
+          {
+            "row": 3,
+            "qty": 3,
+            "unit": "day",
+            "price": 20,
+            "taxes": [
+              "VAT standard"
+            ]
+          }
+        ]
+      },
+      "total": "182.00",
+      "currency": "€"
+    },
+    {
+      "why": "one table with VAT inside and one without",
+      "rules": {
+        "columns": [
+          {
+            "item": "Item",
+            "unit": "Unit",
+            "price": "Price",
+            "tax": "incl. VAT"
+          },
+          {
+            "item": "Service",
+            "unit": "Unit",
+            "price": "Rate",
+            "tax": "+ VAT"
+          }
+        ]
+      },
+      "list": "All prices include VAT,,\nItem,Unit,Price\nPaper labels,roll,£24\n\nAll prices exclude VAT,,\nService,Unit,Rate\nDesign,hour,£40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "roll",
+            "price": 24,
+            "taxes": []
+          },
+          {
+            "row": 7,
+            "qty": 1,
+            "unit": "hour",
+            "price": 40
+          }
+        ]
+      },
+      "total": "72.00",
+      "currency": "£"
+    },
+    {
+      "why": "no PST, but GST",
+      "rules": false,
+      "list": "Item,Unit,Price,PST\nFilter,each,CA$60,No\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 60
+          }
+        ]
+      },
+      "total": "63.00",
+      "currency": "CA$"
+    },
+    {
+      "why": "60 pieces at the price for 50 and up",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": [
+            "Price",
+            "Qty 10+",
+            "Qty 50+"
+          ]
+        }
+      },
+      "list": "Item,Unit,Price,Qty 10+,Qty 50+\nMug,each,$12,$9.50,$5.40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 60,
+            "unit": "each",
+            "price": "5.40"
+          }
+        ],
+        "column": "Qty 50+"
+      },
+      "total": "324.00",
+      "currency": "$"
+    },
+    {
+      "why": "prices per window beside a price for the whole job",
+      "rules": {
+        "columns": {
+          "item": "Service",
+          "price": {
+            "Price": "job"
+          }
+        }
+      },
+      "list": "Service,Price\nStandard window (outside),£4 per window\nConservatory (whole),£45\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 10,
+            "unit": "window",
+            "price": 4
+          },
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "job",
+            "price": 45
+          }
+        ]
+      },
+      "total": "85.00",
+      "currency": "£"
+    },
+    {
+      "why": "a booking fee in the price heading",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price (+ $15 booking fee per order)"
+        }
+      },
+      "list": "Item,Unit,Price (+ $15 booking fee per order)\nTour,person,$40\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "person",
+            "price": 40
+          }
+        ]
+      },
+      "total": "80.00",
+      "currency": "$",
+      "checks": [
+        "$15 booking fee"
+      ]
+    },
+    {
+      "why": "a minimum inside the item's name",
+      "rules": false,
+      "list": "Item,Unit,Price\nVan + 2 movers (minimum 2 hours),hour,$75\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1.5,
+            "unit": "hour",
+            "price": 75
+          }
+        ]
+      },
+      "total": "112.50",
+      "currency": "$",
+      "checks": [
+        "minimum 2 hours"
+      ]
+    },
+    {
+      "why": "sales tax that isn't added yet",
+      "rules": false,
+      "list": "Item,Unit,Price\nBouquet,each,$45\nAll prices exclude sales tax,,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "each",
+            "price": 45
+          }
+        ]
+      },
+      "total": "90.00",
+      "currency": "$",
+      "checks": [
+        "exclude sales tax"
+      ]
+    },
+    {
+      "why": "a GST number in the title is not a question",
+      "rules": false,
+      "list": "Maple Repairs - GST no. 12345 6789 RT0001,,\nItem,Unit,Price\nLabour,hour,$80\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "hour",
+            "price": 80
+          }
+        ]
+      },
+      "total": "80.00",
+      "currency": "$"
+    },
+    {
+      "why": "a call-out fee and a minimum in cells of their own under the table",
+      "rules": false,
+      "list": "Item,Unit,Price\nCarpentry,hour,$95\nCall-out fee,$65,\nNote:,Minimum charge $150 on all visits,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "hour",
+            "price": 95
+          }
+        ]
+      },
+      "total": "95.00",
+      "currency": "$",
+      "checks": [
+        "Call-out fee",
+        "Minimum charge $150 on all visits"
+      ]
+    },
+    {
+      "why": "fees in cells of their own above the table",
+      "rules": false,
+      "list": "Call-out fee,£85,\nWeekend surcharge,20%,\nItem,Unit,Price\nTile,each,£35\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 5,
+            "unit": "each",
+            "price": 35
+          }
+        ]
+      },
+      "total": "175.00",
+      "currency": "£",
+      "checks": [
+        "Call-out fee",
+        "Weekend surcharge"
+      ]
+    },
+    {
+      "why": "a minimum in hours, in the note and under the table",
+      "rules": false,
+      "list": "Item,Unit,Price,Notes\nTwo movers and a van,hour,$140,Minimum 2 hours\nMinimum booking: 2 hours on all moves.,,,\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "hour",
+            "price": 140
+          }
+        ]
+      },
+      "total": "140.00",
+      "currency": "$",
+      "checks": [
+        "Minimum 2 hours",
+        "Minimum booking"
+      ]
+    },
+    {
+      "why": "a rush surcharge in a Comments column",
+      "rules": false,
+      "list": "Item,Unit,Price,Comments\nBrake pads,axle,$220,20% rush surcharge for same-day\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "axle",
+            "price": 220
+          }
+        ]
+      },
+      "total": "440.00",
+      "currency": "$",
+      "checks": [
+        "20% rush surcharge"
+      ]
+    },
+    {
+      "why": "a row priced on request, sold by the room",
+      "rules": false,
+      "list": "Item,Unit,Price\nCarpet steam clean,room,Custom\nSofa clean,seat,-\nOven deep clean,each,£60\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 1,
+            "unit": "each",
+            "price": 60
+          }
+        ]
+      },
+      "total": "60.00",
+      "currency": "£"
+    },
+    {
+      "why": "VAT inside every price, next to a VAT column",
+      "rules": false,
+      "list": "All prices include VAT,,,\nItem,Unit,Price,VAT\nAdult fleece jacket,each,£48.00,20%\nChildren's raincoat,each,£25.00,0%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": 48
+          },
+          {
+            "row": 4,
+            "qty": 1,
+            "unit": "each",
+            "price": 25
+          }
+        ]
+      },
+      "total": "73.00",
+      "currency": "£"
+    },
+    {
+      "why": "Canadian dollars written as C$",
+      "rules": false,
+      "list": "Item,Unit,Price\nFurnace check,visit,C$149\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "visit",
+            "price": 149
+          }
+        ]
+      },
+      "total": "149.00",
+      "currency": "CA$"
+    },
+    {
+      "why": "a minimum of 2 hrs in a column",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price",
+          "min_qty": "Min Order"
+        }
+      },
+      "list": "Item,Unit,Price,Min Order\nHedge work,hour,$70,2 hrs\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 3,
+            "unit": "hour",
+            "price": 70
+          }
+        ]
+      },
+      "total": "210.00",
+      "currency": "$"
+    },
+    {
+      "why": "hr. and days",
+      "rules": false,
+      "list": "Item,Unit,Price\nTutoring,hr.,$65/hr\nCamp,days,$200/day\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "hour",
+            "price": 65
+          },
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "day",
+            "price": 200
+          }
+        ]
+      },
+      "total": "330.00",
+      "currency": "$"
+    },
+    {
+      "why": "a list with two columns, semicolons and prices per hour",
+      "rules": {
+        "columns": {
+          "item": "Service",
+          "price": "Price"
+        }
+      },
+      "list": "Service;Price\nWeb design;120,00 €/hour\nSetup;400,00 €/project\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "hour",
+            "price": 120
+          },
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "project",
+            "price": 400
+          }
+        ]
+      },
+      "total": "640.00",
+      "currency": "€"
+    },
+    {
+      "why": "a sales tax column with the rate",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Price",
+          "taxable": "Sales Tax"
+        }
+      },
+      "list": "Item,Unit,Price,Sales Tax\nCake,each,$40,8.25%\nFlour,bag,$10,0%\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "Sales tax",
+            "rate": "8.25"
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": 40
+          },
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "bag",
+            "price": 10,
+            "taxes": []
+          }
+        ]
+      },
+      "total": "63.30",
+      "currency": "$"
+    }
+  ]
+}

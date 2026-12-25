@@ -1,0 +1,32 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "GST",
+      "rate": 5
+    }
+  ],
+  "lines": [
+    {
+      "row": 7,
+      "qty": 5,
+      "unit": "per 100",
+      "column": "1-9 units",
+      "price": "42.00"
+    },
+    {
+      "row": 9,
+      "qty": 24,
+      "unit": "each",
+      "column": "10+ units",
+      "price": "15.75"
+    },
+    {
+      "row": 5,
+      "qty": 12,
+      "unit": "tray",
+      "column": "10+ units",
+      "price": "34.00"
+    }
+  ]
+}

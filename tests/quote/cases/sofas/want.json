@@ -1,0 +1,31 @@
+{
+  "today": "2026-12-01",
+  "total": "1459.00",
+  "math": "900 + 79 + 2*240",
+  "columns": [
+    "Price",
+    "Delivery",
+    "Price"
+  ],
+  "refusals": [
+    {
+      "why": "a delivery charge nobody mentioned",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "Delivery"
+      ]
+    }
+  ]
+}

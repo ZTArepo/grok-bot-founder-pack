@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "Service",
+    "price": {
+      "New Talent": "service",
+      "Stylist": "service",
+      "Senior Stylist": "service"
+    }
+  }
+}

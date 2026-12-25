@@ -1,0 +1,18 @@
+{
+  "name": "Corbel & Crate Imports",
+  "colours": ["#2F4A3A", "#C9A26B"],
+  "phone": "973-555-0142",
+  "website": "corbelcrate.example",
+  "handle": "@corbelandcrate",
+  "language": "en-US",
+  "tagline": "Imported furniture for designers, stores and hotels. Newark, NJ.",
+  "showroom_hours": "Mon-Fri 9-5, Sat 10-5",
+  "never_say": [
+    "cheap, cheapest, bargain, or any trade or wholesale price",
+    "factory direct or the name of any factory or supplier",
+    "handmade or artisan unless the price list says hand-finished",
+    "sustainable or eco-friendly",
+    "exclusive, unless it is signed",
+    "customers' names or projects without their OK"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "columns": [
+    {
+      "item": "Item",
+      "unit": "Unit",
+      "price": "Retail",
+      "ignore": [
+        "Cost"
+      ]
+    },
+    {
+      "item": "Product",
+      "price": {
+        "MSRP": "each"
+      },
+      "ignore": [
+        "Stock"
+      ]
+    }
+  ]
+}

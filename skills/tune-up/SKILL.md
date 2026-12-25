@@ -11,7 +11,7 @@ description: Use for a chore the owner repeats, "take this over", why usage is h
 
 - Test each connected app with one small read. Report any that failed or signed out. A routine that didn't run isn't run later, so say what was missed.
 - Find corrections made twice, and routines whose last three results nobody acted on.
-- Check that Review mode and all the "Ask first" rules are still on.
+- Ask the owner to look at two screens: Settings, for Review mode and the "Ask first" rules, and **Connect apps**, **Tools**, for the tools they switched off. Never test a lock by calling a tool that sends, pays or deletes.
 - Prefer removing: a routine that runs less often, a skill with a line cut, two bots made one.
 
 Give up to five fixes, most useful first, each with what you saw. Make only the ones they approve, then show each working once.

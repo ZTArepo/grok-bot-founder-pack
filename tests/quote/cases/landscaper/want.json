@@ -1,0 +1,36 @@
+{
+  "today": "2026-10-20",
+  "total": "1514.55",
+  "math": "13*70 + 3.5*62 + 2*95 = 1317; GST 15% = 197.55",
+  "columns": [
+    "Fortnightly",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "POA",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 15
+          }
+        ],
+        "lines": [
+          {
+            "row": 8,
+            "qty": 1,
+            "unit": "visit",
+            "column": "Weekly",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "POA"
+      ]
+    }
+  ]
+}

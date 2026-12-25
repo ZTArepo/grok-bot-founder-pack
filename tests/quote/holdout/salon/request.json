@@ -1,0 +1,25 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 4,
+      "qty": 1,
+      "unit": "service",
+      "price": "95"
+    },
+    {
+      "row": 8,
+      "qty": 1,
+      "unit": "service",
+      "price": "210"
+    },
+    {
+      "row": 10,
+      "qty": 1,
+      "unit": "service",
+      "price": "30"
+    }
+  ],
+  "column": "Senior Stylist"
+}

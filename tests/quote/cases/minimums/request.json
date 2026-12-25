@@ -1,0 +1,12 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 2,
+      "qty": 30,
+      "unit": "patch",
+      "price": "3.25"
+    }
+  ]
+}

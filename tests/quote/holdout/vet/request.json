@@ -1,0 +1,25 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 17,
+      "qty": 1,
+      "unit": "each",
+      "price": "345.00"
+    },
+    {
+      "row": 18,
+      "qty": 3,
+      "unit": "each",
+      "price": "25.00"
+    },
+    {
+      "row": 23,
+      "qty": 1,
+      "unit": "each",
+      "price": "89.00"
+    }
+  ],
+  "column": "Dog 10-25kg"
+}

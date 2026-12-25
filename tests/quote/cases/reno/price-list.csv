@@ -1,0 +1,22 @@
+code,item,unit,price,valid_from,valid_until,notes
+BSMT-FIN,"Basement finish - framing, insulation, drywall, paint",sq ft floor,48.00,2026-03-01,2027-06-30,includes basic ceiling light boxes (not pot lights) + 1 duplex per 80 sq ft
+BSMT-FIN-H,"Basement finish, ceiling under 7'2"" (extra labour)",sq ft floor,6.00,2026-03-01,2027-06-30,add-on
+LVP-INST,LVP flooring supply + install (Ceramica Tradeline 6mm),sq ft,6.75,2026-01-01,2026-12-31,
+LVP-INST,LVP flooring supply + install (Ceramica Tradeline 6mm),sq ft,7.35,2027-01-01,2027-12-31,supplier increase Jan 1
+ENG-HW,Engineered hardwood supply + install,sq ft,12.40,2026-06-01,2027-05-31,
+TILE-FLR,Porcelain floor tile supply + install,sq ft,18.50,2026-06-01,2027-05-31,up to 24x24
+PWD-2PC,"Powder room 2-pc, existing rough-in",each,9800,2026-03-01,2027-06-30,toilet + vanity + fan + tile floor
+PWD-2PC-NEW,"Powder room 2-pc, new rough-in",each,12400,2026-03-01,2027-06-30,
+BATH-3PC,"Bathroom 3-pc, full gut",each,26500,2026-03-01,2027-06-30,from
+POT-LT,Pot light installed (4in LED),each,185,2026-06-01,2027-05-31,
+POT-LT-OLD,Pot light installed,each,160,2025-03-01,2026-05-31,old
+PERMIT,Permit + drawings allowance (basement/interior),each,1450,2026-01-01,2027-12-31,
+PERMIT-ADD,Permit + drawings + engineering (additions),each,6800,2026-01-01,2027-12-31,
+EGRESS,Egress window incl. well + excavation,each,6900,2026-06-01,2027-05-31,
+DOOR-INT,Interior door slab + casing installed,each,645,2026-06-01,2027-05-31,
+TRIM-BASE,Baseboard 5.25in MDF installed + painted,lin ft,9.25,2026-06-01,2027-05-31,
+DECK-PT,Deck PT lumber incl. railing,sq ft,68,2026-03-01,2027-02-28,
+DECK-COMP,Deck composite incl. railing,sq ft,96,2026-03-01,2027-02-28,
+KIT-REF,Kitchen refacing (doors + drawer fronts),lin ft cabinet,410,2026-06-01,2027-05-31,
+SVC-HR,Service call labour,hour,95,2026-01-01,2027-12-31,2 hr minimum
+CO-MARKUP,Change orders,%,20,2025-01-01,,cost + 20%

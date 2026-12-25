@@ -1,0 +1,18 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 2,
+      "qty": 1,
+      "unit": "each",
+      "price": "99"
+    },
+    {
+      "row": 3,
+      "qty": 1,
+      "unit": "each",
+      "price": "250"
+    }
+  ]
+}

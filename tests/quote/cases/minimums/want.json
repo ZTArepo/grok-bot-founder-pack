@@ -1,0 +1,535 @@
+{
+  "today": "2026-12-01",
+  "total": "97.50",
+  "math": "30*3.25. Two dozen is 24, but the program doesn't do that sum, it asks",
+  "checks": [
+    "Min order: 2 dozen"
+  ],
+  "also": [
+    {
+      "why": "one half hour lesson against a minimum of an hour",
+      "list": "Lesson,Billing unit,Price,Minimum booking\nIndividual,30 min,$35,1 hour\n",
+      "rules": {
+        "columns": {
+          "item": "Lesson",
+          "unit": "Billing unit",
+          "price": "Price",
+          "min_qty": "Minimum booking"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "30 min",
+            "price": "35"
+          }
+        ]
+      },
+      "total": "35.00",
+      "currency": "$",
+      "checks": [
+        "Minimum booking: 1 hour"
+      ]
+    },
+    {
+      "why": "90 minutes of an hourly rate isn't 90 hours",
+      "list": "Task,Unit,Rate,Min session\nMixing,hour,$85,90 minutes\nTuning,hour,$60,2 hrs\n",
+      "rules": {
+        "columns": {
+          "item": "Task",
+          "unit": "Unit",
+          "price": "Rate",
+          "min_qty": "Min session"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 2,
+            "unit": "hour",
+            "price": "85"
+          }
+        ]
+      },
+      "total": "170.00",
+      "currency": "$",
+      "checks": [
+        "Min session: 90 minutes"
+      ]
+    },
+    {
+      "why": "a minimum of 1.250 in a list that writes 25,50 is 1250",
+      "list": "Werkstatt;Einheit;Preis (€);Mindestbetrag (€)\nStahlbau;m²;25,50;1.250\nFahrzeugteile;Stück;1.090,00;180\nTor;Stück;1.400;180\n",
+      "rules": {
+        "columns": {
+          "item": "Werkstatt",
+          "unit": "Einheit",
+          "price": "Preis (€)",
+          "minimum": "Mindestbetrag (€)"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 20,
+            "unit": "m²",
+            "price": "25.5"
+          }
+        ]
+      },
+      "total": "1250.00",
+      "currency": "€"
+    },
+    {
+      "why": "and so is a price of 1.400",
+      "list": "Werkstatt;Einheit;Preis (€);Mindestbetrag (€)\nStahlbau;m²;25,50;1.250\nFahrzeugteile;Stück;1.090,00;180\nTor;Stück;1.400;180\n",
+      "rules": {
+        "columns": {
+          "item": "Werkstatt",
+          "unit": "Einheit",
+          "price": "Preis (€)",
+          "minimum": "Mindestbetrag (€)"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 1,
+            "unit": "Stück",
+            "price": "1400"
+          }
+        ]
+      },
+      "total": "1400.00",
+      "currency": "€"
+    },
+    {
+      "why": "3 hours under a plain Minimum heading is how many",
+      "list": "Window Cleaning\nPrices include GST\nService,Unit,Price,Minimum\nWindows,hour,$48.00,3 hours\nGutter clean,each,$140.00,\n",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 3,
+            "unit": "hour",
+            "price": "48"
+          },
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "each",
+            "price": "140"
+          }
+        ]
+      },
+      "total": "284.00",
+      "currency": "$"
+    },
+    {
+      "why": "5% of labour in a price cell",
+      "list": "Cycles\nPrices plus GST and PST\nItem,Unit,Price\nLabour,hour,$80.00\nBrake pads,each,$34.99\nShop supplies,,5% of labour\n",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          },
+          {
+            "name": "PST",
+            "rate": 7
+          }
+        ],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 1.5,
+            "unit": "hour",
+            "price": "80"
+          },
+          {
+            "row": 5,
+            "qty": 2,
+            "unit": "each",
+            "price": "34.99"
+          },
+          {
+            "row": 6,
+            "price": "5%",
+            "of": [
+              1
+            ]
+          }
+        ]
+      },
+      "total": "219.50",
+      "currency": "$",
+      "checks": [
+        "5% of labour"
+      ]
+    },
+    {
+      "why": "one row sold each, under a heading per m3",
+      "list": "Sand & Gravel\nPrices include GST\nProduct,Per m3,Per tonne\nGarden mix,$85,\nCrushed rock,$78,$55\nDelivery,$95 each,\n",
+      "rules": {
+        "columns": {
+          "item": "Product",
+          "price": {
+            "Per m3": "m3",
+            "Per tonne": "tonne"
+          }
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 3,
+            "unit": "m3",
+            "price": "85"
+          },
+          {
+            "row": 5,
+            "qty": 4,
+            "unit": "tonne",
+            "price": "55"
+          },
+          {
+            "row": 6,
+            "qty": 1,
+            "unit": "each",
+            "price": "95"
+          }
+        ]
+      },
+      "total": "570.00",
+      "currency": "$"
+    },
+    {
+      "why": "30 shirts at the price for 1-24",
+      "list": "Screen Printing\nQuantity,Unit,Price\n1-24 shirts,each,$18.00\n25-49 shirts,each,$15.00\n50+ shirts,each,$12.00\n",
+      "rules": {
+        "columns": {
+          "item": "Quantity",
+          "unit": "Unit",
+          "price": "Price"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 30,
+            "unit": "each",
+            "price": "18"
+          }
+        ]
+      },
+      "total": "540.00",
+      "currency": "$",
+      "checks": [
+        "row 4 is 25-49 shirts"
+      ]
+    },
+    {
+      "why": "30 shirts at their own price",
+      "list": "Screen Printing\nQuantity,Unit,Price\n1-24 shirts,each,$18.00\n25-49 shirts,each,$15.00\n50+ shirts,each,$12.00\n",
+      "rules": {
+        "columns": {
+          "item": "Quantity",
+          "unit": "Unit",
+          "price": "Price"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 30,
+            "unit": "each",
+            "price": "15"
+          }
+        ]
+      },
+      "total": "450.00",
+      "currency": "$"
+    },
+    {
+      "why": "a French list before tax, with the tax named TVA",
+      "list": "Serrurerie - Lyon\nPrestation,Unité,Prix HT\nOuverture de porte,forfait,\"89,00 €\"\nMain d'oeuvre,heure,\"65,00 €\"\n",
+      "rules": {
+        "columns": {
+          "item": "Prestation",
+          "unit": "Unité",
+          "price": "Prix HT",
+          "tax": "excl. VAT"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "TVA",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "forfait",
+            "price": "89,00"
+          },
+          {
+            "row": 4,
+            "qty": 0.5,
+            "unit": "heure",
+            "price": "65,00"
+          }
+        ]
+      },
+      "total": "145.80",
+      "currency": "€"
+    }
+  ],
+  "refusals": [
+    {
+      "why": "fewer than the minimum, in the same unit",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 6,
+            "unit": "patch",
+            "price": "4.50"
+          }
+        ]
+      },
+      "says": [
+        "needs at least 12"
+      ]
+    },
+    {
+      "why": "one hour against a minimum of 2 hrs",
+      "list": "Task,Unit,Rate,Min session\nMixing,hour,$85,90 minutes\nTuning,hour,$60,2 hrs\n",
+      "rules": {
+        "columns": {
+          "item": "Task",
+          "unit": "Unit",
+          "price": "Rate",
+          "min_qty": "Min session"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "hour",
+            "price": "60"
+          }
+        ]
+      },
+      "says": [
+        "needs at least 2"
+      ]
+    },
+    {
+      "why": "a minimum of 1.250 when nothing shows which way the list writes thousands",
+      "list": "Werkstatt;Einheit;Preis (€);Mindestbetrag (€)\nStahlbau;m²;25;1.250\n",
+      "rules": {
+        "columns": {
+          "item": "Werkstatt",
+          "unit": "Einheit",
+          "price": "Preis (€)",
+          "minimum": "Mindestbetrag (€)"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 20,
+            "unit": "m²",
+            "price": "25"
+          }
+        ]
+      },
+      "says": [
+        "1.250",
+        "without the dot"
+      ]
+    },
+    {
+      "why": "a price of 1.400 copied as 1.4 from a list that writes 25,50",
+      "list": "Werkstatt;Einheit;Preis (€);Mindestbetrag (€)\nStahlbau;m²;25,50;1.250\nFahrzeugteile;Stück;1.090,00;180\nTor;Stück;1.400;180\n",
+      "rules": {
+        "columns": {
+          "item": "Werkstatt",
+          "unit": "Einheit",
+          "price": "Preis (€)",
+          "minimum": "Mindestbetrag (€)"
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 1,
+            "unit": "Stück",
+            "price": "1.400"
+          }
+        ]
+      },
+      "says": [
+        "the request says 1.400"
+      ]
+    },
+    {
+      "why": "2 hours against that minimum",
+      "list": "Window Cleaning\nPrices include GST\nService,Unit,Price,Minimum\nWindows,hour,$48.00,3 hours\nGutter clean,each,$140.00,\n",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 2,
+            "unit": "hour",
+            "price": "48"
+          }
+        ]
+      },
+      "says": [
+        "needs at least 3"
+      ]
+    },
+    {
+      "why": "a price per tonne asked for per bag",
+      "list": "Sand & Gravel\nPrices include GST\nProduct,Per m3,Per tonne\nGarden mix,$85,\nCrushed rock,$78,$55\nDelivery,$95 each,\n",
+      "rules": {
+        "columns": {
+          "item": "Product",
+          "price": {
+            "Per m3": "m3",
+            "Per tonne": "tonne"
+          }
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 4,
+            "unit": "bag",
+            "price": "55"
+          }
+        ]
+      },
+      "says": [
+        "Per tonne (tonne)"
+      ]
+    },
+    {
+      "why": "30 people against a minimum of 40",
+      "list": "Taco Truck\nItem,Unit,Price,Minimum\nTaco bar,person,$22.00,40 people\nChurros,each,$4.00,25 pcs\n",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 30,
+            "unit": "person",
+            "price": "22"
+          }
+        ]
+      },
+      "says": [
+        "needs at least 40"
+      ]
+    },
+    {
+      "why": "10 each against a minimum of 25 pcs",
+      "list": "Taco Truck\nItem,Unit,Price,Minimum\nTaco bar,person,$22.00,40 people\nChurros,each,$4.00,25 pcs\n",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 10,
+            "unit": "each",
+            "price": "4"
+          }
+        ]
+      },
+      "says": [
+        "needs at least 25"
+      ]
+    },
+    {
+      "why": "one widget at the only price, which is for 10 or more",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "price": {
+            "Qty 10+": "each"
+          }
+        }
+      },
+      "list": "Item,Qty 10+\nWidget,$8\n",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "8"
+          }
+        ]
+      },
+      "says": [
+        "isn't for 1"
+      ]
+    }
+  ]
+}

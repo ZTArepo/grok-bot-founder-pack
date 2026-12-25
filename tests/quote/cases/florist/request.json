@@ -1,0 +1,46 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "GST",
+      "rate": 5
+    },
+    {
+      "name": "PST",
+      "rate": 7
+    }
+  ],
+  "lines": [
+    {
+      "row": 5,
+      "qty": 1,
+      "unit": "each",
+      "price": "225"
+    },
+    {
+      "row": 6,
+      "qty": 3,
+      "unit": "each",
+      "price": "110"
+    },
+    {
+      "row": 7,
+      "qty": 5,
+      "unit": "each",
+      "price": "24"
+    },
+    {
+      "row": 9,
+      "qty": 10,
+      "unit": "each",
+      "price": "95"
+    },
+    {
+      "row": 12,
+      "qty": 1,
+      "unit": "each",
+      "price": "85"
+    }
+  ],
+  "column": "Classic"
+}

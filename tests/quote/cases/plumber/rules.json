@@ -1,0 +1,27 @@
+{
+  "columns": [
+    {
+      "item": "Labour",
+      "price": {
+        "Mon-Fri 8am-6pm": "each",
+        "Evenings & Saturdays": "each",
+        "Sundays & Bank Holidays": "each"
+      },
+      "tax": "all prices exclude VAT"
+    },
+    {
+      "item": "Fixed price jobs",
+      "price": {
+        "Price": "each"
+      },
+      "from": "From",
+      "until": "Until",
+      "notes": "Notes",
+      "tax": "all prices exclude VAT",
+      "ignore": [
+        "Was"
+      ]
+    }
+  ],
+  "dates": "day first"
+}

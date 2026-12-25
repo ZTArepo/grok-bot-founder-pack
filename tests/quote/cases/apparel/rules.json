@@ -1,0 +1,16 @@
+{
+  "columns": {
+    "item": [
+      "sku",
+      "style"
+    ],
+    "price": {
+      "shop USD each": "each",
+      "web USD each": "each"
+    },
+    "min_qty": "min units",
+    "from": "from",
+    "until": "through",
+    "notes": "note"
+  }
+}

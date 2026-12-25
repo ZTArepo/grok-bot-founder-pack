@@ -1,0 +1,24 @@
+{
+  "columns": [
+    {
+      "item": [
+        "Product",
+        "Sides"
+      ],
+      "price": {
+        "100": "pack of 100",
+        "250": "pack of 250",
+        "500": "pack of 500",
+        "1000": "pack of 1000"
+      }
+    },
+    {
+      "item": [
+        "Product",
+        "Size"
+      ],
+      "price": "Price",
+      "unit": "Unit"
+    }
+  ]
+}

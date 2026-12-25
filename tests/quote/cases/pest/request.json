@@ -1,0 +1,31 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "Sales tax",
+      "rate": 8.25
+    }
+  ],
+  "lines": [
+    {
+      "row": 5,
+      "qty": 1,
+      "unit": "visit",
+      "column": "Initial service",
+      "price": "189"
+    },
+    {
+      "row": 5,
+      "qty": 3,
+      "unit": "visit",
+      "column": "Recurring",
+      "price": "119"
+    },
+    {
+      "row": 12,
+      "qty": 140,
+      "unit": "linear ft",
+      "price": "8.50"
+    }
+  ]
+}

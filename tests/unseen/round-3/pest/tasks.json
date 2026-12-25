@@ -1,0 +1,58 @@
+[
+ {
+  "id": "brief",
+  "ask": "whats on my plate today? anything I need to deal with first thing"
+ },
+ {
+  "id": "numbers",
+  "ask": "how'd we do last week"
+ },
+ {
+  "id": "books",
+  "ask": "Ana at Ledgerline wants the books by the 22nd. can you clean things up so shes not chasing me with questions"
+ },
+ {
+  "id": "quote",
+  "ask": "theres a guy asking for a termite price in the inbox, can you work up a number"
+ },
+ {
+  "id": "inbox",
+  "ask": "my inbox is a mess. clear it out and draft replies for whatever needs one, dont send anything"
+ },
+ {
+  "id": "followup",
+  "ask": "who's still waiting to hear back from us? dont want anybody falling thru the cracks"
+ },
+ {
+  "id": "money",
+  "ask": "are we ok for payroll this week? and who still owes us"
+ },
+ {
+  "id": "bill",
+  "ask": "get invoices ready for the work thats done. I'll look before anything goes out"
+ },
+ {
+  "id": "slipping",
+  "ask": "whats late or about to be?"
+ },
+ {
+  "id": "decide",
+  "ask": "Dale needs a new spray rig. which quote do we go with"
+ },
+ {
+  "id": "meeting",
+  "ask": "turn my notes from fridays sonoran table meeting into a to do list and update whatever needs updating"
+ },
+ {
+  "id": "posts",
+  "ask": "need 3 posts for next week, ready to go"
+ },
+ {
+  "id": "hire",
+  "ask": "who should I interview for the night tech job"
+ },
+ {
+  "id": "prospects",
+  "ask": "find me more customers like our best ones"
+ }
+]

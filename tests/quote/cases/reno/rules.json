@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "item",
+    "unit": "unit",
+    "price": "price",
+    "from": "valid_from",
+    "until": "valid_until",
+    "notes": "notes"
+  }
+}

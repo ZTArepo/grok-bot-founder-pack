@@ -1,0 +1,31 @@
+{
+  "today": "2026-11-03",
+  "total": "409.10",
+  "math": "4*68 + 2*40.80 + 10*2.35 + 32",
+  "columns": [
+    "Case",
+    "Case",
+    "Each",
+    "Each"
+  ],
+  "refusals": [
+    {
+      "why": "no case price for morning buns",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 15,
+            "qty": 1,
+            "unit": "case",
+            "price": "2.35"
+          }
+        ]
+      },
+      "says": [
+        "Case"
+      ]
+    }
+  ]
+}

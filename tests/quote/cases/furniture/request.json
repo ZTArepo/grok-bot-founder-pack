@@ -1,0 +1,30 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "HST",
+      "rate": 13
+    }
+  ],
+  "lines": [
+    {
+      "row": "Dining!4",
+      "qty": 2,
+      "unit": "each",
+      "price": "689"
+    },
+    {
+      "row": "Dining!6",
+      "qty": 8,
+      "unit": "each",
+      "price": "118"
+    },
+    {
+      "row": "Living!6",
+      "qty": 2,
+      "unit": "each",
+      "price": "245"
+    }
+  ],
+  "column": "Landed CAD"
+}

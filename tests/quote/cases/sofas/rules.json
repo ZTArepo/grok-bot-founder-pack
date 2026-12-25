@@ -1,0 +1,14 @@
+{
+  "columns": {
+    "item": "Item",
+    "unit": "Unit",
+    "price": [
+      "Price",
+      "Delivery"
+    ],
+    "ignore": [
+      "Code",
+      "Stock"
+    ]
+  }
+}

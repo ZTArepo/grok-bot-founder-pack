@@ -1,0 +1,31 @@
+{
+  "today": "2026-09-15",
+  "total": "2475.00",
+  "math": "940 + 1195 + 150 + 2*95",
+  "columns": [
+    "3 days/week",
+    "5 days/week",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "three day-count columns and no choice",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 1,
+            "unit": "month",
+            "price": "1425"
+          }
+        ]
+      },
+      "says": [
+        "3 days/week"
+      ]
+    }
+  ]
+}

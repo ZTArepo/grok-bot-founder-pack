@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "Item",
+    "unit": "Unit",
+    "price": "Price",
+    "ignore": [
+      "Duration (min)"
+    ]
+  }
+}

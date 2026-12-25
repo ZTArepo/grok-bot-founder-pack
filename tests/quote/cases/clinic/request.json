@@ -1,0 +1,24 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 3,
+      "qty": 1,
+      "unit": "visit",
+      "price": "184"
+    },
+    {
+      "row": 4,
+      "qty": 1,
+      "unit": "screen",
+      "price": "42"
+    },
+    {
+      "row": 5,
+      "qty": 4,
+      "unit": "visit",
+      "price": "120"
+    }
+  ]
+}

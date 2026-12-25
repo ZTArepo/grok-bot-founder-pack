@@ -4,6 +4,7 @@
   render.py check               say whether Chromium is found, and what to install if not
   render.py CONTENT.json        make every post in it, into a new folder next to it, plus a contact sheet
   render.py sheet FOLDER        make one contact sheet of every PNG in FOLDER
+  render.py pdf PAGE.html NEW.pdf  print a page, as quote.py does
   render.py                     render the examples in tools/posts/examples (a quick test on a fresh clone)
 
 CONTENT.json:  {"brand": "brand.json", "posts": [{"kind": "offer", "format": "square", "headline": "...", ...}, ...]}
@@ -15,6 +16,7 @@ Text never sits on a photo. It never replaces a file: each run writes a new fold
 """
 import base64, colorsys, glob, html, json, os, re, shutil, subprocess, sys, tempfile
 from contextlib import ExitStack
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SIZES = {"square": (1080, 1080), "portrait": (1080, 1350), "story": (1080, 1920), "landscape": (1200, 628), "carousel": (1080, 1350)}
@@ -60,7 +62,7 @@ def fail(msg):
 
 def find_chrome():
     if os.environ.get("CHROME"):  # asked for one browser: use it or say so, never quietly use another
-        return os.environ["CHROME"] if os.access(os.environ["CHROME"], os.X_OK) else fail(f"CHROME is set to {os.environ['CHROME']}, which is not a program that can run. Fix the path or unset CHROME.")
+        return shutil.which(os.environ["CHROME"]) or fail(f"CHROME is set to {os.environ['CHROME']}, which is not a program that can run. Fix the path or unset CHROME.")
     found = [shutil.which(c) or "" for c in CHROMES]
     found += sorted(glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium*/chrome-linux*/chrome")))
     return next((c for c in found if c and os.access(c, os.X_OK)), None)
@@ -138,6 +140,11 @@ class Chrome:
 
     def shot(self, path, w, h):
         data = self.send("Page.captureScreenshot", s=True, format="png", clip={"x": 0, "y": 0, "width": w, "height": h, "scale": 1})["data"]
+        with open(path, "xb") as f:
+            f.write(base64.b64decode(data))
+
+    def pdf(self, path):
+        data = self.send("Page.printToPDF", s=True, printBackground=True, preferCSSPageSize=True)["data"]
         with open(path, "xb") as f:
             f.write(base64.b64decode(data))
 
@@ -533,6 +540,13 @@ if __name__ == "__main__":
         check()
     elif a[0] == "sheet" and len(a) == 2:
         sheet(a[1])
+    elif a[0] == "pdf" and len(a) == 3:
+        c = Chrome()
+        try:
+            c.load(quote(os.path.abspath(a[1])), 816, 1056)
+            c.pdf(a[2])
+        finally:
+            c.close()
     elif len(a) == 1 and a[0].endswith(".json"):
         render(a[0])
     else:

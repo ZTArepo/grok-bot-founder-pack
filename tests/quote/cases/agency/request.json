@@ -1,0 +1,26 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 3,
+      "qty": 1,
+      "unit": "project",
+      "price": "7200"
+    },
+    {
+      "row": 5,
+      "qty": 3,
+      "unit": "per piece",
+      "price": "650"
+    },
+    {
+      "row": 18,
+      "of": [
+        1,
+        2
+      ],
+      "price": "25%"
+    }
+  ]
+}

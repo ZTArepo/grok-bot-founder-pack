@@ -1,0 +1,20 @@
+{
+  "name": "Tallowwood Electrical",
+  "colours": ["#1F4D3A", "#F2B134"],
+  "phone": "07 5550 0100",
+  "website": "tallowwood.example",
+  "handle": "@tallowwoodelectrical",
+  "language": "en-AU",
+  "tagline": "Licensed electricians for Brisbane's north side.",
+  "licence_line": "Electrical contractor licence no. 85550. Put it on every ad and post.",
+  "never_say": [
+    "24/7 or 'any time, day or night'",
+    "cheapest, or any price comparison with other sparkies",
+    "best in Brisbane",
+    "anything about solar or batteries as if we install them",
+    "guaranteed same-day",
+    "no job too big or too small",
+    "a customer's name, face, street or house number without their written OK",
+    "a repair price before we've seen the job"
+  ]
+}

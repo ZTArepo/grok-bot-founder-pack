@@ -1,0 +1,34 @@
+section,code,item,size,retail_each,retail_half_doz,retail_doz,wholesale_each,was_to_Aug31_2026,tax,notes
+RETAIL & WHOLESALE,CR01,Butter croissant,,3.75,21.00,40.00,1.85,1.60,none if 6+,
+RETAIL & WHOLESALE,CR02,Almond croissant,,4.75,27.00,52.00,2.60,2.30,none if 6+,contains nuts
+RETAIL & WHOLESALE,PC01,Pain au chocolat,,4.25,24.00,46.00,2.20,1.95,none if 6+,
+RETAIL & WHOLESALE,BR01,Country sourdough,800 g,9.50,,,5.40,4.90,none,
+RETAIL & WHOLESALE,BR02,Caraway rye loaf,700 g,8.75,,,4.90,4.50,none,
+RETAIL & WHOLESALE,BR03,Baguette,,4.25,,,2.10,1.90,none,
+RETAIL & WHOLESALE,BR04,Pullman sandwich loaf,900 g,8.00,,,4.60,4.20,none,
+RETAIL & WHOLESALE,BR05,Ciabatta rolls,dozen,,,11.00,6.60 /doz,6.00 /doz,none,
+RETAIL & WHOLESALE,MF01,Muffin,,3.50,19.50,37.00,1.70,1.55,none if 6+,
+RETAIL & WHOLESALE,CB01,Cinnamon bun,,4.50,25.00,48.00,2.25,2.05,none if 6+,
+,,,,,,,,,,
+WHOLESALE RULES,,Minimum drop $60. Billed 1st and 16th. Net 15. 48 h notice for changes.,,,,,,,,
+,,,,,,,,,,
+CATERING & HOLIDAY (from Sept 1 2026),PLAT,Assorted pastry platter,per dozen,,,40.00,,36.00,none,
+CATERING & HOLIDAY (from Sept 1 2026),HCP,Holiday cookie & square platter,per dozen,,,36.00,,32.00,none,Nov 15 to Jan 6 only
+CATERING & HOLIDAY (from Sept 1 2026),MINI,Mini tarts (butter / lemon / pecan),per dozen,,,30.00,,27.00,none,pecan has nuts
+CATERING & HOLIDAY (from Sept 1 2026),SAND,Sandwich platter,serves 10,85.00,,,,80.00,GST+PST,
+CATERING & HOLIDAY (from Sept 1 2026),COF,Coffee carafe,96 oz (12 cups),32.00,,,,30.00,GST+PST,
+CATERING & HOLIDAY (from Sept 1 2026),CAKE8,Celebration cake,8 in,48.00,,,,44.00,none,
+CATERING & HOLIDAY (from Sept 1 2026),CAKE10,Celebration cake,10 in,68.00,,,,62.00,none,
+CATERING & HOLIDAY (from Sept 1 2026),TOUR,Tourtiere,9 in,26.00,,,,23.00,none,
+CATERING & HOLIDAY (from Sept 1 2026),KOL,Kolach (braided Christmas bread),,22.00,,,,19.00,none,
+CATERING & HOLIDAY (from Sept 1 2026),BUCHE,Buche de Noel,serves 8-10,58.00,,,,52.00,none,cap set by Remi each year
+CATERING & HOLIDAY (from Sept 1 2026),STOL,Stollen,600 g,24.00,,,,22.00,none,contains marzipan
+CATERING & HOLIDAY (from Sept 1 2026),GIFT,Holiday gift box (kolach + cookies + jam + mug),box,65.00,,,,60.00,GST+PST,
+,,,,,,,,,,
+DELIVERY,DEL,Delivery inside the Perimeter,per drop,40.00,,,,40.00,none,free on orders over $500 before tax
+,,,,,,,,,,
+DISCOUNTS,,Corporate volume: 5% off baked goods on 25+ dozen in one order,,,,,,,,not on coffee or delivery
+DISCOUNTS,,Early-booking holiday trays 10% off,,,,,,,,valid on orders booked Oct 1 - Nov 30 2026 only
+DISCOUNTS,,Staff 30% off retail,,,,,,,,
+,,,,,,,,,,
+HOLIDAY CUTOFFS,,Retail pre-orders close Fri Dec 18. Corporate orders for Dec 21-24 must be confirmed by Tue Dec 15.,,,,,,,,

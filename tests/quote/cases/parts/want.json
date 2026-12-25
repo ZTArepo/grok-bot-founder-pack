@@ -1,0 +1,75 @@
+{
+  "today": "2026-12-01",
+  "total": "315.00",
+  "math": "3*35 + 210",
+  "refusals": [
+    {
+      "why": "a second price column nobody named",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ],
+        "column": "Retail"
+      },
+      "says": [
+        "Retail"
+      ]
+    },
+    {
+      "why": "a column the list doesn't have",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "35.00"
+          }
+        ],
+        "column": "Trade"
+      },
+      "says": [
+        "Trade",
+        "Retail"
+      ]
+    },
+    {
+      "why": "a second table nobody named, where 14 is the stock",
+      "rules": {
+        "columns": {
+          "item": "Item",
+          "unit": "Unit",
+          "price": "Retail",
+          "ignore": [
+            "Cost"
+          ]
+        }
+      },
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 1,
+            "unit": "14",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "no price under Retail"
+      ]
+    }
+  ]
+}

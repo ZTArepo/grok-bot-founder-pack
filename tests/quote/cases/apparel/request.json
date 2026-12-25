@@ -1,0 +1,19 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 7,
+      "qty": 80,
+      "unit": "each",
+      "price": "43"
+    },
+    {
+      "row": 3,
+      "qty": 24,
+      "unit": "each",
+      "price": "17"
+    }
+  ],
+  "column": "shop USD each"
+}

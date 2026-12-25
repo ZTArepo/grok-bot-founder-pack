@@ -1,0 +1,31 @@
+{
+  "today": "2026-11-28",
+  "total": "335.00",
+  "math": "95 + 210 + 30",
+  "columns": [
+    "Senior Stylist",
+    "Senior Stylist",
+    "Senior Stylist"
+  ],
+  "refusals": [
+    {
+      "why": "a 240+ price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 9,
+            "qty": 1,
+            "unit": "service",
+            "price": "240"
+          }
+        ],
+        "column": "Senior Stylist"
+      },
+      "says": [
+        "240+"
+      ]
+    }
+  ]
+}

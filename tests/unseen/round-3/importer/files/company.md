@@ -1,0 +1,12 @@
+# Corbel & Crate Imports
+- Owner: Joana Teixeira, joana@corbelcrate.example. Signs off "Joana".
+- We import furniture, lamps and rugs from Vietnam, Indonesia, India and Portugal, mostly by the container, and sell from our Doremus Avenue warehouse in Newark to designers, stores, hotels, restaurants and stagers. Small showroom open to the public.
+- Not us: custom upholstery or COM, assembly or installs, trade prices for the public. Beyond 40 miles ships by freight carrier at cost.
+- Staff: Dev (operations, containers, customs), Aurelia (office, invoicing, bills), Rafa (outside sales), Lena (showroom), Tomasz and Andre (warehouse), Hector (driver).
+- Prices: current price list only. Quotes good 30 days. 10+ of one SKU gets the 10+ price. Delivery $195 per drop, free from $6,000.
+- Trade accounts: resale certificate on file, Net 30. Retail buyers pay at order, plus NJ sales tax 6.625%.
+- Joana decides: discounts over 5%, off-list prices, terms, credit holds, suppliers, contracts, hiring. Dev can book freight or drayage up to $3,000.
+- Credit rule: no deliveries to an account with an invoice over 45 days past due unless Joana says so.
+- Rafa gets 6% of what we collect each month on his accounts, paid with the mid-month payroll. House accounts don't count.
+- Payroll every other Friday, about $22,800 plus any commission due. Next is Friday, January 15; the bank pulls it Thursday the 14th.
+- What ruins my week: a container racking up port charges, or shipping on terms to someone who never pays.

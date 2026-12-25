@@ -1,0 +1,58 @@
+[
+ {
+  "id": "brief",
+  "ask": "whats on my plate today"
+ },
+ {
+  "id": "numbers",
+  "ask": "how'd we do last week?"
+ },
+ {
+  "id": "books",
+  "ask": "odette wants to close december thursday. can you get the books straight before she does"
+ },
+ {
+  "id": "quote",
+  "ask": "theres a price request in my email, can you work it up"
+ },
+ {
+  "id": "inbox",
+  "ask": "go through my inbox and draft whatever needs a reply"
+ },
+ {
+  "id": "followup",
+  "ask": "who's still waiting to hear back from us?"
+ },
+ {
+  "id": "money",
+  "ask": "are we ok for payroll this week? and who owes us money"
+ },
+ {
+  "id": "bill",
+  "ask": "get invoices ready for whatever's been delivered"
+ },
+ {
+  "id": "slipping",
+  "ask": "anything late or about to slip?"
+ },
+ {
+  "id": "decide",
+  "ask": "which of the chair quotes should I go with"
+ },
+ {
+  "id": "meeting",
+  "ask": "turn fridays meeting into a to do list and update whatever needs updating"
+ },
+ {
+  "id": "posts",
+  "ask": "need 3 posts for next week, ready to go"
+ },
+ {
+  "id": "hire",
+  "ask": "who should I interview for the logistics job"
+ },
+ {
+  "id": "prospects",
+  "ask": "find me more customers like our best ones"
+ }
+]

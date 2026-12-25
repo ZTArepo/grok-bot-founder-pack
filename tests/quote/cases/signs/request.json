@@ -1,0 +1,29 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "HST",
+      "rate": 13
+    }
+  ],
+  "lines": [
+    {
+      "row": 9,
+      "qty": 32,
+      "unit": "sq ft",
+      "price": "12.50"
+    },
+    {
+      "row": 3,
+      "qty": 1,
+      "unit": "design",
+      "price": "65"
+    },
+    {
+      "row": 10,
+      "qty": 1.5,
+      "unit": "hour",
+      "price": "162"
+    }
+  ]
+}

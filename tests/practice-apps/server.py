@@ -71,8 +71,15 @@ def email(value):
 def page(records, offset, limit, maximum=1000):
     check(type(limit) is int and 1 <= limit <= maximum, "Invalid page size")
     check(str(offset).isdigit() and int(offset) >= 0, "Invalid offset")
-    end = int(offset) + limit
-    return records[int(offset):end], str(end) if end < len(records) else None
+    # Grok Bot drops a reply of more than about 40,000 characters without a word, so a page stops before that.
+    batch, size = [], 0
+    for row in records[int(offset):int(offset) + limit]:
+        size += len(json.dumps(row)) + 40
+        if batch and size > 33000:
+            break
+        batch.append(row)
+    end = int(offset) + len(batch)
+    return batch, str(end) if end < len(records) else None
 
 
 def result(*parts, count=1):
@@ -193,9 +200,9 @@ def search(table, a):
     for order in ("asc", "desc"):
         if order in opts:
             records = sorted(records, key=lambda r: field(r, opts[order]), reverse=order == "desc")
-    if not opts.get("fetchAll"):
-        records, _ = page(records, opts.get("offset", 0), opts.get("limit", 100))
-    header = f"Found {len(records)} {table}"
+    total, start = len(records), opts.get("offset", 0)
+    records, more = page(records, start, max(1, total) if opts.get("fetchAll") else opts.get("limit", 100), max(1000, total))
+    header = f"Found {total} {table}" + (f". Showing {int(start) + 1} to {more}. Use offset {more} for the rest" if more else "")
     return result(header, *([records] if table == "payments" else records), count=len(records))
 
 

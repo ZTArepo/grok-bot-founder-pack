@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "item": "Item",
+    "unit": "Unit",
+    "price": "Price",
+    "min_qty": "MOQ",
+    "vat": "VAT"
+  }
+}

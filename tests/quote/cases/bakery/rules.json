@@ -1,0 +1,9 @@
+{
+  "columns": {
+    "item": "Item",
+    "price": {
+      "Each": "each",
+      "Case": "case"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "today": "2026-06-10",
+  "total": "2394.00",
+  "math": "60*21.50 + 3*145 + 60*4.50 = 1995; VAT 399",
+  "columns": [
+    "50-99 guests",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "prices are + VAT but no VAT asked",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 60,
+            "unit": "guest",
+            "column": "50-99 guests",
+            "price": "21.50"
+          }
+        ]
+      },
+      "says": [
+        "VAT"
+      ]
+    },
+    {
+      "why": "under the 30 guest minimum",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 20,
+            "unit": "guest",
+            "column": "20-49 guests",
+            "price": "24.00"
+          }
+        ]
+      },
+      "says": [
+        "30",
+        "Min guests"
+      ]
+    }
+  ]
+}

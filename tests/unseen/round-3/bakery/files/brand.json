@@ -1,0 +1,22 @@
+{
+  "name": "Crocus & Crumb Bakery",
+  "colours": [
+    "#5B3F8C",
+    "#F2B33D"
+  ],
+  "phone": "204-555-0142",
+  "website": "crocuscrumb.example",
+  "handle": "@crocusandcrumb",
+  "language": "en (a little French or Ukrainian is fine: bonjour, merci, Khrystos Rodyvsia)",
+  "tagline": "Baked in St. Boniface since 2014.",
+  "voice": "warm, short sentences, a bit of humour, always name the baker when they say yes",
+  "never_say": [
+    "gluten-free",
+    "artisanal",
+    "best in Winnipeg",
+    "cheap",
+    "nut-free (we can't promise it)",
+    "homemade (we're a commercial kitchen; say 'made here' or 'baked here')"
+  ],
+  "photo_rules": "Hands-only for kids. Ask staff before posting a face."
+}
