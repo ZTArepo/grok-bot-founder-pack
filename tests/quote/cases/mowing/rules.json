@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "item": "Item",
+    "unit": "Unit",
+    "price": "Price",
+    "notes": "Notes"
+  }
+}

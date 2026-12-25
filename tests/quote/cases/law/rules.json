@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "work",
+    "unit": "basis",
+    "price": "CAD",
+    "from": "from",
+    "until": "through inclusive",
+    "notes": "rule"
+  }
+}

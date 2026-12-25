@@ -1,0 +1,73 @@
+{
+  "today": "2026-12-01",
+  "total": "300.00",
+  "math": "50*4 + 20% = 240, and 2*30 with no VAT",
+  "refusals": [
+    {
+      "why": "VAT on a zero-rated item",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "each",
+            "price": "30.00"
+          }
+        ]
+      },
+      "says": [
+        "VAT",
+        "disagrees"
+      ]
+    },
+    {
+      "why": "fewer than the minimum order",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "4.00"
+          }
+        ]
+      },
+      "says": [
+        "at least 50"
+      ]
+    },
+    {
+      "why": "a minimum order column nobody named",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 2,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "MOQ"
+      ]
+    }
+  ]
+}

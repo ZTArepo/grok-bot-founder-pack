@@ -1,0 +1,31 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "VAT",
+      "rate": 20
+    }
+  ],
+  "lines": [
+    {
+      "row": 6,
+      "qty": 60,
+      "unit": "guest",
+      "column": "50-99 guests",
+      "price": "21.50"
+    },
+    {
+      "row": 13,
+      "qty": 3,
+      "unit": "staff member",
+      "price": "145.00"
+    },
+    {
+      "row": 14,
+      "qty": 60,
+      "unit": "guest",
+      "price": "4.50"
+    }
+  ],
+  "deposit_percent": 25
+}

@@ -1,0 +1,30 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 6,
+      "qty": 4,
+      "unit": "case",
+      "price": "68.00"
+    },
+    {
+      "row": 13,
+      "qty": 2,
+      "unit": "case",
+      "price": "40.80"
+    },
+    {
+      "row": 15,
+      "qty": 10,
+      "unit": "each",
+      "price": "2.35"
+    },
+    {
+      "row": 20,
+      "qty": 1,
+      "unit": "each",
+      "price": "32.00"
+    }
+  ]
+}

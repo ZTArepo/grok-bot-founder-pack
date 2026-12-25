@@ -1,0 +1,13 @@
+{
+  "columns": {
+    "item": [
+      "Service",
+      "Frequency"
+    ],
+    "unit": "Per",
+    "price": [
+      "Initial service",
+      "Recurring"
+    ]
+  }
+}

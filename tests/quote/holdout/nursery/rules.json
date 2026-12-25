@@ -1,0 +1,15 @@
+{
+  "columns": {
+    "item": [
+      "Plant",
+      "Size"
+    ],
+    "unit": "Unit",
+    "price": [
+      "1-9 units",
+      "10+ units"
+    ],
+    "tax": "All prices + GST"
+  },
+  "currency": "CA$"
+}

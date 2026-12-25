@@ -1,0 +1,55 @@
+{
+  "today": "2026-12-02",
+  "total": "509.00",
+  "math": "345 + 3*25 + 89, VAT already inside",
+  "columns": [
+    "Dog 10-25kg",
+    "Dog 10-25kg",
+    "Dog 10-25kg"
+  ],
+  "refusals": [
+    {
+      "why": "VAT added to VAT-inclusive prices",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 17,
+            "qty": 1,
+            "unit": "each",
+            "price": "345.00"
+          }
+        ],
+        "column": "Dog 10-25kg"
+      },
+      "says": [
+        "VAT"
+      ]
+    },
+    {
+      "why": "N/A cell",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 12,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ],
+        "column": "Cat"
+      },
+      "says": [
+        "N/A"
+      ]
+    }
+  ]
+}

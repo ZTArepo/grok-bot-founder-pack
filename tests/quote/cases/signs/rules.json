@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "description",
+    "unit": "unit",
+    "price": "CAD ex HST",
+    "from": "valid from",
+    "until": "through",
+    "notes": "shop notes"
+  }
+}

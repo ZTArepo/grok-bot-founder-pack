@@ -1,0 +1,14 @@
+{
+  "columns": {
+    "item": "Service",
+    "price": {
+      "Cat": "each",
+      "Dog under 10kg": "each",
+      "Dog 10-25kg": "each",
+      "Dog 25-40kg": "each",
+      "Dog over 40kg": "each"
+    },
+    "tax": "All prices include VAT"
+  },
+  "business": "Hollybrook Veterinary Surgery"
+}

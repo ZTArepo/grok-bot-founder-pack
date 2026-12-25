@@ -1,0 +1,7 @@
+CAD Drafting & Supply,,,,,,
+Item,Category,Tier,Unit,Price,Duration (min),Weight (kg)
+Custom valve,Product,Retail,each,POA,,
+Pipe,Product,Retail,each,$20,,2.50
+Drawing,Service,Trade,hour,$95.00,60,
+Manifold,Product,Retail,each,Price on request,,12.00
+Elbow,Product,Retail,each,3.75 USD,,0.10

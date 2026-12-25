@@ -1,0 +1,20 @@
+code,service,unit,price,valid_from,valid_to,notes
+PLOW-S,Lot plowing - small lot (under 20 spaces),per push,95,2026-11-01,2027-04-30,
+PLOW-M,Lot plowing - medium lot (20-60 spaces),per push,165,2026-11-01,2027-04-30,
+PLOW-L,Lot plowing - large lot (over 60 spaces),per push,285,2026-11-01,2027-04-30,
+SALT-S,Lot salt - small,per application,70,2026-11-01,2027-04-30,
+SALT-M,Lot salt - medium,per application,120,2025-11-01,2026-04-30,
+SALT-M,Lot salt - medium,per application,135,2026-11-01,2027-04-30,salt went up
+SALT-L,Lot salt - large,per application,210,2026-11-01,2027-04-30,
+WALK,Sidewalk shovel + ice melt - first 400 ft,per visit,65,2026-11-01,2027-04-30,
+WALK-X,Sidewalk - each extra 100 ft or part,per visit,15,2026-11-01,2027-04-30,
+SNOW-SEASON,Seasonal snow - flat monthly Nov-Apr,per month,quoted,2026-11-01,2027-04-30,unlimited pushes - do not bill visits
+RETAINER,New snow account mid-season retainer,each,500,2026-11-01,2027-04-30,applied to 1st invoice
+JAN-MONTHLY,Nightly janitorial,per month,quoted,,,per signed agreement
+DEEP-CLEAN,Deep clean,per crew-hour,48,2026-07-01,2027-06-30,
+FLOOR-STRIP,Floor strip & wax / refinish,per sq ft,0.38,2026-07-01,2027-06-30,50% deposit over $1500
+FLOOR-SCRUB,Floor scrub & recoat,per sq ft,0.22,2026-07-01,2027-06-30,
+CARPET-EXT,Carpet extraction,per sq ft,0.24,2025-07-01,2026-10-31,
+CARPET-EXT,Carpet extraction,per sq ft,0.28,2026-11-01,2027-10-31,
+PORTER,Day porter,per hour,26,2026-07-01,2027-06-30,min 3 hrs/day
+ROOF,Roof / canopy snow,,NOT OFFERED,,,insurance excludes - always decline

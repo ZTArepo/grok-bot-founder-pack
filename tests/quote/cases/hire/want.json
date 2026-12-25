@@ -1,0 +1,165 @@
+{
+  "today": "2026-12-01",
+  "total": "160.00",
+  "math": "2*80, GST already inside",
+  "refusals": [
+    {
+      "why": "GST on top, when the title says it's included",
+      "rules": false,
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "day",
+            "price": "80"
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "two prices in one cell",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 4,
+            "qty": 2,
+            "unit": "day or $200/week",
+            "price": "50"
+          }
+        ]
+      },
+      "says": [
+        "$50/day or $200/week"
+      ]
+    },
+    {
+      "why": "a setup fee in the price cell",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 10,
+            "unit": "guest + $20 setup",
+            "price": "50"
+          }
+        ]
+      },
+      "says": [
+        "$20 setup"
+      ]
+    },
+    {
+      "why": "two prices, and the second isn't a unit",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 2,
+            "unit": "120",
+            "price": "100"
+          }
+        ]
+      },
+      "says": [
+        "100 / 120"
+      ]
+    },
+    {
+      "why": "the unit column and the price cell disagree",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 7,
+            "qty": 3,
+            "unit": "hour",
+            "price": "45"
+          }
+        ]
+      },
+      "says": [
+        "$45/hour"
+      ]
+    }
+  ],
+  "also": [
+    {
+      "why": "the currency and a tax together in one title",
+      "rules": {
+        "columns": {
+          "item": "Service",
+          "unit": "Unit",
+          "price": "Rate"
+        }
+      },
+      "list": "Tree Services - 2026 Rates (CAD + 5% GST),,\nService,Unit,Rate\nPruning,hour,$195.00\nMature trees (CAD drawings extra),hour,$20.00\n",
+      "request": {
+        "customer": "Test customer",
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "hour",
+            "price": "195"
+          }
+        ],
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 5
+          }
+        ]
+      },
+      "total": "409.50",
+      "currency": "CA$"
+    },
+    {
+      "why": "one Canadian tax with both its names",
+      "rules": {
+        "columns": {
+          "item": "Service",
+          "unit": "Unit",
+          "price": "Rate"
+        }
+      },
+      "list": "Tree Services - 2026 Rates (CAD + 5% GST),,\nService,Unit,Rate\nPruning,hour,$195.00\nMature trees (CAD drawings extra),hour,$20.00\n",
+      "request": {
+        "customer": "Test customer",
+        "lines": [
+          {
+            "row": 3,
+            "qty": 2,
+            "unit": "hour",
+            "price": "195"
+          }
+        ],
+        "taxes": [
+          {
+            "name": "GST/TPS",
+            "rate": 5
+          }
+        ]
+      },
+      "total": "409.50",
+      "currency": "CA$"
+    }
+  ]
+}

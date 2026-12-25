@@ -1,0 +1,51 @@
+{
+  "today": "2026-12-10",
+  "total": "3177.56",
+  "math": "2*689 + 8*118 + 2*245 = 2812; HST 365.56",
+  "columns": [
+    "Landed CAD",
+    "Landed CAD",
+    "Landed CAD"
+  ],
+  "refusals": [
+    {
+      "why": "landed price TBA",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": "Living!7",
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ],
+        "column": "Landed CAD"
+      },
+      "says": [
+        "TBA"
+      ]
+    },
+    {
+      "why": "under MOQ",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": "Dining!6",
+            "qty": 2,
+            "unit": "each",
+            "price": "118"
+          }
+        ],
+        "column": "Landed CAD"
+      },
+      "says": [
+        "MOQ",
+        "4"
+      ]
+    }
+  ]
+}

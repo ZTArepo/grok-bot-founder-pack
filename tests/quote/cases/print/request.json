@@ -1,0 +1,37 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "Sales tax",
+      "rate": 6.25
+    }
+  ],
+  "lines": [
+    {
+      "row": 6,
+      "qty": 1,
+      "unit": "pack of 500",
+      "price": "50"
+    },
+    {
+      "row": 10,
+      "qty": 1,
+      "unit": "pack of 1000",
+      "price": "279"
+    },
+    {
+      "row": 17,
+      "qty": 2,
+      "unit": "each",
+      "price": "22.00"
+    },
+    {
+      "row": 18,
+      "of": [
+        1,
+        2
+      ],
+      "price": "25%"
+    }
+  ]
+}

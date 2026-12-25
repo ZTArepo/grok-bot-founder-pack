@@ -1,0 +1,36 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "HST",
+      "rate": 13
+    }
+  ],
+  "lines": [
+    {
+      "row": 3,
+      "qty": 1,
+      "unit": "flat",
+      "price": "1925"
+    },
+    {
+      "row": 4,
+      "qty": 1,
+      "unit": "each",
+      "price": "275"
+    },
+    {
+      "row": 6,
+      "qty": 1,
+      "unit": "credit",
+      "price": "-125"
+    },
+    {
+      "row": 5,
+      "qty": 1,
+      "unit": "agency cost",
+      "taxes": [],
+      "price": "300"
+    }
+  ]
+}

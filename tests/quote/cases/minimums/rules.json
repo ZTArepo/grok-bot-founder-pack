@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "item": "Design",
+    "unit": "Unit",
+    "price": "Unit price",
+    "min_qty": "Min order"
+  }
+}

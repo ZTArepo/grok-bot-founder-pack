@@ -1,0 +1,24 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 7,
+      "qty": 13,
+      "unit": "fortnight",
+      "price": "54.90"
+    },
+    {
+      "row": 7,
+      "qty": 1,
+      "unit": "one-off",
+      "price": "0"
+    },
+    {
+      "row": 15,
+      "qty": 2,
+      "unit": "each",
+      "price": "750"
+    }
+  ]
+}

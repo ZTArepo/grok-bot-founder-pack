@@ -1,0 +1,19 @@
+code,item,unit,price_cad,valid_from,valid_until,notes
+LAB-R,Labour - retail,hour,165.00,2026-03-01,,
+LAB-F,Labour - fleet (signed agreement only),hour,145.00,2026-03-01,,see fleet agreement
+DIAG,Diagnostic first hour,each,165.00,2026-03-01,,credited if we do the repair
+OIL-S,Oil service synthetic up to 5L,each,119.00,2026-03-01,,extra litres $14
+OIL-D,Oil service diesel light duty,each,189.00,2026-03-01,,
+INSP,Pre-purchase inspection,each,189.00,2026-03-01,,
+ALIGN,Four-wheel alignment,each,198.00,2027-01-07,,new TrueTrack machine
+ALIGN-OLD,Four-wheel alignment,each,169.00,2026-03-01,2027-01-06,
+MB,Mount and balance (per tire),tire,40.00,2026-03-01,,
+MB-PROMO,Mount and balance winter promo (per tire),tire,30.00,2026-10-01,2026-12-31,fall promo
+CHG,Seasonal changeover on rims (per tire),tire,30.00,2026-03-01,,wheels already mounted
+TPMS,TPMS sensor service kit,wheel,12.00,2026-03-01,,only if sensors replaced
+STOR-26,Tire storage per set season 2026-27,set,89.00,2026-10-01,2027-04-30,incl. wash and bag
+STOR-27,Tire storage per set season 2027-28,set,99.00,2027-05-01,,
+BATT-G,Battery group 24/35 installed,each,219.00,2026-03-01,,
+BH-CORD,Block heater cord,each,49.00,2026-03-01,,parts only
+SHOP,Shop supplies,invoice,0.00,,,"included, we don't charge it"
+DISP,Tire disposal,tire,6.00,2026-03-01,,only when we keep the old tires

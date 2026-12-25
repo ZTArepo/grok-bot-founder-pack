@@ -1,0 +1,11 @@
+{
+  "columns": {
+    "item": "description",
+    "unit": "sold by",
+    "price": "CAD per pack",
+    "gst": "GST %",
+    "pst": "PST %",
+    "from": "from",
+    "until": "through"
+  }
+}

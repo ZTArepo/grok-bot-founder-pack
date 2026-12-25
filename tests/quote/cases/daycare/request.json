@@ -1,0 +1,32 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 6,
+      "qty": 1,
+      "unit": "month",
+      "column": "3 days/week",
+      "price": "940"
+    },
+    {
+      "row": 7,
+      "qty": 1,
+      "unit": "month",
+      "column": "5 days/week",
+      "price": "1195"
+    },
+    {
+      "row": 12,
+      "qty": 1,
+      "unit": "each",
+      "price": "150"
+    },
+    {
+      "row": 15,
+      "qty": 2,
+      "unit": "each",
+      "price": "95"
+    }
+  ]
+}

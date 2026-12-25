@@ -1,0 +1,20 @@
+{
+  "columns": [
+    {
+      "item": "Zone",
+      "price": {
+        "Up to 2kg": "parcel",
+        "2-5kg": "parcel",
+        "5-10kg": "parcel",
+        "10-20kg": "parcel",
+        "Over 20kg": "parcel"
+      },
+      "tax": "Rates exclude VAT"
+    },
+    {
+      "item": "Extra",
+      "price": "Price",
+      "tax": "Rates exclude VAT"
+    }
+  ]
+}

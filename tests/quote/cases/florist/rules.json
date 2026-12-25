@@ -1,0 +1,12 @@
+{
+  "columns": {
+    "item": "Item",
+    "price": {
+      "Petite": "each",
+      "Classic": "each",
+      "Luxe": "each"
+    },
+    "notes": "Notes"
+  },
+  "currency": "CA$"
+}

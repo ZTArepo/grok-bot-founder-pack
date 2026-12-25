@@ -1,0 +1,21 @@
+{
+  "columns": [
+    {
+      "item": [
+        "Program",
+        "Ages"
+      ],
+      "price": {
+        "5 days/week": "month",
+        "3 days/week": "month",
+        "2 days/week": "month"
+      }
+    },
+    {
+      "item": "Item",
+      "price": {
+        "Fee": "each"
+      }
+    }
+  ]
+}

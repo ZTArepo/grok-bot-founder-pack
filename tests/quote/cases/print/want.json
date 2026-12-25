@@ -1,0 +1,32 @@
+{
+  "today": "2026-10-14",
+  "total": "483.70",
+  "math": "50 + 279 + 2*22 + 25% of 329 = 82.25 -> 455.25; tax 6.25% = 28.453125 -> 28.45",
+  "columns": [
+    "500",
+    "1000",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "column and unit disagree",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 1,
+            "unit": "pack of 500",
+            "column": "250",
+            "price": "40"
+          }
+        ]
+      },
+      "says": [
+        "pack of 250"
+      ]
+    }
+  ]
+}

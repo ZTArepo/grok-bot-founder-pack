@@ -1,0 +1,10 @@
+{
+  "columns": {
+    "item": "Service",
+    "price": {
+      "Price (inc GST)": "each"
+    },
+    "notes": "Notes"
+  },
+  "currency": "A$"
+}

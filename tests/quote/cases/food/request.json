@@ -1,0 +1,35 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "GST",
+      "rate": 5
+    },
+    {
+      "name": "PST",
+      "rate": 7
+    }
+  ],
+  "lines": [
+    {
+      "row": 2,
+      "qty": 3,
+      "unit": "case",
+      "taxes": [],
+      "price": "57"
+    },
+    {
+      "row": 4,
+      "qty": 2,
+      "unit": "case",
+      "taxes": [],
+      "price": "74"
+    },
+    {
+      "row": 6,
+      "qty": 20,
+      "unit": "each",
+      "price": "9"
+    }
+  ]
+}

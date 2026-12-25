@@ -1,0 +1,20 @@
+{
+  "columns": [
+    {
+      "item": "Lawn mowing (per visit)",
+      "price": {
+        "Weekly": "visit",
+        "Fortnightly": "visit",
+        "One-off": "visit"
+      },
+      "tax": "All prices exclude GST"
+    },
+    {
+      "item": "Garden care",
+      "price": "Rate",
+      "unit": "Unit",
+      "tax": "All prices exclude GST"
+    }
+  ],
+  "currency": "NZ$"
+}

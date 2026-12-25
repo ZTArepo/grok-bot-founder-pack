@@ -1,0 +1,37 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 5,
+      "qty": 18,
+      "unit": "per device / month",
+      "price": "85"
+    },
+    {
+      "row": 6,
+      "qty": 1,
+      "unit": "per server / month",
+      "price": "250"
+    },
+    {
+      "row": 7,
+      "qty": 18,
+      "unit": "per user / month",
+      "price": "14.40"
+    },
+    {
+      "row": 8,
+      "qty": 2,
+      "unit": "per TB / month",
+      "price": "35"
+    },
+    {
+      "row": 10,
+      "qty": 1,
+      "unit": "per site",
+      "price": "1500"
+    }
+  ],
+  "column": "Professional"
+}

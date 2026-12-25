@@ -1,0 +1,71 @@
+{
+  "today": "2026-12-01",
+  "total": "1524.00",
+  "math": "99 + 2*55 + 3*165 + 2*185 + 6*75, GST already inside",
+  "refusals": [
+    {
+      "why": "GST added to GST-inclusive prices",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 10,
+            "qty": 3,
+            "unit": "each",
+            "price": "165.00"
+          }
+        ]
+      },
+      "says": [
+        "GST"
+      ]
+    },
+    {
+      "why": "the same GST under a longer name",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "GST (10%)",
+            "rate": 10
+          }
+        ],
+        "lines": [
+          {
+            "row": 10,
+            "qty": 3,
+            "unit": "each",
+            "price": "165.00"
+          }
+        ]
+      },
+      "says": [
+        "already includes GST"
+      ]
+    },
+    {
+      "why": "a from price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 16,
+            "qty": 1,
+            "unit": "each",
+            "price": "249"
+          }
+        ]
+      },
+      "says": [
+        "from"
+      ]
+    }
+  ]
+}

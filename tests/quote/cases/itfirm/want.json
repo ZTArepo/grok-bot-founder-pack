@@ -1,0 +1,52 @@
+{
+  "today": "2026-09-01",
+  "total": "3609.20",
+  "math": "18*85 + 250 + 18*14.40 + 2*35 + 1500",
+  "columns": [
+    "Professional",
+    "Professional",
+    "Professional",
+    "Professional",
+    "Professional"
+  ],
+  "refusals": [
+    {
+      "why": "waived is not a price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 10,
+            "qty": 1,
+            "unit": "per site",
+            "price": "1"
+          }
+        ],
+        "column": "Enterprise"
+      },
+      "says": [
+        "Waived"
+      ]
+    },
+    {
+      "why": "24/7 is hours, not a price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 9,
+            "qty": 1,
+            "unit": "7",
+            "price": "24"
+          }
+        ],
+        "column": "Professional"
+      },
+      "says": [
+        "24/7"
+      ]
+    }
+  ]
+}

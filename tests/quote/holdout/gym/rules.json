@@ -1,0 +1,24 @@
+{
+  "columns": [
+    {
+      "item": "Membership",
+      "price": {
+        "Fortnightly": "fortnight",
+        "Annual (paid upfront)": "year",
+        "Joining fee": "one-off"
+      },
+      "tax": "All prices include GST"
+    },
+    {
+      "item": "Pass",
+      "price": {
+        "Price": "each"
+      },
+      "ignore": [
+        "Valid for"
+      ],
+      "tax": "All prices include GST"
+    }
+  ],
+  "currency": "A$"
+}

@@ -1,0 +1,31 @@
+{
+  "today": "2026-10-05",
+  "total": "1879.22",
+  "math": "189 + 3*119 + 140*8.50 = 1736; tax 8.25% = 143.22",
+  "columns": [
+    "Initial service",
+    "Recurring",
+    "Initial service"
+  ],
+  "refusals": [
+    {
+      "why": "two priced columns and no choice",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 5,
+            "qty": 1,
+            "unit": "visit",
+            "price": "189"
+          }
+        ]
+      },
+      "says": [
+        "Initial service",
+        "Recurring"
+      ]
+    }
+  ]
+}

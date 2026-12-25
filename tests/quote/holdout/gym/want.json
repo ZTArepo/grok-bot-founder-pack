@@ -1,0 +1,30 @@
+{
+  "today": "2026-11-12",
+  "total": "2213.70",
+  "math": "13*54.90 + 0 + 2*750",
+  "columns": [
+    "Fortnightly",
+    "Joining fee",
+    null
+  ],
+  "refusals": [
+    {
+      "why": "no monthly price",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 7,
+            "qty": 6,
+            "unit": "month",
+            "price": "54.90"
+          }
+        ]
+      },
+      "says": [
+        "fortnight"
+      ]
+    }
+  ]
+}

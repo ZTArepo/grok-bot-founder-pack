@@ -1,0 +1,56 @@
+{
+  "today": "2026-08-19",
+  "total": "3848.00",
+  "math": "80*43 (L29, dune, min 60) + 24*17 (L21)",
+  "columns": [
+    "shop USD each",
+    "shop USD each"
+  ],
+  "refusals": [
+    {
+      "why": "two price columns and no choice",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 7,
+            "qty": 80,
+            "unit": "each",
+            "price": "43"
+          },
+          {
+            "row": 3,
+            "qty": 24,
+            "unit": "each",
+            "price": "17"
+          }
+        ]
+      },
+      "says": [
+        "shop USD each",
+        "web USD each"
+      ]
+    },
+    {
+      "why": "under the 60 minimum of L29",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 7,
+            "qty": 30,
+            "unit": "each",
+            "price": "43"
+          }
+        ],
+        "column": "shop USD each"
+      },
+      "says": [
+        "60",
+        "min units"
+      ]
+    }
+  ]
+}

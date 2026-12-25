@@ -1,0 +1,30 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 5,
+      "qty": 20,
+      "unit": "hour",
+      "price": "36.00"
+    },
+    {
+      "row": 6,
+      "qty": 6,
+      "unit": "hour",
+      "price": "39.00"
+    },
+    {
+      "row": 9,
+      "qty": 1,
+      "unit": "one-time",
+      "price": "150.00"
+    },
+    {
+      "row": 11,
+      "qty": 40,
+      "unit": "mile",
+      "price": "0.70"
+    }
+  ]
+}

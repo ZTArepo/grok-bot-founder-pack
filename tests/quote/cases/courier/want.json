@@ -1,0 +1,36 @@
+{
+  "today": "2026-09-09",
+  "total": "283.20",
+  "math": "12*10.50 + 4*17.50 + 4*7.50 + 2*5 = 236; VAT 47.20",
+  "columns": [
+    "2-5kg",
+    "5-10kg",
+    null,
+    null
+  ],
+  "refusals": [
+    {
+      "why": "five weight columns and no choice",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [
+          {
+            "name": "VAT",
+            "rate": 20
+          }
+        ],
+        "lines": [
+          {
+            "row": 6,
+            "qty": 12,
+            "unit": "parcel",
+            "price": "8.50"
+          }
+        ]
+      },
+      "says": [
+        "2-5kg"
+      ]
+    }
+  ]
+}

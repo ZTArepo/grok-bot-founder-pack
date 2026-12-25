@@ -1,0 +1,7 @@
+{
+  "columns": {
+    "item": "Service",
+    "unit": "Unit",
+    "price": "Price"
+  }
+}

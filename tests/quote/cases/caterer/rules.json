@@ -1,0 +1,18 @@
+{
+  "columns": [
+    {
+      "item": "Menu",
+      "price": {
+        "20-49 guests": "guest",
+        "50-99 guests": "guest",
+        "100+ guests": "guest"
+      },
+      "min_qty": "Min guests"
+    },
+    {
+      "item": "Extra",
+      "price": "Price",
+      "unit": "Per"
+    }
+  ]
+}

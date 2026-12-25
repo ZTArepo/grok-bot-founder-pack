@@ -1,0 +1,25 @@
+{
+  "today": "2026-12-01",
+  "total": "150.00",
+  "math": "2*20 + 95 + 4*3.75, after a row without a price",
+  "refusals": [
+    {
+      "why": "price on application",
+      "request": {
+        "customer": "Test customer",
+        "taxes": [],
+        "lines": [
+          {
+            "row": 3,
+            "qty": 1,
+            "unit": "each",
+            "price": "1"
+          }
+        ]
+      },
+      "says": [
+        "POA"
+      ]
+    }
+  ]
+}

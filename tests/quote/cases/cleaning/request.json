@@ -1,0 +1,35 @@
+{
+  "customer": "Test customer",
+  "taxes": [
+    {
+      "name": "HST",
+      "rate": 13
+    }
+  ],
+  "lines": [
+    {
+      "row": 3,
+      "qty": 6,
+      "unit": "per push",
+      "price": "165"
+    },
+    {
+      "row": 7,
+      "qty": 6,
+      "unit": "per application",
+      "price": "135"
+    },
+    {
+      "row": 9,
+      "qty": 6,
+      "unit": "per visit",
+      "price": "65"
+    },
+    {
+      "row": 10,
+      "qty": 12,
+      "unit": "per visit",
+      "price": "15"
+    }
+  ]
+}

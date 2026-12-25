@@ -1,0 +1,27 @@
+{
+  "customer": "Test customer",
+  "taxes": [],
+  "lines": [
+    {
+      "row": 2,
+      "qty": 1,
+      "unit": "each",
+      "column": "Price",
+      "price": "900"
+    },
+    {
+      "row": 2,
+      "qty": 1,
+      "unit": "each",
+      "column": "Delivery",
+      "price": "79"
+    },
+    {
+      "row": 3,
+      "qty": 2,
+      "unit": "each",
+      "column": "Price",
+      "price": "240"
+    }
+  ]
+}
